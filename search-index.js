@@ -44,7 +44,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键挥剑并放出会反弹两次的彩虹小猫。右键哈气，凶退前方敌人。",
     "aliases": "Rainbow Catblade Mini",
     "moves": [],
-    "body": "获取方式 普通难度由第 6 号使徒 · 神秘观察者直接掉落。专家和大师从神秘观察者宝藏袋开出。 类型 武器 基础伤害 14 职业 近战 / 远程 使用间隔 24 tick"
+    "body": "获取方式 普通难度由第 6 号使徒 · 神秘观察者直接掉落。专家和大师从神秘观察者宝藏袋开出。 类型 武器 基础伤害 14 职业 近战 / 远程 使用间隔 24 tick 属性 类型 武器 职业 近战 ＋ 远程 基础伤害 14 击退 3 获得时期 开荒 稀有度 蓝 售价 卖价 32 银 来源 神秘观察者宝藏袋 宝藏袋"
   },
   {
     "id": "item-camera-d",
@@ -53,7 +53,7 @@ globalThis.wikiSearchIndex = [
     "description": "拍摄会锁定取景框内 35 格内、视线可及的敌人。",
     "aliases": "Camera No. D",
     "moves": [],
-    "body": "使用 每拍向新锁定敌人发射一枚全伤害导弹，也会按存活敌人此前累计的锁定次数发射回放导弹。按住左键最多拍 5 张。拍到至少 2 张后进入 10 秒冷却。 获取方式 从神秘观察者宝藏袋固定获得。 基础伤害 7 职业 远程"
+    "body": "使用 每拍向新锁定敌人发射一枚全伤害导弹，也会按存活敌人此前累计的锁定次数发射回放导弹。按住左键最多拍 5 张。拍到至少 2 张后进入 10 秒冷却。 获取方式 从神秘观察者宝藏袋固定获得。 基础伤害 7 职业 远程 属性 类型 武器 职业 远程 基础伤害 12 击退 1.2 获得时期 开荒 专家物品 是 稀有度 专家（彩虹） 售价 卖价 38 银 来源 神秘观察者宝藏袋 宝藏袋"
   },
   {
     "id": "item-unruly-cowlick",
@@ -483,7 +483,7 @@ globalThis.wikiSearchIndex = [
     "description": "前期法师饰品。提高魔力上限、魔法伤害，并在低魔力时回魔。",
     "aliases": "Soulflame Sachet 法师 散魂 不熄灯芯",
     "moves": [],
-    "body": "配方 散魂 ×12、不熄灯芯 ×2、丝绸 ×3。在梦铃神社可以获取对应的魂与灯芯。 回魔 当前魔力低于 60% 时，每次有效的魔法命中可回复 4 点魔力，间隔至少 0.5 秒。 装备属性 最大魔力 +20，魔法伤害 +6% 掉落 灯守幽魂，4% 合成站 织布机"
+    "body": "配方 散魂 ×12、不熄灯芯 ×2、丝绸 ×3。在梦铃神社可以获取对应的魂与灯芯。 回魔 当前魔力低于 60% 时，每次有效的魔法命中可回复 4 点魔力，间隔至少 0.5 秒。 装备属性 最大魔力 +20，魔法伤害 +6% 掉落 灯守幽魂，4% 合成站 织布机 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 30 银 来源 Shrine Soul 掉落或奖励 合成配方 散魂 ×12、不熄灯芯 ×2、丝绸 ×3 织布机 —"
   },
   {
     "id": "cherry-spirit-knot",
@@ -492,7 +492,7 @@ globalThis.wikiSearchIndex = [
     "description": "前期召唤师饰品，装备后增加 1 个仆从栏。",
     "aliases": "Cherry Spirit Knot 召唤师 散魂 幽樱瓣",
     "moves": [],
-    "body": "配方 散魂 ×12、幽樱瓣 ×12、丝绸 ×3。可以在梦铃神社寻找对应怪物。 装备属性 仆从上限 +1 掉落 樱缚灵，4% 合成站 织布机"
+    "body": "配方 散魂 ×12、幽樱瓣 ×12、丝绸 ×3。可以在梦铃神社寻找对应怪物。 装备属性 仆从上限 +1 掉落 樱缚灵，4% 合成站 织布机 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 30 银 来源 Shrine Soul 掉落或奖励 合成配方 散魂 ×12、幽樱瓣 ×12、丝绸 ×3 织布机 —"
   },
   {
     "id": "shrine-return",
@@ -1587,7 +1587,7 @@ globalThis.wikiSearchIndex = [
     "description": "显示附近敌人数量及最有价值的矿藏",
     "aliases": "Abyssal Cartograph",
     "moves": [],
-    "body": "游戏内提示 显示附近敌人数量及最有价值的矿藏\n装备时向前照明最远 16 格，遇墙停止，水下可用 英文名 Abyssal Cartograph"
+    "body": "游戏内提示 显示附近敌人数量及最有价值的矿藏\n装备时向前照明最远 16 格，遇墙停止，水下可用 英文名 Abyssal Cartograph 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 浅红 售价 卖价 5 金 合成配方 巡检探灯 ×1、雷达 ×1、金属探测器 ×1 工匠作坊 —"
   },
   {
     "id": "item-acid-bottle",
@@ -1596,7 +1596,7 @@ globalThis.wikiSearchIndex = [
     "description": "掷出后碎裂，造成一次范围伤害，不留下酸池。",
     "aliases": "Bottled Acid",
     "moves": [],
-    "body": "游戏内提示 掷出后碎裂，造成一次范围伤害，不留下酸池。 英文名 Bottled Acid"
+    "body": "游戏内提示 掷出后碎裂，造成一次范围伤害，不留下酸池。 英文名 Bottled Acid 属性 类型 武器 职业 远程 基础伤害 48 击退 3.5 获得时期 世纪之花后 合成配方 玻璃瓶 ×1 徒手 特殊条件"
   },
   {
     "id": "item-acid-bucket",
@@ -1632,7 +1632,7 @@ globalThis.wikiSearchIndex = [
     "description": "免疫黑暗",
     "aliases": "The Afflicted",
     "moves": [],
-    "body": "游戏内提示 免疫黑暗\n受到伤害后获得一次保护，使下一次伤害降为 1；保护消耗后 8 秒内不会再获得\n自身发光亮度增加 15%，保护生效期间增加 30% 英文名 The Afflicted"
+    "body": "游戏内提示 免疫黑暗\n受到伤害后获得一次保护，使下一次伤害降为 1；保护消耗后 8 秒内不会再获得\n自身发光亮度增加 15%，保护生效期间增加 30% 英文名 The Afflicted 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 3 金"
   },
   {
     "id": "item-amalgam-carapace-relay",
@@ -1641,7 +1641,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 2。",
     "aliases": "Amalgam Carapace Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Carapace Relay 额外哨兵栏 +2"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Carapace Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉后 售价 卖价 40 银"
   },
   {
     "id": "item-amalgam-medal",
@@ -1659,7 +1659,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 2。",
     "aliases": "Amalgam Mind Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Mind Relay 额外哨兵栏 +2"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Mind Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉后 售价 卖价 40 银"
   },
   {
     "id": "item-amalgam-seed",
@@ -1695,7 +1695,7 @@ globalThis.wikiSearchIndex = [
     "description": "鞭子伤害提高 5%",
     "aliases": "Amber Lash Clasp",
     "moves": [],
-    "body": "获取方式 击败蜂王后，在织布机以驭灵鞭扣、蜂蜡 ×8、毒刺 ×2 合成。 装备或使用效果 鞭子伤害加成升至 5%，距离提高 24%，鞭速提高 12%。 游戏内提示 鞭子伤害提高 5%\n鞭子攻击距离提高 24%\n鞭子攻击速度提高 12% 英文名 Amber Lash Clasp"
+    "body": "获取方式 击败蜂王后，在织布机以驭灵鞭扣、蜂蜡 ×8、毒刺 ×2 合成。 装备或使用效果 鞭子伤害加成升至 5%，距离提高 24%，鞭速提高 12%。 游戏内提示 鞭子伤害提高 5%\n鞭子攻击距离提高 24%\n鞭子攻击速度提高 12% 英文名 Amber Lash Clasp 属性 类型 饰品 获得时期 肉前 · Boss 后 合成配方 驭灵鞭扣 ×1、蜂蜡 ×8、毒刺 ×2 织布机 击败蜂王后"
   },
   {
     "id": "item-apprentice-hilt",
@@ -1704,7 +1704,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +4%",
     "aliases": "Apprentice’s Wooden Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +4%\n「练刀时刨下来的第一块木屑，还卡在缠布下面。」 英文名 Apprentice’s Wooden Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +4%\n「练刀时刨下来的第一块木屑，还卡在缠布下面。」 英文名 Apprentice’s Wooden Guard 属性 类型 饰品 获得时期 开荒 合成配方 蛛网 ×6、任意木材 ×8 工作台 —"
   },
   {
     "id": "item-archive-apparatus-artisan-item",
@@ -1821,7 +1821,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留铁霰弹头与爆裂箭头的效果",
     "aliases": "Armorbreaker Core",
     "moves": [],
-    "body": "游戏内提示 保留铁霰弹头与爆裂箭头的效果\n子弹和箭额外获得 10 点护甲穿透 英文名 Armorbreaker Core"
+    "body": "游戏内提示 保留铁霰弹头与爆裂箭头的效果\n子弹和箭额外获得 10 点护甲穿透 英文名 Armorbreaker Core 属性 类型 饰品 获得时期 肉后 稀有度 浅红 售价 卖价 5 金 合成配方 铁霰弹头 ×1、爆裂箭头 ×1、游侠徽章 ×1 工匠作坊 困难模式 用于合成 全向弹道核 机械后"
   },
   {
     "id": "item-array-protocol",
@@ -1830,7 +1830,7 @@ globalThis.wikiSearchIndex = [
     "description": "按不同职业连续记录三次主动命中，启动阵列",
     "aliases": "Array Protocol",
     "moves": [],
-    "body": "获取方式 可由第 91 号生命体 · 桃乐丝的守护者的胜利结算获得。 装备或使用效果 用两个不同职业连续主动打中敌人，会叫来小体节轮流冲刺。用三种不同职业，体节就会排成阵开集能炮。 游戏内提示 按不同职业连续记录三次主动命中，启动阵列\n两种职业触发逐节推进，三种职业触发集能巨炮\n「不同的单元并不需要执行相同的任务。」 英文名 Array Protocol"
+    "body": "获取方式 可由第 91 号生命体 · 桃乐丝的守护者的胜利结算获得。 装备或使用效果 用两个不同职业连续主动打中敌人，会叫来小体节轮流冲刺。用三种不同职业，体节就会排成阵开集能炮。 游戏内提示 按不同职业连续记录三次主动命中，启动阵列\n两种职业触发逐节推进，三种职业触发集能巨炮\n「不同的单元并不需要执行相同的任务。」 英文名 Array Protocol 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 3 金 来源 桃乐丝的守护者宝藏袋 宝藏袋 用于合成 三位一体协议 机械后"
   },
   {
     "id": "item-arsenal-capacitor",
@@ -1839,7 +1839,7 @@ globalThis.wikiSearchIndex = [
     "description": "伤害和攻击速度提高 12%",
     "aliases": "Arsenal Capacitor",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从第 99 号造物 · 桃乐丝的机械武器库宝藏袋固定开出。 装备或使用效果 装备后伤害和攻击速度各提高 12%。 游戏内提示 伤害和攻击速度提高 12% 英文名 Arsenal Capacitor"
+    "body": "获取方式 专家或大师难度，从第 99 号造物 · 桃乐丝的机械武器库宝藏袋固定开出。 装备或使用效果 装备后伤害和攻击速度各提高 12%。 游戏内提示 伤害和攻击速度提高 12% 英文名 Arsenal Capacitor 属性 类型 饰品 获得时期 机械后 售价 卖价 3 金"
   },
   {
     "id": "item-arsenal-medal",
@@ -1893,7 +1893,7 @@ globalThis.wikiSearchIndex = [
     "description": "沿刚走过的路线倒退，绕回转角。新出现的阻挡会截断路线，冷却12秒。",
     "aliases": "Backread Scripture",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从拜月教邪教徒宝藏袋固定开出。 使用方式 默认 F6，从当前位置沿记录的脚印倒退，遇到路被封死会停下，冷却 12 秒。 装备或使用效果 F6 是默认键。按下后沿刚走过的路线倒退，连转过的弯也能绕回去。路上现摆了块墙，倒退会在墙前停止。冷却 12 秒。 游戏内提示 沿刚走过的路线倒退，绕回转角。新出现的阻挡会截断路线，冷却12秒。 英文名 Backread Scripture"
+    "body": "获取方式 专家或大师难度，从拜月教邪教徒宝藏袋固定开出。 使用方式 默认 F6，从当前位置沿记录的脚印倒退，遇到路被封死会停下，冷却 12 秒。 装备或使用效果 F6 是默认键。按下后沿刚走过的路线倒退，连转过的弯也能绕回去。路上现摆了块墙，倒退会在墙前停止。冷却 12 秒。 游戏内提示 沿刚走过的路线倒退，绕回转角。新出现的阻挡会截断路线，冷却12秒。 英文名 Backread Scripture 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 拜月教邪教徒宝藏袋 宝藏袋"
   },
   {
     "id": "item-bell-decor",
@@ -1929,7 +1929,7 @@ globalThis.wikiSearchIndex = [
     "description": "无声区半径扩大到 12 格，区内弹幕减速 80%",
     "aliases": "Blacktide Drive Core",
     "moves": [],
-    "body": "游戏内提示 无声区半径扩大到 12 格，区内弹幕减速 80%\n水平加速上限提高到 150%，垂直提高到 120%\n双击方向键，化为黑雾冲刺 16 格并留下伤害轨迹\n冲刺提供 0.3 秒无敌，冷却 3 秒\n每吸收 10 枚敌方弹幕，通用伤害提高 12%，持续 5 秒 英文名 Blacktide Drive Core"
+    "body": "游戏内提示 无声区半径扩大到 12 格，区内弹幕减速 80%\n水平加速上限提高到 150%，垂直提高到 120%\n双击方向键，化为黑雾冲刺 16 格并留下伤害轨迹\n冲刺提供 0.3 秒无敌，冷却 3 秒\n每吸收 10 枚敌方弹幕，通用伤害提高 12%，持续 5 秒 英文名 Blacktide Drive Core 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 零噪反应堆 ×1、夜明锭 ×10、星旋碎片 ×10、黑雾精华 ×20 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-blue-fluorescent-reagent",
@@ -1938,7 +1938,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤与魔法武器同时享受召唤和魔法伤害加成",
     "aliases": "Dr. Dorothy's Blue Fluorescent Lure Reagent",
     "moves": [],
-    "body": "游戏内提示 召唤与魔法武器同时享受召唤和魔法伤害加成\n召唤与魔法伤害增加10%\n消耗法力后，此饰品的加伤变为15%，持续5秒\n再次消耗法力刷新持续时间\n少女的彩蛋加农炮按召唤和魔法各获得一次此加成 英文名 Dr. Dorothy's Blue Fluorescent Lure Reagent"
+    "body": "游戏内提示 召唤与魔法武器同时享受召唤和魔法伤害加成\n召唤与魔法伤害增加10%\n消耗法力后，此饰品的加伤变为15%，持续5秒\n再次消耗法力刷新持续时间\n少女的彩蛋加农炮按召唤和魔法各获得一次此加成 英文名 Dr. Dorothy's Blue Fluorescent Lure Reagent 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金 合成配方 召唤师徽章 ×1、巫师徽章 ×1、魔力药水 ×5 工匠作坊 —"
   },
   {
     "id": "item-bone-edgeguard",
@@ -1947,7 +1947,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战伤害提高 5%",
     "aliases": "Bone Edgeguard",
     "moves": [],
-    "body": "获取方式 击败骷髅王后，在铁砧或铅砧以磨锋护指、骨头 ×14、狱石锭 ×5 合成。 装备或使用效果 替换磨锋护指后，近战伤害加成升为 5%，攻速为 12%，穿透为 7 点。同一路线一次只能装备一件。 游戏内提示 近战伤害提高 5%\n近战武器攻速提高 12%\n近战护甲穿透 +7 英文名 Bone Edgeguard"
+    "body": "获取方式 击败骷髅王后，在铁砧或铅砧以磨锋护指、骨头 ×14、狱石锭 ×5 合成。 装备或使用效果 替换磨锋护指后，近战伤害加成升为 5%，攻速为 12%，穿透为 7 点。同一路线一次只能装备一件。 游戏内提示 近战伤害提高 5%\n近战武器攻速提高 12%\n近战护甲穿透 +7 英文名 Bone Edgeguard 属性 类型 饰品 获得时期 肉前 · Boss 后 合成配方 磨锋护指 ×1、骨头 ×14、狱石锭 ×5 铁砧/铅砧 击败骷髅王后"
   },
   {
     "id": "item-brain-of-cthulhu-medal",
@@ -1965,7 +1965,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +21%",
     "aliases": "Split Calyx Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +21%\n「植物的硬萼被压平后，裂口仍向刀尖张开。」 英文名 Split Calyx Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +21%\n「植物的硬萼被压平后，裂口仍向刀尖张开。」 英文名 Split Calyx Guard 属性 类型 饰品 获得时期 世纪之花后"
   },
   {
     "id": "item-broken-mask",
@@ -2019,7 +2019,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程伤害提高3%",
     "aliases": "Bursting Arrowhead",
     "moves": [],
-    "body": "游戏内提示 远程伤害提高3%\n弓发射的箭可额外穿透1名敌人\n同一支箭每穿过一名不同敌人，后续命中伤害提高10%，最多叠加2层 英文名 Bursting Arrowhead"
+    "body": "游戏内提示 远程伤害提高3%\n弓发射的箭可额外穿透1名敌人\n同一支箭每穿过一名不同敌人，后续命中伤害提高10%，最多叠加2层 英文名 Bursting Arrowhead 属性 类型 饰品 获得时期 开荒 稀有度 蓝 售价 卖价 25 银 合成配方 烈焰箭 ×25、铁锭/铅锭 ×8 铁砧/铅砧 — 用于合成 破甲弹芯 肉后"
   },
   {
     "id": "item-cerebral-sentry-relay",
@@ -2028,7 +2028,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 2。",
     "aliases": "Cerebral Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Cerebral Relay 额外哨兵栏 +2"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Cerebral Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
   },
   {
     "id": "item-cherry-binding-branch",
@@ -2037,7 +2037,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤樱灵，在敌人脚下唤出灵枝",
     "aliases": "Cherrybinding Branch",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧以散魂 ×18、幽樱瓣 ×20、任意木材 ×15 合成，也可由梦铃神社的樱缚灵掉落。 游戏内提示 召唤樱灵，在敌人脚下唤出灵枝 英文名 Cherrybinding Branch"
+    "body": "获取方式 在铁砧或铅砧以散魂 ×18、幽樱瓣 ×20、任意木材 ×15 合成，也可由梦铃神社的樱缚灵掉落。 游戏内提示 召唤樱灵，在敌人脚下唤出灵枝 英文名 Cherrybinding Branch 属性 类型 武器 职业 召唤 基础伤害 19 击退 2 魔力消耗 10 获得时期 开荒 稀有度 绿 售价 卖价 1 金 合成配方 散魂 ×18、幽樱瓣 ×20、任意木材 ×15 铁砧/铅砧 —"
   },
   {
     "id": "item-cherry-blossom-gem",
@@ -2055,7 +2055,7 @@ globalThis.wikiSearchIndex = [
     "description": "提高跳跃高度",
     "aliases": "Cherrywind Knot",
     "moves": [],
-    "body": "装备或使用效果 想从高台落地或频繁跳跃时可以带着。它提高跳跃高度，安全下落距离多 8 格，另加 6% 移速与 3.2% 通用伤害。 游戏内提示 提高跳跃高度\n安全下落距离增加8格\n移动速度提高6%\n所有职业伤害提高3.2% 英文名 Cherrywind Knot"
+    "body": "装备或使用效果 想从高台落地或频繁跳跃时可以带着。它提高跳跃高度，安全下落距离多 8 格，另加 6% 移速与 3.2% 通用伤害。 游戏内提示 提高跳跃高度\n安全下落距离增加8格\n移动速度提高6%\n所有职业伤害提高3.2% 英文名 Cherrywind Knot 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 45 银 来源 Shrine Soul 掉落或奖励 合成配方 散魂 ×9、幽樱瓣 ×12、丝绸 ×3 织布机 — 用于合成 四灵巡礼结 四柱与天诞"
   },
   {
     "id": "item-chimeric-ascendant",
@@ -2064,7 +2064,7 @@ globalThis.wikiSearchIndex = [
     "description": "记录最近五次击杀，继承普通敌人 8%、Boss 3% 的防御和击退抗性，以及普通敌人 6.4%、Boss 2.4% 的伤害",
     "aliases": "Chimeric Ascendant",
     "moves": [],
-    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 记录最近五次击杀，继承普通敌人 8%、Boss 3% 的防御和击退抗性，以及普通敌人 6.4%、Boss 2.4% 的伤害\n接近交战中的 Boss 时逐渐蓄力，20 秒达到最高 20% 伤害、20 防御、10% 减伤 英文名 Chimeric Ascendant"
+    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 记录最近五次击杀，继承普通敌人 8%、Boss 3% 的防御和击退抗性，以及普通敌人 6.4%、Boss 2.4% 的伤害\n接近交战中的 Boss 时逐渐蓄力，20 秒达到最高 20% 伤害、20 防御、10% 减伤 英文名 Chimeric Ascendant 属性 类型 饰品 获得时期 世纪之花后 合成配方 巨鳄之泪 ×1、融合巨鳄样本 ×9、融合组织样本 ×10 秘银砧/山铜砧 特殊条件 用于合成 终焉嵌合体 月后"
   },
   {
     "id": "item-chitin-sentry-relay",
@@ -2073,7 +2073,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 2。",
     "aliases": "Chitin Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Chitin Relay 额外哨兵栏 +2"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Chitin Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
   },
   {
     "id": "item-chorus-of-ten-thousand-woes",
@@ -2082,7 +2082,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留受刑者的效果，免疫沉默和黑暗",
     "aliases": "Chorus of Ten Thousand Woes",
     "moves": [],
-    "body": "游戏内提示 保留受刑者的效果，免疫沉默和黑暗\n咆哮范围扩大 20%，使范围内的敌人和首领恐惧 2 秒\n受伤后获得两层保护。每层将下一次受到的伤害降为 1\n自身发光亮度增加 15%，保护生效时增加 30% 英文名 Chorus of Ten Thousand Woes"
+    "body": "游戏内提示 保留受刑者的效果，免疫沉默和黑暗\n咆哮范围扩大 20%，使范围内的敌人和首领恐惧 2 秒\n受伤后获得两层保护。每层将下一次受到的伤害降为 1\n自身发光亮度增加 15%，保护生效时增加 30% 英文名 Chorus of Ten Thousand Woes 属性 类型 饰品 获得时期 肉后 稀有度 浅红 售价 卖价 5 金 合成配方 受刑者 ×1、扩音器 ×1、蒙眼布 ×1、暗影之魂 ×8 工匠作坊 困难模式 用于合成 始源之恶 机械后"
   },
   {
     "id": "item-cinder-flame-regulator",
@@ -2091,7 +2091,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程伤害提高 5%",
     "aliases": "Cinder Pressure Valve",
     "moves": [],
-    "body": "获取方式 击败世界吞噬怪或克苏鲁之脑后，在铁砧或铅砧以稳焰阀、陨石锭 ×8、黑曜石 ×10 合成。 装备或使用效果 余烬增压阀给 5% 远程增伤，持续主喷焰射程延长 22%。同一路线的阀门一次装备一件。 游戏内提示 远程伤害提高 5%\n持续喷焰射程提高 22% 英文名 Cinder Pressure Valve"
+    "body": "获取方式 击败世界吞噬怪或克苏鲁之脑后，在铁砧或铅砧以稳焰阀、陨石锭 ×8、黑曜石 ×10 合成。 装备或使用效果 余烬增压阀给 5% 远程增伤，持续主喷焰射程延长 22%。同一路线的阀门一次装备一件。 游戏内提示 远程伤害提高 5%\n持续喷焰射程提高 22% 英文名 Cinder Pressure Valve 属性 类型 饰品 获得时期 肉前 · Boss 后 合成配方 稳焰阀 ×1、陨石锭 ×8、黑曜石 ×10 铁砧/铅砧 特殊条件"
   },
   {
     "id": "item-clear-vessel-wine",
@@ -2154,7 +2154,7 @@ globalThis.wikiSearchIndex = [
     "description": "扇形发射三道硬光脉冲，无需弹药",
     "aliases": "Containment Scattergun",
     "moves": [],
-    "body": "获取方式 在收容失效击败收容主管。 游戏内提示 扇形发射三道硬光脉冲，无需弹药\n同一敌人累计命中三道脉冲后会被关进收容舱 3 秒；超过 3 秒未继续命中，面板消散\n收容舱碎裂时，以积蓄的最强脉冲伤害乘二后计算防御\n只能收容最大生命超过 5 点、宽高均不超过 10 格的敌人。首领和分节敌人无法收容 英文名 Containment Scattergun"
+    "body": "获取方式 在收容失效击败收容主管。 游戏内提示 扇形发射三道硬光脉冲，无需弹药\n同一敌人累计命中三道脉冲后会被关进收容舱 3 秒；超过 3 秒未继续命中，面板消散\n收容舱碎裂时，以积蓄的最强脉冲伤害乘二后计算防御\n只能收容最大生命超过 5 点、宽高均不超过 10 格的敌人。首领和分节敌人无法收容 英文名 Containment Scattergun 属性 类型 武器 职业 近战 ＋ 远程 基础伤害 51 击退 1.5 获得时期 机械后 稀有度 浅紫 售价 卖价 4 金 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-containment-signal",
@@ -2172,7 +2172,7 @@ globalThis.wikiSearchIndex = [
     "description": "增加 18 点防御，每秒额外恢复 6 点生命，所有伤害提高 4.8%",
     "aliases": "Covenant Kagura Bell",
     "moves": [],
-    "body": "游戏内提示 增加 18 点防御，每秒额外恢复 6 点生命，所有伤害提高 4.8%\n将下一次至少 40 点的非 PvP 伤害降低 60%，随后 4 秒内每秒额外恢复 20 点生命\n铃鸣间隔 10 秒，并保留结缘御守的受击庇护 英文名 Covenant Kagura Bell"
+    "body": "游戏内提示 增加 18 点防御，每秒额外恢复 6 点生命，所有伤害提高 4.8%\n将下一次至少 40 点的非 PvP 伤害降低 60%，随后 4 秒内每秒额外恢复 20 点生命\n铃鸣间隔 10 秒，并保留结缘御守的受击庇护 英文名 Covenant Kagura Bell 属性 类型 饰品 获得时期 四柱与天诞 合成配方 祈愿铃 ×1、结缘御守 ×1、天诞神绢 ×2 工匠作坊 — 用于合成 八百万神祈 月后"
   },
   {
     "id": "item-cracked-bell-shard",
@@ -2190,7 +2190,7 @@ globalThis.wikiSearchIndex = [
     "description": "增加 8 点护甲穿透和 8% 暴击率",
     "aliases": "Cracked Echo Lens",
     "moves": [],
-    "body": "游戏内提示 增加 8 点护甲穿透和 8% 暴击率 英文名 Cracked Echo Lens"
+    "body": "游戏内提示 增加 8 点护甲穿透和 8% 暴击率 英文名 Cracked Echo Lens 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 3 金 来源 声之形宝藏袋 宝藏袋"
   },
   {
     "id": "item-crocsteel-hilt",
@@ -2199,7 +2199,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +15%",
     "aliases": "Crocsteel Lamellar Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +15%\n剑刃命中敌人后获得 +7 防御，持续 3 秒\n「桃乐丝改变了错片的搭接方向，让震动沿腕侧卸开。」 英文名 Crocsteel Lamellar Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +15%\n剑刃命中敌人后获得 +7 防御，持续 3 秒\n「桃乐丝改变了错片的搭接方向，让震动沿腕侧卸开。」 英文名 Crocsteel Lamellar Guard 属性 类型 饰品 获得时期 世纪之花后"
   },
   {
     "id": "item-dark-mage-medal",
@@ -2235,7 +2235,7 @@ globalThis.wikiSearchIndex = [
     "description": "暂停开放",
     "aliases": "Defilement",
     "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Defilement"
+    "body": "当前状态 当前版本暂停加载此物品。 英文名 Defilement 属性 类型 武器 职业 魔法 ＋ 召唤 获得时期 世纪之花后"
   },
   {
     "id": "item-destroyer-medal",
@@ -2271,7 +2271,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战和远程伤害各提高 5%，防御提高 4 点。",
     "aliases": "Director’s Insignia",
     "moves": [],
-    "body": "获取方式 在收容失效击败收容主管。 游戏内提示 近战和远程伤害各提高 5%，防御提高 4 点。 英文名 Director’s Insignia"
+    "body": "获取方式 在收容失效击败收容主管。 游戏内提示 近战和远程伤害各提高 5%，防御提高 4 点。 英文名 Director’s Insignia 属性 类型 饰品 获得时期 机械后 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-director-keycard",
@@ -2280,7 +2280,7 @@ globalThis.wikiSearchIndex = [
     "description": "在实体方块表面开启两道相连的蓝黑色传送门",
     "aliases": "Director Keycard",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从收容主管宝藏袋固定开出。 使用方式 默认 P 向实体方块表面放置两道相连的传送门。两道门都就绪后可双向穿行。 装备或使用效果 用默认 P 在实体表面放门，再放另一扇就能两头通行。卸下卡或死亡会关闭两道门。 游戏内提示 在实体方块表面开启两道相连的蓝黑色传送门\n两道门都打开后，可以从任一端穿到另一端\n放置无距离限制，卸下饰品或死亡时关闭 英文名 Director Keycard"
+    "body": "获取方式 专家或大师难度，从收容主管宝藏袋固定开出。 使用方式 默认 P 向实体方块表面放置两道相连的传送门。两道门都就绪后可双向穿行。 装备或使用效果 用默认 P 在实体表面放门，再放另一扇就能两头通行。卸下卡或死亡会关闭两道门。 游戏内提示 在实体方块表面开启两道相连的蓝黑色传送门\n两道门都打开后，可以从任一端穿到另一端\n放置无距离限制，卸下饰品或死亡时关闭 英文名 Director Keycard 属性 类型 饰品 获得时期 机械后 售价 卖价 3 金 来源 收容主管宝藏袋 宝藏袋"
   },
   {
     "id": "item-dorothy-bowblade",
@@ -2289,7 +2289,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战武器和远程武器同时享受近战与远程伤害加成",
     "aliases": "Dr. Dorothy's Abhorrent Bowblade",
     "moves": [],
-    "body": "游戏内提示 近战武器和远程武器同时享受近战与远程伤害加成\n近战与远程武器伤害增加10%\n暴击率增加8% 英文名 Dr. Dorothy's Abhorrent Bowblade"
+    "body": "游戏内提示 近战武器和远程武器同时享受近战与远程伤害加成\n近战与远程武器伤害增加10%\n暴击率增加8% 英文名 Dr. Dorothy's Abhorrent Bowblade 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金 合成配方 魔法箭袋 ×1、战士徽章 ×1、游侠徽章 ×1 工匠作坊 —"
   },
   {
     "id": "item-dorothy-transit-lens",
@@ -2307,7 +2307,7 @@ globalThis.wikiSearchIndex = [
     "description": "从空膛开始，每次装入两根，最多装入 20 根。松手后按装填根数齐射",
     "aliases": "True Dracula Terminator",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从哀木宝藏袋以 1/3 概率开出。 游戏内提示 从空膛开始，每次装入两根，最多装入 20 根。松手后按装填根数齐射\n每装入一根，整轮尖桩伤害提高 5%。装填也会提高弹速\n只有第一次装填耗尽当前魔力。每消耗 1 点，整轮尖桩伤害额外提高 0.5%\n尖桩每次命中敌人恢复 3 点魔力，并能击退无霸体的敌人、挑飞小怪\n每次扣扳机消耗一份尖桩弹药 英文名 True Dracula Terminator"
+    "body": "获取方式 专家或大师难度，从哀木宝藏袋以 1/3 概率开出。 游戏内提示 从空膛开始，每次装入两根，最多装入 20 根。松手后按装填根数齐射\n每装入一根，整轮尖桩伤害提高 5%。装填也会提高弹速\n只有第一次装填耗尽当前魔力。每消耗 1 点，整轮尖桩伤害额外提高 0.5%\n尖桩每次命中敌人恢复 3 点魔力，并能击退无霸体的敌人、挑飞小怪\n每次扣扳机消耗一份尖桩弹药 英文名 True Dracula Terminator 属性 类型 武器 职业 远程 ＋ 魔法 基础伤害 78 击退 8 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 9 金 来源 Dracula Terminator Loot 掉落或奖励 哀木宝藏袋 宝藏袋"
   },
   {
     "id": "item-dragons-breath-sunset",
@@ -2316,7 +2316,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为魔法和远程武器",
     "aliases": "Dragon's Breath · Sinking Sundial",
     "moves": [],
-    "body": "装备或使用效果 按住左键喷焰并消耗凝胶。连续喷射约 2 秒，火焰会向上盘起，在前端长出龙首。咆哮后，龙首照着准星吐息，该段比初始喷焰多 20% 伤害。 游戏内提示 同时视为魔法和远程武器\n按住左键喷出落日之焰，消耗凝胶\n持续喷射 2 秒后，火焰向上盘成 S 形，从火焰最前端长出巨龙之首\n巨龙咆哮后朝准星持续吐息，吐息伤害提高 20% 英文名 Dragon's Breath · Sinking Sundial"
+    "body": "装备或使用效果 按住左键喷焰并消耗凝胶。连续喷射约 2 秒，火焰会向上盘起，在前端长出龙首。咆哮后，龙首照着准星吐息，该段比初始喷焰多 20% 伤害。 游戏内提示 同时视为魔法和远程武器\n按住左键喷出落日之焰，消耗凝胶\n持续喷射 2 秒后，火焰向上盘成 S 形，从火焰最前端长出巨龙之首\n巨龙咆哮后朝准星持续吐息，吐息伤害提高 20% 英文名 Dragon's Breath · Sinking Sundial 属性 类型 武器 职业 远程 ＋ 魔法 击退 1 获得时期 世纪之花后 稀有度 黄 售价 卖价 12 金 合成配方 叶绿锭 ×15、硝火 ×1、异相残片 ×4、Fuel Recipes ×1 秘银砧/山铜砧 —"
   },
   {
     "id": "item-duke-fishron-medal",
@@ -2334,7 +2334,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +10%",
     "aliases": "Dungeon Bone-Riveted Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +10%\n「照地牢破甲刃的护手孔位重铆。」 英文名 Dungeon Bone-Riveted Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +10%\n「照地牢破甲刃的护手孔位重铆。」 英文名 Dungeon Bone-Riveted Guard 属性 类型 饰品 获得时期 肉前 · Boss 后"
   },
   {
     "id": "item-dungeon-breaker",
@@ -2343,7 +2343,7 @@ globalThis.wikiSearchIndex = [
     "description": "8 点护甲穿透",
     "aliases": "Dungeon Breaker",
     "moves": [],
-    "body": "获取方式 击败骷髅王后在铁砧或铅砧用骨头 ×22、狱石锭 ×10 合成。 游戏内提示 8 点护甲穿透\n三段连招：猛扎地面，冲击波沿地面推进；弓步前刺，剑尖射出长长的魂火突刺；跃起下斩\n前两段使敌人护甲开裂，跳斩击碎裂了两层的护甲：伤害提高 50%，目标短时间内受到的伤害提高 15% 英文名 Dungeon Breaker"
+    "body": "获取方式 击败骷髅王后在铁砧或铅砧用骨头 ×22、狱石锭 ×10 合成。 游戏内提示 8 点护甲穿透\n三段连招：猛扎地面，冲击波沿地面推进；弓步前刺，剑尖射出长长的魂火突刺；跃起下斩\n前两段使敌人护甲开裂，跳斩击碎裂了两层的护甲：伤害提高 50%，目标短时间内受到的伤害提高 15% 英文名 Dungeon Breaker 属性 类型 武器 职业 近战 基础伤害 36 击退 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 50 银 合成配方 骨头 ×22、狱石锭 ×10 铁砧/铅砧 击败骷髅王后"
   },
   {
     "id": "item-dungeon-rib-clasp",
@@ -2352,7 +2352,7 @@ globalThis.wikiSearchIndex = [
     "description": "剑刃命中敌人后 3 秒内，下一次敌方伤害降低 30%",
     "aliases": "Bone-Riveted Rib Clasp",
     "moves": [],
-    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 30%\n冷却 12 秒\n「骨片相接时留有半指间隙，挨撞才合拢。」 英文名 Bone-Riveted Rib Clasp"
+    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 30%\n冷却 12 秒\n「骨片相接时留有半指间隙，挨撞才合拢。」 英文名 Bone-Riveted Rib Clasp 属性 类型 饰品 获得时期 肉前 · Boss 后"
   },
   {
     "id": "item-eater-of-worlds-medal",
@@ -2370,7 +2370,7 @@ globalThis.wikiSearchIndex = [
     "description": "释放短程音波，最多穿透3个敌人",
     "aliases": "Echo Bell",
     "moves": [],
-    "body": "游戏内提示 释放短程音波，最多穿透3个敌人 英文名 Echo Bell"
+    "body": "游戏内提示 释放短程音波，最多穿透3个敌人 英文名 Echo Bell 属性 类型 武器 职业 魔法 击退 3 获得时期 开荒 合成配方 散魂 ×18、裂纹铃片 ×3、铁锭/铅锭 ×8 铁砧/铅砧 —"
   },
   {
     "id": "item-echo-chime",
@@ -2379,7 +2379,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤一只回响灵，摇铃放出追踪声波。命中处还会再回响两声。",
     "aliases": "Echo Chime",
     "moves": [],
-    "body": "获取方式 击败骷髅王后，在铁砧或铅砧以裂纹铃片 ×3、骨头 ×12、坠落之星 ×3 合成。 游戏内提示 召唤一只回响灵，摇铃放出追踪声波。命中处还会再回响两声。 英文名 Echo Chime"
+    "body": "获取方式 击败骷髅王后，在铁砧或铅砧以裂纹铃片 ×3、骨头 ×12、坠落之星 ×3 合成。 游戏内提示 召唤一只回响灵，摇铃放出追踪声波。命中处还会再回响两声。 英文名 Echo Chime 属性 类型 武器 职业 召唤 击退 2 魔力消耗 10 获得时期 肉前 · Boss 后 售价 卖价 2 金 合成配方 裂纹铃片 ×3、骨头 ×12、坠落之星 ×3 铁砧/铅砧 击败骷髅王后"
   },
   {
     "id": "item-echo-stalactite",
@@ -2406,7 +2406,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +19%",
     "aliases": "Eclipse Riposte Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +19%\n剑刃命中敌人后获得 +10 防御，持续 3 秒\n架势内实际受到敌人攻击时，3 秒内下一次剑刃命中额外提高 35% 伤害，冷却 5 秒\n「仪式铜片绕腕一周，受击时回到原位。」 英文名 Eclipse Riposte Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +19%\n剑刃命中敌人后获得 +10 防御，持续 3 秒\n架势内实际受到敌人攻击时，3 秒内下一次剑刃命中额外提高 35% 伤害，冷却 5 秒\n「仪式铜片绕腕一周，受击时回到原位。」 英文名 Eclipse Riposte Guard 属性 类型 饰品 获得时期 世纪之花后"
   },
   {
     "id": "item-eclipse-resonator",
@@ -2415,7 +2415,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战与魔法武器同时享受近战和魔法伤害加成",
     "aliases": "Dr. Dorothy's Eclipse Resonator",
     "moves": [],
-    "body": "游戏内提示 近战与魔法武器同时享受近战和魔法伤害加成\n近战与魔法伤害增加10%\n每3次近战或魔法有效命中，在敌人位置释放月蚀冲击\n冲击造成40点基础魔法范围伤害，触发间隔0.6秒\n3秒未命中则共鸣消散\n饰品追加攻击不参与充能 英文名 Dr. Dorothy's Eclipse Resonator"
+    "body": "游戏内提示 近战与魔法武器同时享受近战和魔法伤害加成\n近战与魔法伤害增加10%\n每3次近战或魔法有效命中，在敌人位置释放月蚀冲击\n冲击造成40点基础魔法范围伤害，触发间隔0.6秒\n3秒未命中则共鸣消散\n饰品追加攻击不参与充能 英文名 Dr. Dorothy's Eclipse Resonator 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金 合成配方 战士徽章 ×1、巫师徽章 ×1、暗影之魂 ×10 工匠作坊 —"
   },
   {
     "id": "item-eclipse-sconce-item",
@@ -2442,7 +2442,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承蚀日来信，战斗中至少保有 150 点亮度",
     "aliases": "Elegy of Endless Day",
     "moves": [],
-    "body": "游戏内提示 继承蚀日来信，战斗中至少保有 150 点亮度\n满亮度时，每第五次有效命中发射穿透的玫瑰悼光，造成该次攻击原始伤害的 55%\n当前伤害加成最高的职业额外获得 12% 伤害 英文名 Elegy of Endless Day"
+    "body": "游戏内提示 继承蚀日来信，战斗中至少保有 150 点亮度\n满亮度时，每第五次有效命中发射穿透的玫瑰悼光，造成该次攻击原始伤害的 55%\n当前伤害加成最高的职业额外获得 12% 伤害 英文名 Elegy of Endless Day 属性 类型 饰品 获得时期 月后 合成配方 蚀日来信 ×1、夜明锭 ×10、星云碎片 ×8、日耀碎片 ×8 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-ema-rack-decor",
@@ -2469,7 +2469,7 @@ globalThis.wikiSearchIndex = [
     "description": "为原版大炮和啸叫大炮提供无限普通炮弹",
     "aliases": "Endless Standard Cannonball Box",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 游戏内提示 为原版大炮和啸叫大炮提供无限普通炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10% 英文名 Endless Standard Cannonball Box 合成配方 普通炮弹 ×600 水晶球 1"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 游戏内提示 为原版大炮和啸叫大炮提供无限普通炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10% 英文名 Endless Standard Cannonball Box 合成配方 普通炮弹 ×600 水晶球 1 属性 类型 弹药 获得时期 机械后"
   },
   {
     "id": "item-endless-gel-pump",
@@ -2478,7 +2478,7 @@ globalThis.wikiSearchIndex = [
     "description": "提供无限的凝胶弹药",
     "aliases": "Endless Gel Pump",
     "moves": [],
-    "body": "游戏内提示 提供无限的凝胶弹药\n喷火器伤害间隔缩短 10%，射程 +15%\n对免疫着火的敌人伤害 +15%，其他敌人的着火时间翻倍 英文名 Endless Gel Pump"
+    "body": "游戏内提示 提供无限的凝胶弹药\n喷火器伤害间隔缩短 10%，射程 +15%\n对免疫着火的敌人伤害 +15%，其他敌人的着火时间翻倍 英文名 Endless Gel Pump 属性 类型 弹药 获得时期 肉后 稀有度 浅红 售价 卖价 2 金 合成配方 凝胶 ×3996 水晶球 — 用于合成 无限余孽凝胶 肉后"
   },
   {
     "id": "item-endless-remnant-gel",
@@ -2487,7 +2487,7 @@ globalThis.wikiSearchIndex = [
     "description": "提供无限的余孽凝胶弹药，兼具无限凝胶生成泵与余孽凝胶的全部效果",
     "aliases": "Endless Remnant Gel",
     "moves": [],
-    "body": "游戏内提示 提供无限的余孽凝胶弹药，兼具无限凝胶生成泵与余孽凝胶的全部效果\n喷火器伤害间隔缩短 15%，射程 +25%\n每次命中额外造成 10% 的真实伤害；余孽黏附与黏液爆燃\n对免疫着火的敌人伤害 +15%，其他敌人的着火时间翻倍 英文名 Endless Remnant Gel"
+    "body": "游戏内提示 提供无限的余孽凝胶弹药，兼具无限凝胶生成泵与余孽凝胶的全部效果\n喷火器伤害间隔缩短 15%，射程 +25%\n每次命中额外造成 10% 的真实伤害；余孽黏附与黏液爆燃\n对免疫着火的敌人伤害 +15%，其他敌人的着火时间翻倍 英文名 Endless Remnant Gel 属性 类型 弹药 基础伤害 12 获得时期 肉后 稀有度 粉 售价 卖价 5 金 合成配方 无限凝胶生成泵 ×1、异相残片 ×5 秘银砧/山铜砧 — 余孽凝胶 ×3996 水晶球 —"
   },
   {
     "id": "item-endless-sakura-cannonball-box",
@@ -2496,7 +2496,7 @@ globalThis.wikiSearchIndex = [
     "description": "为原版大炮和啸叫大炮提供无限樱花炮弹",
     "aliases": "Endless Sakura Cannonball Box",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 游戏内提示 为原版大炮和啸叫大炮提供无限樱花炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Endless Sakura Cannonball Box 合成配方 樱花炮弹 ×600 水晶球 1"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 游戏内提示 为原版大炮和啸叫大炮提供无限樱花炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Endless Sakura Cannonball Box 合成配方 樱花炮弹 ×600 水晶球 1 属性 类型 弹药 获得时期 机械后"
   },
   {
     "id": "item-endless-stake-bag",
@@ -2514,7 +2514,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应狂涌箭，保留长距离飞行放电",
     "aliases": "Endless Surge Quiver",
     "moves": [],
-    "body": "游戏内提示 无限供应狂涌箭，保留长距离飞行放电 英文名 Endless Surge Quiver"
+    "body": "游戏内提示 无限供应狂涌箭，保留长距离飞行放电 英文名 Endless Surge Quiver 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-bottle",
@@ -2523,7 +2523,7 @@ globalThis.wikiSearchIndex = [
     "description": "可反复投掷的狂涌瓶，碎裂半秒后释放电柱",
     "aliases": "Endless Surge Bottle",
     "moves": [],
-    "body": "游戏内提示 可反复投掷的狂涌瓶，碎裂半秒后释放电柱 英文名 Endless Surge Bottle"
+    "body": "游戏内提示 可反复投掷的狂涌瓶，碎裂半秒后释放电柱 英文名 Endless Surge Bottle 属性 类型 武器 职业 远程 基础伤害 85 击退 4 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-bullet",
@@ -2532,7 +2532,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应狂涌子弹，保留第 6 次命中的放电",
     "aliases": "Endless Surge Bullet Pouch",
     "moves": [],
-    "body": "游戏内提示 无限供应狂涌子弹，保留第 6 次命中的放电 英文名 Endless Surge Bullet Pouch"
+    "body": "游戏内提示 无限供应狂涌子弹，保留第 6 次命中的放电 英文名 Endless Surge Bullet Pouch 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-cannonball",
@@ -2541,7 +2541,7 @@ globalThis.wikiSearchIndex = [
     "description": "为原版大炮和啸叫大炮提供无限狂涌炮弹",
     "aliases": "Endless Surge Standard Cannonball Box",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 狂涌余震 爆炸后产生持续 18 tick 的青绿扩张圆环，半径从 76 扩到 152 像素，基础伤害为该发的 35%，击退为 1.5 倍。同一敌人只命中一次，跳过直击目标及其共享生命体节。 游戏内提示 为原版大炮和啸叫大炮提供无限狂涌炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n爆炸后向外释放狂涌余震，击退附近敌人并造成35%炮弹伤害\n余震跳过直击目标；每名敌人每发最多受到一次余震 英文名 Endless Surge Standard Cannonball Box 合成配方 狂涌炮弹 ×600、狂涌粒子 ×1,200 水晶球 1 击败机械三王"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 狂涌余震 爆炸后产生持续 18 tick 的青绿扩张圆环，半径从 76 扩到 152 像素，基础伤害为该发的 35%，击退为 1.5 倍。同一敌人只命中一次，跳过直击目标及其共享生命体节。 游戏内提示 为原版大炮和啸叫大炮提供无限狂涌炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n爆炸后向外释放狂涌余震，击退附近敌人并造成35%炮弹伤害\n余震跳过直击目标；每名敌人每发最多受到一次余震 英文名 Endless Surge Standard Cannonball Box 合成配方 狂涌炮弹 ×600、狂涌粒子 ×1,200 水晶球 1 击败机械三王 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-gel",
@@ -2550,7 +2550,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应狂涌凝胶，保留喷焰激波",
     "aliases": "Endless Surge Gel Pump",
     "moves": [],
-    "body": "游戏内提示 无限供应狂涌凝胶，保留喷焰激波 英文名 Endless Surge Gel Pump"
+    "body": "游戏内提示 无限供应狂涌凝胶，保留喷焰激波 英文名 Endless Surge Gel Pump 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-healing-potion",
@@ -2577,7 +2577,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应狂涌余孽凝胶，保留持续灼烧放电",
     "aliases": "Endless Surge Remnant Gel Pump",
     "moves": [],
-    "body": "游戏内提示 无限供应狂涌余孽凝胶，保留持续灼烧放电 英文名 Endless Surge Remnant Gel Pump"
+    "body": "游戏内提示 无限供应狂涌余孽凝胶，保留持续灼烧放电 英文名 Endless Surge Remnant Gel Pump 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-sakura-cannonball-box",
@@ -2586,7 +2586,7 @@ globalThis.wikiSearchIndex = [
     "description": "为原版大炮和啸叫大炮提供无限狂涌樱花炮弹",
     "aliases": "Endless Surge Sakura Cannonball Box",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 狂涌余震 爆炸后产生持续 18 tick 的青绿扩张圆环，半径从 76 扩到 152 像素，基础伤害为该发的 35%，击退为 1.5 倍。同一敌人只命中一次，跳过直击目标及其共享生命体节。 游戏内提示 为原版大炮和啸叫大炮提供无限狂涌樱花炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n爆炸后向外释放狂涌余震，击退附近敌人并造成35%炮弹伤害\n余震跳过直击目标；每名敌人每发最多受到一次余震\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Endless Surge Sakura Cannonball Box 合成配方 狂涌樱花炮弹 ×600、狂涌粒子 ×1,200 水晶球 1 击败机械三王"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 无限装填 箱子不消耗数量。实际装填这只箱子时，当发炮弹额外获得 20% 伤害与 10% 出膛弹速；仅仅放在背包里而未被选中装填不会生效。 狂涌余震 爆炸后产生持续 18 tick 的青绿扩张圆环，半径从 76 扩到 152 像素，基础伤害为该发的 35%，击退为 1.5 倍。同一敌人只命中一次，跳过直击目标及其共享生命体节。 游戏内提示 为原版大炮和啸叫大炮提供无限狂涌樱花炮弹\n使用此箱装填时，炮弹伤害提高20%，弹速提高10%\n爆炸后向外释放狂涌余震，击退附近敌人并造成35%炮弹伤害\n余震跳过直击目标；每名敌人每发最多受到一次余震\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Endless Surge Sakura Cannonball Box 合成配方 狂涌樱花炮弹 ×600、狂涌粒子 ×1,200 水晶球 1 击败机械三王 属性 类型 弹药 获得时期 机械后"
   },
   {
     "id": "item-endless-surge-stake",
@@ -2595,7 +2595,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应可贯穿并延时回爆的狂涌尖桩",
     "aliases": "Endless Surge Stake Bag",
     "moves": [],
-    "body": "游戏内提示 无限供应可贯穿并延时回爆的狂涌尖桩 英文名 Endless Surge Stake Bag"
+    "body": "游戏内提示 无限供应可贯穿并延时回爆的狂涌尖桩 英文名 Endless Surge Stake Bag 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-enmusubi-charm",
@@ -2604,7 +2604,7 @@ globalThis.wikiSearchIndex = [
     "description": "全职业伤害增加4.8%",
     "aliases": "Bondkeeper Omamori",
     "moves": [],
-    "body": "游戏内提示 全职业伤害增加4.8%\n受伤后获得3秒结缘守护：受到的伤害降低10%，每秒恢复2点生命\n守护每15秒最多触发一次，卸下御守立即失去守护\n可在幻乐神社的奉纳箱中找到 英文名 Bondkeeper Omamori"
+    "body": "游戏内提示 全职业伤害增加4.8%\n受伤后获得3秒结缘守护：受到的伤害降低10%，每秒恢复2点生命\n守护每15秒最多触发一次，卸下御守立即失去守护\n可在幻乐神社的奉纳箱中找到 英文名 Bondkeeper Omamori 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 用于合成 结缘神乐铃 四柱与天诞"
   },
   {
     "id": "item-eternal-wick",
@@ -2649,7 +2649,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程伤害提高 3%",
     "aliases": "Flame Regulator",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×6、凝胶 ×15、火把 ×10 合成。 装备或使用效果 远程伤害提高 3%。持续的主喷焰会长约 15%，泄压和熔渣等副攻击沿用原来的范围。 游戏内提示 远程伤害提高 3%\n持续喷焰射程提高 15% 英文名 Flame Regulator"
+    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×6、凝胶 ×15、火把 ×10 合成。 装备或使用效果 远程伤害提高 3%。持续的主喷焰会长约 15%，泄压和熔渣等副攻击沿用原来的范围。 游戏内提示 远程伤害提高 3%\n持续喷焰射程提高 15% 英文名 Flame Regulator 属性 类型 饰品 获得时期 开荒 合成配方 凝胶 ×15、火把 ×10、铁锭/铅锭 ×6 铁砧/铅砧 — 用于合成 余烬增压阀 肉前 · Boss 后"
   },
   {
     "id": "item-flowing-gauntlet",
@@ -2658,7 +2658,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为近战和召唤武器",
     "aliases": "Flowing Gauntlet",
     "moves": [],
-    "body": "游戏内提示 同时视为近战和召唤武器\n左键  三段连击。命中叠黑雾，短暂减伤并加快回血\n右键  连击中也能消耗首领叠满的黑雾，发射 8 倍武器伤害的声波炮 英文名 Flowing Gauntlet"
+    "body": "游戏内提示 同时视为近战和召唤武器\n左键  三段连击。命中叠黑雾，短暂减伤并加快回血\n右键  连击中也能消耗首领叠满的黑雾，发射 8 倍武器伤害的声波炮 英文名 Flowing Gauntlet 属性 类型 武器 职业 近战 ＋ 召唤 击退 5 获得时期 肉前 · Boss 后 稀有度 浅红 售价 卖价 5 金 合成配方 黑雾精华 ×15、断裂的约束环 ×8、Feral Claws ×1 铁砧/铅砧 —"
   },
   {
     "id": "item-flying-dutchman-medal",
@@ -2703,7 +2703,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程、魔法和召唤伤害各提高 6%",
     "aliases": "Black Hole Generator",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从雾之母宝藏袋固定开出。 游戏内提示 远程、魔法和召唤伤害各提高 6%\n周期性在最近的敌人处生成黑洞\n拉扯附近的非首领敌人，使敌我双方经过的弹道偏转\n世界中至多存在一个黑洞 英文名 Black Hole Generator"
+    "body": "获取方式 专家或大师难度，从雾之母宝藏袋固定开出。 游戏内提示 远程、魔法和召唤伤害各提高 6%\n周期性在最近的敌人处生成黑洞\n拉扯附近的非首领敌人，使敌我双方经过的弹道偏转\n世界中至多存在一个黑洞 英文名 Black Hole Generator 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 3 金 来源 雾之母宝藏袋 宝藏袋"
   },
   {
     "id": "item-fog-mother-victory-bag",
@@ -2739,7 +2739,7 @@ globalThis.wikiSearchIndex = [
     "description": "一套连贯的挥镰：下劈、回挑、回旋、横扫",
     "aliases": "Fogthread Sickle",
     "moves": [],
-    "body": "获取方式 在黑雾潮汐击败雾之母。 四段挥镰与勾魂 连续使用打出四段挥镰。刀刃距离、横扫轨迹和命中宽度已扩大到原来的 3 倍，手里的握柄位置不变。最后一段的后半程可对最多 3 个合格目标勾魂，效果持续 4 秒；首领、首领体节和过大目标不能被勾魂。基础伤害仍为 31，四段时长分别为 11、11、16、24 tick。 游戏内提示 一套连贯的挥镰：下劈、回挑、回旋、横扫\n四段挥镰的刀刃触及距离与判定宽度均扩大至原来的 3 倍\n最后一段横扫收魂，灵魂替你作战 4 秒，最多同时 3 个\n只收最大生命超过 5 点、宽高均不超过 10 格的敌人。首领和分节敌人无法收魂 英文名 Fogthread Sickle"
+    "body": "获取方式 在黑雾潮汐击败雾之母。 四段挥镰与勾魂 连续使用打出四段挥镰。刀刃距离、横扫轨迹和命中宽度已扩大到原来的 3 倍，手里的握柄位置不变。最后一段的后半程可对最多 3 个合格目标勾魂，效果持续 4 秒；首领、首领体节和过大目标不能被勾魂。基础伤害仍为 31，四段时长分别为 11、11、16、24 tick。 游戏内提示 一套连贯的挥镰：下劈、回挑、回旋、横扫\n四段挥镰的刀刃触及距离与判定宽度均扩大至原来的 3 倍\n最后一段横扫收魂，灵魂替你作战 4 秒，最多同时 3 个\n只收最大生命超过 5 点、宽高均不超过 10 格的敌人。首领和分节敌人无法收魂 英文名 Fogthread Sickle 属性 类型 武器 职业 近战 ＋ 召唤 基础伤害 31 击退 3 获得时期 肉前 · Boss 后 稀有度 绿 售价 卖价 1 金 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-fourfold-knot",
@@ -2748,7 +2748,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有伤害提高 14%，移动速度提高 32%",
     "aliases": "Fourfold Prayer Knot",
     "moves": [],
-    "body": "装备或使用效果 常驻 14% 通用伤害和 32% 移速。每隔至少 0.3 秒打中一次敌人，亮一结。第四结亮起时，接下来 3 秒额外加 16% 通用伤害。中间停火超过 3 秒会从第一结重新数。 游戏内提示 所有伤害提高 14%，移动速度提高 32%\n命中敌人可点亮一结，最多每 0.3 秒一次。3 秒未续上则归零\n四结齐鸣后，3 秒内额外提高 16% 伤害 英文名 Fourfold Prayer Knot"
+    "body": "装备或使用效果 常驻 14% 通用伤害和 32% 移速。每隔至少 0.3 秒打中一次敌人，亮一结。第四结亮起时，接下来 3 秒额外加 16% 通用伤害。中间停火超过 3 秒会从第一结重新数。 游戏内提示 所有伤害提高 14%，移动速度提高 32%\n命中敌人可点亮一结，最多每 0.3 秒一次。3 秒未续上则归零\n四结齐鸣后，3 秒内额外提高 16% 伤害 英文名 Fourfold Prayer Knot 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 来源 宝藏袋（天诞神明之影） 宝藏袋"
   },
   {
     "id": "item-fourfold-rite-greaves",
@@ -2757,7 +2757,7 @@ globalThis.wikiSearchIndex = [
     "description": "移动速度提高12%",
     "aliases": "Fourfold Rite Hakama",
     "moves": [],
-    "body": "游戏内提示 移动速度提高12% 英文名 Fourfold Rite Hakama"
+    "body": "游戏内提示 移动速度提高12% 英文名 Fourfold Rite Hakama 属性 类型 盔甲 获得时期 世纪之花后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "item-fourfold-rite-mantle",
@@ -2766,7 +2766,7 @@ globalThis.wikiSearchIndex = [
     "description": "护甲穿透增加4点",
     "aliases": "Fourfold Rite Kosode",
     "moves": [],
-    "body": "游戏内提示 护甲穿透增加4点 英文名 Fourfold Rite Kosode"
+    "body": "游戏内提示 护甲穿透增加4点 英文名 Fourfold Rite Kosode 属性 类型 盔甲 获得时期 世纪之花后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "item-fourfold-rite-mask",
@@ -2775,7 +2775,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有职业伤害提高4.8%",
     "aliases": "Fourfold Rite Ribbon",
     "moves": [],
-    "body": "游戏内提示 所有职业伤害提高4.8% 英文名 Fourfold Rite Ribbon"
+    "body": "游戏内提示 所有职业伤害提高4.8% 英文名 Fourfold Rite Ribbon 属性 类型 盔甲 获得时期 世纪之花后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "item-four-seasons-shield",
@@ -2793,7 +2793,7 @@ globalThis.wikiSearchIndex = [
     "description": "摇一次铃，一盏狐火跟到身后，依次为青、赤、翠、紫、金，最多五盏",
     "aliases": "Foxfire Bell",
     "moves": [],
-    "body": "获取方式 在百鬼夜行击败百鬼之首。 游戏内提示 摇一次铃，一盏狐火跟到身后，依次为青、赤、翠、紫、金，最多五盏\n最后一次摇铃决定方向，视线内锁定的敌人亮起金色标记，狐火会随其修正路线\n队满或停手一秒后，狐火按顺序沿同一条路线出发\n金：领头、贯穿，在敌人身上留下一缕狐火，之后再被狐火打中会窜起火柱追加伤害\n紫：分裂追踪　翠：吸取回血　赤：爆燃范围　青：贯穿 英文名 Foxfire Bell"
+    "body": "获取方式 在百鬼夜行击败百鬼之首。 游戏内提示 摇一次铃，一盏狐火跟到身后，依次为青、赤、翠、紫、金，最多五盏\n最后一次摇铃决定方向，视线内锁定的敌人亮起金色标记，狐火会随其修正路线\n队满或停手一秒后，狐火按顺序沿同一条路线出发\n金：领头、贯穿，在敌人身上留下一缕狐火，之后再被狐火打中会窜起火柱追加伤害\n紫：分裂追踪　翠：吸取回血　赤：爆燃范围　青：贯穿 英文名 Foxfire Bell 属性 类型 武器 职业 魔法 ＋ 召唤 基础伤害 86 击退 2.5 魔力消耗 9 获得时期 世纪之花后 稀有度 浅紫 售价 卖价 4 金 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-fusion-archive-chest",
@@ -2811,7 +2811,7 @@ globalThis.wikiSearchIndex = [
     "description": "伤害提高 10%，增加 10 点护甲穿透",
     "aliases": "Gaze of the Weak",
     "moves": [],
-    "body": "游戏内提示 伤害提高 10%，增加 10 点护甲穿透 英文名 Gaze of the Weak"
+    "body": "游戏内提示 伤害提高 10%，增加 10 点护甲穿透 英文名 Gaze of the Weak 属性 类型 饰品 获得时期 肉后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 6 金 来源 余孽聚合体宝藏袋 宝藏袋"
   },
   {
     "id": "item-gel-of-true-sight",
@@ -2820,7 +2820,7 @@ globalThis.wikiSearchIndex = [
     "description": "它知道哪堵墙最薄。",
     "aliases": "Gel of True Sight",
     "moves": [],
-    "body": "游戏内提示 它知道哪堵墙最薄。 英文名 Gel of True Sight"
+    "body": "游戏内提示 它知道哪堵墙最薄。 英文名 Gel of True Sight 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 6 金 来源 余孽聚合体宝藏袋 宝藏袋 用于合成 噬界之瞳 世纪之花后"
   },
   {
     "id": "item-gel-torch",
@@ -2829,7 +2829,7 @@ globalThis.wikiSearchIndex = [
     "description": "按住喷火，消耗凝胶",
     "aliases": "Gel Torch",
     "moves": [],
-    "body": "游戏内提示 按住喷火，消耗凝胶\n喷口自带照明\n被它烧死的敌人有 25% 概率送回 1–2 个凝胶 英文名 Gel Torch"
+    "body": "游戏内提示 按住喷火，消耗凝胶\n喷口自带照明\n被它烧死的敌人有 25% 概率送回 1–2 个凝胶 英文名 Gel Torch 属性 类型 武器 职业 远程 击退 .5 获得时期 开荒 售价 卖价 40 银 合成配方 凝胶 ×30、火把 ×20、铁锭/铅锭 ×8 铁砧/铅砧 — 用于合成 狱焰喷灯 肉前 · Boss 后"
   },
   {
     "id": "item-golem-medal",
@@ -2847,7 +2847,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战、远程、魔法和召唤伤害各提高 8%",
     "aliases": "Grand Sigil of All Laws",
     "moves": [],
-    "body": "游戏内提示 近战、远程、魔法和召唤伤害各提高 8%\n切换武器职业后，新职业伤害额外提高 10%，持续 4 秒 英文名 Grand Sigil of All Laws"
+    "body": "游戏内提示 近战、远程、魔法和召唤伤害各提高 8%\n切换武器职业后，新职业伤害额外提高 10%，持续 4 秒 英文名 Grand Sigil of All Laws 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 夜明锭 ×10、日耀碎片 ×3、星旋碎片 ×3、星云碎片 ×3、星尘碎片 ×3 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-gravel-shortsword",
@@ -2856,7 +2856,7 @@ globalThis.wikiSearchIndex = [
     "description": "连续两次远距离戳刺，然后把剑平直地掷出去",
     "aliases": "Gravel Shortsword",
     "moves": [],
-    "body": "游戏内提示 连续两次远距离戳刺，然后把剑平直地掷出去\n掷出的剑命中必定暴击并自动飞回；没打中则会落下并插在地上\n右键立即召回已掷出的短剑，并伤害回程路径上的敌人\n停止攻击1.5秒或切换物品后重新起手 英文名 Gravel Shortsword"
+    "body": "游戏内提示 连续两次远距离戳刺，然后把剑平直地掷出去\n掷出的剑命中必定暴击并自动飞回；没打中则会落下并插在地上\n右键立即召回已掷出的短剑，并伤害回程路径上的敌人\n停止攻击1.5秒或切换物品后重新起手 英文名 Gravel Shortsword 属性 类型 武器 职业 近战 击退 2.5 获得时期 开荒 稀有度 白 售价 卖价 40 铜 合成配方 石块 ×12、任意木材 ×8 工作台 —"
   },
   {
     "id": "item-great-chasm-maul",
@@ -2865,7 +2865,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为近战和远程武器",
     "aliases": "Great Chasm Maul",
     "moves": [],
-    "body": "游戏内提示 同时视为近战和远程武器\n左键  重砸地面，落点造成 3 倍伤害，两侧地波造成 2 倍伤害\n右键  按住蓄力，松开甩出锁链锤。飞锤能强制击退首领\n攻击可粉碎墓碑 英文名 Great Chasm Maul"
+    "body": "游戏内提示 同时视为近战和远程武器\n左键  重砸地面，落点造成 3 倍伤害，两侧地波造成 2 倍伤害\n右键  按住蓄力，松开甩出锁链锤。飞锤能强制击退首领\n攻击可粉碎墓碑 英文名 Great Chasm Maul 属性 类型 武器 职业 近战 ＋ 远程 击退 12 额外暴击率 8% 获得时期 世纪之花后 稀有度 青柠 售价 卖价 15 金 合成配方 Pwnhammer ×1、叶绿锭 ×18、神圣锭 ×20、力量之魂 ×15 秘银砧/山铜砧 —"
   },
   {
     "id": "item-great-roar",
@@ -2874,7 +2874,7 @@ globalThis.wikiSearchIndex = [
     "description": "免疫沉默。保留咆哮者的效果，咆哮范围扩大 20%，使范围内包括首领在内的敌人恐惧 2 秒",
     "aliases": "Great Roar",
     "moves": [],
-    "body": "游戏内提示 免疫沉默。保留咆哮者的效果，咆哮范围扩大 20%，使范围内包括首领在内的敌人恐惧 2 秒 英文名 Great Roar"
+    "body": "游戏内提示 免疫沉默。保留咆哮者的效果，咆哮范围扩大 20%，使范围内包括首领在内的敌人恐惧 2 秒 英文名 Great Roar 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 3 金"
   },
   {
     "id": "item-greenheart-rib-clasp",
@@ -2883,7 +2883,7 @@ globalThis.wikiSearchIndex = [
     "description": "剑刃命中敌人后 3 秒内，下一次敌方伤害降低 48%",
     "aliases": "Greenheart Calyx Clasp",
     "moves": [],
-    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 48%\n冷却 8 秒\n「花萼合拢时护住心口，等下一次呼吸再慢慢松开。」 英文名 Greenheart Calyx Clasp"
+    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 48%\n冷却 8 秒\n「花萼合拢时护住心口，等下一次呼吸再慢慢松开。」 英文名 Greenheart Calyx Clasp 属性 类型 饰品 获得时期 世纪之花后"
   },
   {
     "id": "item-guardian-decor",
@@ -2910,7 +2910,7 @@ globalThis.wikiSearchIndex = [
     "description": "增加 14 点防御和 7% 免伤",
     "aliases": "Guardian Servo",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从第 91 号生命体 · 桃乐丝的守护者宝藏袋固定开出。 装备或使用效果 给 14 点防御和 7% 免伤，适合希望少吃几口硬伤的配装。 游戏内提示 增加 14 点防御和 7% 免伤 英文名 Guardian Servo"
+    "body": "获取方式 专家或大师难度，从第 91 号生命体 · 桃乐丝的守护者宝藏袋固定开出。 装备或使用效果 给 14 点防御和 7% 免伤，适合希望少吃几口硬伤的配装。 游戏内提示 增加 14 点防御和 7% 免伤 英文名 Guardian Servo 属性 类型 饰品 获得时期 机械后 售价 卖价 3 金"
   },
   {
     "id": "item-guardian-trophy",
@@ -2937,7 +2937,7 @@ globalThis.wikiSearchIndex = [
     "description": "南瓜月期间，稻草人、树精和地狱犬的身体碰撞伤害会放过你",
     "aliases": "Harvest Understudy Mask",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从南瓜王宝藏袋固定开出。 游戏内提示 南瓜月期间，稻草人、树精和地狱犬的身体碰撞伤害会放过你\n出手和命中都不会解除伪装 英文名 Harvest Understudy Mask"
+    "body": "获取方式 专家或大师难度，从南瓜王宝藏袋固定开出。 游戏内提示 南瓜月期间，稻草人、树精和地狱犬的身体碰撞伤害会放过你\n出手和命中都不会解除伪装 英文名 Harvest Understudy Mask 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 南瓜王宝藏袋 宝藏袋"
   },
   {
     "id": "item-heartbreak",
@@ -2946,7 +2946,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战武器的贴身攻击、非子弹或弓箭弹药、附带的持续伤害、哨兵和鞭子伤害提高 20%",
     "aliases": "Heartbreak",
     "moves": [],
-    "body": "获取方式 专家或大师难度的夏·悼亡者宝藏袋固定开出一件，普通模式不掉落。 装备效果 近战武器的接触部分、非子弹及弓箭弹药、攻击施加的持续伤害、哨兵与鞭子伤害提高 20%。普通离体剑气和普通仆从不在此列。真视凝胶的效果变为 2.5 倍。每承受一次有效命中，之后的命中额外造成 10 点伤害，最多额外 50 点；卸下或死亡清零。外观是带眼睛、流血泪的妖艳花朵，使用 48 帧动态贴图。 游戏内提示 近战武器的贴身攻击、非子弹或弓箭弹药、附带的持续伤害、哨兵和鞭子伤害提高 20%\n每次受伤使下次额外承受 10 点伤害，至多额外承受 50 点\n卸下或死亡时清除额外伤害\n真视之胶的伤害加成变为 2.5 倍 英文名 Heartbreak"
+    "body": "获取方式 专家或大师难度的夏·悼亡者宝藏袋固定开出一件，普通模式不掉落。 装备效果 近战武器的接触部分、非子弹及弓箭弹药、攻击施加的持续伤害、哨兵与鞭子伤害提高 20%。普通离体剑气和普通仆从不在此列。真视凝胶的效果变为 2.5 倍。每承受一次有效命中，之后的命中额外造成 10 点伤害，最多额外 50 点；卸下或死亡清零。外观是带眼睛、流血泪的妖艳花朵，使用 48 帧动态贴图。 游戏内提示 近战武器的贴身攻击、非子弹或弓箭弹药、附带的持续伤害、哨兵和鞭子伤害提高 20%\n每次受伤使下次额外承受 10 点伤害，至多额外承受 50 点\n卸下或死亡时清除额外伤害\n真视之胶的伤害加成变为 2.5 倍 英文名 Heartbreak 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 夏·悼亡者宝藏袋 宝藏袋"
   },
   {
     "id": "item-heart-of-permafrost",
@@ -2955,7 +2955,7 @@ globalThis.wikiSearchIndex = [
     "description": "凛冬之誓的效果在任何环境下生效",
     "aliases": "Heart of Permafrost",
     "moves": [],
-    "body": "游戏内提示 凛冬之誓的效果在任何环境下生效\n被永冻之心冻结的敌人受到的伤害提高 20% 英文名 Heart of Permafrost"
+    "body": "游戏内提示 凛冬之誓的效果在任何环境下生效\n被永冻之心冻结的敌人受到的伤害提高 20% 英文名 Heart of Permafrost 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 凛冬之誓 ×1、夜明锭 ×8、星尘碎片 ×8 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-hellbound-rib-clasp",
@@ -2964,7 +2964,7 @@ globalThis.wikiSearchIndex = [
     "description": "剑刃命中敌人后 3 秒内，下一次敌方伤害降低 38%",
     "aliases": "Hell-Riveted Rib Clasp",
     "moves": [],
-    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 38%\n冷却 10 秒\n「神锤留下的第一道铆痕，压进了最后一片骨缝。」 英文名 Hell-Riveted Rib Clasp"
+    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 38%\n冷却 10 秒\n「神锤留下的第一道铆痕，压进了最后一片骨缝。」 英文名 Hell-Riveted Rib Clasp 属性 类型 饰品 获得时期 肉后"
   },
   {
     "id": "item-hellfire-torch",
@@ -2973,7 +2973,7 @@ globalThis.wikiSearchIndex = [
     "description": "按住喷火，消耗凝胶",
     "aliases": "Hellfire Torch",
     "moves": [],
-    "body": "游戏内提示 按住喷火，消耗凝胶\n火焰会滴下熔渣，落地后变成烧 2 秒的黏火 英文名 Hellfire Torch"
+    "body": "游戏内提示 按住喷火，消耗凝胶\n火焰会滴下熔渣，落地后变成烧 2 秒的黏火 英文名 Hellfire Torch 属性 类型 武器 职业 远程 击退 .5 获得时期 肉前 · Boss 后 合成配方 凝胶喷灯 ×1、狱石锭 ×12 铁砧/铅砧 —"
   },
   {
     "id": "item-hellforged-tide-cannon-collar",
@@ -2982,7 +2982,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持大炮的炮弹陡角砸地时向上反弹一次，并在落点留下灼伤熔池",
     "aliases": "Slag Crucible",
     "moves": [],
-    "body": "游戏内提示 手持大炮的炮弹陡角砸地时向上反弹一次，并在落点留下灼伤熔池\n手持大炮基础伤害 +10%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Slag Crucible"
+    "body": "游戏内提示 手持大炮的炮弹陡角砸地时向上反弹一次，并在落点留下灼伤熔池\n手持大炮基础伤害 +10%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Slag Crucible 属性 类型 饰品 获得时期 肉前 · Boss 后 合成配方 潮切导鳍 ×1、狱石锭 ×8、黑曜石 ×6 铁砧/铅砧 — 用于合成 神庙破壁楔 世纪之花后"
   },
   {
     "id": "item-hellstone-mortar",
@@ -2991,7 +2991,7 @@ globalThis.wikiSearchIndex = [
     "description": "把炮弹高抛过障碍，落点爆炸范围更大",
     "aliases": "Hellstone Mortar",
     "moves": [],
-    "body": "游戏内提示 把炮弹高抛过障碍，落点爆炸范围更大\n飞行中的炮弹会滴下熔渣，落地形成短暂燃烧的熔池\n使用普通、樱花、狂涌炮弹或任意炮弹箱 英文名 Hellstone Mortar"
+    "body": "游戏内提示 把炮弹高抛过障碍，落点爆炸范围更大\n飞行中的炮弹会滴下熔渣，落地形成短暂燃烧的熔池\n使用普通、樱花、狂涌炮弹或任意炮弹箱 英文名 Hellstone Mortar 属性 类型 武器 职业 远程 获得时期 肉前 · Boss 后 合成配方 铁箍手炮 ×1、狱石锭 ×12 铁砧/铅砧 —"
   },
   {
     "id": "item-heterogeneous-arsenal",
@@ -3000,7 +3000,7 @@ globalThis.wikiSearchIndex = [
     "description": "多职业武器命中时，有机会部署当前未使用职业的兵装",
     "aliases": "Heterogeneous Arsenal",
     "moves": [],
-    "body": "获取方式 可由第 99 号造物 · 桃乐丝的机械武器库的胜利结算获得。 游戏内提示 多职业武器命中时，有机会部署当前未使用职业的兵装\n兵装使用手持武器的基础伤害与备用职业的加成\n「没有必要闲置那些暂时用不到的武器。」—— A. C. Dorothy 英文名 Heterogeneous Arsenal"
+    "body": "获取方式 可由第 99 号造物 · 桃乐丝的机械武器库的胜利结算获得。 游戏内提示 多职业武器命中时，有机会部署当前未使用职业的兵装\n兵装使用手持武器的基础伤害与备用职业的加成\n「没有必要闲置那些暂时用不到的武器。」—— A. C. Dorothy 英文名 Heterogeneous Arsenal 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 3 金 来源 Arsenal Controller 掉落或奖励 桃乐丝的机械武器库宝藏袋 宝藏袋 用于合成 三位一体协议 机械后"
   },
   {
     "id": "item-holo-lens-shard",
@@ -3018,7 +3018,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +11%",
     "aliases": "Honeycell Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +11%\n剑刃命中敌人后获得 +4 防御，持续 3 秒\n「六角夹层在受力时向内一格一格折叠。」 英文名 Honeycell Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +11%\n剑刃命中敌人后获得 +4 防御，持续 3 秒\n「六角夹层在受力时向内一格一格折叠。」 英文名 Honeycell Guard 属性 类型 饰品 获得时期 肉前 · Boss 后"
   },
   {
     "id": "item-honeythorn-hilt",
@@ -3027,7 +3027,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +15%",
     "aliases": "Waxthorn Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +15%\n「在蜂蜡凝固之前，把毒刺楔进夹层。」 英文名 Waxthorn Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +15%\n「在蜂蜡凝固之前，把毒刺楔进夹层。」 英文名 Waxthorn Guard 属性 类型 饰品 获得时期 肉前 · Boss 后"
   },
   {
     "id": "item-human-cannon",
@@ -3045,7 +3045,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有职业伤害提高6.4%",
     "aliases": "Hundred-Soul Lantern",
     "moves": [],
-    "body": "游戏内提示 所有职业伤害提高6.4%\n护甲穿透增加5点 英文名 Hundred-Soul Lantern"
+    "body": "游戏内提示 所有职业伤害提高6.4%\n护甲穿透增加5点 英文名 Hundred-Soul Lantern 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 4 金 合成配方 凝魂 ×20、无归祭绸 ×4、灵气 ×8 秘银砧/山铜砧 击败世纪之花后 用于合成 八百万神祈 月后"
   },
   {
     "id": "item-hushforge",
@@ -3054,7 +3054,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留静默者和轰鸣者的效果，受伤后无声区关闭 66 秒",
     "aliases": "Hushforge",
     "moves": [],
-    "body": "游戏内提示 保留静默者和轰鸣者的效果，受伤后无声区关闭 66 秒\n水平加速蓄满后撞击敌人，会在地面留下持续 2 秒的焦油\n焦油使敌人减速，每秒造成 30 点基础伤害，受通用伤害加成 英文名 Hushforge"
+    "body": "游戏内提示 保留静默者和轰鸣者的效果，受伤后无声区关闭 66 秒\n水平加速蓄满后撞击敌人，会在地面留下持续 2 秒的焦油\n焦油使敌人减速，每秒造成 30 点基础伤害，受通用伤害加成 英文名 Hushforge 属性 类型 饰品 获得时期 肉后 稀有度 浅红 售价 卖价 5 金 合成配方 静默者 ×1、狱石锭 ×10、黑雾精华 ×8、断裂的约束环 ×13 工匠作坊 困难模式 用于合成 零噪反应堆 世纪之花后"
   },
   {
     "id": "item-ice-queen-medal",
@@ -3099,7 +3099,7 @@ globalThis.wikiSearchIndex = [
     "description": "进入首领战时获得 18 秒无敌与霸体",
     "aliases": "Indomitable Ark, Gori‘xitara's Design",
     "moves": [],
-    "body": "获取方式 普通难度击退自律型造物 · 空天利维坦后结算。专家或大师难度从对应宝藏袋开出。 装备或使用效果 开打时获得 18 秒伤害免疫、抗击退与抗控制。撑过这 18 秒后，期间每打出 1,000 点实际伤害就转为 1 点方舟护盾。佩戴期间，数值护盾能整个接下击破它的那一次攻击。 游戏内提示 进入首领战时获得 18 秒无敌与霸体\n保护结束时，每累计造成 1000 点伤害，获得 1 点护盾\n佩戴期间，击破任一数值护盾的那次伤害由护盾全额承受\n“谢谢他的遗产。” —阿涟娜·桃乐丝博士如此说道。 英文名 Indomitable Ark, Gori‘xitara's Design"
+    "body": "获取方式 普通难度击退自律型造物 · 空天利维坦后结算。专家或大师难度从对应宝藏袋开出。 装备或使用效果 开打时获得 18 秒伤害免疫、抗击退与抗控制。撑过这 18 秒后，期间每打出 1,000 点实际伤害就转为 1 点方舟护盾。佩戴期间，数值护盾能整个接下击破它的那一次攻击。 游戏内提示 进入首领战时获得 18 秒无敌与霸体\n保护结束时，每累计造成 1000 点伤害，获得 1 点护盾\n佩戴期间，击破任一数值护盾的那次伤害由护盾全额承受\n“谢谢他的遗产。” —阿涟娜·桃乐丝博士如此说道。 英文名 Indomitable Ark, Gori‘xitara's Design 属性 类型 饰品 获得时期 月后 专家物品 是 稀有度 红 售价 卖价 5 金 来源 自律型造物 · 空天利维坦 掉落或奖励 宝藏袋（空天利维坦） 宝藏袋"
   },
   {
     "id": "item-iron-edgeguard",
@@ -3108,7 +3108,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战伤害提高 3%",
     "aliases": "Iron Edgeguard",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×5、石块 ×12、任意木材 ×10 合成。 装备或使用效果 近战伤害提高 3%，近战武器出手快 8%，另加 4 点近战护甲穿透。适合前期拿快刀对付防御偏高的小怪。 游戏内提示 近战伤害提高 3%\n近战武器攻速提高 8%\n近战护甲穿透 +4 英文名 Iron Edgeguard"
+    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×5、石块 ×12、任意木材 ×10 合成。 装备或使用效果 近战伤害提高 3%，近战武器出手快 8%，另加 4 点近战护甲穿透。适合前期拿快刀对付防御偏高的小怪。 游戏内提示 近战伤害提高 3%\n近战武器攻速提高 8%\n近战护甲穿透 +4 英文名 Iron Edgeguard 属性 类型 饰品 获得时期 开荒 合成配方 石块 ×12、铁锭/铅锭 ×5、任意木材 ×10 铁砧/铅砧 — 用于合成 骨锋护指 肉前 · Boss 后"
   },
   {
     "id": "item-iron-field-cannon",
@@ -3117,7 +3117,7 @@ globalThis.wikiSearchIndex = [
     "description": "沿准星发射低弧度的炮弹，命中或撞地时炸开",
     "aliases": "Ironbound Hand Cannon",
     "moves": [],
-    "body": "游戏内提示 沿准星发射低弧度的炮弹，命中或撞地时炸开\n使用普通、樱花、狂涌炮弹或任意炮弹箱\n普通炮弹可用铁锭或铅锭和石块在砧上制作 英文名 Ironbound Hand Cannon"
+    "body": "游戏内提示 沿准星发射低弧度的炮弹，命中或撞地时炸开\n使用普通、樱花、狂涌炮弹或任意炮弹箱\n普通炮弹可用铁锭或铅锭和石块在砧上制作 英文名 Ironbound Hand Cannon 属性 类型 武器 职业 远程 获得时期 开荒 合成配方 铁锭/铅锭 ×8、任意木材 ×10 铁砧/铅砧 — 用于合成 狱石迫击炮 肉前 · Boss 后"
   },
   {
     "id": "item-iron-scattershot-tip",
@@ -3126,7 +3126,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程伤害提高3%",
     "aliases": "Iron Scattershot Tip",
     "moves": [],
-    "body": "游戏内提示 远程伤害提高3%\n枪械发射的子弹可额外穿透1名敌人\n同一发子弹每穿过一名不同敌人，后续命中伤害提高10%，最多叠加2层 英文名 Iron Scattershot Tip"
+    "body": "游戏内提示 远程伤害提高3%\n枪械发射的子弹可额外穿透1名敌人\n同一发子弹每穿过一名不同敌人，后续命中伤害提高10%，最多叠加2层 英文名 Iron Scattershot Tip 属性 类型 饰品 获得时期 开荒 稀有度 蓝 售价 卖价 25 银 合成配方 火枪子弹 ×25、铁锭/铅锭 ×8 铁砧/铅砧 — 用于合成 破甲弹芯 肉后"
   },
   {
     "id": "item-kagura-bell",
@@ -3135,7 +3135,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键摇铃发出可穿过三个敌人的祓音，每次消耗8魔力",
     "aliases": "Kagura Bell",
     "moves": [],
-    "body": "游戏内提示 左键摇铃发出可穿过三个敌人的祓音，每次消耗8魔力\n命中为敌人留下余音，最多3层，4秒后消散\n右键消耗18魔力引动650像素内至多5名敌人的余音\n合奏伤害为基础伤害的100%＋每层60%，冷却1秒\n可在幻乐神社的奉纳箱中找到 英文名 Kagura Bell"
+    "body": "游戏内提示 左键摇铃发出可穿过三个敌人的祓音，每次消耗8魔力\n命中为敌人留下余音，最多3层，4秒后消散\n右键消耗18魔力引动650像素内至多5名敌人的余音\n合奏伤害为基础伤害的100%＋每层60%，冷却1秒\n可在幻乐神社的奉纳箱中找到 英文名 Kagura Bell 属性 类型 武器 职业 魔法 基础伤害 28 击退 2 魔力消耗 8 获得时期 肉后 稀有度 橙 售价 卖价 2 金"
   },
   {
     "id": "item-king-slime-medal",
@@ -3180,7 +3180,7 @@ globalThis.wikiSearchIndex = [
     "description": "佩戴后照亮面向的方向，最远 12 格",
     "aliases": "Survey Lamp",
     "moves": [],
-    "body": "游戏内提示 佩戴后照亮面向的方向，最远 12 格\n光路遇墙停止，在水下也能使用 英文名 Survey Lamp"
+    "body": "游戏内提示 佩戴后照亮面向的方向，最远 12 格\n光路遇墙停止，在水下也能使用 英文名 Survey Lamp 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 浅红 售价 卖价 35 银 合成配方 巡检机光芯 ×2、晶状体 ×1、铁锭/铅锭 ×4 铁砧/铅砧 — 用于合成 深渊测绘仪 肉前 · Boss 后"
   },
   {
     "id": "item-letter-from-the-eclipse",
@@ -3189,7 +3189,7 @@ globalThis.wikiSearchIndex = [
     "description": "最多积累 400 点亮度，每 10 点提高 0.48% 伤害",
     "aliases": "Letter from the Eclipse",
     "moves": [],
-    "body": "游戏内提示 最多积累 400 点亮度，每 10 点提高 0.48% 伤害\n日食期间亮度不会衰减\n满亮度时额外提高 6.4% 伤害，命中召来魔光风暴\n风暴会再弹向一名附近的敌人 英文名 Letter from the Eclipse"
+    "body": "游戏内提示 最多积累 400 点亮度，每 10 点提高 0.48% 伤害\n日食期间亮度不会衰减\n满亮度时额外提高 6.4% 伤害，命中召来魔光风暴\n风暴会再弹向一名附近的敌人 英文名 Letter from the Eclipse 属性 类型 饰品 获得时期 机械后 合成配方 悲恸信物 ×1、悼念花瓣 ×8、断裂英雄剑 ×1、光明之魂 ×15 秘银砧/山铜砧 特殊条件 用于合成 永昼挽歌 月后"
   },
   {
     "id": "item-leviathan-medal",
@@ -3234,7 +3234,7 @@ globalThis.wikiSearchIndex = [
     "description": "用准星选中一座自己的哨兵，再按一次在本体附近召唤它的复制体",
     "aliases": "Living Root Harness",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从常绿尖叫怪宝藏袋固定开出。 使用方式 默认按 F7 选中附近自己的哨兵，再按一次生成一个不占栏位的复制体。同一哨兵最多复制一次。 装备或使用效果 默认 F7 在准星附近选自己的哨兵，再按一次就在它旁边放出一座复制体。复制体不占栏位，可自行攻击。原哨兵拆掉或饰品卸下，复制体也会消失。 游戏内提示 用准星选中一座自己的哨兵，再按一次在本体附近召唤它的复制体\n每座哨兵只能复制一次。复制体独立索敌攻击，不占栏位 英文名 Living Root Harness"
+    "body": "获取方式 专家或大师难度，从常绿尖叫怪宝藏袋固定开出。 使用方式 默认按 F7 选中附近自己的哨兵，再按一次生成一个不占栏位的复制体。同一哨兵最多复制一次。 装备或使用效果 默认 F7 在准星附近选自己的哨兵，再按一次就在它旁边放出一座复制体。复制体不占栏位，可自行攻击。原哨兵拆掉或饰品卸下，复制体也会消失。 游戏内提示 用准星选中一座自己的哨兵，再按一次在本体附近召唤它的复制体\n每座哨兵只能复制一次。复制体独立索敌攻击，不占栏位 英文名 Living Root Harness 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 常绿尖叫怪宝藏袋 宝藏袋"
   },
   {
     "id": "item-lunar-cannon-collar",
@@ -3243,7 +3243,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持大炮炮弹撞地形或斜擦水面时，可向反弹方向上最近的可见敌人折返一次",
     "aliases": "Moonseeker Gyroscope",
     "moves": [],
-    "body": "游戏内提示 手持大炮炮弹撞地形或斜擦水面时，可向反弹方向上最近的可见敌人折返一次\n额外穿透2名敌人\n手持大炮基础伤害 +18%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Moonseeker Gyroscope"
+    "body": "游戏内提示 手持大炮炮弹撞地形或斜擦水面时，可向反弹方向上最近的可见敌人折返一次\n额外穿透2名敌人\n手持大炮基础伤害 +18%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Moonseeker Gyroscope 属性 类型 饰品 获得时期 月后 合成配方 神庙破壁楔 ×1、夜明锭 ×8、星旋碎片 ×10 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-lunatic-cultist-medal",
@@ -3270,7 +3270,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为召唤和魔法武器",
     "aliases": "Maiden's Egg Cannon",
     "moves": [],
-    "body": "游戏内提示 同时视为召唤和魔法武器\n左键  耗尽当前魔力部署自动炮台。落地爆炸，耗魔越多炮弹越强\n右键  靠近自己的就绪炮台优先踹炮，手持任意物品均可\n踹出的炮弹更快，瞄准当前生命最高的可见敌人 英文名 Maiden's Egg Cannon"
+    "body": "游戏内提示 同时视为召唤和魔法武器\n左键  耗尽当前魔力部署自动炮台。落地爆炸，耗魔越多炮弹越强\n右键  靠近自己的就绪炮台优先踹炮，手持任意物品均可\n踹出的炮弹更快，瞄准当前生命最高的可见敌人 英文名 Maiden's Egg Cannon 属性 类型 武器 职业 魔法 ＋ 召唤 基础伤害 59 击退 4.5 获得时期 肉后 稀有度 浅红 售价 卖价 5 金 合成配方 黑雾精华 ×12、断裂的约束环 ×6、狱石锭 ×12、Pink Gel ×20、丝绸 ×8 铁砧/铅砧 —"
   },
   {
     "id": "item-mana-addled-dragon-queen",
@@ -3279,7 +3279,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键射出红色魔弹造成烧伤，右键射出蓝色魔弹造成冻伤；同时按住可一起射击",
     "aliases": "Mana-Addled Dragon Queen · Wassenaga",
     "moves": [],
-    "body": "获取方式 击败石巨人后，在秘银砧或山铜砧使用激光步枪、热射线、幽灵锭 ×10、甲虫外壳 ×6 合成。 装备或使用效果 左键放灼烧红弹，右键放冻伤蓝弹，可同时开火。魔弹命中会从背包耗一瓶回魔药来累积魔瘾。近期命中过敌人时把法力打空，会回满蓝，并按魔瘾层数加快接下来 6 秒的射速。 游戏内提示 左键射出红色魔弹造成烧伤，右键射出蓝色魔弹造成冻伤；同时按住可一起射击\n魔弹无视无敌帧，但每发最多造成 3 次伤害\n魔瘾：魔弹命中时喝掉背包里的一瓶回魔药水，获得 1 层（最多 20 层，每 0.5 秒最多 1 层）\n龙后会跟着一起射出魔弹（伤害为本发的 35%）\n射击中法力耗尽时，若 3 秒内命中过敌人，立即回满法力，并获得 6 秒射速爆发：射速 +30%，每层魔瘾再 +4%，满层共 +110%（耗魔同比增加；爆发期间再次耗尽会立即回满） 英文名 Mana-Addled Dragon Queen · Wassenaga"
+    "body": "获取方式 击败石巨人后，在秘银砧或山铜砧使用激光步枪、热射线、幽灵锭 ×10、甲虫外壳 ×6 合成。 装备或使用效果 左键放灼烧红弹，右键放冻伤蓝弹，可同时开火。魔弹命中会从背包耗一瓶回魔药来累积魔瘾。近期命中过敌人时把法力打空，会回满蓝，并按魔瘾层数加快接下来 6 秒的射速。 游戏内提示 左键射出红色魔弹造成烧伤，右键射出蓝色魔弹造成冻伤；同时按住可一起射击\n魔弹无视无敌帧，但每发最多造成 3 次伤害\n魔瘾：魔弹命中时喝掉背包里的一瓶回魔药水，获得 1 层（最多 20 层，每 0.5 秒最多 1 层）\n龙后会跟着一起射出魔弹（伤害为本发的 35%）\n射击中法力耗尽时，若 3 秒内命中过敌人，立即回满法力，并获得 6 秒射速爆发：射速 +30%，每层魔瘾再 +4%，满层共 +110%（耗魔同比增加；爆发期间再次耗尽会立即回满） 英文名 Mana-Addled Dragon Queen · Wassenaga 属性 类型 武器 职业 魔法 基础伤害 48 击退 2 魔力消耗 6 获得时期 世纪之花后 稀有度 黄 售价 卖价 12 金 合成配方 Laser Rifle ×1、Heat Ray ×1、奇巧原型 ×1、Spectre Bar ×10、甲虫外壳 ×6 秘银砧/山铜砧 击败石巨人后"
   },
   {
     "id": "item-many-lives",
@@ -3288,7 +3288,7 @@ globalThis.wikiSearchIndex = [
     "description": "受到致死伤害或即将死亡时免死，并恢复至最大生命",
     "aliases": "One with many lives",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从百鬼之首宝藏袋固定开出。 游戏内提示 受到致死伤害或即将死亡时免死，并恢复至最大生命\n每条命最多触发一次\n治疗药水恢复的生命提高 50%，药水病时间减半 英文名 One with many lives"
+    "body": "获取方式 专家或大师难度，从百鬼之首宝藏袋固定开出。 游戏内提示 受到致死伤害或即将死亡时免死，并恢复至最大生命\n每条命最多触发一次\n治疗药水恢复的生命提高 50%，药水病时间减半 英文名 One with many lives 属性 类型 饰品 获得时期 世纪之花后 售价 卖价 3 金 来源 百鬼之首宝藏袋 宝藏袋"
   },
   {
     "id": "item-martian-gravity-spool",
@@ -3297,7 +3297,7 @@ globalThis.wikiSearchIndex = [
     "description": "下坠时按住下键减速，并储存下坠动量",
     "aliases": "Martian Gravity Spool",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从火星飞碟宝藏袋固定开出。 使用方式 下坠时按住下键储存动量，双击同一方向键转换成逆重力弹射。 装备或使用效果 下落时按住下键刹车，把下落动量攒起来。松开下键后双击同一方向能向逆重力方向弹射。落地再蓄，坐骑、抓钩、滑绳和水里都用不了。 游戏内提示 下坠时按住下键减速，并储存下坠动量\n松开下键保留动量，双击同一个方向键向逆重力方向弹射\n落地后重新充能。坐骑、抓钩、绳索和水中无法蓄力 英文名 Martian Gravity Spool"
+    "body": "获取方式 专家或大师难度，从火星飞碟宝藏袋固定开出。 使用方式 下坠时按住下键储存动量，双击同一方向键转换成逆重力弹射。 装备或使用效果 下落时按住下键刹车，把下落动量攒起来。松开下键后双击同一方向能向逆重力方向弹射。落地再蓄，坐骑、抓钩、滑绳和水里都用不了。 游戏内提示 下坠时按住下键减速，并储存下坠动量\n松开下键保留动量，双击同一个方向键向逆重力方向弹射\n落地后重新充能。坐骑、抓钩、绳索和水中无法蓄力 英文名 Martian Gravity Spool 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 火星飞碟宝藏袋 宝藏袋"
   },
   {
     "id": "item-martian-saucer-medal",
@@ -3324,7 +3324,7 @@ globalThis.wikiSearchIndex = [
     "description": "面具背后传来一声叹息",
     "aliases": "Veiled Festival Mask",
     "moves": [],
-    "body": "游戏内提示 面具背后传来一声叹息 英文名 Veiled Festival Mask"
+    "body": "游戏内提示 面具背后传来一声叹息 英文名 Veiled Festival Mask 属性 类型 盔甲 获得时期 肉后 稀有度 粉 售价 卖价 1 金 合成配方 凝魂 ×12、裂面 ×3 秘银砧/山铜砧 —"
   },
   {
     "id": "item-mechdusa-medal",
@@ -3360,7 +3360,7 @@ globalThis.wikiSearchIndex = [
     "description": "将原生近战形态发射的弹幕换成樱花瓣云",
     "aliases": "Miko's Duster",
     "moves": [],
-    "body": "游戏内提示 将原生近战形态发射的弹幕换成樱花瓣云\n花瓣云造成武器伤害的 27.5%，花阵造成花瓣云伤害的 75%\n花瓣云飞出后绽成花阵，每个敌人每段最多受击 9 次，两段都无视护甲\n花瓣伤害不会触发跨职业饰品的追加攻击 英文名 Miko's Duster"
+    "body": "游戏内提示 将原生近战形态发射的弹幕换成樱花瓣云\n花瓣云造成武器伤害的 27.5%，花阵造成花瓣云伤害的 75%\n花瓣云飞出后绽成花阵，每个敌人每段最多受击 9 次，两段都无视护甲\n花瓣伤害不会触发跨职业饰品的追加攻击 英文名 Miko's Duster 属性 类型 饰品 获得时期 肉后 稀有度 粉 售价 卖价 2 金"
   },
   {
     "id": "item-miko-hairpin",
@@ -3369,7 +3369,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持召唤武器时，仆从栏位 +2，哨兵栏位 +2（鞭子除外）",
     "aliases": "Miko's Hairpin",
     "moves": [],
-    "body": "游戏内提示 手持召唤武器时，仆从栏位 +2，哨兵栏位 +2（鞭子除外）\n停止手持符合条件的武器或卸下发簪时，使用额外栏位的仆从与哨兵立即消失 英文名 Miko's Hairpin"
+    "body": "游戏内提示 手持召唤武器时，仆从栏位 +2，哨兵栏位 +2（鞭子除外）\n停止手持符合条件的武器或卸下发簪时，使用额外栏位的仆从与哨兵立即消失 英文名 Miko's Hairpin 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 4 金"
   },
   {
     "id": "item-miko-heart",
@@ -3378,7 +3378,7 @@ globalThis.wikiSearchIndex = [
     "description": "一颗用巫女发带缠住的樱粉心石，带尾垂着小金铃",
     "aliases": "Miko's Heart",
     "moves": [],
-    "body": "游戏内提示 一颗用巫女发带缠住的樱粉心石，带尾垂着小金铃\n装备时每8秒获得1层灵力，每层刚获得时提供12%魔法伤害加成\n只有手持原本就是魔法职业的武器时灵力才生效（混合职业武器不算），每层独立在6秒内逐渐耗尽\n换成其他装备可储存灵力，期间储存的灵力不提供伤害加成\n各层加成相加，最多同时存3层；卸下、死亡或重进世界会清空灵力并重置计时 英文名 Miko's Heart"
+    "body": "游戏内提示 一颗用巫女发带缠住的樱粉心石，带尾垂着小金铃\n装备时每8秒获得1层灵力，每层刚获得时提供12%魔法伤害加成\n只有手持原本就是魔法职业的武器时灵力才生效（混合职业武器不算），每层独立在6秒内逐渐耗尽\n换成其他装备可储存灵力，期间储存的灵力不提供伤害加成\n各层加成相加，最多同时存3层；卸下、死亡或重进世界会清空灵力并重置计时 英文名 Miko's Heart 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金"
   },
   {
     "id": "item-mist-general-medal",
@@ -3414,7 +3414,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为近战和魔法武器",
     "aliases": "Moon Bloom",
     "moves": [],
-    "body": "获取方式 在远古操纵机用光明之魂 ×15、暗影之魂 ×15、黑雾精华 ×15、异相残片 ×2、真·永夜之刃 ×1、神圣锭 ×10、夜明锭 ×12 合成。 游戏内提示 同时视为近战和魔法武器\n左键  四段连斩，完成一套获得一枚印记 英文名 Moon Bloom"
+    "body": "获取方式 在远古操纵机用光明之魂 ×15、暗影之魂 ×15、黑雾精华 ×15、异相残片 ×2、真·永夜之刃 ×1、神圣锭 ×10、夜明锭 ×12 合成。 游戏内提示 同时视为近战和魔法武器\n左键  四段连斩，完成一套获得一枚印记 英文名 Moon Bloom 属性 类型 武器 职业 近战 ＋ 魔法 基础伤害 317 击退 5 获得时期 月后 稀有度 红 售价 卖价 12 金 合成配方 光明之魂 ×15、暗影之魂 ×15、黑雾精华 ×15、异相残片 ×2、True Nights Edge ×1、神圣锭 ×10、夜明锭 ×12 远古操纵机 —"
   },
   {
     "id": "item-moon-lord-medal",
@@ -3432,7 +3432,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤巡月灵，它会飞近敌人",
     "aliases": "Moonwatch Lantern",
     "moves": [],
-    "body": "获取方式 击败月亮领主后，在远古操纵机用回愿灯 ×1、无归祭绸 ×6、夜明锭 ×10、星尘碎片 ×10 合成。 游戏内提示 召唤巡月灵，它会飞近敌人\n依次发射新月、半月、满月三枚威力递增的追踪月矢 英文名 Moonwatch Lantern"
+    "body": "获取方式 击败月亮领主后，在远古操纵机用回愿灯 ×1、无归祭绸 ×6、夜明锭 ×10、星尘碎片 ×10 合成。 游戏内提示 召唤巡月灵，它会飞近敌人\n依次发射新月、半月、满月三枚威力递增的追踪月矢 英文名 Moonwatch Lantern 属性 类型 武器 职业 召唤 击退 2 魔力消耗 10 获得时期 月后 售价 卖价 2 金 合成配方 回愿灯 ×1、无归祭绸 ×6、夜明锭 ×10、星尘碎片 ×10 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-mourning-wood-medal",
@@ -3459,7 +3459,7 @@ globalThis.wikiSearchIndex = [
     "description": "强化起跳，并在空中额外跳两次",
     "aliases": "Ogre Stomp Boots",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从食人魔宝藏袋固定开出。 使用方式 步行时提供两次额外空中跳跃。落地可发出左右冲击波，落差越大威力越强。 装备或使用效果 步行时可多跳两次，落地时向左、右各放一道冲击波。离最高点落得越远，冲击越重，实心墙能挡住波前。 游戏内提示 强化起跳，并在空中额外跳两次\n每次落地放出冲击波。从最高处落得越远，冲击波伤害越高、范围越大 英文名 Ogre Stomp Boots"
+    "body": "获取方式 专家或大师难度，从食人魔宝藏袋固定开出。 使用方式 步行时提供两次额外空中跳跃。落地可发出左右冲击波，落差越大威力越强。 装备或使用效果 步行时可多跳两次，落地时向左、右各放一道冲击波。离最高点落得越远，冲击越重，实心墙能挡住波前。 游戏内提示 强化起跳，并在空中额外跳两次\n每次落地放出冲击波。从最高处落得越远，冲击波伤害越高、范围越大 英文名 Ogre Stomp Boots 属性 类型 饰品 获得时期 机械后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 食人魔宝藏袋 宝藏袋"
   },
   {
     "id": "item-nebula-pillar-medal",
@@ -3504,7 +3504,7 @@ globalThis.wikiSearchIndex = [
     "description": "你施加的持续伤害在附加时一次结清。同种效果重复附加也各自结算",
     "aliases": "Nebula Plague",
     "moves": [],
-    "body": "获取方式 在专家或大师世界，从星云柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。给敌人挂的持续伤害会立即按原持续时间结清，重复挂同种效果仍各算一次。魔法命中另挂 5 秒星云凋零，使目标受到的持续伤害提高 25%。 游戏内提示 你施加的持续伤害在附加时一次结清。同种效果重复附加也各自结算\n魔法命中施加 5 秒星云凋零，使敌人受到的持续伤害提高 25%\n仅在专家及大师世界生效 英文名 Nebula Plague"
+    "body": "获取方式 在专家或大师世界，从星云柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。给敌人挂的持续伤害会立即按原持续时间结清，重复挂同种效果仍各算一次。魔法命中另挂 5 秒星云凋零，使目标受到的持续伤害提高 25%。 游戏内提示 你施加的持续伤害在附加时一次结清。同种效果重复附加也各自结算\n魔法命中施加 5 秒星云凋零，使敌人受到的持续伤害提高 25%\n仅在专家及大师世界生效 英文名 Nebula Plague 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 Celestial Pillar Bag Loot 宝藏袋"
   },
   {
     "id": "item-nebula-sentry-relic",
@@ -3513,7 +3513,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 3。",
     "aliases": "Nebula Synapse",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Nebula Synapse 额外哨兵栏 +3"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Nebula Synapse 额外哨兵栏 +3 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
   },
   {
     "id": "item-nebula-starwell-ring",
@@ -3522,7 +3522,7 @@ globalThis.wikiSearchIndex = [
     "description": "魔法伤害提高 8%",
     "aliases": "Nebula Starwell Ring",
     "moves": [],
-    "body": "获取方式 同一世界击败四柱后，在远古操纵机以星瞳指环、神圣锭 ×6、星云碎片 ×12 合成。 装备或使用效果 星云凝星指环提供 8% 魔法增伤及 10 个百分点魔法暴击率，法术耗蓝降低 20%。 游戏内提示 魔法伤害提高 8%\n魔法暴击率提高 10 个百分点\n魔法武器耗蓝降低 20% 英文名 Nebula Starwell Ring"
+    "body": "获取方式 同一世界击败四柱后，在远古操纵机以星瞳指环、神圣锭 ×6、星云碎片 ×12 合成。 装备或使用效果 星云凝星指环提供 8% 魔法增伤及 10 个百分点魔法暴击率，法术耗蓝降低 20%。 游戏内提示 魔法伤害提高 8%\n魔法暴击率提高 10 个百分点\n魔法武器耗蓝降低 20% 英文名 Nebula Starwell Ring 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
     "id": "item-night-parade-knot",
@@ -3531,7 +3531,7 @@ globalThis.wikiSearchIndex = [
     "description": "魔法和召唤伤害各提高 5%，魔力消耗降低 8%。",
     "aliases": "Foxfire Knot",
     "moves": [],
-    "body": "获取方式 在百鬼夜行击败百鬼之首。 游戏内提示 魔法和召唤伤害各提高 5%，魔力消耗降低 8%。 英文名 Foxfire Knot"
+    "body": "获取方式 在百鬼夜行击败百鬼之首。 游戏内提示 魔法和召唤伤害各提高 5%，魔力消耗降低 8%。 英文名 Foxfire Knot 属性 类型 饰品 获得时期 世纪之花后 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-nitro-fire",
@@ -3540,7 +3540,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为魔法和远程武器",
     "aliases": "Nitrofire",
     "moves": [],
-    "body": "游戏内提示 同时视为魔法和远程武器\n长按左键  消耗凝胶喷焰，持续灼烧同一敌人更易引来追踪坠星\n长按右键  耗魔强化喷焰，提高坠星概率。喷射中也可切换 英文名 Nitrofire"
+    "body": "游戏内提示 同时视为魔法和远程武器\n长按左键  消耗凝胶喷焰，持续灼烧同一敌人更易引来追踪坠星\n长按右键  耗魔强化喷焰，提高坠星概率。喷射中也可切换 英文名 Nitrofire 属性 类型 武器 职业 远程 ＋ 魔法 击退 1.5 获得时期 肉前 · Boss 后 稀有度 浅红 售价 卖价 5 金 合成配方 黑雾精华 ×12、断裂的约束环 ×6、Slime Gun ×1、狱石锭 ×12、Pink Gel ×20 铁砧/铅砧 — 用于合成 巨龙之息·沉晷 世纪之花后"
   },
   {
     "id": "item-northern-courage",
@@ -3549,7 +3549,7 @@ globalThis.wikiSearchIndex = [
     "description": "同一次原生近战形态攻击命中至少两个不同敌人时，对命中的敌人追加20%伤害",
     "aliases": "Northern Courage",
     "moves": [],
-    "body": "游戏内提示 同一次原生近战形态攻击命中至少两个不同敌人时，对命中的敌人追加20%伤害\n下一次原生近战攻击伤害提高25%，强化不叠层，挥空也会消耗\n卸下饰品或死亡会失去强化 英文名 Northern Courage"
+    "body": "游戏内提示 同一次原生近战形态攻击命中至少两个不同敌人时，对命中的敌人追加20%伤害\n下一次原生近战攻击伤害提高25%，强化不叠层，挥空也会消耗\n卸下饰品或死亡会失去强化 英文名 Northern Courage 属性 类型 饰品 获得时期 开荒 稀有度 蓝 售价 卖价 10 银 合成配方 冰块 ×20、雪块 ×10、铁锭/铅锭 ×6 工作台 — 用于合成 凛冬之誓 世纪之花后"
   },
   {
     "id": "item-null-noise-reactor",
@@ -3558,7 +3558,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留寂响熔炉的效果，无声区半径扩大到 10 格",
     "aliases": "Null-Noise Reactor",
     "moves": [],
-    "body": "游戏内提示 保留寂响熔炉的效果，无声区半径扩大到 10 格\n受伤后无声区半径减半，持续 66 秒\n敌方弹幕在区内停留 1 秒后被吸收，每半秒至多吸收一枚\n每次吸收为水平和垂直速度各增加 10 个百分点，不超过各自上限 英文名 Null-Noise Reactor"
+    "body": "游戏内提示 保留寂响熔炉的效果，无声区半径扩大到 10 格\n受伤后无声区半径减半，持续 66 秒\n敌方弹幕在区内停留 1 秒后被吸收，每半秒至多吸收一枚\n每次吸收为水平和垂直速度各增加 10 个百分点，不超过各自上限 英文名 Null-Noise Reactor 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 5 金 合成配方 寂响熔炉 ×1、叶绿锭 ×10、黑雾精华 ×15、断裂的约束环 ×10 秘银砧/山铜砧 击败火星人入侵后 用于合成 黑潮驱动核 月后"
   },
   {
     "id": "item-oath-of-deep-winter",
@@ -3567,7 +3567,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留北境勇气的效果",
     "aliases": "Oath of Deep Winter",
     "moves": [],
-    "body": "游戏内提示 保留北境勇气的效果\n雪地或霜月地表获得 8 防御和 10% 移动速度\n此时命中有 15% 几率冻结非首领敌人 1 秒 英文名 Oath of Deep Winter"
+    "body": "游戏内提示 保留北境勇气的效果\n雪地或霜月地表获得 8 防御和 10% 移动速度\n此时命中有 15% 几率冻结非首领敌人 1 秒 英文名 Oath of Deep Winter 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 5 金 合成配方 北境勇气 ×1、冰霜核 ×3、光明之魂 ×10 秘银砧/山铜砧 特殊条件 用于合成 永冻之心 月后"
   },
   {
     "id": "item-oculus-starwell-ring",
@@ -3576,7 +3576,7 @@ globalThis.wikiSearchIndex = [
     "description": "魔法伤害提高 5%",
     "aliases": "Oculus Starwell Ring",
     "moves": [],
-    "body": "获取方式 击败克苏鲁之眼后，在铁砧或铅砧以凝星指环、晶状体 ×2、坠落之星 ×3 合成。 装备或使用效果 星瞳指环把魔法伤害加成提高到 5%，魔法暴击率提高 7 个百分点，耗蓝降低 15%。 游戏内提示 魔法伤害提高 5%\n魔法暴击率提高 7 个百分点\n魔法武器耗蓝降低 15% 英文名 Oculus Starwell Ring"
+    "body": "获取方式 击败克苏鲁之眼后，在铁砧或铅砧以凝星指环、晶状体 ×2、坠落之星 ×3 合成。 装备或使用效果 星瞳指环把魔法伤害加成提高到 5%，魔法暴击率提高 7 个百分点，耗蓝降低 15%。 游戏内提示 魔法伤害提高 5%\n魔法暴击率提高 7 个百分点\n魔法武器耗蓝降低 15% 英文名 Oculus Starwell Ring 属性 类型 饰品 获得时期 肉前 · Boss 后 合成配方 凝星指环 ×1、晶状体 ×2、坠落之星 ×3 铁砧/铅砧 击败克苏鲁之眼后"
   },
   {
     "id": "item-ogre-medal",
@@ -3612,7 +3612,7 @@ globalThis.wikiSearchIndex = [
     "description": "+6.4% 通用伤害",
     "aliases": "Ominous Crown",
     "moves": [],
-    "body": "游戏内提示 +6.4% 通用伤害\n凝固的黑雾，额前那只眼还没有合上\n无法与始源之恶、万声归寂同时装备 英文名 Ominous Crown"
+    "body": "游戏内提示 +6.4% 通用伤害\n凝固的黑雾，额前那只眼还没有合上\n无法与始源之恶、万声归寂同时装备 英文名 Ominous Crown 属性 类型 饰品 防御 3 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 来源 声之形宝藏袋 宝藏袋 用于合成 始源之恶 机械后"
   },
   {
     "id": "item-omni-ballistic-core",
@@ -3621,7 +3621,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留破甲弹芯的效果",
     "aliases": "Omni-Ballistic Core",
     "moves": [],
-    "body": "游戏内提示 保留破甲弹芯的效果\n20% 几率不消耗弹药\n远程暴击后，下一次使用弹药的远程射击多发两枚弹丸\n每枚额外弹丸造成主弹 45% 的伤害，分裂间隔至少 0.5 秒 英文名 Omni-Ballistic Core"
+    "body": "游戏内提示 保留破甲弹芯的效果\n20% 几率不消耗弹药\n远程暴击后，下一次使用弹药的远程射击多发两枚弹丸\n每枚额外弹丸造成主弹 45% 的伤害，分裂间隔至少 0.5 秒 英文名 Omni-Ballistic Core 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金 合成配方 破甲弹芯 ×1、弹药箱 ×1、神圣锭 ×10 工匠作坊 击败全部机械 Boss 后 用于合成 星旋弹道终端 月后"
   },
   {
     "id": "item-omnivore-core",
@@ -3630,7 +3630,7 @@ globalThis.wikiSearchIndex = [
     "description": "吞噬之眼回收时，将吸收的弹幕化为向最近敌人追踪的能量弹",
     "aliases": "Omnivore Core",
     "moves": [],
-    "body": "游戏内提示 吞噬之眼回收时，将吸收的弹幕化为向最近敌人追踪的能量弹\n吞噬之眼的同化速度提高 50%，完全同化后恢复 20% 最大生命值\n贴近地形或敌人的增伤范围扩大到 6 格，或在吞噬之眼周围 4 格内生效\n激活时伤害提高 8%，近战伤害再提高 8% 英文名 Omnivore Core"
+    "body": "游戏内提示 吞噬之眼回收时，将吸收的弹幕化为向最近敌人追踪的能量弹\n吞噬之眼的同化速度提高 50%，完全同化后恢复 20% 最大生命值\n贴近地形或敌人的增伤范围扩大到 6 格，或在吞噬之眼周围 4 格内生效\n激活时伤害提高 8%，近战伤害再提高 8% 英文名 Omnivore Core 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 噬界之瞳 ×1、夜明锭 ×10、星尘碎片 ×8、日耀碎片 ×8 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-opus-zero",
@@ -3639,7 +3639,7 @@ globalThis.wikiSearchIndex = [
     "description": "阵列、备用兵装与双镜共享协同。集能巨炮开火时，双镜与在场兵装一同齐射",
     "aliases": "Opus Zero",
     "moves": [],
-    "body": "游戏内提示 阵列、备用兵装与双镜共享协同。集能巨炮开火时，双镜与在场兵装一同齐射\n「我所有的造物都有编号。只有它，没有。」—— A. C. Dorothy 英文名 Opus Zero"
+    "body": "游戏内提示 阵列、备用兵装与双镜共享协同。集能巨炮开火时，双镜与在场兵装一同齐射\n「我所有的造物都有编号。只有它，没有。」—— A. C. Dorothy 英文名 Opus Zero 属性 类型 饰品 获得时期 月后 售价 卖价 5 金 合成配方 越界协议 ×1、夜明锭 ×12、日耀碎片 ×4、星旋碎片 ×4、星云碎片 ×4、星尘碎片 ×4 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-otherphase-fragment",
@@ -3657,7 +3657,7 @@ globalThis.wikiSearchIndex = [
     "description": "集成双镜同调、阵列与备用兵装，任一机制触发都会推进协同计数",
     "aliases": "Overreach Protocol",
     "moves": [],
-    "body": "游戏内提示 集成双镜同调、阵列与备用兵装，任一机制触发都会推进协同计数\n阵列和兵装可同时部署，交叉射线各造成该次命中伤害的 60% 英文名 Overreach Protocol"
+    "body": "游戏内提示 集成双镜同调、阵列与备用兵装，任一机制触发都会推进协同计数\n阵列和兵装可同时部署，交叉射线各造成该次命中伤害的 60% 英文名 Overreach Protocol 属性 类型 饰品 获得时期 世纪之花后 售价 卖价 5 金 合成配方 三位一体协议 ×1、叶绿锭 ×10、光明之魂 ×15、暗影之魂 ×15 秘银砧/山铜砧 击败火星人入侵后 用于合成 完成品·第零号 月后"
   },
   {
     "id": "item-padded-rib-clasp",
@@ -3666,7 +3666,7 @@ globalThis.wikiSearchIndex = [
     "description": "剑刃命中敌人后 3 秒内，下一次敌方伤害降低 15%",
     "aliases": "Padded Rib Clasp",
     "moves": [],
-    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 15%\n冷却 14 秒\n「厚布护住肋骨，线头打在外侧。」 英文名 Padded Rib Clasp"
+    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 15%\n冷却 14 秒\n「厚布护住肋骨，线头打在外侧。」 英文名 Padded Rib Clasp 属性 类型 饰品 获得时期 开荒 合成配方 蛛网 ×15、任意木材 ×6 工作台 —"
   },
   {
     "id": "item-parade-bell",
@@ -3675,7 +3675,7 @@ globalThis.wikiSearchIndex = [
     "description": "伤害提高 12%，移动速度提高 18%",
     "aliases": "Night Parade Bell",
     "moves": [],
-    "body": "游戏内提示 伤害提高 12%，移动速度提高 18% 英文名 Night Parade Bell"
+    "body": "游戏内提示 伤害提高 12%，移动速度提高 18% 英文名 Night Parade Bell 属性 类型 饰品 获得时期 世纪之花后 售价 卖价 3 金"
   },
   {
     "id": "item-parade-chief-medal",
@@ -3729,7 +3729,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承结缘神乐铃、四灵巡礼结和天诞之守护",
     "aliases": "Prayer of the Eight Million",
     "moves": [],
-    "body": "装备或使用效果 把结缘神乐铃、四灵巡礼结和天诞之守护的效果并在一件饰品上。守护每隔 8 秒可以挡下一次伤害。四结凑齐时会出现四名信徒，各施一次庇护、治疗、唱颂或符咒。 游戏内提示 继承结缘神乐铃、四灵巡礼结和天诞之守护\n守护每隔 8 秒可以抵消一次伤害\n四结齐鸣时，四位信徒的幻影出现 4 秒\n四位信徒各施展一次庇护、治疗、唱颂或符咒 英文名 Prayer of the Eight Million"
+    "body": "装备或使用效果 把结缘神乐铃、四灵巡礼结和天诞之守护的效果并在一件饰品上。守护每隔 8 秒可以挡下一次伤害。四结凑齐时会出现四名信徒，各施一次庇护、治疗、唱颂或符咒。 游戏内提示 继承结缘神乐铃、四灵巡礼结和天诞之守护\n守护每隔 8 秒可以抵消一次伤害\n四结齐鸣时，四位信徒的幻影出现 4 秒\n四位信徒各施展一次庇护、治疗、唱颂或符咒 英文名 Prayer of the Eight Million 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 18 金 合成配方 结缘神乐铃 ×1、四灵巡礼结 ×1、天诞之守护 ×1、夜明锭 ×12、天诞神绢 ×5、百魂灯 ×1 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-pressure-flamer",
@@ -3738,7 +3738,7 @@ globalThis.wikiSearchIndex = [
     "description": "按住喷火，消耗凝胶，同时积攒压力",
     "aliases": "Pressurised Flamethrower",
     "moves": [],
-    "body": "游戏内提示 按住喷火，消耗凝胶，同时积攒压力\n右键泄压：放出扇形高压火墙，推开敌人\n压力越满，射得越远、伤害越高 英文名 Pressurised Flamethrower"
+    "body": "游戏内提示 按住喷火，消耗凝胶，同时积攒压力\n右键泄压：放出扇形高压火墙，推开敌人\n压力越满，射得越远、伤害越高 英文名 Pressurised Flamethrower 属性 类型 武器 职业 远程 击退 .5 获得时期 肉后 合成配方 Flamethrower ×1、叶绿锭 ×12、余孽凝胶 ×50 秘银砧/山铜砧 —"
   },
   {
     "id": "item-primordial-evil",
@@ -3747,7 +3747,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承受刑者、受难者、巨吼与厄之冠冕的能力",
     "aliases": "Primordial Evil",
     "moves": [],
-    "body": "游戏内提示 继承受刑者、受难者、巨吼与厄之冠冕的能力\n每次化雾可释放一次右键技能。释放后切换形态\n无法与厄之冠冕、万声归寂同时装备 英文名 Primordial Evil"
+    "body": "游戏内提示 继承受刑者、受难者、巨吼与厄之冠冕的能力\n每次化雾可释放一次右键技能。释放后切换形态\n无法与厄之冠冕、万声归寂同时装备 英文名 Primordial Evil 属性 类型 饰品 防御 3 获得时期 机械后 稀有度 黄 售价 卖价 12 金 合成配方 万哀共鸣 ×1、厄之冠冕 ×1、恐惧之魂 ×10 工匠作坊 — 用于合成 万声归寂 月后"
   },
   {
     "id": "item-procession-knot",
@@ -3756,7 +3756,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有伤害提高 9.6%，移动速度提高 25%，继承樱风结的跳跃与安全落距",
     "aliases": "Four-Spirit Procession Knot",
     "moves": [],
-    "body": "游戏内提示 所有伤害提高 9.6%，移动速度提高 25%，继承樱风结的跳跃与安全落距\n命中敌人可点亮一结，最多每 0.3 秒一次。3 秒未续上则归零\n四结齐鸣后，4 秒内额外提高 14.4% 伤害并增加 12 点护甲穿透 英文名 Four-Spirit Procession Knot"
+    "body": "游戏内提示 所有伤害提高 9.6%，移动速度提高 25%，继承樱风结的跳跃与安全落距\n命中敌人可点亮一结，最多每 0.3 秒一次。3 秒未续上则归零\n四结齐鸣后，4 秒内额外提高 14.4% 伤害并增加 12 点护甲穿透 英文名 Four-Spirit Procession Knot 属性 类型 饰品 获得时期 四柱与天诞 合成配方 樱风结 ×1、天诞神绢 ×7 工匠作坊 — 用于合成 八百万神祈 月后"
   },
   {
     "id": "item-pulse-pump",
@@ -3810,7 +3810,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为远程和魔法武器，消耗凝胶",
     "aliases": "Raging Dragon King · Wassezzak",
     "moves": [],
-    "body": "获取方式 击败石巨人后，在秘银砧或山铜砧使用精灵熔枪、喷火器、蘑菇矿锭 ×10、甲虫外壳 ×6 合成。 装备或使用效果 持续用火焰打中敌人给头上的龙心充能。充满后长出龙翼，伤害提高 25%，跑动加快 60%，飞行不耗时间。龙心会单独向最近的敌人喷火，但持续状态每秒消耗 12 点法力。 游戏内提示 同时视为远程和魔法武器，消耗凝胶\n头顶浮现一颗巨龙之心；持续用火焰命中敌人 2 秒即可充满\n充满后背后展开龙翼（伤害 +25%，移动速度 +60%，飞行时间不消耗），巨龙之心朝最近的敌人喷出第二道火焰\n此状态每秒燃烧 12 点法力，法力耗尽即结束 英文名 Raging Dragon King · Wassezzak"
+    "body": "获取方式 击败石巨人后，在秘银砧或山铜砧使用精灵熔枪、喷火器、蘑菇矿锭 ×10、甲虫外壳 ×6 合成。 装备或使用效果 持续用火焰打中敌人给头上的龙心充能。充满后长出龙翼，伤害提高 25%，跑动加快 60%，飞行不耗时间。龙心会单独向最近的敌人喷火，但持续状态每秒消耗 12 点法力。 游戏内提示 同时视为远程和魔法武器，消耗凝胶\n头顶浮现一颗巨龙之心；持续用火焰命中敌人 2 秒即可充满\n充满后背后展开龙翼（伤害 +25%，移动速度 +60%，飞行时间不消耗），巨龙之心朝最近的敌人喷出第二道火焰\n此状态每秒燃烧 12 点法力，法力耗尽即结束 英文名 Raging Dragon King · Wassezzak 属性 类型 武器 职业 远程 ＋ 魔法 击退 .5 获得时期 世纪之花后 合成配方 Elf Melter ×1、Flamethrower ×1、奇巧原型 ×1、蘑菇矿锭 ×10、甲虫外壳 ×6 秘银砧/山铜砧 击败石巨人后"
   },
   {
     "id": "item-range-target-item",
@@ -3828,7 +3828,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持武器每具有一种职业，获得该职业的增益",
     "aliases": "Xi’Craxis’s Storm Greaves",
     "moves": [],
-    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：水平移动速度 +10%　远程：跳跃和下落速度 +10%\n魔法：翅膀飞行速度和时间 +10%　召唤：重力 +10% 英文名 Xi’Craxis’s Storm Greaves"
+    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：水平移动速度 +10%　远程：跳跃和下落速度 +10%\n魔法：翅膀飞行速度和时间 +10%　召唤：重力 +10% 英文名 Xi’Craxis’s Storm Greaves 属性 类型 盔甲 获得时期 机械后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "item-remnant-gel",
@@ -3837,7 +3837,7 @@ globalThis.wikiSearchIndex = [
     "description": "喷火器的弹药，也可用于合成",
     "aliases": "Remnant Gel",
     "moves": [],
-    "body": "装备或使用效果 装上余孽凝胶后，主喷焰更长、判伤间隔更短，每次命中还追加无视防御的伤害。持续喷同一只怪叠到五层，会引爆黏液，波及周围敌人。 游戏内提示 喷火器的弹药，也可用于合成\n伤害间隔缩短 15%，射程 +25%\n每次命中额外造成 10% 的真实伤害（无视防御）\n命中叠加余孽黏附（最多 5 层）：每层使非首领敌人减速 5%\n叠满时黏液爆燃，对周围 6 格造成 50% 伤害（每个目标每秒一次） 英文名 Remnant Gel"
+    "body": "装备或使用效果 装上余孽凝胶后，主喷焰更长、判伤间隔更短，每次命中还追加无视防御的伤害。持续喷同一只怪叠到五层，会引爆黏液，波及周围敌人。 游戏内提示 喷火器的弹药，也可用于合成\n伤害间隔缩短 15%，射程 +25%\n每次命中额外造成 10% 的真实伤害（无视防御）\n命中叠加余孽黏附（最多 5 层）：每层使非首领敌人减速 5%\n叠满时黏液爆燃，对周围 6 格造成 50% 伤害（每个目标每秒一次） 英文名 Remnant Gel 属性 类型 弹药 基础伤害 12 获得时期 肉后 稀有度 粉 售价 卖价 20 铜 合成配方 异相残片 ×1、Fuel Recipes ×1 固化机 — 用于合成 无限余孽凝胶 肉后 加压火焰喷射器 肉后"
   },
   {
     "id": "item-requiem-of-silence",
@@ -3846,7 +3846,7 @@ globalThis.wikiSearchIndex = [
     "description": "化雾时减伤 85%，免疫大部分减益，化雾冷却减半",
     "aliases": "Requiem of Silence",
     "moves": [],
-    "body": "游戏内提示 化雾时减伤 85%，免疫大部分减益，化雾冷却减半\n化雾时在世界中右键可释放一次回响\n回响在原位置重现你过去 3 秒造成的伤害\n无法与厄之冠冕、始源之恶同时装备 英文名 Requiem of Silence"
+    "body": "游戏内提示 化雾时减伤 85%，免疫大部分减益，化雾冷却减半\n化雾时在世界中右键可释放一次回响\n回响在原位置重现你过去 3 秒造成的伤害\n无法与厄之冠冕、始源之恶同时装备 英文名 Requiem of Silence 属性 类型 饰品 防御 3 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 始源之恶 ×1、夜明锭 ×12、日耀碎片 ×5、星旋碎片 ×5、星云碎片 ×5、星尘碎片 ×5、回声钟乳石 ×5、黑雾精华 ×20 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-research-archive-chest",
@@ -3864,7 +3864,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤守愿灵，它会飞到敌人身边，掷出一柄系着愿线的灵刃",
     "aliases": "Returning Vow Lantern",
     "moves": [],
-    "body": "获取方式 击败世纪之花后，在秘银砧或山铜砧用凝魂 ×14、旧愿绳 ×4、叶绿锭 ×14、灵气 ×6 合成。 游戏内提示 召唤守愿灵，它会飞到敌人身边，掷出一柄系着愿线的灵刃\n灵刃命中后很快折返，回程还能再伤敌一次 英文名 Returning Vow Lantern"
+    "body": "获取方式 击败世纪之花后，在秘银砧或山铜砧用凝魂 ×14、旧愿绳 ×4、叶绿锭 ×14、灵气 ×6 合成。 游戏内提示 召唤守愿灵，它会飞到敌人身边，掷出一柄系着愿线的灵刃\n灵刃命中后很快折返，回程还能再伤敌一次 英文名 Returning Vow Lantern 属性 类型 武器 职业 召唤 击退 2 魔力消耗 10 获得时期 世纪之花后 售价 卖价 2 金 合成配方 凝魂 ×14、旧愿绳 ×4、叶绿锭 ×14、灵气 ×6 秘银砧/山铜砧 击败世纪之花后 用于合成 月巡灯 月后"
   },
   {
     "id": "item-ricochet-cannon-collar",
@@ -3873,7 +3873,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持大炮的炮弹斜擦地面时可跳弹一次",
     "aliases": "Field Recoil Spring",
     "moves": [],
-    "body": "游戏内提示 手持大炮的炮弹斜擦地面时可跳弹一次\n手持大炮基础伤害 +6%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Field Recoil Spring"
+    "body": "游戏内提示 手持大炮的炮弹斜擦地面时可跳弹一次\n手持大炮基础伤害 +6%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Field Recoil Spring 属性 类型 饰品 获得时期 开荒 合成配方 凝胶 ×4、铁锭/铅锭 ×5、任意木材 ×6 铁砧/铅砧 — 用于合成 潮切导鳍 开荒"
   },
   {
     "id": "item-ritual-sigil",
@@ -3891,7 +3891,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +7%",
     "aliases": "Wayfarer’s Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +7%\n「熙克莱曦斯做过三种衬片，尺寸却始终相同。」 英文名 Wayfarer’s Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +7%\n「熙克莱曦斯做过三种衬片，尺寸却始终相同。」 英文名 Wayfarer’s Guard 属性 类型 饰品 获得时期 开荒"
   },
   {
     "id": "item-roadworn-rib-clasp",
@@ -3900,7 +3900,7 @@ globalThis.wikiSearchIndex = [
     "description": "剑刃命中敌人后 3 秒内，下一次敌方伤害降低 22%",
     "aliases": "Wayfarer’s Rib Clasp",
     "moves": [],
-    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 22%\n冷却 13 秒\n「磨损的布带可以从两侧抽出，不必拆掉护片。」 英文名 Wayfarer’s Rib Clasp"
+    "body": "游戏内提示 剑刃命中敌人后 3 秒内，下一次敌方伤害降低 22%\n冷却 13 秒\n「磨损的布带可以从两侧抽出，不必拆掉护片。」 英文名 Wayfarer’s Rib Clasp 属性 类型 饰品 获得时期 开荒"
   },
   {
     "id": "item-roarer",
@@ -3909,7 +3909,7 @@ globalThis.wikiSearchIndex = [
     "description": "被击中后化作一团黑雾，至多 5 秒：期间无法受到伤害，并发出一圈巨大的黑雾咆哮，伤害周围敌人",
     "aliases": "Roarer",
     "moves": [],
-    "body": "游戏内提示 被击中后化作一团黑雾，至多 5 秒：期间无法受到伤害，并发出一圈巨大的黑雾咆哮，伤害周围敌人\n化雾时攻击即提前凝聚\n冷却 75 秒 英文名 Roarer"
+    "body": "游戏内提示 被击中后化作一团黑雾，至多 5 秒：期间无法受到伤害，并发出一圈巨大的黑雾咆哮，伤害周围敌人\n化雾时攻击即提前凝聚\n冷却 75 秒 英文名 Roarer 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 来源 声之形宝藏袋 宝藏袋 用于合成 受刑者 肉前 · Boss 后"
   },
   {
     "id": "item-sake-decor",
@@ -3927,7 +3927,7 @@ globalThis.wikiSearchIndex = [
     "description": "可用于原版大炮和啸叫大炮，啸叫大炮装填时造成2.25倍伤害",
     "aliases": "Sakura Cannonball",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 游戏内提示 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成2.25倍伤害\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Sakura Cannonball 合成配方 普通炮弹 ×100、幽樱瓣 ×3、樱花碎 ×5、樱花宝石 ×1 铁砧或铅砧 100"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 游戏内提示 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成2.25倍伤害\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Sakura Cannonball 合成配方 普通炮弹 ×100、幽樱瓣 ×3、樱花碎 ×5、樱花宝石 ×1 铁砧或铅砧 100 属性 类型 弹药 获得时期 机械后 用于合成 无限樱花炮弹箱 机械后 狂涌樱花炮弹 机械后"
   },
   {
     "id": "item-sakura-fragment",
@@ -3945,7 +3945,7 @@ globalThis.wikiSearchIndex = [
     "description": "装备在矿车栏。两种形态都自带全部武装",
     "aliases": "The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从圣诞坦克宝藏袋固定开出。 游戏内提示 装备在矿车栏。两种形态都自带全部武装\n按住左键发射链炮，按住右键发射坦克炮\n移动时尾气会点燃敌人，驯鹿火箭会自动索敌\n车载武装造成全能伤害，受近战、远程、魔法和召唤伤害加成\n矿车形态下受到的敌怪接触伤害减半 英文名 The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo"
+    "body": "获取方式 专家或大师难度，从圣诞坦克宝藏袋固定开出。 游戏内提示 装备在矿车栏。两种形态都自带全部武装\n按住左键发射链炮，按住右键发射坦克炮\n移动时尾气会点燃敌人，驯鹿火箭会自动索敌\n车载武装造成全能伤害，受近战、远程、魔法和召唤伤害加成\n矿车形态下受到的敌怪接触伤害减半 英文名 The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo 属性 类型 其他 获得时期 世纪之花后 稀有度 专家（彩虹） 售价 卖价 8 金 来源 圣诞坦克宝藏袋 宝藏袋"
   },
   {
     "id": "item-santa-nk1-medal",
@@ -3990,7 +3990,7 @@ globalThis.wikiSearchIndex = [
     "description": "可部署最多两台移动炮台的哨兵武器。",
     "aliases": "Screech Cannon",
     "moves": [],
-    "body": "部署与调炮 这是一件远程／召唤双职业哨兵武器。首次部署需要地面，最多同时放两台。右键把最早部署的一台调往光标处，目标须在 900 像素内；也可以停在空中持续振翅。 射击与强化 无强化时，原地间隔 4 秒，移动间隔 0.8 秒。两台齐备后，再次左键占用一个额外哨兵栏强化两台炮。每级增加 8% 基础射击伤害和 3.6 像素/tick 基础弹速。驻留间隔为 240 ÷（1＋0.05×级数）tick，连发前的最低间隔为 60 tick。驻留连发概率从 10% 起每级增加 2 个百分点，上限 30%；连发使下一轮驻留等待降至 30%。每两个强化位每轮多射一枚，整轮共用一次后坐和音效。 装填 没有炮弹也能射击。先检查弹药栏，再检查背包，每枚弹独立装填。普通炮弹伤害为无弹时的 2.25 倍，狂涌炮弹为 3 倍。实际使用无限炮弹箱时，再获得 20% 伤害和 10% 弹速加成。 哨兵状态与刻印 已用／最大哨兵栏显示在大炮 Buff 上。悬停可查看炮台与强化位数量，右键取消可释放两者。连续右键调炮不会预充射击计时。已部署炮台和派生攻击保留部署时的刻印，按多职业伤害计算。 类型 哨兵武器 基础伤害 200 职业 远程 / 召唤 击退 7 合成配方 大炮 ×3、暗影之魂 ×20、黑雾精华 ×30、鸟 ×1、猫头鹰 ×1 秘银砧或山铜砧 1 件"
+    "body": "部署与调炮 这是一件远程／召唤双职业哨兵武器。首次部署需要地面，最多同时放两台。右键把最早部署的一台调往光标处，目标须在 900 像素内；也可以停在空中持续振翅。 射击与强化 无强化时，原地间隔 4 秒，移动间隔 0.8 秒。两台齐备后，再次左键占用一个额外哨兵栏强化两台炮。每级增加 8% 基础射击伤害和 3.6 像素/tick 基础弹速。驻留间隔为 240 ÷（1＋0.05×级数）tick，连发前的最低间隔为 60 tick。驻留连发概率从 10% 起每级增加 2 个百分点，上限 30%；连发使下一轮驻留等待降至 30%。每两个强化位每轮多射一枚，整轮共用一次后坐和音效。 装填 没有炮弹也能射击。先检查弹药栏，再检查背包，每枚弹独立装填。普通炮弹伤害为无弹时的 2.25 倍，狂涌炮弹为 3 倍。实际使用无限炮弹箱时，再获得 20% 伤害和 10% 弹速加成。 哨兵状态与刻印 已用／最大哨兵栏显示在大炮 Buff 上。悬停可查看炮台与强化位数量，右键取消可释放两者。连续右键调炮不会预充射击计时。已部署炮台和派生攻击保留部署时的刻印，按多职业伤害计算。 类型 哨兵武器 基础伤害 200 职业 远程 / 召唤 击退 7 合成配方 大炮 ×3、暗影之魂 ×20、黑雾精华 ×30、鸟 ×1、猫头鹰 ×1 秘银砧或山铜砧 1 件 属性 类型 武器 职业 远程 ＋ 召唤 基础伤害 200 击退 7 获得时期 机械后 稀有度 黄 售价 卖价 12 金"
   },
   {
     "id": "item-sealed-mist-charm",
@@ -3999,7 +3999,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战和召唤伤害各提高 4%，仆从上限提高 1。",
     "aliases": "Sealed Mist Charm",
     "moves": [],
-    "body": "获取方式 在黑雾潮汐击败雾之母。 装备或使用效果 近战和召唤伤害各加 4%，仆从栏多一个。可以与樱灵结同戴，合计多两个仆从栏。 游戏内提示 近战和召唤伤害各提高 4%，仆从上限提高 1。 英文名 Sealed Mist Charm"
+    "body": "获取方式 在黑雾潮汐击败雾之母。 装备或使用效果 近战和召唤伤害各加 4%，仆从栏多一个。可以与樱灵结同戴，合计多两个仆从栏。 游戏内提示 近战和召唤伤害各提高 4%，仆从上限提高 1。 英文名 Sealed Mist Charm 属性 类型 饰品 获得时期 肉前 · Boss 后 来源 Story Encounter World 掉落或奖励"
   },
   {
     "id": "item-second-self",
@@ -4008,7 +4008,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有伤害 +3%",
     "aliases": "Second Self",
     "moves": [],
-    "body": "游戏内提示 所有伤害 +3%\n拥有“自我”的全部效果\n按下“与自我换位”键，与投影交换位置（冷却 2 秒）\n最多储存 3 次换位，每 10 秒恢复 1 次\n与夏桃桃战斗期间失效 英文名 Second Self"
+    "body": "游戏内提示 所有伤害 +3%\n拥有“自我”的全部效果\n按下“与自我换位”键，与投影交换位置（冷却 2 秒）\n最多储存 3 次换位，每 10 秒恢复 1 次\n与夏桃桃战斗期间失效 英文名 Second Self 属性 类型 饰品 获得时期 世纪之花后 稀有度 红 售价 卖价 20 金 合成配方 自我 ×1、混沌传送杖 ×1 工匠作坊 —"
   },
   {
     "id": "item-segment-plating",
@@ -4026,7 +4026,7 @@ globalThis.wikiSearchIndex = [
     "description": "所有伤害 +3%",
     "aliases": "Self",
     "moves": [],
-    "body": "游戏内提示 所有伤害 +3%\n在你所处位置以世界中心为原点的完全相反处（x、y 均取负）创造一个自己的投影\n投影不会被命中，并替你分担每次受到伤害的 10%（先计算防御与免伤）\n投影无法恢复生命，卸下再装备也不会刷新，只有你死亡后才会重置\n投影的生命耗尽时，你也会立即死亡\n与夏桃桃战斗期间失效 英文名 Self"
+    "body": "游戏内提示 所有伤害 +3%\n在你所处位置以世界中心为原点的完全相反处（x、y 均取负）创造一个自己的投影\n投影不会被命中，并替你分担每次受到伤害的 10%（先计算防御与免伤）\n投影无法恢复生命，卸下再装备也不会刷新，只有你死亡后才会重置\n投影的生命耗尽时，你也会立即死亡\n与夏桃桃战斗期间失效 英文名 Self 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 夏·悼亡者宝藏袋 宝藏袋 用于合成 第二自我 世纪之花后"
   },
   {
     "id": "item-sentry-tripod",
@@ -4035,7 +4035,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 1。",
     "aliases": "Watchpost Tripod",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchpost Tripod 额外哨兵栏 +1"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchpost Tripod 额外哨兵栏 +1 属性 类型 饰品 获得时期 开荒 售价 卖价 40 银 合成配方 火把 ×4、任意木材 ×10、铁锭/铅锭 ×4 工作台 —"
   },
   {
     "id": "item-shape-of-voices-medal",
@@ -4116,7 +4116,7 @@ globalThis.wikiSearchIndex = [
     "description": "挥扇送出一阵花风，最多穿过两个敌人",
     "aliases": "Folding Fan",
     "moves": [],
-    "body": "游戏内提示 挥扇送出一阵花风，最多穿过两个敌人 英文名 Folding Fan"
+    "body": "游戏内提示 挥扇送出一阵花风，最多穿过两个敌人 英文名 Folding Fan 属性 类型 武器 职业 魔法 基础伤害 18 击退 3 魔力消耗 2 获得时期 肉后 稀有度 蓝 售价 买价 1 金 50 银 来源 守铃人 商店或 NPC 合成配方 樱花宝石 ×6、丝绸 ×4、任意木材 ×6 织布机 —"
   },
   {
     "id": "item-shrine-gold-item",
@@ -4269,7 +4269,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战、远程、魔法和召唤伤害各提高 6.4%",
     "aliases": "Sigil of the Four Symbols",
     "moves": [],
-    "body": "游戏内提示 近战、远程、魔法和召唤伤害各提高 6.4%\n暴击率提高 3.2 个百分点 英文名 Sigil of the Four Symbols"
+    "body": "游戏内提示 近战、远程、魔法和召唤伤害各提高 6.4%\n暴击率提高 3.2 个百分点 英文名 Sigil of the Four Symbols 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 5 金 合成配方 毁灭者徽章 ×1、甲虫外壳 ×5 秘银砧/山铜砧 击败石巨人后"
   },
   {
     "id": "item-sigil-of-spirits",
@@ -4278,7 +4278,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留巫女之心与桃乐丝博士的灵种沟通器的效果",
     "aliases": "Sigil of Spirits",
     "moves": [],
-    "body": "游戏内提示 保留巫女之心与桃乐丝博士的灵种沟通器的效果\n近战、魔法和召唤伤害各提高 8% 英文名 Sigil of Spirits"
+    "body": "游戏内提示 保留巫女之心与桃乐丝博士的灵种沟通器的效果\n近战、魔法和召唤伤害各提高 8% 英文名 Sigil of Spirits 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金"
   },
   {
     "id": "item-sigil-of-stars",
@@ -4287,7 +4287,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留桃乐丝博士的群星织巢与桃乐丝博士的蓝色荧光诱引试剂的效果",
     "aliases": "Sigil of Stars",
     "moves": [],
-    "body": "游戏内提示 保留桃乐丝博士的群星织巢与桃乐丝博士的蓝色荧光诱引试剂的效果\n远程、魔法和召唤伤害各提高 8% 英文名 Sigil of Stars"
+    "body": "游戏内提示 保留桃乐丝博士的群星织巢与桃乐丝博士的蓝色荧光诱引试剂的效果\n远程、魔法和召唤伤害各提高 8% 英文名 Sigil of Stars 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金"
   },
   {
     "id": "item-sigil-of-war",
@@ -4296,7 +4296,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留桃乐丝博士的憎恶弓刃与桃乐丝博士的蚀月谐振器的效果",
     "aliases": "Sigil of War",
     "moves": [],
-    "body": "游戏内提示 保留桃乐丝博士的憎恶弓刃与桃乐丝博士的蚀月谐振器的效果\n近战、远程和魔法伤害各提高 8% 英文名 Sigil of War"
+    "body": "游戏内提示 保留桃乐丝博士的憎恶弓刃与桃乐丝博士的蚀月谐振器的效果\n近战、远程和魔法伤害各提高 8% 英文名 Sigil of War 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金"
   },
   {
     "id": "item-silencer",
@@ -4305,7 +4305,7 @@ globalThis.wikiSearchIndex = [
     "description": "在身边产生半径 8 格的无声区",
     "aliases": "The Silencer",
     "moves": [],
-    "body": "装备或使用效果 穿过你身边 8 格范围的移动弹幕会慢下来，自己的弹也一样。被打到一次，减速圈就会关闭 66 秒。 游戏内提示 在身边产生半径 8 格的无声区\n区内敌我弹幕的移动速度降低 75%\n受到伤害时，无声区消失 66 秒 英文名 The Silencer"
+    "body": "装备或使用效果 穿过你身边 8 格范围的移动弹幕会慢下来，自己的弹也一样。被打到一次，减速圈就会关闭 66 秒。 游戏内提示 在身边产生半径 8 格的无声区\n区内敌我弹幕的移动速度降低 75%\n受到伤害时，无声区消失 66 秒 英文名 The Silencer 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 来源 宝藏袋（焦油挖掘机） 宝藏袋 焦油挖掘机 掉落或奖励 用于合成 寂响熔炉 肉后"
   },
   {
     "id": "item-skeletron-medal",
@@ -4341,7 +4341,7 @@ globalThis.wikiSearchIndex = [
     "description": "每 10 秒承受一次非致死日耀耀斑，向周围敌人爆发火环",
     "aliases": "Solar Bloom",
     "moves": [],
-    "body": "获取方式 在专家或大师世界，从日耀柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每 10 秒的耀斑会从自己身上掉一点血，随后炸出火环。那轮的近战吸血额度取决于火环伤到了多少敌人。 游戏内提示 每 10 秒承受一次非致死日耀耀斑，向周围敌人爆发火环\n原生近战挥砍回复实际命中伤害的 10%\n本轮吸血总量以耀斑实际造成的总伤害为上限\n仅在专家及大师世界生效 英文名 Solar Bloom"
+    "body": "获取方式 在专家或大师世界，从日耀柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每 10 秒的耀斑会从自己身上掉一点血，随后炸出火环。那轮的近战吸血额度取决于火环伤到了多少敌人。 游戏内提示 每 10 秒承受一次非致死日耀耀斑，向周围敌人爆发火环\n原生近战挥砍回复实际命中伤害的 10%\n本轮吸血总量以耀斑实际造成的总伤害为上限\n仅在专家及大师世界生效 英文名 Solar Bloom 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 Celestial Pillar Bag Loot 宝藏袋"
   },
   {
     "id": "item-solar-edgeguard",
@@ -4350,7 +4350,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战伤害提高 8%",
     "aliases": "Solar Edgeguard",
     "moves": [],
-    "body": "获取方式 同一世界击败四柱后，在远古操纵机以骨锋护指、神圣锭 ×6、日耀碎片 ×12 合成。 装备或使用效果 四柱终阶。近战伤害提高 8%，近战武器攻速提高 16%，另加 13 点近战护甲穿透。 游戏内提示 近战伤害提高 8%\n近战武器攻速提高 16%\n近战护甲穿透 +13 英文名 Solar Edgeguard"
+    "body": "获取方式 同一世界击败四柱后，在远古操纵机以骨锋护指、神圣锭 ×6、日耀碎片 ×12 合成。 装备或使用效果 四柱终阶。近战伤害提高 8%，近战武器攻速提高 16%，另加 13 点近战护甲穿透。 游戏内提示 近战伤害提高 8%\n近战武器攻速提高 16%\n近战护甲穿透 +13 英文名 Solar Edgeguard 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
     "id": "item-solar-pillar-medal",
@@ -4395,7 +4395,7 @@ globalThis.wikiSearchIndex = [
     "description": "魂灯停留片刻后，释放三枚寻敌魂火",
     "aliases": "Soul Ferry Lantern",
     "moves": [],
-    "body": "游戏内提示 魂灯停留片刻后，释放三枚寻敌魂火\n最多同时存在两盏待发魂灯 英文名 Soul Ferry Lantern"
+    "body": "游戏内提示 魂灯停留片刻后，释放三枚寻敌魂火\n最多同时存在两盏待发魂灯 英文名 Soul Ferry Lantern 属性 类型 武器 职业 魔法 击退 3 获得时期 肉后 合成配方 引魂灯 ×1、凝魂 ×30、无归祭绸 ×6 秘银砧/山铜砧 —"
   },
   {
     "id": "item-soul-fire-lantern",
@@ -4422,7 +4422,7 @@ globalThis.wikiSearchIndex = [
     "description": "释放会轻微追踪附近敌人的魂火",
     "aliases": "Soul Guide Lantern",
     "moves": [],
-    "body": "游戏内提示 释放会轻微追踪附近敌人的魂火 英文名 Soul Guide Lantern"
+    "body": "游戏内提示 释放会轻微追踪附近敌人的魂火 英文名 Soul Guide Lantern 属性 类型 武器 职业 魔法 击退 3 获得时期 开荒 合成配方 散魂 ×18、不熄灯芯 ×2、Summer And Koi ×1 铁砧/铅砧 — 用于合成 渡魂灯 肉后"
   },
   {
     "id": "item-spectral-petal",
@@ -4440,7 +4440,7 @@ globalThis.wikiSearchIndex = [
     "description": "鞭子伤害提高 3%",
     "aliases": "Spirit Lash Clasp",
     "moves": [],
-    "body": "获取方式 在织布机以铁锭或铅锭 ×3、丝绸 ×3、坠落之星 ×1 合成。 装备或使用效果 鞭子伤害提高 3%，挥击距离延长 18%，鞭速提高 9%。想让仆从本身打得更重，仍要另选召唤增伤或仆从栏装备。 游戏内提示 鞭子伤害提高 3%\n鞭子攻击距离提高 18%\n鞭子攻击速度提高 9% 英文名 Spirit Lash Clasp"
+    "body": "获取方式 在织布机以铁锭或铅锭 ×3、丝绸 ×3、坠落之星 ×1 合成。 装备或使用效果 鞭子伤害提高 3%，挥击距离延长 18%，鞭速提高 9%。想让仆从本身打得更重，仍要另选召唤增伤或仆从栏装备。 游戏内提示 鞭子伤害提高 3%\n鞭子攻击距离提高 18%\n鞭子攻击速度提高 9% 英文名 Spirit Lash Clasp 属性 类型 饰品 获得时期 开荒 合成配方 丝绸 ×3、坠落之星 ×1、铁锭/铅锭 ×3 织布机 — 用于合成 蜜晶鞭扣 肉前 · Boss 后"
   },
   {
     "id": "item-spiritseed-communicator",
@@ -4449,7 +4449,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战与召唤武器同时享受近战和召唤伤害加成",
     "aliases": "Dr. Dorothy's Spiritseed Communicator",
     "moves": [],
-    "body": "游戏内提示 近战与召唤武器同时享受近战和召唤伤害加成\n近战与召唤伤害增加10%\n近战或召唤攻击命中敌人时，在身边召出追踪灵魂\n灵魂造成28点基础召唤伤害，不占召唤栏位，最多同时存在12个\n每0.25秒最多召出一次\n同次攻击在同一帧命中同一敌人或其多个体节只计一次命中\n流转的护手按近战和召唤各召出一个灵魂，每次命中最多两个\n灵魂命中不会再次召出灵魂 英文名 Dr. Dorothy's Spiritseed Communicator"
+    "body": "游戏内提示 近战与召唤武器同时享受近战和召唤伤害加成\n近战与召唤伤害增加10%\n近战或召唤攻击命中敌人时，在身边召出追踪灵魂\n灵魂造成28点基础召唤伤害，不占召唤栏位，最多同时存在12个\n每0.25秒最多召出一次\n同次攻击在同一帧命中同一敌人或其多个体节只计一次命中\n流转的护手按近战和召唤各召出一个灵魂，每次命中最多两个\n灵魂命中不会再次召出灵魂 英文名 Dr. Dorothy's Spiritseed Communicator 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金 合成配方 战士徽章 ×1、召唤师徽章 ×1、光明之魂 ×10 工匠作坊 —"
   },
   {
     "id": "item-stardust-concord",
@@ -4458,7 +4458,7 @@ globalThis.wikiSearchIndex = [
     "description": "每两只同种仆从或同种哨兵召出一只蓝色星尘复制体",
     "aliases": "Stardust Concord",
     "moves": [],
-    "body": "获取方式 在专家或大师世界，从星尘柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每满两只同种仆从或哨兵，就出现一只蓝色复制体。它自行找敌人，打出原单位 15% 的伤害，也不占栏位。 游戏内提示 每两只同种仆从或同种哨兵召出一只蓝色星尘复制体\n复制体不占栏位，自行索敌与攻击，伤害为本体的 15%\n仅在专家及大师世界生效 英文名 Stardust Concord"
+    "body": "获取方式 在专家或大师世界，从星尘柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每满两只同种仆从或哨兵，就出现一只蓝色复制体。它自行找敌人，打出原单位 15% 的伤害，也不占栏位。 游戏内提示 每两只同种仆从或同种哨兵召出一只蓝色星尘复制体\n复制体不占栏位，自行索敌与攻击，伤害为本体的 15%\n仅在专家及大师世界生效 英文名 Stardust Concord 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 Celestial Pillar Bag Loot 宝藏袋"
   },
   {
     "id": "item-stardust-lash-clasp",
@@ -4467,7 +4467,7 @@ globalThis.wikiSearchIndex = [
     "description": "鞭子伤害提高 8%",
     "aliases": "Stardust Lash Clasp",
     "moves": [],
-    "body": "获取方式 同一世界击败四柱后，在远古操纵机以蜜晶鞭扣、神圣锭 ×6、星尘碎片 ×12 合成。 装备或使用效果 四柱全破后的鞭扣。鞭子伤害提高 8%，距离延长 32%，攻速提高 16%。 游戏内提示 鞭子伤害提高 8%\n鞭子攻击距离提高 32%\n鞭子攻击速度提高 16% 英文名 Stardust Lash Clasp"
+    "body": "获取方式 同一世界击败四柱后，在远古操纵机以蜜晶鞭扣、神圣锭 ×6、星尘碎片 ×12 合成。 装备或使用效果 四柱全破后的鞭扣。鞭子伤害提高 8%，距离延长 32%，攻速提高 16%。 游戏内提示 鞭子伤害提高 8%\n鞭子攻击距离提高 32%\n鞭子攻击速度提高 16% 英文名 Stardust Lash Clasp 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
     "id": "item-stardust-nucleus",
@@ -4512,7 +4512,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 3。",
     "aliases": "Stardust Bastion",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Stardust Bastion 额外哨兵栏 +3"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Stardust Bastion 额外哨兵栏 +3 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
   },
   {
     "id": "item-stariron-badge",
@@ -4521,7 +4521,7 @@ globalThis.wikiSearchIndex = [
     "description": "通用伤害提高 5%",
     "aliases": "Stariron Badge",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧用铁锭或铅锭 ×6、坠落之星 ×3 合成。 装备或使用效果 开荒时就能做。装进功能饰品栏后，近战、远程、魔法和召唤等伤害都提高 5%。 游戏内提示 通用伤害提高 5% 英文名 Stariron Badge"
+    "body": "获取方式 在铁砧或铅砧用铁锭或铅锭 ×6、坠落之星 ×3 合成。 装备或使用效果 开荒时就能做。装进功能饰品栏后，近战、远程、魔法和召唤等伤害都提高 5%。 游戏内提示 通用伤害提高 5% 英文名 Stariron Badge 属性 类型 饰品 获得时期 开荒 稀有度 蓝 售价 卖价 30 银 合成配方 坠落之星 ×3、铁锭/铅锭 ×6 铁砧/铅砧 —"
   },
   {
     "id": "item-starwell-ring",
@@ -4530,7 +4530,7 @@ globalThis.wikiSearchIndex = [
     "description": "魔法伤害提高 3%",
     "aliases": "Starwell Ring",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×4、蓝宝石 ×1、坠落之星 ×4 合成。 装备或使用效果 同一根法杖拿在手里，耗蓝会少 12%，魔法伤害高 3%，魔法暴击率多 5 个百分点。 游戏内提示 魔法伤害提高 3%\n魔法暴击率提高 5 个百分点\n魔法武器耗蓝降低 12% 英文名 Starwell Ring"
+    "body": "获取方式 在铁砧或铅砧以铁锭或铅锭 ×4、蓝宝石 ×1、坠落之星 ×4 合成。 装备或使用效果 同一根法杖拿在手里，耗蓝会少 12%，魔法伤害高 3%，魔法暴击率多 5 个百分点。 游戏内提示 魔法伤害提高 3%\n魔法暴击率提高 5 个百分点\n魔法武器耗蓝降低 12% 英文名 Starwell Ring 属性 类型 饰品 获得时期 开荒 合成配方 蓝玉 ×1、坠落之星 ×4、铁锭/铅锭 ×4 铁砧/铅砧 — 用于合成 星瞳指环 肉前 · Boss 后"
   },
   {
     "id": "item-starwoven-brood",
@@ -4539,7 +4539,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程与召唤武器同时享受远程和召唤伤害加成",
     "aliases": "Dr. Dorothy's Starwoven Brood",
     "moves": [],
-    "body": "游戏内提示 远程与召唤武器同时享受远程和召唤伤害加成\n远程与召唤伤害增加10%\n远程命中留下持续4秒的织星标记\n后续召唤命中消耗标记，释放3枚追踪星屑\n每枚造成18点基础召唤伤害，触发间隔0.5秒\n星屑不占召唤栏位，最多同时存在18枚\n饰品追加攻击不会施加或引爆标记 英文名 Dr. Dorothy's Starwoven Brood"
+    "body": "游戏内提示 远程与召唤武器同时享受远程和召唤伤害加成\n远程与召唤伤害增加10%\n远程命中留下持续4秒的织星标记\n后续召唤命中消耗标记，释放3枚追踪星屑\n每枚造成18点基础召唤伤害，触发间隔0.5秒\n星屑不占召唤栏位，最多同时存在18枚\n饰品追加攻击不会施加或引爆标记 英文名 Dr. Dorothy's Starwoven Brood 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金 合成配方 游侠徽章 ×1、召唤师徽章 ×1、坠落之星 ×10 工匠作坊 —"
   },
   {
     "id": "item-stone-lantern-decor",
@@ -4557,7 +4557,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键发射钟乳石锥",
     "aliases": "Sudden FlameBurst",
     "moves": [],
-    "body": "游戏内提示 左键发射钟乳石锥\n右键喷出凝胶束，使敌人沾上黏液，可与左键同时使用\n钟乳石锥命中沾有黏液的敌人时引发范围爆炸 英文名 Sudden FlameBurst"
+    "body": "游戏内提示 左键发射钟乳石锥\n右键喷出凝胶束，使敌人沾上黏液，可与左键同时使用\n钟乳石锥命中沾有黏液的敌人时引发范围爆炸 英文名 Sudden FlameBurst 属性 类型 武器 职业 远程 基础伤害 34 击退 3 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 合成配方 回声钟乳石 ×1、凝胶 ×25、Slime Gun ×1、黑雾精华 ×5、火把 ×15 铁砧/铅砧 —"
   },
   {
     "id": "item-summer-eulogy-summon",
@@ -4593,7 +4593,7 @@ globalThis.wikiSearchIndex = [
     "description": "伤害提高 6%，生命再生提高",
     "aliases": "Memorial Petal Brooch",
     "moves": [],
-    "body": "游戏内提示 伤害提高 6%，生命再生提高 英文名 Memorial Petal Brooch"
+    "body": "游戏内提示 伤害提高 6%，生命再生提高 英文名 Memorial Petal Brooch 属性 类型 饰品 获得时期 世纪之花后 售价 卖价 3 金 来源 夏·悼亡者宝藏袋 宝藏袋"
   },
   {
     "id": "item-summer-treasure-bag",
@@ -4629,7 +4629,7 @@ globalThis.wikiSearchIndex = [
     "description": "真近战剑刃伤害 +28%",
     "aliases": "Sunscored Guard",
     "moves": [],
-    "body": "游戏内提示 真近战剑刃伤害 +28%\n对同一敌人连续有效剑刃命中 3 次，接下来的一击额外提高 60% 伤害\n每次有效命中须间隔至少 0.2 秒；间断 4 秒失去刻痕\n「熙克莱曦斯把它刻得很浅。日耀熔钢替他把刻痕烧穿了。」 英文名 Sunscored Guard"
+    "body": "游戏内提示 真近战剑刃伤害 +28%\n对同一敌人连续有效剑刃命中 3 次，接下来的一击额外提高 60% 伤害\n每次有效命中须间隔至少 0.2 秒；间断 4 秒失去刻痕\n「熙克莱曦斯把它刻得很浅。日耀熔钢替他把刻痕烧穿了。」 英文名 Sunscored Guard 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
     "id": "item-surge-ammo-box",
@@ -4647,7 +4647,7 @@ globalThis.wikiSearchIndex = [
     "description": "飞过 20 格蓄满电，命中时向前放出 8 格电弧，对至多两个其他敌人造成 60% 伤害",
     "aliases": "Surge Arrow",
     "moves": [],
-    "body": "装备或使用效果 至少飞过 20 格才蓄满。之后命中时会沿飞行方向追加伤害，至多波及另外两只敌人。 游戏内提示 飞过 20 格蓄满电，命中时向前放出 8 格电弧，对至多两个其他敌人造成 60% 伤害 英文名 Surge Arrow"
+    "body": "装备或使用效果 至少飞过 20 格才蓄满。之后命中时会沿飞行方向追加伤害，至多波及另外两只敌人。 游戏内提示 飞过 20 格蓄满电，命中时向前放出 8 格电弧，对至多两个其他敌人造成 60% 伤害 英文名 Surge Arrow 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-bewitching-table",
@@ -4665,7 +4665,7 @@ globalThis.wikiSearchIndex = [
     "description": "投掷后撞地或撞敌碎裂，半秒后在落点释放电柱",
     "aliases": "Surge Bottle",
     "moves": [],
-    "body": "游戏内提示 投掷后撞地或撞敌碎裂，半秒后在落点释放电柱 英文名 Surge Bottle"
+    "body": "游戏内提示 投掷后撞地或撞敌碎裂，半秒后在落点释放电柱 英文名 Surge Bottle 属性 类型 武器 职业 远程 基础伤害 85 击退 4 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-bullet",
@@ -4674,7 +4674,7 @@ globalThis.wikiSearchIndex = [
     "description": "对同一敌人的每第 6 次命中引爆电荷，追加该次命中 60% 的伤害",
     "aliases": "Surge Bullet",
     "moves": [],
-    "body": "装备或使用效果 同一玩家累计命中同一个生命池六次，第六发额外造成这一击 60% 的伤害，然后重新数。 游戏内提示 对同一敌人的每第 6 次命中引爆电荷，追加该次命中 60% 的伤害 英文名 Surge Bullet"
+    "body": "装备或使用效果 同一玩家累计命中同一个生命池六次，第六发额外造成这一击 60% 的伤害，然后重新数。 游戏内提示 对同一敌人的每第 6 次命中引爆电荷，追加该次命中 60% 的伤害 英文名 Surge Bullet 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-cannonball",
@@ -4683,7 +4683,7 @@ globalThis.wikiSearchIndex = [
     "description": "啸叫大炮装填时造成3倍伤害，爆炸范围扩大",
     "aliases": "Surge Cannonball",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 游戏内提示 啸叫大炮装填时造成3倍伤害，爆炸范围扩大 英文名 Surge Cannonball 合成配方 普通炮弹 ×100、狂涌粒子 ×1,200 秘银砧或山铜砧 100 击败机械三王"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 游戏内提示 啸叫大炮装填时造成3倍伤害，爆炸范围扩大 英文名 Surge Cannonball 合成配方 普通炮弹 ×100、狂涌粒子 ×1,200 秘银砧或山铜砧 100 击败机械三王 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-core",
@@ -4692,7 +4692,7 @@ globalThis.wikiSearchIndex = [
     "description": "伤害提高 15%，攻击速度提高 12%",
     "aliases": "Surge Core",
     "moves": [],
-    "body": "获取方式 在专家或大师难度从宝藏袋（空天利维坦）开出。 装备或使用效果 装备后伤害提高 15%，攻速提高 12%。命中敌人就能给它挂上肃清。目标剩余生命降到 15% 或以下时，利维坦会开炮处决，首领同样适用。 游戏内提示 伤害提高 15%，攻击速度提高 12%\n造成伤害时，为敌人附着「肃清」\n目标剩余生命降至 15% 或以下时，空天利维坦会从天外将其处决\n对首领同样生效 英文名 Surge Core"
+    "body": "获取方式 在专家或大师难度从宝藏袋（空天利维坦）开出。 装备或使用效果 装备后伤害提高 15%，攻速提高 12%。命中敌人就能给它挂上肃清。目标剩余生命降到 15% 或以下时，利维坦会开炮处决，首领同样适用。 游戏内提示 伤害提高 15%，攻击速度提高 12%\n造成伤害时，为敌人附着「肃清」\n目标剩余生命降至 15% 或以下时，空天利维坦会从天外将其处决\n对首领同样生效 英文名 Surge Core 属性 类型 饰品 获得时期 月后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 宝藏袋（空天利维坦） 宝藏袋"
   },
   {
     "id": "item-surge-crystal-ball",
@@ -4719,7 +4719,7 @@ globalThis.wikiSearchIndex = [
     "description": "持续喷火每 0.75 秒产生一次激波，短暂增加 25% 喷焰射程",
     "aliases": "Surge Gel",
     "moves": [],
-    "body": "游戏内提示 持续喷火每 0.75 秒产生一次激波，短暂增加 25% 喷焰射程 英文名 Surge Gel"
+    "body": "游戏内提示 持续喷火每 0.75 秒产生一次激波，短暂增加 25% 喷焰射程 英文名 Surge Gel 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-generator-item",
@@ -4764,7 +4764,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留余孽凝胶特性。持续灼烧同一敌人 1 秒，对 6 格内至多两名其他敌人放电",
     "aliases": "Surge Remnant Gel",
     "moves": [],
-    "body": "装备或使用效果 它保留余孽凝胶的基础特性。持续烧同一只怪 1 秒后，电会跳向 6 格内至多两只别的敌人。 游戏内提示 保留余孽凝胶特性。持续灼烧同一敌人 1 秒，对 6 格内至多两名其他敌人放电 英文名 Surge Remnant Gel"
+    "body": "装备或使用效果 它保留余孽凝胶的基础特性。持续烧同一只怪 1 秒后，电会跳向 6 格内至多两只别的敌人。 游戏内提示 保留余孽凝胶特性。持续灼烧同一敌人 1 秒，对 6 格内至多两名其他敌人放电 英文名 Surge Remnant Gel 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surge-sakura-cannonball",
@@ -4773,7 +4773,7 @@ globalThis.wikiSearchIndex = [
     "description": "可用于原版大炮和啸叫大炮，啸叫大炮装填时造成3倍伤害并扩大爆炸范围",
     "aliases": "Surge Sakura Cannonball",
     "moves": [],
-    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 游戏内提示 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成3倍伤害并扩大爆炸范围\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Surge Sakura Cannonball 合成配方 樱花炮弹 ×100、狂涌粒子 ×1,200 秘银砧或山铜砧 100 击败机械三王"
+    "body": "适用武器 用于原版放置式大炮、模组手持大炮和桃乐丝的啸叫大炮。原版放置式大炮需要选中弹药，在交互距离内左键炮身装填射击。啸叫大炮自动先从弹药栏、再从背包装填。 樱花命中 直接命中时散出 10 片花瓣，每片基础伤害为该次直击实际伤害的十分之一，向下取整且最低 1 点。同一敌人每发最多被花瓣打 4 次，共享生命体节合并计数。花瓣不暴击；撞墙和爆炸溅射不触发花瓣。幽樱瓣由樱缚灵掉落，樱花碎与樱花宝石由守铃人出售。 游戏内提示 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成3倍伤害并扩大爆炸范围\n直击敌人时散出10片樱花，每片造成直击伤害的1/10\n每发的樱花对同一敌人最多造成4次伤害 英文名 Surge Sakura Cannonball 合成配方 樱花炮弹 ×100、狂涌粒子 ×1,200 秘银砧或山铜砧 100 击败机械三王 属性 类型 弹药 获得时期 机械后 用于合成 无限狂涌樱花炮弹箱 机械后"
   },
   {
     "id": "item-surge-sharpening-station",
@@ -4791,7 +4791,7 @@ globalThis.wikiSearchIndex = [
     "description": "贯穿两名敌人。首击后 0.4 秒回爆，追加 45% 伤害。同一敌人的回爆间隔至少 0.6 秒",
     "aliases": "Surge Stake",
     "moves": [],
-    "body": "装备或使用效果 一发可贯穿两个不同生命池。首次命中后约 0.4 秒会回爆，再补一次伤害。 游戏内提示 贯穿两名敌人。首击后 0.4 秒回爆，追加 45% 伤害。同一敌人的回爆间隔至少 0.6 秒 英文名 Surge Stake"
+    "body": "装备或使用效果 一发可贯穿两个不同生命池。首次命中后约 0.4 秒会回爆，再补一次伤害。 游戏内提示 贯穿两名敌人。首击后 0.4 秒回爆，追加 45% 伤害。同一敌人的回爆间隔至少 0.6 秒 英文名 Surge Stake 属性 类型 弹药 获得时期 机械后 稀有度 浅紫"
   },
   {
     "id": "item-surging-chimera",
@@ -4800,7 +4800,7 @@ globalThis.wikiSearchIndex = [
     "description": "拥有终焉嵌合体与狂涌核心的全部效果，只占一个饰品栏",
     "aliases": "Surging Chimera",
     "moves": [],
-    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 拥有终焉嵌合体与狂涌核心的全部效果，只占一个饰品栏\n空天利维坦的处决线由 15% 提高到 20% 英文名 Surging Chimera"
+    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 拥有终焉嵌合体与狂涌核心的全部效果，只占一个饰品栏\n空天利维坦的处决线由 15% 提高到 20% 英文名 Surging Chimera 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 24 金 合成配方 终焉嵌合体 ×1、夜明矿 ×24 远古操纵机 特殊条件"
   },
   {
     "id": "item-swampdile-acid-log",
@@ -4845,7 +4845,7 @@ globalThis.wikiSearchIndex = [
     "description": "装备时击杀非 Boss 敌人，继承其 6% 基础伤害，以及 5% 防御和击退抗性",
     "aliases": "Revenge",
     "moves": [],
-    "body": "游戏内提示 装备时击杀非 Boss 敌人，继承其 6% 基础伤害，以及 5% 防御和击退抗性\n最多记录最近 5 个敌人，新击杀会替换最早的记录\n记录在离开世界时清除 英文名 Revenge"
+    "body": "游戏内提示 装备时击杀非 Boss 敌人，继承其 6% 基础伤害，以及 5% 防御和击退抗性\n最多记录最近 5 个敌人，新击杀会替换最早的记录\n记录在离开世界时清除 英文名 Revenge 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 融合巨鳄宝藏袋 宝藏袋"
   },
   {
     "id": "item-swampdile-sample",
@@ -4863,7 +4863,7 @@ globalThis.wikiSearchIndex = [
     "description": "接近交战中的 Boss 时逐渐蓄力",
     "aliases": "Swampdile's Tear",
     "moves": [],
-    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 接近交战中的 Boss 时逐渐蓄力\n约 30 秒达到上限，新发射的攻击射弹扩大 50%\n最高增加 20% 伤害、20 防御和 10% 伤害减免\n脱战后持续 10 秒，再逐步恢复 英文名 Swampdile's Tear"
+    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 接近交战中的 Boss 时逐渐蓄力\n约 30 秒达到上限，新发射的攻击射弹扩大 50%\n最高增加 20% 伤害、20 防御和 10% 伤害减免\n脱战后持续 10 秒，再逐步恢复 英文名 Swampdile's Tear 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 8 金 来源 融合巨鳄宝藏袋 宝藏袋 用于合成 嵌合进化体 世纪之花后"
   },
   {
     "id": "item-swampdile-treasure-bag",
@@ -4917,7 +4917,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战／远程／魔法武器",
     "aliases": "Spine of Teloma'mu",
     "moves": [],
-    "body": "获取方式 合成需要第 5 号使徒 · 融合巨鳄和余孽聚合体的掉落材料，以及黑暗之魂、黑雾精华与复仇。 装备或使用效果 先把尾刺钉进目标，再沿留下的钢缆拉住它，末段才引爆。第一下钉空会断掉这轮连段，需要重新钉一次。 游戏内提示 近战／远程／魔法武器\n手持时脊尾长在你的背上。按住攻击蓄力，脊尾不动，只有光不断上升\n三段狩猎：钉、缚、决\n钉：尾刺拖着钢缆钉进目标，钢缆留着\n缚：脊尾顺着钢缆过去，缠住目标、收紧、砸下\n决：脊节顺着钢缆轰进钉子，引爆\n钉空则链断，重新从钉开始\n这部分融合巨鳄的身躯散发着滔天的仇恨和刺骨的寒意 英文名 Spine of Teloma'mu"
+    "body": "获取方式 合成需要第 5 号使徒 · 融合巨鳄和余孽聚合体的掉落材料，以及黑暗之魂、黑雾精华与复仇。 装备或使用效果 先把尾刺钉进目标，再沿留下的钢缆拉住它，末段才引爆。第一下钉空会断掉这轮连段，需要重新钉一次。 游戏内提示 近战／远程／魔法武器\n手持时脊尾长在你的背上。按住攻击蓄力，脊尾不动，只有光不断上升\n三段狩猎：钉、缚、决\n钉：尾刺拖着钢缆钉进目标，钢缆留着\n缚：脊尾顺着钢缆过去，缠住目标、收紧、砸下\n决：脊节顺着钢缆轰进钉子，引爆\n钉空则链断，重新从钉开始\n这部分融合巨鳄的身躯散发着滔天的仇恨和刺骨的寒意 英文名 Spine of Teloma'mu 属性 类型 武器 职业 近战 ＋ 远程 ＋ 魔法 基础伤害 164 击退 8 获得时期 世纪之花后 稀有度 黄 售价 卖价 13 金 合成配方 融合巨鳄样本 ×3、异相残片 ×3、暗影之魂 ×12、黑雾精华 ×15、融合组织样本 ×10 秘银砧/山铜砧 —"
   },
   {
     "id": "item-temple-cannon-collar",
@@ -4926,7 +4926,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持大炮炮弹撞到立墙时反弹一次，额外穿透1名敌人",
     "aliases": "Temple Breach Wedge",
     "moves": [],
-    "body": "游戏内提示 手持大炮炮弹撞到立墙时反弹一次，额外穿透1名敌人\n手持大炮基础伤害 +14%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Temple Breach Wedge"
+    "body": "游戏内提示 手持大炮炮弹撞到立墙时反弹一次，额外穿透1名敌人\n手持大炮基础伤害 +14%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Temple Breach Wedge 属性 类型 饰品 获得时期 世纪之花后 合成配方 熔渣坩炉 ×1、甲虫外壳 ×8、叶绿锭 ×6 秘银砧/山铜砧 击败石巨人后 用于合成 月引陀螺 月后"
   },
   {
     "id": "item-the-final-chimera",
@@ -4935,7 +4935,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承嵌合进化体，蓄满时的伤害加成提升至 24%",
     "aliases": "The Final Chimera",
     "moves": [],
-    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 继承嵌合进化体，蓄满时的伤害加成提升至 24%\n本世界每击败一种不同的 Boss，提高 0.8% 伤害，最多提高 8%\n蓄满且处于 Boss 战时，每 12 秒随机发动一次部位暴走 英文名 The Final Chimera"
+    "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 继承嵌合进化体，蓄满时的伤害加成提升至 24%\n本世界每击败一种不同的 Boss，提高 0.8% 伤害，最多提高 8%\n蓄满且处于 Boss 战时，每 12 秒随机发动一次部位暴走 英文名 The Final Chimera 属性 类型 饰品 获得时期 月后 合成配方 嵌合进化体 ×1、夜明锭 ×10、日耀碎片 ×8、星旋碎片 ×8 远古操纵机 击败月亮领主后 用于合成 狂涌嵌合体 月后"
   },
   {
     "id": "item-thundering-engine",
@@ -4944,7 +4944,7 @@ globalThis.wikiSearchIndex = [
     "description": "移动速度提高 25%",
     "aliases": "Thundering Engine",
     "moves": [],
-    "body": "装备或使用效果 常驻 +25% 移速。纯水平或纯垂直移动持续 0.75 秒，对应方向的额外加速达到 +100%。停止沿该轴移动后，满蓄力约 0.75 秒消退。 游戏内提示 移动速度提高 25%\n持续纯水平或纯垂直移动时，逐渐提升对应方向的移动速度\n持续移动 0.75 秒后，对应方向的速度最多提高 100%\n停止沿该方向移动后，对应加成逐渐衰减 英文名 Thundering Engine"
+    "body": "装备或使用效果 常驻 +25% 移速。纯水平或纯垂直移动持续 0.75 秒，对应方向的额外加速达到 +100%。停止沿该轴移动后，满蓄力约 0.75 秒消退。 游戏内提示 移动速度提高 25%\n持续纯水平或纯垂直移动时，逐渐提升对应方向的移动速度\n持续移动 0.75 秒后，对应方向的速度最多提高 100%\n停止沿该方向移动后，对应加成逐渐衰减 英文名 Thundering Engine 属性 类型 饰品 获得时期 肉前 · Boss 后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 2 金 来源 宝藏袋（焦油挖掘机） 宝藏袋"
   },
   {
     "id": "item-tiandan-guardian",
@@ -4953,7 +4953,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承十字章护盾的全部效果",
     "aliases": "Heavenborn Guardian",
     "moves": [],
-    "body": "游戏内提示 继承十字章护盾的全部效果\n每 12 秒抵消下一次非 PvP 直接伤害，包括致命一击\n随后受到的三次伤害，各在 3 秒内逐步返还一半生命 英文名 Heavenborn Guardian"
+    "body": "游戏内提示 继承十字章护盾的全部效果\n每 12 秒抵消下一次非 PvP 直接伤害，包括致命一击\n随后受到的三次伤害，各在 3 秒内逐步返还一半生命 英文名 Heavenborn Guardian 属性 类型 饰品 获得时期 四柱与天诞 稀有度 黄 售价 卖价 12 金 合成配方 光明之魂 ×15、暗影之魂 ×15、祈愿铃 ×1、天诞神绢 ×5、十字章护盾 ×1 工匠作坊 — 用于合成 八百万神祈 月后"
   },
   {
     "id": "item-tiandan-medal",
@@ -4989,7 +4989,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持大炮的炮弹斜擦水面时，向前加速跳弹一次",
     "aliases": "Tidecut Fin",
     "moves": [],
-    "body": "游戏内提示 手持大炮的炮弹斜擦水面时，向前加速跳弹一次\n手持大炮基础伤害 +8%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Tidecut Fin"
+    "body": "游戏内提示 手持大炮的炮弹斜擦水面时，向前加速跳弹一次\n手持大炮基础伤害 +8%，每发首次反弹再增加本发初始伤害的20%\n同时装备时，配件的基础增伤只取最高值 英文名 Tidecut Fin 属性 类型 饰品 获得时期 开荒 合成配方 陆炮稳簧 ×1、珊瑚 ×6、贝壳 ×8、鲨鱼鳍 ×1 铁砧/铅砧 — 用于合成 熔渣坩炉 肉前 · Boss 后"
   },
   {
     "id": "item-token-of-grief",
@@ -4998,7 +4998,7 @@ globalThis.wikiSearchIndex = [
     "description": "一封始终没有寄出、以玫瑰封缄的信",
     "aliases": "Token of Grief",
     "moves": [],
-    "body": "难度与掉落 普通模式击败夏 · 悼亡者直接掉落；专家及大师从夏·悼亡者宝藏袋固定开出。各难度均可取得。 游戏内提示 一封始终没有寄出、以玫瑰封缄的信\n根据你所在位置的光照获得 0–300 点亮度，光环药水和附近的光源都计入\n装备时发出微光，每次命中都会增强这道光，3 秒没有命中后逐渐恢复到微光\n每 10 点亮度使伤害提高 0.68%（300 点时 +20.4%）\n亮度达到 300 时，额外提高 9.6% 伤害，命中会引来魔光风暴\n魔光风暴造成该次攻击原始伤害的 50%，无视防御，每秒最多触发 8 次 英文名 Token of Grief"
+    "body": "难度与掉落 普通模式击败夏 · 悼亡者直接掉落；专家及大师从夏·悼亡者宝藏袋固定开出。各难度均可取得。 游戏内提示 一封始终没有寄出、以玫瑰封缄的信\n根据你所在位置的光照获得 0–300 点亮度，光环药水和附近的光源都计入\n装备时发出微光，每次命中都会增强这道光，3 秒没有命中后逐渐恢复到微光\n每 10 点亮度使伤害提高 0.68%（300 点时 +20.4%）\n亮度达到 300 时，额外提高 9.6% 伤害，命中会引来魔光风暴\n魔光风暴造成该次攻击原始伤害的 50%，无视防御，每秒最多触发 8 次 英文名 Token of Grief 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 5 金 来源 夏·悼亡者宝藏袋 宝藏袋 用于合成 蚀日来信 机械后"
   },
   {
     "id": "item-tormented",
@@ -5007,7 +5007,7 @@ globalThis.wikiSearchIndex = [
     "description": "继承咆哮者和哀嚎者的能力",
     "aliases": "The Tormented",
     "moves": [],
-    "body": "游戏内提示 继承咆哮者和哀嚎者的能力\n免疫灼热方块和熔岩\n站定时无法使用武器，每 3 秒受到 1 点灼伤\n自身灼伤不会触发咆哮者 英文名 The Tormented"
+    "body": "游戏内提示 继承咆哮者和哀嚎者的能力\n免疫灼热方块和熔岩\n站定时无法使用武器，每 3 秒受到 1 点灼伤\n自身灼伤不会触发咆哮者 英文名 The Tormented 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 4 金 合成配方 咆哮者 ×1、哀嚎者 ×1、熔岩骷髅头 ×1、傀儡 ×1 工匠作坊 — 用于合成 万哀共鸣 肉后"
   },
   {
     "id": "item-trifold-ballistic-hinge",
@@ -5016,7 +5016,7 @@ globalThis.wikiSearchIndex = [
     "description": "第一次在空中放置折向环，第二次用准星指定出口方向，第三次收回",
     "aliases": "Trifold Ballistic Hinge",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从机械美杜莎宝藏袋固定开出。 游戏内提示 第一次在空中放置折向环，第二次用准星指定出口方向，第三次收回\n自己的直射箭和子弹经过圆环时转弯一次。折向环启用后持续12秒 英文名 Trifold Ballistic Hinge"
+    "body": "获取方式 专家或大师难度，从机械美杜莎宝藏袋固定开出。 游戏内提示 第一次在空中放置折向环，第二次用准星指定出口方向，第三次收回\n自己的直射箭和子弹经过圆环时转弯一次。折向环启用后持续12秒 英文名 Trifold Ballistic Hinge 属性 类型 饰品 获得时期 机械后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 机械美杜莎宝藏袋 宝藏袋"
   },
   {
     "id": "item-trinity-protocol",
@@ -5025,7 +5025,7 @@ globalThis.wikiSearchIndex = [
     "description": "合并双镜同调仪、阵列协议与异构兵装",
     "aliases": "Trinity Protocol",
     "moves": [],
-    "body": "装备或使用效果 把三种机械首领奖励的机制装在一起。触发其中一种协同，也会加快另外两种充能。合成后仍需要实际切换命中的武器职业。 游戏内提示 合并双镜同调仪、阵列协议与异构兵装\n三种机制共享协同计数，触发其中一种会加快另外两种的充能 英文名 Trinity Protocol"
+    "body": "装备或使用效果 把三种机械首领奖励的机制装在一起。触发其中一种协同，也会加快另外两种充能。合成后仍需要实际切换命中的武器职业。 游戏内提示 合并双镜同调仪、阵列协议与异构兵装\n三种机制共享协同计数，触发其中一种会加快另外两种的充能 英文名 Trinity Protocol 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金 合成配方 双镜云台 ×1、阵列协议 ×1、异构兵装 ×1、神圣锭 ×12、恐惧之魂 ×10、力量之魂 ×10、视域之魂 ×10 秘银砧/山铜砧 击败全部机械 Boss 后 用于合成 越界协议 世纪之花后"
   },
   {
     "id": "item-triune-spellarm",
@@ -5034,7 +5034,7 @@ globalThis.wikiSearchIndex = [
     "description": "暂停开放",
     "aliases": "Threefold Spellarm",
     "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Threefold Spellarm"
+    "body": "当前状态 当前版本暂停加载此物品。 英文名 Threefold Spellarm 属性 类型 武器 职业 远程 ＋ 魔法 获得时期 月后"
   },
   {
     "id": "item-turret-barrel-part",
@@ -5079,7 +5079,7 @@ globalThis.wikiSearchIndex = [
     "description": "攻击速度提高 7%，暴击率提高 5%",
     "aliases": "Twin-Lens Gimbal",
     "moves": [],
-    "body": "获取方式 可由18 号样本 · 双子魔眼的胜利结算获得。 游戏内提示 攻击速度提高 7%，暴击率提高 5% 英文名 Twin-Lens Gimbal"
+    "body": "获取方式 可由18 号样本 · 双子魔眼的胜利结算获得。 游戏内提示 攻击速度提高 7%，暴击率提高 5% 英文名 Twin-Lens Gimbal 属性 类型 饰品 获得时期 机械后 售价 卖价 3 金 来源 双子魔眼 18 号宝藏袋 宝藏袋 用于合成 三位一体协议 机械后"
   },
   {
     "id": "item-twin-lens-medal",
@@ -5106,7 +5106,7 @@ globalThis.wikiSearchIndex = [
     "description": "攻击速度提高 10%，暴击率提高 8%",
     "aliases": "Twin-Lens Synchronizer",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从18 号样本 · 双子魔眼宝藏袋固定开出。 游戏内提示 攻击速度提高 10%，暴击率提高 8%\n交替使用两种职业命中同一敌人时，微型红镜与绿镜从两侧交叉射击\n每道射线造成该次命中伤害的 40% 英文名 Twin-Lens Synchronizer"
+    "body": "获取方式 专家或大师难度，从18 号样本 · 双子魔眼宝藏袋固定开出。 游戏内提示 攻击速度提高 10%，暴击率提高 8%\n交替使用两种职业命中同一敌人时，微型红镜与绿镜从两侧交叉射击\n每道射线造成该次命中伤害的 40% 英文名 Twin-Lens Synchronizer 属性 类型 饰品 获得时期 机械后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金"
   },
   {
     "id": "item-twin-lens-trophy",
@@ -5133,7 +5133,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤双宿守灵，同时发射紫月与金日两枚追踪灵弹。附近有第二名敌人时，较弱的金日灵弹优先追击它。",
     "aliases": "Twin Ward Mask",
     "moves": [],
-    "body": "获取方式 击败机械三王后，在秘银砧或山铜砧用神圣锭 ×12、力量之魂 ×5、视域之魂 ×5、恐惧之魂 ×5 合成。 游戏内提示 召唤双宿守灵，同时发射紫月与金日两枚追踪灵弹。附近有第二名敌人时，较弱的金日灵弹优先追击它。 英文名 Twin Ward Mask"
+    "body": "获取方式 击败机械三王后，在秘银砧或山铜砧用神圣锭 ×12、力量之魂 ×5、视域之魂 ×5、恐惧之魂 ×5 合成。 游戏内提示 召唤双宿守灵，同时发射紫月与金日两枚追踪灵弹。附近有第二名敌人时，较弱的金日灵弹优先追击它。 英文名 Twin Ward Mask 属性 类型 武器 职业 召唤 击退 2 魔力消耗 10 获得时期 机械后 售价 卖价 2 金 合成配方 神圣锭 ×12、力量之魂 ×5、视域之魂 ×5、恐惧之魂 ×5 秘银砧/山铜砧 击败全部机械 Boss 后"
   },
   {
     "id": "item-undead-drill-book",
@@ -5142,7 +5142,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键放置占用全部哨兵栏位的法典",
     "aliases": "Manual of the Dead",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从黑暗魔法师宝藏袋固定开出。 游戏内提示 左键放置占用全部哨兵栏位的法典\n按住右键移动，记录最多四秒的路线。松开后，骸骨骑士沿路线冲锋\n每 2.5 秒重演一次。长路线会先跑完。部署其他哨兵会驱散法典\n哨兵栏位上限越高，冲锋越强。上限达到两格和三格时，骑士会改变形态 英文名 Manual of the Dead"
+    "body": "获取方式 专家或大师难度，从黑暗魔法师宝藏袋固定开出。 游戏内提示 左键放置占用全部哨兵栏位的法典\n按住右键移动，记录最多四秒的路线。松开后，骸骨骑士沿路线冲锋\n每 2.5 秒重演一次。长路线会先跑完。部署其他哨兵会驱散法典\n哨兵栏位上限越高，冲锋越强。上限达到两格和三格时，骑士会改变形态 英文名 Manual of the Dead 属性 类型 武器 职业 召唤 击退 2 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 2 金 来源 黑暗魔法师宝藏袋 宝藏袋"
   },
   {
     "id": "item-universal-lure-emitter",
@@ -5196,7 +5196,7 @@ globalThis.wikiSearchIndex = [
     "description": "保留全向弹道核的效果，子弹和箭的额外护甲穿透提高到 16 点",
     "aliases": "Vortex Ballistics Terminal",
     "moves": [],
-    "body": "游戏内提示 保留全向弹道核的效果，子弹和箭的额外护甲穿透提高到 16 点\n每第 8 次使用弹药的远程射击发射追踪星旋弹 英文名 Vortex Ballistics Terminal"
+    "body": "游戏内提示 保留全向弹道核的效果，子弹和箭的额外护甲穿透提高到 16 点\n每第 8 次使用弹药的远程射击发射追踪星旋弹 英文名 Vortex Ballistics Terminal 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 全向弹道核 ×1、夜明锭 ×10、星旋碎片 ×12 远古操纵机 击败月亮领主后"
   },
   {
     "id": "item-vortex-flame-regulator",
@@ -5205,7 +5205,7 @@ globalThis.wikiSearchIndex = [
     "description": "远程伤害提高 8%",
     "aliases": "Vortex Flame Regulator",
     "moves": [],
-    "body": "获取方式 同一世界击败四柱后，在远古操纵机以余烬增压阀、神圣锭 ×6、星旋碎片 ×12 合成。 装备或使用效果 星旋稳焰阀给 8% 远程增伤，持续主喷焰射程延长 30%。依然可以和燃料、满热射程加成一起算。 游戏内提示 远程伤害提高 8%\n持续喷焰射程提高 30% 英文名 Vortex Flame Regulator"
+    "body": "获取方式 同一世界击败四柱后，在远古操纵机以余烬增压阀、神圣锭 ×6、星旋碎片 ×12 合成。 装备或使用效果 星旋稳焰阀给 8% 远程增伤，持续主喷焰射程延长 30%。依然可以和燃料、满热射程加成一起算。 游戏内提示 远程伤害提高 8%\n持续喷焰射程提高 30% 英文名 Vortex Flame Regulator 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
     "id": "item-vortex-flux-core",
@@ -5223,7 +5223,7 @@ globalThis.wikiSearchIndex = [
     "description": "每 12 秒获得 3 秒隐身",
     "aliases": "Vortex Call",
     "moves": [],
-    "body": "获取方式 在专家或大师世界，从星旋柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每 12 秒进入持续 3 秒的隐身，隐身时远程伤害多 10%。隐身期间第一次本会扣血的命中完全抵消，同时提早显形。 游戏内提示 每 12 秒获得 3 秒隐身\n隐身期间远程伤害提高 10%\n抵消隐身期间受到的第一次伤害，并立即结束本次隐身\n仅在专家及大师世界生效 英文名 Vortex Call"
+    "body": "获取方式 在专家或大师世界，从星旋柱宝藏袋开出。 装备或使用效果 专家或大师世界装备。每 12 秒进入持续 3 秒的隐身，隐身时远程伤害多 10%。隐身期间第一次本会扣血的命中完全抵消，同时提早显形。 游戏内提示 每 12 秒获得 3 秒隐身\n隐身期间远程伤害提高 10%\n抵消隐身期间受到的第一次伤害，并立即结束本次隐身\n仅在专家及大师世界生效 英文名 Vortex Call 属性 类型 饰品 获得时期 四柱与天诞 专家物品 是 稀有度 专家（彩虹） 售价 卖价 8 金 来源 Celestial Pillar Bag Loot 宝藏袋"
   },
   {
     "id": "item-vortex-pillar-medal",
@@ -5259,7 +5259,7 @@ globalThis.wikiSearchIndex = [
     "description": "增加 14 点防御，每秒额外恢复 4 点生命",
     "aliases": "Votive Bell",
     "moves": [],
-    "body": "装备或使用效果 常驻 14 点防御和每秒 4 点额外生命恢复。铃鸣就绪时，下一记达到 40 点的非 PvP 伤害减半，接下来 3 秒每秒再回 12 点生命。触发后等 12 秒才能再挡一次。 游戏内提示 增加 14 点防御，每秒额外恢复 4 点生命\n将下一次至少 40 点的非 PvP 伤害减半，随后 3 秒内每秒额外恢复 12 点生命\n铃鸣间隔 12 秒 英文名 Votive Bell"
+    "body": "装备或使用效果 常驻 14 点防御和每秒 4 点额外生命恢复。铃鸣就绪时，下一记达到 40 点的非 PvP 伤害减半，接下来 3 秒每秒再回 12 点生命。触发后等 12 秒才能再挡一次。 游戏内提示 增加 14 点防御，每秒额外恢复 4 点生命\n将下一次至少 40 点的非 PvP 伤害减半，随后 3 秒内每秒额外恢复 12 点生命\n铃鸣间隔 12 秒 英文名 Votive Bell 属性 类型 饰品 获得时期 四柱与天诞 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋 用于合成 结缘神乐铃 四柱与天诞 天诞之守护 四柱与天诞"
   },
   {
     "id": "item-votive-silk",
@@ -5277,7 +5277,7 @@ globalThis.wikiSearchIndex = [
     "description": "受到伤害后获得一次保护",
     "aliases": "Wailer",
     "moves": [],
-    "body": "游戏内提示 受到伤害后获得一次保护\n下次受伤时，伤害降为 1 并消耗保护\n保护消耗后 8 秒内不会再获得 英文名 Wailer"
+    "body": "游戏内提示 受到伤害后获得一次保护\n下次受伤时，伤害降为 1 并消耗保护\n保护消耗后 8 秒内不会再获得 英文名 Wailer 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 来源 Wailer Loot 掉落或奖励 用于合成 受刑者 肉前 · Boss 后"
   },
   {
     "id": "item-wall-of-flesh-medal",
@@ -5295,7 +5295,7 @@ globalThis.wikiSearchIndex = [
     "description": "哨兵栏上限增加 1。",
     "aliases": "Watchful Tripod",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchful Tripod 额外哨兵栏 +1"
+    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchful Tripod 额外哨兵栏 +1 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
   },
   {
     "id": "item-water-pavilion-decor",
@@ -5313,7 +5313,7 @@ globalThis.wikiSearchIndex = [
     "description": "近战／远程武器，两类分别参与双职业饰品判定",
     "aliases": "Wayward Starlock",
     "moves": [],
-    "body": "装备或使用效果 左键用剑，右键用铳，铳不吃弹药，两种攻击能在挥剑时交错用。连续三发后看星盘紫光，下一发会自己偏向敌人。四秒不开火也会让计数复位。 游戏内提示 近战／远程武器，两类分别参与双职业饰品判定\n左键快刺、翻腕挑斩、转枪三段连击，刀尖外有一段星光刃；命中可让铳内星盘复位\n右键发射燃烧的小陨石，无需弹药，挥砍时也可开火\n连续打出三发后，紫光预告下一发增强星弹会自行偏航\n偏航星弹会转向附近敌人，找不到敌人就自行向一侧拐弯\n四秒未开火，星盘自然复位 英文名 Wayward Starlock"
+    "body": "装备或使用效果 左键用剑，右键用铳，铳不吃弹药，两种攻击能在挥剑时交错用。连续三发后看星盘紫光，下一发会自己偏向敌人。四秒不开火也会让计数复位。 游戏内提示 近战／远程武器，两类分别参与双职业饰品判定\n左键快刺、翻腕挑斩、转枪三段连击，刀尖外有一段星光刃；命中可让铳内星盘复位\n右键发射燃烧的小陨石，无需弹药，挥砍时也可开火\n连续打出三发后，紫光预告下一发增强星弹会自行偏航\n偏航星弹会转向附近敌人，找不到敌人就自行向一侧拐弯\n四秒未开火，星盘自然复位 英文名 Wayward Starlock 属性 类型 武器 职业 近战 ＋ 远程 基础伤害 46 击退 4 获得时期 肉后 稀有度 橙 售价 卖价 4 金 合成配方 黑雾精华 ×10、断裂的约束环 ×5、陨石锭 ×8、坠落之星 ×5 铁砧/铅砧 —"
   },
   {
     "id": "item-windseeker-staff",
@@ -5322,7 +5322,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤逐风灵，在你身边发射追踪风刃，优先攻击你标记的目标。",
     "aliases": "Windseeker Staff",
     "moves": [],
-    "body": "获取方式 进入困难模式后，在秘银砧或山铜砧用光明之魂 ×10、飞翔之魂 ×6、水晶碎块 ×12 合成。 游戏内提示 召唤逐风灵，在你身边发射追踪风刃，优先攻击你标记的目标。 英文名 Windseeker Staff"
+    "body": "获取方式 进入困难模式后，在秘银砧或山铜砧用光明之魂 ×10、飞翔之魂 ×6、水晶碎块 ×12 合成。 游戏内提示 召唤逐风灵，在你身边发射追踪风刃，优先攻击你标记的目标。 英文名 Windseeker Staff 属性 类型 武器 职业 召唤 击退 2 魔力消耗 10 获得时期 肉后 售价 卖价 2 金 合成配方 光明之魂 ×10、飞翔之魂 ×6、水晶碎块 ×12 秘银砧/山铜砧 困难模式"
   },
   {
     "id": "item-wishbell-cord",
@@ -5331,7 +5331,7 @@ globalThis.wikiSearchIndex = [
     "description": "5 点召唤标记伤害",
     "aliases": "Wishbell Cord",
     "moves": [],
-    "body": "获取方式 进入困难模式后，在秘银砧或山铜砧用旧愿绳 ×3、裂纹铃片 ×2、凝魂 ×8、光明之魂 ×6 合成。旧愿绳由神社结愿灵掉落。 游戏内提示 5 点召唤标记伤害\n你的召唤物会集中攻击你鞭击的目标 英文名 Wishbell Cord"
+    "body": "获取方式 进入困难模式后，在秘银砧或山铜砧用旧愿绳 ×3、裂纹铃片 ×2、凝魂 ×8、光明之魂 ×6 合成。旧愿绳由神社结愿灵掉落。 游戏内提示 5 点召唤标记伤害\n你的召唤物会集中攻击你鞭击的目标 英文名 Wishbell Cord 属性 类型 武器 职业 召唤 获得时期 肉后 稀有度 浅红 售价 卖价 2 金 合成配方 旧愿绳 ×3、裂纹铃片 ×2、凝魂 ×8、光明之魂 ×6 秘银砧/山铜砧 困难模式"
   },
   {
     "id": "item-wish-plaque",
@@ -5340,7 +5340,7 @@ globalThis.wikiSearchIndex = [
     "description": "命中敌人10次后，下一次受到的伤害降低20%",
     "aliases": "Wish Plaque",
     "moves": [],
-    "body": "游戏内提示 命中敌人10次后，下一次受到的伤害降低20%\n每次积累至少间隔三分之一秒\n触发后冷却15秒，卸下饰品清空积累 英文名 Wish Plaque"
+    "body": "游戏内提示 命中敌人10次后，下一次受到的伤害降低20%\n每次积累至少间隔三分之一秒\n触发后冷却15秒，卸下饰品清空积累 英文名 Wish Plaque 属性 类型 饰品 获得时期 肉后 稀有度 粉 售价 卖价 2 金 合成配方 凝魂 ×24、旧愿绳 ×3、任意木材 ×20 秘银砧/山铜砧 —"
   },
   {
     "id": "item-wisp-bottle",
@@ -5349,7 +5349,7 @@ globalThis.wikiSearchIndex = [
     "description": "移动速度提高5%",
     "aliases": "Wisp Bottle",
     "moves": [],
-    "body": "游戏内提示 移动速度提高5%\n移动时留下小游魂 英文名 Wisp Bottle"
+    "body": "游戏内提示 移动速度提高5%\n移动时留下小游魂 英文名 Wisp Bottle 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 40 银 合成配方 散魂 ×15、玻璃瓶 ×1 工作台 —"
   },
   {
     "id": "item-wolf-head-maul",
@@ -5358,7 +5358,7 @@ globalThis.wikiSearchIndex = [
     "description": "同时视为近战和远程武器",
     "aliases": "Wolf Head Maul",
     "moves": [],
-    "body": "游戏内提示 同时视为近战和远程武器\n左键重砸地面，造成 3 倍伤害，向两侧放出造成 2 倍伤害的地波\n按住右键蓄力，松开甩出锁链锤头，可推开首领\n攻击可以击碎墓碑 英文名 Wolf Head Maul"
+    "body": "游戏内提示 同时视为近战和远程武器\n左键重砸地面，造成 3 倍伤害，向两侧放出造成 2 倍伤害的地波\n按住右键蓄力，松开甩出锁链锤头，可推开首领\n攻击可以击碎墓碑 英文名 Wolf Head Maul 属性 类型 武器 职业 近战 ＋ 远程 基础伤害 12 击退 5 获得时期 肉前 · Boss 后 稀有度 白 售价 卖价 1 银 合成配方 石块 ×20、任意木材 ×12 工作台 —"
   },
   {
     "id": "item-world-eaters-iris",
@@ -5367,7 +5367,7 @@ globalThis.wikiSearchIndex = [
     "description": "吞噬之眼周围 4 格内也可激活真视之胶的伤害加成",
     "aliases": "World-Eater's Iris",
     "moves": [],
-    "body": "游戏内提示 吞噬之眼周围 4 格内也可激活真视之胶的伤害加成\n吞噬之眼的同化速度提高 50%，完全同化后恢复 15% 最大生命值\n距实体地形或敌人 3 格内，伤害提高 8%，近战伤害再提高 8% 英文名 World-Eater's Iris"
+    "body": "游戏内提示 吞噬之眼周围 4 格内也可激活真视之胶的伤害加成\n吞噬之眼的同化速度提高 50%，完全同化后恢复 15% 最大生命值\n距实体地形或敌人 3 格内，伤害提高 8%，近战伤害再提高 8% 英文名 World-Eater's Iris 属性 类型 饰品 获得时期 世纪之花后 稀有度 黄 售价 卖价 5 金 合成配方 异相残片 ×6、真视之胶 ×1、叶绿锭 ×12、生命果 ×2 秘银砧/山铜砧 击败世纪之花后 用于合成 吞世同化核 月后"
   },
   {
     "id": "item-xi-craxis-electric-module",
@@ -5376,7 +5376,7 @@ globalThis.wikiSearchIndex = [
     "description": "装备后在背包中开启一个专用武器栏",
     "aliases": "Xi Craxis's Electric Module",
     "moves": [],
-    "body": "游戏内提示 装备后在背包中开启一个专用武器栏\n栏中的武器会跟随你，用自身招式和弹幕自动攻击\n额外获得召唤职业伤害加成\n召唤类武器无法放入 英文名 Xi Craxis's Electric Module"
+    "body": "游戏内提示 装备后在背包中开启一个专用武器栏\n栏中的武器会跟随你，用自身招式和弹幕自动攻击\n额外获得召唤职业伤害加成\n召唤类武器无法放入 英文名 Xi Craxis's Electric Module 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 5 金 合成配方 夜明锭 ×8、星旋碎片 ×6、星尘碎片 ×6 远古操纵机 —"
   },
   {
     "id": "item-xi-craxis-immortal-skeleton",
@@ -5385,7 +5385,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持武器每具有一种职业，获得该职业的增益",
     "aliases": "Xi’Craxis’s Immortal Skeleton",
     "moves": [],
-    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：攻击速度 +8%　远程：子弹伤害 +10%\n魔法：暴击率 +8%　召唤：护甲穿透 +8 英文名 Xi’Craxis’s Immortal Skeleton"
+    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：攻击速度 +8%　远程：子弹伤害 +10%\n魔法：暴击率 +8%　召唤：护甲穿透 +8 英文名 Xi’Craxis’s Immortal Skeleton 属性 类型 盔甲 获得时期 机械后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "item-xi-craxis-masterwork",
@@ -5394,7 +5394,7 @@ globalThis.wikiSearchIndex = [
     "description": "按住左键连续攻击，每出手三次自动换形",
     "aliases": "Xi'Craxis's Masterwork",
     "moves": [],
-    "body": "游戏内提示 按住左键连续攻击，每出手三次自动换形\n开坯锤：回旋 → 上挑锻坯 → 旋转砸出锻星\n铆钉弩：连钉 → 链钉串起钉子 → 熔铆引爆锁链\n錾纹笔：刻线 → 刻环 → 匠印落下\n发条匣：放燕 → 群燕回旋 → 合为锻炉火凤\n按住右键抡锤大旋风，越转越大，每秒打击 3 次，被击中的敌人会炸出火花伤及周围敌人\n所有招式均造成全能伤害 英文名 Xi'Craxis's Masterwork"
+    "body": "游戏内提示 按住左键连续攻击，每出手三次自动换形\n开坯锤：回旋 → 上挑锻坯 → 旋转砸出锻星\n铆钉弩：连钉 → 链钉串起钉子 → 熔铆引爆锁链\n錾纹笔：刻线 → 刻环 → 匠印落下\n发条匣：放燕 → 群燕回旋 → 合为锻炉火凤\n按住右键抡锤大旋风，越转越大，每秒打击 3 次，被击中的敌人会炸出火花伤及周围敌人\n所有招式均造成全能伤害 英文名 Xi'Craxis's Masterwork 属性 类型 武器 职业 近战 ＋ 远程 ＋ 魔法 ＋ 召唤 基础伤害 146 击退 7 获得时期 机械后 稀有度 红 售价 卖价 16 金"
   },
   {
     "id": "item-xi-craxis-old-god-eye",
@@ -5403,7 +5403,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持武器每具有一种职业，获得该职业的增益",
     "aliases": "Xi’Craxis’s Old God Eye",
     "moves": [],
-    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：魔力恢复速度 +10%　远程：10%几率节省子弹\n魔法：魔力消耗 −10%　召唤：召唤栏位 +1 英文名 Xi’Craxis’s Old God Eye"
+    "body": "游戏内提示 手持武器每具有一种职业，获得该职业的增益\n近战：魔力恢复速度 +10%　远程：10%几率节省子弹\n魔法：魔力消耗 −10%　召唤：召唤栏位 +1 英文名 Xi’Craxis’s Old God Eye 属性 类型 盔甲 获得时期 机械后 稀有度 黄 售价 卖价 4 金"
   },
   {
     "id": "equipment-effects",
@@ -5431,5 +5431,455 @@ globalThis.wikiSearchIndex = [
     "aliases": "武器 分类 弹药 盔甲 多职业武器 weapon ammo armor",
     "moves": [],
     "body": "怎么看 每组内按获得时期从早到晚排列。单职业武器按攻击方式细分；同时属于两种以上职业的武器归在「多职业」，标签列出它吃哪几种职业的加成（倍率相乘）。弹药按炮弹、狂涌弹药和凝胶分开。 近战 · 挥砍 (4) 回声折刃 肉前 · Boss 后 挥刀后在原处留下残影，0.3 秒后补斩一次；残影造成 65% 武器伤害 近战 渣沟 肉前 · Boss 后 挥砍时向前甩出熔渣火芯 近战 裂爪刃 肉前 · Boss 后 用受侵蚀穴兽的掘地爪制成 近战 天龙扩剑 机械后 挥砍时剑刃伸长为巨刃，从头顶横扫至地面；命中召来落雷与龙爪撕裂，每第四刀为重击，造成 160% 伤害并震裂地面 近战 近战 · 突刺 (2) 碎石短剑 开荒 连续两次远距离戳刺，然后把剑平直地掷出去；掷出的剑命中必定暴击并自动飞回；没打中则会落下并插在地上；右键立即召回已掷出的短剑，并伤害回程路径上的敌人 近战 地牢破甲刃 肉前 · Boss 后 8 点护甲穿透；一套连招：冲刺突刺，横扫出巨大的弧月并将敌人挑上半空，跃起追击空中三连斩，最后下劈落地引爆震地冲击；突刺与上挑使敌人护甲开裂，落地冲击击碎裂了两层的护甲：伤害提高 50%，目标短时间内受到的伤害提高… 近战 近战 · 投掷 (1) 裂翼回钩 月后 投出能贯穿敌人的翼钩，折返时用钩索扫过沿线敌人 近战 远程 · 喷火器 (3) —  延长持续喷焰。  凝胶喷灯 开荒 按住喷火，消耗凝胶；喷口自带照明；被它烧死的敌人有 25% 概率送回 1–2 个凝胶 远程 狱焰喷灯 肉前 · Boss 后 按住喷火，消耗凝胶；火焰会滴下熔渣，落地后变成烧 2 秒的黏火 远程 加压火焰喷射器 肉后 按住喷火，消耗凝胶，同时积攒压力；右键泄压：放出扇形高压火墙，推开敌人；压力越满，射得越远、伤害越高 远程 远程 · 大炮 (3) —  给大炮炮弹加跳弹。同时装备时基础增伤只取最高的一件。  铁箍手炮 开荒 沿准星发射低弧度的炮弹，命中或撞地时炸开；使用普通、樱花、狂涌炮弹或任意炮弹箱；普通炮弹可用铁锭或铅锭和石块在砧上制作 远程 狱石迫击炮 肉前 · Boss 后 把炮弹高抛过障碍，落点爆炸范围更大；飞行中的炮弹会滴下熔渣，落地形成短暂燃烧的熔池；使用普通、樱花、狂涌炮弹或任意炮弹箱 远程 裂云高射炮 月后 炮弹撞击或短暂飞行后炸成五枚弹片，弹片再次引爆；无需弹药 远程 远程 · 枪械 (4) 编号为D的照相机 开荒 对取景框内 40 格以内且视线可及的每个敌人发射一枚猫爪导弹；每个敌人最多锁定 4 层，每次拍摄按此前的层数追加回放导弹；按住左键最多连拍 5 张；连拍至少 2 张且发射过导弹时冷却 3 秒 专家、远程 折光校准器 肉前 · Boss 后 将子弹变成可在实心地形上反弹一次的折光弹；反弹后的折光弹伤害提高 35% 远程 瞬时凝火枪 肉前 · Boss 后 左键发射钟乳石锥；右键喷出凝胶束，使敌人沾上黏液，可与左键同时使用；钟乳石锥命中沾有黏液的敌人时引发范围爆炸 远程 棱镜轨枪 月后 高速棱光可贯穿 5 个敌人，每次命中向两侧折射；无需弹药 远程 远程 · 弓弩 (3) 熄炉连弩 肉前 · Boss 后 在冷却的炉架之间绷紧弩弦 远程 岩脊弓 肉前 · Boss 后 在两片岩甲间绷紧弓弦 远程 天龙响弓 机械后 按住拉弓蓄力，共三档：一档射出扇形三箭，二档放出月潮小龙，三档放出天龙；天龙贯穿沿途敌人，盘旋咆哮后俯冲，掀起潮汐爆；轻点射击时额外放出一支月矢，造成当次射击伤害的 45% 远程 远程 · 投掷 (3) 狂涌瓶 机械后 投掷后撞地或撞敌碎裂，半秒后在落点释放电柱 远程 无限狂涌瓶 机械后 可反复投掷的狂涌瓶，碎裂半秒后释放电柱 远程 酸液瓶 世纪之花后 掷出后碎裂，造成一次范围伤害，不留下酸池。 远程 魔法武器 (10) 引魂灯 开荒 释放会轻微追踪附近敌人的魂火 魔法 残响铃 开荒 释放短程音波，最多穿透3个敌人 魔法 络月丝梭 肉前 · Boss 后 将丝梭钉在地形上，从施法点拉出一道伤敌的丝线；丝线持续 1.2 秒，场上最多存在两道丝梭或丝线 魔法 雾晶法杖 肉前 · Boss 后 发射最多穿透两名敌人的晶片 魔法 渡魂灯 肉后 魂灯停留片刻后，释放三枚寻敌魂火；最多同时存在两盏待发魂灯 魔法 折扇 肉后 左键展开樱花屏风，扇骨飞出钉进敌人；右键合扇，扯回扇骨，身上有3根以上扇骨的敌人会被花风卷起 魔法 神乐铃 肉后 左键摇铃甩出三颗小铃，每次消耗8魔力；小铃挂在敌人身上留下余音，最多3层，4秒后消散；右键消耗18魔力引动650像素内至多5名敌人的余音 魔法 魔瘾龙后·瓦塞奈迦娜 世纪之花后 左键射出红色魔弹造成烧伤，右键射出蓝色魔弹造成冻伤；同时按住可一起射击；魔弹无视无敌帧，但每发最多造成 3 次伤害；魔瘾：魔弹命中时喝掉背包里的一瓶回魔药水，获得 1 层（最多 20 层，每 0.5 秒最多 1 层） 魔法 真·乾坤 月后 长按左键：乾·天光，射出白金色穿透光束；长按右键：坤·归墟，释放紫黑色螺旋能量；阴阳充能满后按另一个攻击键，释放乾坤·合 魔法 雾潮眼杖 月后 雾眼短暂飞行后开始追踪，命中施加暗影焰；命中处周围亮起裂眼，从三个方向射出贯穿矛 魔法 召唤 · 仆从 (6) 樱缚枝 开荒 召唤樱灵，在敌人脚下唤出灵枝 召唤 回响灵铃 肉前 · Boss 后 召唤一只回响灵，摇铃放出追踪声波。命中处还会再回响两声。 召唤 逐风灵杖 肉后 召唤逐风灵，在你身边发射追踪风刃，优先攻击你标记的目标。 召唤 双宿守灵面具 机械后 召唤双宿守灵，同时发射紫月与金日两枚追踪灵弹。附近有第二名敌人时，较弱的金日灵弹优先追击它。 召唤 回愿灯 世纪之花后 召唤守愿灵，它会飞到敌人身边，掷出一柄系着愿线的灵刃；灵刃命中后很快折返，回程还能再伤敌一次 召唤 月巡灯 月后 召唤巡月灵，它会飞近敌人；依次发射新月、半月、满月三枚威力递增的追踪月矢 召唤 召唤 · 哨兵 (1) 亡军操演书 四柱与天诞 左键放置占用全部哨兵栏位的法典；按住右键移动，记录最多四秒的路线。松开后，骸骨骑士沿路线冲锋；每 2.5 秒重演一次。长路线会先跑完。部署其他哨兵会驱散法典 专家、召唤 召唤 · 鞭子 (1) 结愿铃绳 肉后 5 点召唤标记伤害；你的召唤物会集中攻击你鞭击的目标 召唤 多职业 · 近战＋远程 (8) —  同时吃两种职业的加成，倍率相乘。  彩虹猫之刃 Mini 开荒 挥出短刃，并放出会弹跳的彩虹小猫；右键哈气，凶退前方的敌人 近战、远程 CarapaceCleaver 开荒 见物品条目。 近战、远程 狼头锤 肉前 · Boss 后 同时视为近战和远程武器；左键重砸地面，造成 3 倍伤害，向两侧放出造成 2 倍伤害的地波；按住右键蓄力，松开甩出锁链锤头，可推开首领 近战、远程 失准的巡星铳 肉后 近战／远程武器，两类分别参与双职业饰品判定；左键快刺、翻腕挑斩、转枪三段连击，刀尖外有一段星光刃；命中可让铳内星盘复位；右键发射燃烧的小陨石，无需弹药，挥砍时也可开火 近战、远程 FrostwoolMaul 肉后 见物品条目。 近战、远程 ReboundLauncher 肉后 见物品条目。 近战、远程 收容散射枪 机械后 扇形发射三道硬光脉冲，无需弹药；同一敌人累计命中三道脉冲后会被关进收容舱 3 秒；超过 3 秒未继续命中，面板消散；收容舱碎裂时，以积蓄的最强脉冲伤害乘二后计算防御 近战、远程 巨壑榔头锤 世纪之花后 同时视为近战和远程武器；左键  重砸地面，落点造成 3 倍伤害，两侧地波造成 2 倍伤害；右键  按住蓄力，松开甩出锁链锤。飞锤能强制击退首领 近战、远程 多职业 · 近战＋魔法 (3) Wickbrand 开荒 见物品条目。 近战、魔法 HourglassSaber 肉后 见物品条目。 近战、魔法 如月之华 月后 同时视为近战和魔法武器；左键  四段连斩，完成一套获得一枚印记 近战、魔法 多职业 · 近战＋召唤 (2) 流转的护手 肉前 · Boss 后 同时视为近战和召唤武器；左键  三段连击。命中叠黑雾，短暂减伤并加快回血；右键  连击中也能消耗首领叠满的黑雾，发射 8 倍武器伤害的声波炮 近战、召唤 缚雾镰 肉前 · Boss 后 一套连贯的挥镰：下劈、回挑、回旋、横扫；四段挥镰的刀刃触及距离与判定宽度均扩大至原来的 3 倍；最后一段横扫收魂，灵魂替你作战 4 秒，最多同时 3 个 近战、召唤 多职业 · 远程＋魔法 (8) SurveyRepeater 开荒 见物品条目。 远程、魔法 硝火 肉前 · Boss 后 同时视为魔法和远程武器；长按左键  消耗凝胶喷焰，持续灼烧同一敌人更易引来追踪坠星；长按右键  耗魔强化喷焰，提高坠星概率。喷射中也可切换 远程、魔法 GlassEchoStaff 肉后 见物品条目。 远程、魔法 RainfinScepter 肉后 见物品条目。 远程、魔法 巨龙之息·沉晷 世纪之花后 同时视为魔法和远程武器；按住左键喷出落日之焰，消耗凝胶；持续喷射 2 秒后，火焰向上盘成 S 形，从火焰最前端长出巨龙之首 远程、魔法 暴怒龙王·瓦塞兹萨克 世纪之花后 同时视为远程和魔法武器，消耗凝胶；头顶浮现一颗巨龙之心；持续用火焰命中敌人 2 秒即可充满；充满后背后展开龙翼（远程 / 魔法伤害提高 25%，移动速度提高 60%，飞行时间不消耗），巨龙之心朝最近的敌人喷出第二道火焰 远程、魔法 真·德古拉终结者 世纪之花后 从空膛开始，每次装入两根，最多装入 20 根。松手后按装填根数齐射；每装入一根，整轮尖桩伤害提高 5%。装填也会提高弹速；只有第一次装填耗尽当前魔力。每消耗 1 点，整轮尖桩伤害额外提高 0.5% 专家、远程、魔法 三相法腕 月后 左键打出三段普攻，技能会替代当前段普攻；幽霜第三段按住左键可持续旋转；流电连刺时按住左键，将剩余刺数蓄成一记雷霆一戳 远程、魔法 多职业 · 远程＋召唤 (1) 桃乐丝的啸叫大炮 机械后 远程与召唤伤害加成共同生效；至多布置两台，每台占用一个哨兵位置；右键让最先部署的一台收脚展翅飞向选定位置，途中持续开炮 远程、召唤 多职业 · 魔法＋召唤 (6) SporecapStaff 开荒 见物品条目。 魔法、召唤 地狱炼丹炉 肉前 · Boss 后 发射火种，可攻击敌人或投入自己的丹炉；右键摆炉，占一个哨兵栏位，每人限一座；投入三颗火种后，丹炉激活15秒，每秒向可攻击的敌人抛出一颗爆裂火丹 魔法、召唤 少女的彩蛋加农炮 肉后 同时视为召唤和魔法武器；左键  耗尽当前魔力部署自动炮台。落地爆炸，耗魔越多炮弹越强；右键  靠近自己的就绪炮台优先踹炮，手持任意物品均可 魔法、召唤 EchowingChime 肉后 见物品条目。 魔法、召唤 引狐铃 世纪之花后 摇一次铃，一盏狐火跟到身后，依次为青、赤、翠、紫、金，最多五盏；最后一次摇铃决定方向，视线内锁定的敌人亮起金色标记，狐火会随其修正路线；队满或停手一秒后，狐火按顺序沿同一条路线出发 魔法、召唤 玷污 世纪之花后 同时视为魔法和召唤武器；不断召唤那块砸死锦鲤的巨石，从天而降砸向准星，落地碎成石片；连续施法 4 秒后流下血泪： 魔法、召唤 多职业 · 三职业武器 (1) 忒洛玛穆之脊 世纪之花后 近战／远程／魔法武器；手持时脊尾长在你的背上。按住攻击蓄力，脊尾不动，只有光不断上升；三段狩猎：钉、缚、决 近战、远程、魔法 多职业 · 四职业武器 (1) 熙克莱曦斯的万象锤 机械后 按住左键连续攻击，每出手三次自动换形；开坯锤：回旋 → 上挑锻坯 → 旋转砸出锻星；铆钉弩：连钉 → 链钉串起钉子 → 熔铆引爆锁链 近战、远程、魔法、召唤 弹药 · 炮弹 (7) 樱花炮弹 机械后 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成1.25倍伤害；直击敌人时散出10片樱花，每片造成直击伤害的4%；每发的樱花对同一敌人最多造成2次伤害 — 无限樱花炮弹箱 机械后 为原版大炮和啸叫大炮提供无限樱花炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；直击敌人时散出10片樱花，每片造成直击伤害的4% — 狂涌樱花炮弹 机械后 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成1.5倍伤害，爆炸范围为128像素；直击敌人时散出10片樱花，每片造成直击伤害的4%；每发的樱花对同一敌人最多造成2次伤害 — 无限狂涌樱花炮弹箱 机械后 为原版大炮和啸叫大炮提供无限狂涌樱花炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；爆炸后向外释放狂涌余震，击退附近敌人并造成15%炮弹伤害 — 无限普通炮弹箱 机械后 为原版大炮和啸叫大炮提供无限普通炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害 — 狂涌炮弹 机械后 啸叫大炮装填时造成1.5倍伤害，爆炸范围为128像素 — 无限狂涌普通炮弹箱 机械后 为原版大炮和啸叫大炮提供无限狂涌炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；爆炸后向外释放狂涌余震，击退附近敌人并造成15%炮弹伤害 — 弹药 · 狂涌弹药 (6) 狂涌子弹 机械后 对同一敌人每命中 6 次就放电，追加本次命中 60% 的伤害 — 无限狂涌子弹袋 机械后 无限供应狂涌子弹，保留第 6 次命中的放电 — 狂涌箭 机械后 飞过 20 格蓄满电，命中时向前放出 8 格电弧，对至多两个其他敌人造成 60% 伤害 — 无限狂涌箭袋 机械后 无限供应狂涌箭，保留长距离飞行放电 — 狂涌尖桩 机械后 贯穿两名敌人。首击后 0.4 秒回爆，追加 45% 伤害。同一敌人的回爆间隔至少 0.6 秒 — 无限狂涌尖桩袋 机械后 无限供应可贯穿并延时回爆的狂涌尖桩 — 弹药 · 凝胶 (7) 余孽凝胶 肉后 喷火器的弹药，也可用于合成；喷火器的伤害间隔缩短 15%，射程提高 25%；每次命中额外造成 10% 的真实伤害（无视防御） — 无限凝胶生成泵 肉后 提供无限的凝胶弹药；喷火器的伤害间隔缩短 10%，射程提高 15%；对免疫着火的敌人伤害提高 15%，其他敌人的着火时间翻倍 — 无限余孽凝胶 肉后 提供无限的余孽凝胶弹药；喷火器的伤害间隔缩短 15%，射程提高 25%；每次命中额外造成 10% 的真实伤害，并叠加余孽黏附：每层使非首领敌人减速 5%，最多 5 层 — 狂涌凝胶 机械后 持续喷火每 0.75 秒产生一次激波，短暂增加 25% 喷焰射程 — 无限狂涌凝胶泵 机械后 无限供应狂涌凝胶，保留喷焰激波 — 狂涌余孽凝胶 机械后 保留余孽凝胶特性。持续灼烧同一敌人 1 秒，对 6 格内至多两名其他敌人放电 — 无限狂涌余孽凝胶泵 机械后 无限供应狂涌余孽凝胶，保留持续灼烧放电 — 盔甲 (7) 面隐祭面 肉后 面具背后传来一声叹息 头盔 熙克莱曦斯的古神之目 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：魔力恢复速度 +10%　远程：10%几率节省子弹；魔法：魔力消耗 −10%　召唤：召唤栏位 +1 头盔 熙克莱曦斯的不朽之躯 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：攻击速度 +8%　远程：子弹伤害 +10%；魔法：暴击率 +8%　召唤：护甲穿透 +8 胸甲 熙克莱曦斯的暴风之胫 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：水平移动速度 +10%　远程：跳跃和下落速度 +10%；魔法：翅膀飞行速度和时间 +10%　召唤：重力 +10% 护腿 四音发结 世纪之花后 所有伤害提高 4.8% 头盔 四音白衣 世纪之花后 护甲穿透增加4点 胸甲 四音朱袴 世纪之花后 移动速度提高12% 护腿 坐骑 (1) 惊人的白胡子神秘老爷爷的炫狂坦克6767-bombardilo 世纪之花后 装备在矿车栏。两种形态都自带全部武装；按住左键发射链炮，按住右键发射坦克炮；移动时尾气会点燃敌人，驯鹿火箭会自动索敌 —"
+  },
+  {
+    "id": "item-reclaimer-capacitor",
+    "title": "回收触发电容",
+    "category": "装备与道具",
+    "description": "水平移动速度达到每帧 4 像素时，远程攻击速度提高 8%",
+    "aliases": "Reclaimer Capacitor",
+    "moves": [],
+    "body": "游戏内提示 水平移动速度达到每帧 4 像素时，远程攻击速度提高 8% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-miko-shinpu",
+    "title": "巫女神符",
+    "category": "装备与道具",
+    "description": "将原生远程武器或远程形态的射击替换为樱花神符弹幕；每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状；神符沿瞄准方向最远飞行 120 格",
+    "aliases": "Miko's Sacred Talisman",
+    "moves": [],
+    "body": "游戏内提示 将原生远程武器或远程形态的射击替换为樱花神符弹幕\n每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状\n神符沿瞄准方向最远飞行 120 格\n伤害和目标上限随武器种类变化，后续目标受到较低伤害\n喷火器可按住连续发射，消耗原有燃料 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 4 金"
+  },
+  {
+    "id": "item-xi-craxis-temperance",
+    "title": "熙克莱曦斯的节制",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Xi Craxis's Temperance",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 开荒 合成配方 坠落之星 ×5、紫晶 ×3、链条 ×4 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-dorothy-grace",
+    "title": "桃乐丝的优雅",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Dorothy's Grace",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 肉后"
+  },
+  {
+    "id": "item-guardian-loyalty",
+    "title": "守护者的忠诚",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Guardian's Loyalty",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 机械后"
+  },
+  {
+    "id": "item-amalgam-forbearance",
+    "title": "聚合体的隐忍",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Amalgam's Forbearance",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 世纪之花后"
+  },
+  {
+    "id": "item-heavenborn-mercy",
+    "title": "天诞的慈悲",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Heavenborn's Mercy",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 四柱与天诞"
+  },
+  {
+    "id": "item-gori-xitara-divinity",
+    "title": "苟利希塔拉的神性",
+    "category": "装备与道具",
+    "description": "敌人身上每有一种蚀痕，受到的魔法伤害提高 1%；每个敌人每秒至多触发一次，可由星云瘟疫立即结算",
+    "aliases": "Gori‘xitara's Divinity",
+    "moves": [],
+    "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 四柱与天诞"
+  },
+  {
+    "id": "item-stardust-in-a-sphere",
+    "title": "球中星尘",
+    "category": "装备与道具",
+    "description": "哨兵栏上限 +1；哨兵伤害提高 16%；已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%",
+    "aliases": "Stardust in a Sphere",
+    "moves": [],
+    "body": "游戏内提示 哨兵栏上限 +1\n哨兵伤害提高 16%\n已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%\n已用哨兵栏为偶数时，每栏为你提供 4 点防御 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
+  },
+  {
+    "id": "item-dragon-codex",
+    "title": "龙之宝典",
+    "category": "装备与道具",
+    "description": "每种生效的增益或减益使所有伤害 +0.4%；装备时随机翻开一页，每 30 秒换一页",
+    "aliases": "Dragon Codex",
+    "moves": [],
+    "body": "游戏内提示 每种生效的增益或减益使所有伤害 +0.4%\n装备时随机翻开一页，每 30 秒换一页 属性 类型 饰品 获得时期 机械后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 3 金 来源 龙女宝藏袋 宝藏袋"
+  },
+  {
+    "id": "item-royal-etiquette",
+    "title": "皇家礼仪",
+    "category": "装备与道具",
+    "description": "每名敌人对你的第一次伤害降低 90%；随后 3 秒内，对该敌人的伤害 +50%",
+    "aliases": "Royal Etiquette",
+    "moves": [],
+    "body": "游戏内提示 每名敌人对你的第一次伤害降低 90%\n随后 3 秒内，对该敌人的伤害 +50% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 龙女宝藏袋 宝藏袋"
+  },
+  {
+    "id": "item-contrail-gyroscope",
+    "title": "双阵尾迹仪",
+    "category": "装备与道具",
+    "description": "有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒；有翅膀且未骑乘时，上升或下落期间伤害提高 10%",
+    "aliases": "Contrail Gyroscope",
+    "moves": [],
+    "body": "游戏内提示 有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒\n有翅膀且未骑乘时，上升或下落期间伤害提高 10% 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 10 金 来源 Anomaly Boss 掉落或奖励 合成配方 矢量合金 ×12、雾生珠层 ×12 远古操纵机 —"
+  },
+  {
+    "id": "item-rift-scale-mirror",
+    "title": "隙鳞回镜",
+    "category": "装备与道具",
+    "description": "被敌怪打伤时，在受伤位置留下一道持续 2.5 秒的裂隙；命中距裂隙 4–30 格且与裂隙之间无遮挡的敌怪，裂隙会朝命中点补出一道斩线；补斩延迟 0.2 秒，基础伤害为触发命中的 50%，最高 90 点",
+    "aliases": "Rift-Scale Return Mirror",
+    "moves": [],
+    "body": "游戏内提示 被敌怪打伤时，在受伤位置留下一道持续 2.5 秒的裂隙\n命中距裂隙 4–30 格且与裂隙之间无遮挡的敌怪，裂隙会朝命中点补出一道斩线\n补斩延迟 0.2 秒，基础伤害为触发命中的 50%，最高 90 点\n每 6 秒可留下一个裂隙。仆从、哨兵和饰品追加攻击不会触发补斩 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 3 金 合成配方 隙纹龙鳞 ×12、暗影之魂 ×6、黑曜石 ×4 秘银砧/山铜砧 —"
+  },
+  {
+    "id": "item-molten-shell-carapace",
+    "title": "熔壳背甲",
+    "category": "装备与道具",
+    "description": "防御力 +5；从背后受到的伤害降低15%",
+    "aliases": "Molten Shell Carapace",
+    "moves": [],
+    "body": "游戏内提示 防御力 +5\n从背后受到的伤害降低15% 属性 类型 饰品 防御 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 合成配方 熔壳片 ×12、监炉者炉心 ×1、余烬 ×8 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-burrower-clasp",
+    "title": "穴兽爪扣",
+    "category": "装备与道具",
+    "description": "移动速度提高8%，防御力提高2点",
+    "aliases": "Burrower Clasp",
+    "moves": [],
+    "body": "游戏内提示 移动速度提高8%，防御力提高2点 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 50 银 来源 宝藏袋（裂岩穴兽） 宝藏袋 裂岩穴兽 掉落或奖励"
+  },
+  {
+    "id": "item-queen-star",
+    "title": "女王之星",
+    "category": "装备与道具",
+    "description": "向面朝方向展开可供行走的寒冰毯，最多 36 格；铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结；冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效",
+    "aliases": "Queen's Star",
+    "moves": [],
+    "body": "游戏内提示 向面朝方向展开可供行走的寒冰毯，最多 36 格\n铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结\n冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 冰雪女王宝藏袋 宝藏袋"
+  },
+  {
+    "id": "item-kiln-ward",
+    "title": "熄炉护符",
+    "category": "装备与道具",
+    "description": "免疫灼热地块和普通燃烧；增加2秒岩浆保护时间",
+    "aliases": "Kiln Ward",
+    "moves": [],
+    "body": "游戏内提示 免疫灼热地块和普通燃烧\n增加2秒岩浆保护时间 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、黑曜石 ×10 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-ashstep-seal",
+    "title": "灰步印",
+    "category": "装备与道具",
+    "description": "在地狱中移动速度提高8%；免疫着火",
+    "aliases": "Ashstep Seal",
+    "moves": [],
+    "body": "游戏内提示 在地狱中移动速度提高8%\n免疫着火 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 80 银 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-tidemoon-wings",
+    "title": "汐月龙翼",
+    "category": "装备与道具",
+    "description": "可以飞行和缓降，最多持续飞行 3 秒",
+    "aliases": "Tidemoon Dragonwings",
+    "moves": [],
+    "body": "游戏内提示 可以飞行和缓降，最多持续飞行 3 秒 属性 类型 饰品 获得时期 世纪之花后 稀有度 青柠 售价 卖价 9 金 合成配方 猪龙鱼之翼 ×1、汐月鳞片 ×20 秘银砧/山铜砧 击败世纪之花后"
+  },
+  {
+    "id": "item-parallel-protocol",
+    "title": "矢量回航翼",
+    "category": "装备与道具",
+    "description": "高速横向移动时，按反方向可在空中爆发折返；折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒；急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹",
+    "aliases": "Vector Return Wings",
+    "moves": [],
+    "body": "游戏内提示 高速横向移动时，按反方向可在空中爆发折返\n折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒\n急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹\n冷却1.2秒 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋 自律型造物·天穹猎群 掉落或奖励"
+  },
+  {
+    "id": "item-fogbound-carapace",
+    "title": "雾缚甲壳",
+    "category": "装备与道具",
+    "description": "防御力提高8点，免疫击退；双击任一方向键，向该方向突击至多60格；突击期间受到的伤害降低90%",
+    "aliases": "Fogbound Carapace",
+    "moves": [],
+    "body": "游戏内提示 防御力提高8点，免疫击退\n双击任一方向键，向该方向突击至多60格\n突击期间受到的伤害降低90%\n撞到敌人时反弹，冷却3秒 属性 类型 饰品 获得时期 肉前 · Boss 后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 1 金 来源 宝藏袋（裂岩穴兽） 宝藏袋"
+  },
+  {
+    "id": "item-quest-fish-filter",
+    "title": "QuestFishFilter",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "QuestFishFilter",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 饰品 获得时期 开荒 稀有度 浅红 售价 卖价 4 金 合成配方 黄金海水过滤器 ×1、气球河豚 ×1 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-golden-seawater-filter",
+    "title": "黄金海水过滤器",
+    "category": "装备与道具",
+    "description": "手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶；过滤后的瓶装水不造成药水疾病；饮水饱胀每层将跑速再乘以 86%，层数无上限",
+    "aliases": "Golden Seawater Filter",
+    "moves": [],
+    "body": "游戏内提示 手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶\n过滤后的瓶装水不造成药水疾病\n饮水饱胀每层将跑速再乘以 86%，层数无上限\n停喝后每 7 秒消退一层\n非 Boss 战中，停喝且连续 5 秒未受伤时清除全部饮水饱胀 属性 类型 饰品 获得时期 机械后 稀有度 橙 售价 卖价 2 金 合成配方 奇巧原型 ×1、metal ×6、珊瑚 ×3 铁砧/铅砧 — 用于合成 QuestFishFilter 开荒"
+  },
+  {
+    "id": "item-hunt-universal-module",
+    "title": "天狩的万用模块",
+    "category": "装备与道具",
+    "description": "将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用",
+    "aliases": "Skyborne Universal Module",
+    "moves": [],
+    "body": "游戏内提示 将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用 属性 类型 饰品 获得时期 月后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋"
+  },
+  {
+    "id": "item-echo-fold-blade",
+    "title": "回声折刃",
+    "category": "装备与道具",
+    "description": "挥刀后在原处留下残影，0.3 秒后补斩一次；残影造成 65% 武器伤害",
+    "aliases": "Echo Foldblade",
+    "moves": [],
+    "body": "游戏内提示 挥刀后在原处留下残影，0.3 秒后补斩一次\n残影造成 65% 武器伤害 属性 类型 武器 职业 近战 基础伤害 23 击退 3.2 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 85 银 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-refraction-carbine",
+    "title": "折光校准器",
+    "category": "装备与道具",
+    "description": "将子弹变成可在实心地形上反弹一次的折光弹；反弹后的折光弹伤害提高 35%",
+    "aliases": "Refraction Calibrator",
+    "moves": [],
+    "body": "游戏内提示 将子弹变成可在实心地形上反弹一次的折光弹\n反弹后的折光弹伤害提高 35% 属性 类型 武器 职业 远程 基础伤害 35 击退 2.5 获得时期 肉前 · Boss 后 稀有度 粉 售价 卖价 3 金 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-moonweb-shuttle",
+    "title": "络月丝梭",
+    "category": "装备与道具",
+    "description": "将丝梭钉在地形上，从施法点拉出一道伤敌的丝线；丝线持续 1.2 秒，场上最多存在两道丝梭或丝线",
+    "aliases": "Moonweb Shuttle",
+    "moves": [],
+    "body": "游戏内提示 将丝梭钉在地形上，从施法点拉出一道伤敌的丝线\n丝线持续 1.2 秒，场上最多存在两道丝梭或丝线 属性 类型 武器 职业 魔法 基础伤害 39 击退 1.1 魔力消耗 12 获得时期 肉前 · Boss 后 稀有度 浅红 售价 卖价 2 金 50 银 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-slag-furrow",
+    "title": "渣沟",
+    "category": "装备与道具",
+    "description": "挥砍时向前甩出熔渣火芯",
+    "aliases": "Slag Furrow",
+    "moves": [],
+    "body": "游戏内提示 挥砍时向前甩出熔渣火芯 属性 类型 武器 职业 近战 基础伤害 25 击退 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 92 银 来源 Event Spoil Drops 掉落或奖励"
+  },
+  {
+    "id": "item-infernal-alchemy-furnace",
+    "title": "地狱炼丹炉",
+    "category": "装备与道具",
+    "description": "发射火种，可攻击敌人或投入自己的丹炉；右键摆炉，占一个哨兵栏位，每人限一座；投入三颗火种后，丹炉激活15秒，每秒向可攻击的敌人抛出一颗爆裂火丹",
+    "aliases": "Infernal Alchemy Furnace",
+    "moves": [],
+    "body": "游戏内提示 发射火种，可攻击敌人或投入自己的丹炉\n右键摆炉，占一个哨兵栏位，每人限一座\n投入三颗火种后，丹炉激活15秒，每秒向可攻击的敌人抛出一颗爆裂火丹\n同时受魔法和召唤伤害加成 属性 类型 武器 职业 魔法 ＋ 召唤 基础伤害 19 击退 1.5 魔力消耗 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、黑曜石 ×8 铁砧/铅砧 击败骷髅王后 用于合成 真·乾坤 月后"
+  },
+  {
+    "id": "item-kiln-repeater",
+    "title": "熄炉连弩",
+    "category": "装备与道具",
+    "description": "在冷却的炉架之间绷紧弩弦",
+    "aliases": "Kiln Repeater",
+    "moves": [],
+    "body": "游戏内提示 在冷却的炉架之间绷紧弩弦 属性 类型 武器 职业 远程 基础伤害 24 击退 2 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、狱石锭 ×6 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-true-qiankun",
+    "title": "真·乾坤",
+    "category": "装备与道具",
+    "description": "长按左键：乾·天光，射出白金色穿透光束；长按右键：坤·归墟，释放紫黑色螺旋能量；阴阳充能满后按另一个攻击键，释放乾坤·合",
+    "aliases": "True Qiankun",
+    "moves": [],
+    "body": "游戏内提示 长按左键：乾·天光，射出白金色穿透光束\n长按右键：坤·归墟，释放紫黑色螺旋能量\n阴阳充能满后按另一个攻击键，释放乾坤·合 属性 类型 武器 职业 魔法 基础伤害 98 击退 2 魔力消耗 9 获得时期 月后 稀有度 黄 售价 卖价 12 金 合成配方 地狱炼丹炉 ×1、太极 ×1、光明之魂 ×12、暗影之魂 ×12、天诞神绢 ×3、夜明锭 ×8 远古操纵机 —"
+  },
+  {
+    "id": "item-riftclaw-blade",
+    "title": "裂爪刃",
+    "category": "装备与道具",
+    "description": "用受侵蚀穴兽的掘地爪制成",
+    "aliases": "Riftclaw Blade",
+    "moves": [],
+    "body": "游戏内提示 用受侵蚀穴兽的掘地爪制成 属性 类型 武器 职业 近战 基础伤害 29 击退 5 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 70 银 合成配方 雾蚀岩甲 ×10 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-riftback-bow",
+    "title": "岩脊弓",
+    "category": "装备与道具",
+    "description": "在两片岩甲间绷紧弓弦",
+    "aliases": "Riftback Bow",
+    "moves": [],
+    "body": "游戏内提示 在两片岩甲间绷紧弓弦 属性 类型 武器 职业 远程 基础伤害 23 击退 3 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 70 银 合成配方 雾蚀岩甲 ×10 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-fogshard-staff",
+    "title": "雾晶法杖",
+    "category": "装备与道具",
+    "description": "发射最多穿透两名敌人的晶片",
+    "aliases": "Fogshard Staff",
+    "moves": [],
+    "body": "游戏内提示 发射最多穿透两名敌人的晶片 属性 类型 武器 职业 魔法 基础伤害 23 击退 2 魔力消耗 12 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 70 银 合成配方 雾蚀岩甲 ×10、坠落之星 ×2 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-prism-railcaster",
+    "title": "棱镜轨枪",
+    "category": "装备与道具",
+    "description": "高速棱光可贯穿 5 个敌人，每次命中向两侧折射；无需弹药",
+    "aliases": "Prism Railcaster",
+    "moves": [],
+    "body": "游戏内提示 高速棱光可贯穿 5 个敌人，每次命中向两侧折射\n无需弹药 属性 类型 武器 职业 远程 基础伤害 320 使用时间 25 帧 击退 4 获得时期 月后 稀有度 红 售价 卖价 8 金 来源 Anomaly Loot 掉落或奖励"
+  },
+  {
+    "id": "item-cloudburst-mortar",
+    "title": "裂云高射炮",
+    "category": "装备与道具",
+    "description": "炮弹撞击或短暂飞行后炸成五枚弹片，弹片再次引爆；无需弹药",
+    "aliases": "Cloudburst Mortar",
+    "moves": [],
+    "body": "游戏内提示 炮弹撞击或短暂飞行后炸成五枚弹片，弹片再次引爆\n无需弹药 属性 类型 武器 职业 远程 基础伤害 430 使用时间 34 帧 击退 4 获得时期 月后 稀有度 红 售价 卖价 8 金 来源 Anomaly Loot 掉落或奖励"
+  },
+  {
+    "id": "item-tide-eye-scepter",
+    "title": "雾潮眼杖",
+    "category": "装备与道具",
+    "description": "雾眼短暂飞行后开始追踪，命中施加暗影焰；命中处周围亮起裂眼，从三个方向射出贯穿矛",
+    "aliases": "Tide Eye Scepter",
+    "moves": [],
+    "body": "游戏内提示 雾眼短暂飞行后开始追踪，命中施加暗影焰\n命中处周围亮起裂眼，从三个方向射出贯穿矛 属性 类型 武器 职业 魔法 基础伤害 265 使用时间 24 帧 击退 4 获得时期 月后 稀有度 红 售价 卖价 8 金 来源 Anomaly Loot 掉落或奖励"
+  },
+  {
+    "id": "item-riftskate-barb",
+    "title": "裂翼回钩",
+    "category": "装备与道具",
+    "description": "投出能贯穿敌人的翼钩，折返时用钩索扫过沿线敌人",
+    "aliases": "Riftskate Barb",
+    "moves": [],
+    "body": "游戏内提示 投出能贯穿敌人的翼钩，折返时用钩索扫过沿线敌人 属性 类型 武器 职业 近战 基础伤害 500 使用时间 23 帧 击退 4 获得时期 月后 稀有度 红 售价 卖价 8 金 来源 Anomaly Loot 掉落或奖励"
+  },
+  {
+    "id": "item-carapace-cleaver",
+    "title": "CarapaceCleaver",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "CarapaceCleaver",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 近战 ＋ 远程 获得时期 开荒"
+  },
+  {
+    "id": "item-frostwool-maul",
+    "title": "FrostwoolMaul",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "FrostwoolMaul",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 近战 ＋ 远程 获得时期 肉后"
+  },
+  {
+    "id": "item-hourglass-saber",
+    "title": "HourglassSaber",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "HourglassSaber",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 近战 ＋ 魔法 获得时期 肉后"
+  },
+  {
+    "id": "item-glass-echo-staff",
+    "title": "GlassEchoStaff",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "GlassEchoStaff",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 远程 ＋ 魔法 魔力消耗 8 获得时期 肉后"
+  },
+  {
+    "id": "item-rebound-launcher",
+    "title": "ReboundLauncher",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "ReboundLauncher",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 近战 ＋ 远程 获得时期 肉后"
+  },
+  {
+    "id": "item-rainfin-scepter",
+    "title": "RainfinScepter",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "RainfinScepter",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 远程 ＋ 魔法 魔力消耗 10 获得时期 肉后"
+  },
+  {
+    "id": "item-echowing-chime",
+    "title": "EchowingChime",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "EchowingChime",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 魔法 ＋ 召唤 魔力消耗 10 获得时期 肉后"
+  },
+  {
+    "id": "item-survey-repeater",
+    "title": "SurveyRepeater",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "SurveyRepeater",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 远程 ＋ 魔法 使用时间 6 帧 获得时期 开荒"
+  },
+  {
+    "id": "item-wickbrand",
+    "title": "Wickbrand",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "Wickbrand",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 近战 ＋ 魔法 获得时期 开荒"
+  },
+  {
+    "id": "item-sporecap-staff",
+    "title": "SporecapStaff",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "SporecapStaff",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 武器 职业 魔法 ＋ 召唤 魔力消耗 8 获得时期 开荒"
+  },
+  {
+    "id": "item-tidemoon-bow",
+    "title": "天龙响弓",
+    "category": "装备与道具",
+    "description": "按住拉弓蓄力，共三档：一档射出扇形三箭，二档放出月潮小龙，三档放出天龙；天龙贯穿沿途敌人，盘旋咆哮后俯冲，掀起潮汐爆；轻点射击时额外放出一支月矢，造成当次射击伤害的 45%",
+    "aliases": "Skywyrm Echo Bow",
+    "moves": [],
+    "body": "游戏内提示 按住拉弓蓄力，共三档：一档射出扇形三箭，二档放出月潮小龙，三档放出天龙\n天龙贯穿沿途敌人，盘旋咆哮后俯冲，掀起潮汐爆\n轻点射击时额外放出一支月矢，造成当次射击伤害的 45% 属性 类型 武器 职业 远程 基础伤害 49 击退 3.5 获得时期 机械后 稀有度 青柠 售价 卖价 7 金 合成配方 汐月禁卫徽 ×4、汐月鳞片 ×12、叶绿锭 ×6 秘银砧/山铜砧 击败世纪之花后"
+  },
+  {
+    "id": "item-tidemoon-expanding-sword",
+    "title": "天龙扩剑",
+    "category": "装备与道具",
+    "description": "挥砍时剑刃伸长为巨刃，从头顶横扫至地面；命中召来落雷与龙爪撕裂，每第四刀为重击，造成 160% 伤害并震裂地面",
+    "aliases": "Skywyrm Expanding Blade",
+    "moves": [],
+    "body": "游戏内提示 挥砍时剑刃伸长为巨刃，从头顶横扫至地面\n命中召来落雷与龙爪撕裂，每第四刀为重击，造成 160% 伤害并震裂地面 属性 类型 武器 职业 近战 基础伤害 120 击退 6 获得时期 机械后 稀有度 青柠 售价 卖价 7 金 合成配方 汐月禁卫徽 ×4、汐月鳞片 ×14、叶绿锭 ×8 秘银砧/山铜砧 击败世纪之花后"
   }
 ];

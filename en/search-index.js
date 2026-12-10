@@ -44,7 +44,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click to swing and launch a rainbow kitten that bounces twice. Right-click to hiss and drive back enemies in front.",
     "aliases": "彩虹猫之刃 Mini Rainbow Catblade Mini",
     "moves": [],
-    "body": "Obtaining Drops from the Envoy #6 · The Mysterious Watcher in Classic or from the Mysterious Watcher Treasure Bag in Expert and Master. Type Weapon Base damage 14 Damage classes Melee / Ranged Use time 24 ticks"
+    "body": "Obtaining Drops from the Envoy #6 · The Mysterious Watcher in Classic or from the Mysterious Watcher Treasure Bag in Expert and Master. Type Weapon Base damage 14 Damage classes Melee / Ranged Use time 24 ticks Stats Type Weapon Class Melee + Ranged Base damage 14 Knockback 3 Stage Early game Rarity Blue Value Sells for 32 sc Obtained from Mysterious Watcher Treasure Bag Treasure bag"
   },
   {
     "id": "item-camera-d",
@@ -53,7 +53,7 @@ globalThis.wikiSearchIndex = [
     "description": "Photographs lock onto visible enemies within the frame and 35 tiles of the player.",
     "aliases": "编号为D的照相机 Camera No. D",
     "moves": [],
-    "body": "Use Each photo fires a full-damage rocket at each newly photographed target, and a replay rocket for each prior lock on each living target. Hold left-click to take up to five photos. Two or more photos trigger a 10-second cooldown. Obtaining Guaranteed from the Mysterious Watcher Treasure Bag. Base damage 7 Damage class Ranged"
+    "body": "Use Each photo fires a full-damage rocket at each newly photographed target, and a replay rocket for each prior lock on each living target. Hold left-click to take up to five photos. Two or more photos trigger a 10-second cooldown. Obtaining Guaranteed from the Mysterious Watcher Treasure Bag. Base damage 7 Damage class Ranged Stats Type Weapon Class Ranged Base damage 12 Knockback 1.2 Stage Early game Expert item Yes Rarity Expert (rainbow) Value Sells for 38 sc Obtained from Mysterious Watcher Treasure Bag Treasure bag"
   },
   {
     "id": "item-unruly-cowlick",
@@ -483,7 +483,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "魂火香囊 Soulflame Sachet 法师 散魂 不熄灯芯",
     "moves": [],
-    "body": "Obtaining Use 12 scattered souls, 2 Everlasting Wicks and 3 silk at a loom. The Lantern Keeper Soul can also drop it at 4%. Effect +20 maximum mana and +6% magic damage. Below 60% mana, a magic hit restores 4 mana, at most once per half-second."
+    "body": "Obtaining Use 12 scattered souls, 2 Everlasting Wicks and 3 silk at a loom. The Lantern Keeper Soul can also drop it at 4%. Effect +20 maximum mana and +6% magic damage. Below 60% mana, a magic hit restores 4 mana, at most once per half-second. Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 30 sc Obtained from Shrine Soul Drop or reward Recipes Scattered Soul ×12, Eternal Wick ×2, Silk ×3 Loom —"
   },
   {
     "id": "cherry-spirit-knot",
@@ -492,7 +492,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "樱灵结 Cherry Spirit Knot 召唤师 散魂 幽樱瓣",
     "moves": [],
-    "body": "Obtaining Use 12 scattered souls, 12 ghost cherry petals and 3 silk at a loom. The Cherrybound Soul can also drop it at 4%. Effect Adds one minion slot."
+    "body": "Obtaining Use 12 scattered souls, 12 ghost cherry petals and 3 silk at a loom. The Cherrybound Soul can also drop it at 4%. Effect Adds one minion slot. Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 30 sc Obtained from Shrine Soul Drop or reward Recipes Scattered Soul ×12, Spectral Cherry Petal ×12, Silk ×3 Loom —"
   },
   {
     "id": "shrine-return",
@@ -1587,7 +1587,7 @@ globalThis.wikiSearchIndex = [
     "description": "Reports nearby enemies and the most valuable nearby ore",
     "aliases": "深渊测绘仪 Abyssal Cartograph",
     "moves": [],
-    "body": "In-game tooltip Reports nearby enemies and the most valuable nearby ore\nWhile equipped, lights up to 16 tiles ahead, underwater and up to the first wall"
+    "body": "In-game tooltip Reports nearby enemies and the most valuable nearby ore\nWhile equipped, lights up to 16 tiles ahead, underwater and up to the first wall Stats Type Accessory Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 5 gc Recipes Survey Lamp ×1, Radar ×1, Metal Detector ×1 Tinkerers Workbench —"
   },
   {
     "id": "item-acid-bottle",
@@ -1596,7 +1596,7 @@ globalThis.wikiSearchIndex = [
     "description": "Shatters when thrown, dealing a single burst of damage without leaving a pool.",
     "aliases": "酸液瓶 Bottled Acid",
     "moves": [],
-    "body": "In-game tooltip Shatters when thrown, dealing a single burst of damage without leaving a pool."
+    "body": "In-game tooltip Shatters when thrown, dealing a single burst of damage without leaving a pool. Stats Type Weapon Class Ranged Base damage 48 Knockback 3.5 Stage Post-Plantera Recipes Bottle ×1 By hand Special condition"
   },
   {
     "id": "item-acid-bucket",
@@ -1632,7 +1632,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants immunity to Darkness",
     "aliases": "受难者 The Afflicted",
     "moves": [],
-    "body": "In-game tooltip Grants immunity to Darkness\nTaking damage grants protection that reduces the next hit to 1 damage; it cannot recharge for 8 seconds after being spent\nAdds 15% personal light, doubled to 30% while protection is charged"
+    "body": "In-game tooltip Grants immunity to Darkness\nTaking damage grants protection that reduces the next hit to 1 damage; it cannot recharge for 8 seconds after being spent\nAdds 15% personal light, doubled to 30% while protection is charged Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 3 gc"
   },
   {
     "id": "item-amalgam-carapace-relay",
@@ -1641,7 +1641,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 2.",
     "aliases": "余孽壳甲枢 Amalgam Carapace Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Early Hardmode Value Sells for 40 sc"
   },
   {
     "id": "item-amalgam-medal",
@@ -1659,7 +1659,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 2.",
     "aliases": "余孽心智枢 Amalgam Mind Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Early Hardmode Value Sells for 40 sc"
   },
   {
     "id": "item-amalgam-seed",
@@ -1695,7 +1695,7 @@ globalThis.wikiSearchIndex = [
     "description": "5% increased whip damage",
     "aliases": "蜜晶鞭扣 Amber Lash Clasp",
     "moves": [],
-    "body": "Obtaining After Queen Bee, use Spirit Lash Clasp, 8 Bee Wax and 2 Stingers at a loom. In-game tooltip 5% increased whip damage\n24% increased whip reach\n12% increased whip attack speed"
+    "body": "Obtaining After Queen Bee, use Spirit Lash Clasp, 8 Bee Wax and 2 Stingers at a loom. In-game tooltip 5% increased whip damage\n24% increased whip reach\n12% increased whip attack speed Stats Type Accessory Stage Pre-Hardmode bosses Recipes Spirit Lash Clasp ×1, Bee Wax ×8, Stinger ×2 Loom After Queen Bee"
   },
   {
     "id": "item-apprentice-hilt",
@@ -1704,7 +1704,7 @@ globalThis.wikiSearchIndex = [
     "description": "4% increased true melee blade damage",
     "aliases": "学徒木护手 Apprentice’s Wooden Guard",
     "moves": [],
-    "body": "In-game tooltip 4% increased true melee blade damage\n“The first shaving from a practice blade is still caught under the wrap.”"
+    "body": "In-game tooltip 4% increased true melee blade damage\n“The first shaving from a practice blade is still caught under the wrap.” Stats Type Accessory Stage Early game Recipes Cobweb ×6, Wood ×8 Work Benches —"
   },
   {
     "id": "item-archive-apparatus-artisan-item",
@@ -1821,7 +1821,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Iron Scattershot Tip and Bursting Arrowhead",
     "aliases": "破甲弹芯 Armorbreaker Core",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Iron Scattershot Tip and Bursting Arrowhead\nBullets and arrows gain 10 armor penetration"
+    "body": "In-game tooltip Retains the effects of Iron Scattershot Tip and Bursting Arrowhead\nBullets and arrows gain 10 armor penetration Stats Type Accessory Stage Early Hardmode Rarity Light Red Value Sells for 5 gc Recipes Iron Scattershot Tip ×1, Bursting Arrowhead ×1, Ranger Emblem ×1 Tinkerers Workbench Hardmode Used to craft Omni-Ballistic Core Post-Mechs"
   },
   {
     "id": "item-array-protocol",
@@ -1830,7 +1830,7 @@ globalThis.wikiSearchIndex = [
     "description": "Land three hits in alternating damage classes to activate the array",
     "aliases": "阵列协议 Array Protocol",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Lifeform No. 91 · Dorothy’s Guardian. In-game tooltip Land three hits in alternating damage classes to activate the array\nTwo classes launch three thruster charges. Three classes fire the array cannon\n“Different units need not do the same work.”"
+    "body": "Obtaining Obtain it by defeating Lifeform No. 91 · Dorothy’s Guardian. In-game tooltip Land three hits in alternating damage classes to activate the array\nTwo classes launch three thruster charges. Three classes fire the array cannon\n“Different units need not do the same work.” Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 3 gc Obtained from Treasure Bag (Dorothy’s Guardian) Treasure bag Used to craft Trinity Protocol Post-Mechs"
   },
   {
     "id": "item-arsenal-capacitor",
@@ -1839,7 +1839,7 @@ globalThis.wikiSearchIndex = [
     "description": "+12% damage and attack speed",
     "aliases": "武器库电容 Arsenal Capacitor",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Mechanical Arsenal) in Expert or Master. In-game tooltip +12% damage and attack speed"
+    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Mechanical Arsenal) in Expert or Master. In-game tooltip +12% damage and attack speed Stats Type Accessory Stage Post-Mechs Value Sells for 3 gc"
   },
   {
     "id": "item-arsenal-medal",
@@ -1893,7 +1893,7 @@ globalThis.wikiSearchIndex = [
     "description": "Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown.",
     "aliases": "倒读祷书 Backread Scripture",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Lunatic Cultist) in Expert or Master. Use F6 retraces your footsteps by default. New blocks in the route stop the movement. Cooldown: 12 seconds. In-game tooltip Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown."
+    "body": "Obtaining Guaranteed from Treasure Bag (Lunatic Cultist) in Expert or Master. Use F6 retraces your footsteps by default. New blocks in the route stop the movement. Cooldown: 12 seconds. In-game tooltip Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown. Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Lunatic Cultist) Treasure bag"
   },
   {
     "id": "item-bell-decor",
@@ -1929,7 +1929,7 @@ globalThis.wikiSearchIndex = [
     "description": "Expands the silence field to 12 tiles and slows projectiles inside it by 80%",
     "aliases": "黑潮驱动核 Blacktide Drive Core",
     "moves": [],
-    "body": "In-game tooltip Expands the silence field to 12 tiles and slows projectiles inside it by 80%\nRaises the maximum movement bonuses to 150% horizontal and 120% vertical\nDouble-tap a direction to dash 16 tiles and leave a damaging trail of black mist\nThe dash grants 0.3 seconds of invulnerability and has a 3-second cooldown\nEvery 10 hostile projectiles absorbed grants 12% more generic damage for 5 seconds"
+    "body": "In-game tooltip Expands the silence field to 12 tiles and slows projectiles inside it by 80%\nRaises the maximum movement bonuses to 150% horizontal and 120% vertical\nDouble-tap a direction to dash 16 tiles and leave a damaging trail of black mist\nThe dash grants 0.3 seconds of invulnerability and has a 3-second cooldown\nEvery 10 hostile projectiles absorbed grants 12% more generic damage for 5 seconds Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Null-Noise Reactor ×1, Lunar Bar ×10, Fragment Vortex ×10, Black Mist Essence ×20 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-blue-fluorescent-reagent",
@@ -1938,7 +1938,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summon and magic weapons benefit from both summon and magic damage bonuses",
     "aliases": "桃乐丝博士的蓝色荧光诱引试剂 Dr. Dorothy's Blue Fluorescent Lure Reagent",
     "moves": [],
-    "body": "In-game tooltip Summon and magic weapons benefit from both summon and magic damage bonuses\n10% increased summon and magic damage\nAfter spending mana, this accessory grants 15% damage instead for 5 seconds\nSpending mana again refreshes the duration\nThe Maiden's Egg Cannon gets this bonus for each of its two classes"
+    "body": "In-game tooltip Summon and magic weapons benefit from both summon and magic damage bonuses\n10% increased summon and magic damage\nAfter spending mana, this accessory grants 15% damage instead for 5 seconds\nSpending mana again refreshes the duration\nThe Maiden's Egg Cannon gets this bonus for each of its two classes Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc Recipes Summoner Emblem ×1, Sorcerer Emblem ×1, Mana Potion ×5 Tinkerers Workbench —"
   },
   {
     "id": "item-bone-edgeguard",
@@ -1947,7 +1947,7 @@ globalThis.wikiSearchIndex = [
     "description": "5% increased melee damage",
     "aliases": "骨锋护指 Bone Edgeguard",
     "moves": [],
-    "body": "Obtaining After Skeletron, use Iron Edgeguard, 14 Bones and 5 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 5% increased melee damage\n12% increased melee attack speed\n7 melee armor penetration"
+    "body": "Obtaining After Skeletron, use Iron Edgeguard, 14 Bones and 5 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 5% increased melee damage\n12% increased melee attack speed\n7 melee armor penetration Stats Type Accessory Stage Pre-Hardmode bosses Recipes Iron Edgeguard ×1, Bone ×14, Hellstone Bar ×5 Anvils After Skeletron"
   },
   {
     "id": "item-brain-of-cthulhu-medal",
@@ -1965,7 +1965,7 @@ globalThis.wikiSearchIndex = [
     "description": "21% increased true melee blade damage",
     "aliases": "裂萼护手 Split Calyx Guard",
     "moves": [],
-    "body": "In-game tooltip 21% increased true melee blade damage\n“The pressed calyx still splits toward the point.”"
+    "body": "In-game tooltip 21% increased true melee blade damage\n“The pressed calyx still splits toward the point.” Stats Type Accessory Stage Post-Plantera"
   },
   {
     "id": "item-broken-mask",
@@ -2019,7 +2019,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases ranged damage by 3%",
     "aliases": "爆裂箭头 Bursting Arrowhead",
     "moves": [],
-    "body": "In-game tooltip Increases ranged damage by 3%\nArrows fired by bows can pierce one additional enemy\nEach different enemy pierced increases that arrow's subsequent hit damage by 10%, up to 2 stacks"
+    "body": "In-game tooltip Increases ranged damage by 3%\nArrows fired by bows can pierce one additional enemy\nEach different enemy pierced increases that arrow's subsequent hit damage by 10%, up to 2 stacks Stats Type Accessory Stage Early game Rarity Blue Value Sells for 25 sc Recipes Flaming Arrow ×25, Iron Bar ×8 Anvils — Used to craft Armorbreaker Core Early Hardmode"
   },
   {
     "id": "item-cerebral-sentry-relay",
@@ -2028,7 +2028,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 2.",
     "aliases": "脑波炮枢 Cerebral Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
   },
   {
     "id": "item-cherry-binding-branch",
@@ -2037,7 +2037,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons a cherry spirit that raises thorns beneath enemies",
     "aliases": "樱缚枝 Cherrybinding Branch",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 18 scattered souls, 20 ghost cherry petals and 15 wood. Can also drop from Cherrybound Soul. In-game tooltip Summons a cherry spirit that raises thorns beneath enemies"
+    "body": "Obtaining At an Iron or Lead Anvil: 18 scattered souls, 20 ghost cherry petals and 15 wood. Can also drop from Cherrybound Soul. In-game tooltip Summons a cherry spirit that raises thorns beneath enemies Stats Type Weapon Class Summon Base damage 19 Knockback 2 Mana cost 10 Stage Early game Rarity Green Value Sells for 1 gc Recipes Scattered Soul ×18, Spectral Cherry Petal ×20, Wood ×15 Anvils —"
   },
   {
     "id": "item-cherry-blossom-gem",
@@ -2055,7 +2055,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases jump height",
     "aliases": "樱风结 Cherrywind Knot",
     "moves": [],
-    "body": "In-game tooltip Increases jump height\nIncreases safe falling distance by 8 tiles\n6% increased movement speed\n3.2% increased damage"
+    "body": "In-game tooltip Increases jump height\nIncreases safe falling distance by 8 tiles\n6% increased movement speed\n3.2% increased damage Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 45 sc Obtained from Shrine Soul Drop or reward Recipes Scattered Soul ×9, Spectral Cherry Petal ×12, Silk ×3 Loom — Used to craft Four-Spirit Procession Knot Pillars and Tiandan"
   },
   {
     "id": "item-chimeric-ascendant",
@@ -2064,7 +2064,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)",
     "aliases": "嵌合进化体 Chimeric Ascendant",
     "moves": [],
-    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)\nBuilds up power over 20 seconds near an active boss, gaining up to +20% damage, +20 defense and 10% damage reduction"
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)\nBuilds up power over 20 seconds near an active boss, gaining up to +20% damage, +20 defense and 10% damage reduction Stats Type Accessory Stage Post-Plantera Recipes Swampdile's Tear ×1, Swampdile Specimen ×9, Fused Tissue Sample ×10 Mythril Anvil Special condition Used to craft The Final Chimera Post-Moon Lord"
   },
   {
     "id": "item-chitin-sentry-relay",
@@ -2073,7 +2073,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 2.",
     "aliases": "蚀甲炮枢 Chitin Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
   },
   {
     "id": "item-chorus-of-ten-thousand-woes",
@@ -2082,7 +2082,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits the Tormented's effects and grants immunity to Silence and Darkness",
     "aliases": "万哀共鸣 Chorus of Ten Thousand Woes",
     "moves": [],
-    "body": "In-game tooltip Inherits the Tormented's effects and grants immunity to Silence and Darkness\nThe roar is 20% larger and frightens enemies and bosses for 2 seconds\nTaking damage grants two charges of protection, each reducing one subsequent hit to 1 damage\nAdds 15% personal light, doubled to 30% while protection is charged"
+    "body": "In-game tooltip Inherits the Tormented's effects and grants immunity to Silence and Darkness\nThe roar is 20% larger and frightens enemies and bosses for 2 seconds\nTaking damage grants two charges of protection, each reducing one subsequent hit to 1 damage\nAdds 15% personal light, doubled to 30% while protection is charged Stats Type Accessory Stage Early Hardmode Rarity Light Red Value Sells for 5 gc Recipes The Tormented ×1, Megaphone ×1, Blindfold ×1, Soulof Night ×8 Tinkerers Workbench Hardmode Used to craft Primordial Evil Post-Mechs"
   },
   {
     "id": "item-cinder-flame-regulator",
@@ -2091,7 +2091,7 @@ globalThis.wikiSearchIndex = [
     "description": "5% increased ranged damage",
     "aliases": "余烬增压阀 Cinder Pressure Valve",
     "moves": [],
-    "body": "Obtaining After the Eater of Worlds or Brain of Cthulhu, use Flame Regulator, 8 Meteorite Bars and 10 Obsidian at an Iron or Lead Anvil. In-game tooltip 5% increased ranged damage\nContinuous flame streams reach 22% farther"
+    "body": "Obtaining After the Eater of Worlds or Brain of Cthulhu, use Flame Regulator, 8 Meteorite Bars and 10 Obsidian at an Iron or Lead Anvil. In-game tooltip 5% increased ranged damage\nContinuous flame streams reach 22% farther Stats Type Accessory Stage Pre-Hardmode bosses Recipes Flame Regulator ×1, Meteorite Bar ×8, Obsidian ×10 Anvils Special condition"
   },
   {
     "id": "item-clear-vessel-wine",
@@ -2154,7 +2154,7 @@ globalThis.wikiSearchIndex = [
     "description": "Fires three hard-light pulses in a spread, no ammo needed",
     "aliases": "收容散射枪 Containment Scattergun",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip Fires three hard-light pulses in a spread, no ammo needed\nThree pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit\nWhen the pod breaks, the burst uses twice the strongest stored pulse damage before defense\nSeals hostile enemies with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies"
+    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip Fires three hard-light pulses in a spread, no ammo needed\nThree pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit\nWhen the pod breaks, the burst uses twice the strongest stored pulse damage before defense\nSeals hostile enemies with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies Stats Type Weapon Class Melee + Ranged Base damage 51 Knockback 1.5 Stage Post-Mechs Rarity Light Purple Value Sells for 4 gc Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-containment-signal",
@@ -2172,7 +2172,7 @@ globalThis.wikiSearchIndex = [
     "description": "18 defense, 6 life regeneration per second, and 4.8% increased damage",
     "aliases": "结缘神乐铃 Covenant Kagura Bell",
     "moves": [],
-    "body": "In-game tooltip 18 defense, 6 life regeneration per second, and 4.8% increased damage\nReduces your next non-PvP hit of at least 40 damage by 60%, then grants 20 extra life regeneration per second for 4 seconds\n10-second chime cooldown. Retains the Enmusubi Charm’s ward on taking damage"
+    "body": "In-game tooltip 18 defense, 6 life regeneration per second, and 4.8% increased damage\nReduces your next non-PvP hit of at least 40 damage by 60%, then grants 20 extra life regeneration per second for 4 seconds\n10-second chime cooldown. Retains the Enmusubi Charm’s ward on taking damage Stats Type Accessory Stage Pillars and Tiandan Recipes Votive Bell ×1, Bondkeeper Omamori ×1, Heavenborn Silk ×2 Tinkerers Workbench — Used to craft Prayer of the Eight Million Post-Moon Lord"
   },
   {
     "id": "item-cracked-bell-shard",
@@ -2190,7 +2190,7 @@ globalThis.wikiSearchIndex = [
     "description": "+8 armor penetration and +8% critical strike chance",
     "aliases": "裂响透镜 Cracked Echo Lens",
     "moves": [],
-    "body": "In-game tooltip +8 armor penetration and +8% critical strike chance"
+    "body": "In-game tooltip +8 armor penetration and +8% critical strike chance Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 3 gc Obtained from Treasure Bag (Shape of Voices) Treasure bag"
   },
   {
     "id": "item-crocsteel-hilt",
@@ -2199,7 +2199,7 @@ globalThis.wikiSearchIndex = [
     "description": "15% increased true melee blade damage",
     "aliases": "鳄脊错片护手 Crocsteel Lamellar Guard",
     "moves": [],
-    "body": "In-game tooltip 15% increased true melee blade damage\nBlade hits grant 7 defense for 3 seconds\n“Dorothy reversed the overlapping plates to route the shock past the wrist.”"
+    "body": "In-game tooltip 15% increased true melee blade damage\nBlade hits grant 7 defense for 3 seconds\n“Dorothy reversed the overlapping plates to route the shock past the wrist.” Stats Type Accessory Stage Post-Plantera"
   },
   {
     "id": "item-dark-mage-medal",
@@ -2235,7 +2235,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a magic and a summon weapon",
     "aliases": "玷污 Defilement",
     "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
+    "body": "Current status New drops or use are disabled for this content. Stats Type Weapon Class Magic + Summon Stage Post-Plantera"
   },
   {
     "id": "item-destroyer-medal",
@@ -2271,7 +2271,7 @@ globalThis.wikiSearchIndex = [
     "description": "+5% melee damage and +5% ranged damage. +4 defense.",
     "aliases": "主管徽章 Director’s Insignia",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip +5% melee damage and +5% ranged damage. +4 defense."
+    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip +5% melee damage and +5% ranged damage. +4 defense. Stats Type Accessory Stage Post-Mechs Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-director-keycard",
@@ -2280,7 +2280,7 @@ globalThis.wikiSearchIndex = [
     "description": "Open two linked blue-black portals on solid surfaces",
     "aliases": "主管通行卡 Director Keycard",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Containment Director) in Expert or Master. Use Press P by default to place two connected gates on solid surfaces. Use either one once both are active. In-game tooltip Open two linked blue-black portals on solid surfaces\nEnter either portal to exit from the other\nNo placement distance limit. Portals close when unequipped or on death"
+    "body": "Obtaining Guaranteed from Treasure Bag (Containment Director) in Expert or Master. Use Press P by default to place two connected gates on solid surfaces. Use either one once both are active. In-game tooltip Open two linked blue-black portals on solid surfaces\nEnter either portal to exit from the other\nNo placement distance limit. Portals close when unequipped or on death Stats Type Accessory Stage Post-Mechs Value Sells for 3 gc Obtained from Treasure Bag (Containment Director) Treasure bag"
   },
   {
     "id": "item-dorothy-bowblade",
@@ -2289,7 +2289,7 @@ globalThis.wikiSearchIndex = [
     "description": "Melee and ranged weapons benefit from both melee and ranged damage bonuses",
     "aliases": "桃乐丝博士的憎恶弓刃 Dr. Dorothy's Abhorrent Bowblade",
     "moves": [],
-    "body": "In-game tooltip Melee and ranged weapons benefit from both melee and ranged damage bonuses\n10% increased melee and ranged weapon damage\n8% increased critical strike chance"
+    "body": "In-game tooltip Melee and ranged weapons benefit from both melee and ranged damage bonuses\n10% increased melee and ranged weapon damage\n8% increased critical strike chance Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc Recipes Magic Quiver ×1, Warrior Emblem ×1, Ranger Emblem ×1 Tinkerers Workbench —"
   },
   {
     "id": "item-dorothy-transit-lens",
@@ -2307,7 +2307,7 @@ globalThis.wikiSearchIndex = [
     "description": "Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded",
     "aliases": "真·德古拉终结者 True Dracula Terminator",
     "moves": [],
-    "body": "Obtaining One in three Treasure Bag (Mourning Wood) openings in Expert or Master. In-game tooltip Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded\nEach loaded stake boosts the whole volley by 5%. Loading also increases flight speed\nOnly the first load spends your current mana. The entire volley gains another 0.5% damage per mana spent\nEach damaging stake hit restores 3 mana. Knocks back vulnerable enemies and launches smaller foes\nConsumes one stake ammo per trigger pull"
+    "body": "Obtaining One in three Treasure Bag (Mourning Wood) openings in Expert or Master. In-game tooltip Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded\nEach loaded stake boosts the whole volley by 5%. Loading also increases flight speed\nOnly the first load spends your current mana. The entire volley gains another 0.5% damage per mana spent\nEach damaging stake hit restores 3 mana. Knocks back vulnerable enemies and launches smaller foes\nConsumes one stake ammo per trigger pull Stats Type Weapon Class Ranged + Magic Base damage 78 Knockback 8 Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 9 gc Obtained from Dracula Terminator Loot Drop or reward Treasure Bag (Mourning Wood) Treasure bag"
   },
   {
     "id": "item-dragons-breath-sunset",
@@ -2316,7 +2316,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a magic and a ranged weapon",
     "aliases": "巨龙之息·沉晷 Dragon's Breath · Sinking Sundial",
     "moves": [],
-    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click to spray sunset flames; uses gel\nAfter 2 seconds the flame coils up into an S and a dragon's head grows from its tip\nThe dragon roars, then breathes at your cursor; its breath deals 20% more damage"
+    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click to spray sunset flames; uses gel\nAfter 2 seconds the flame coils up into an S and a dragon's head grows from its tip\nThe dragon roars, then breathes at your cursor; its breath deals 20% more damage Stats Type Weapon Class Ranged + Magic Knockback 1 Stage Post-Plantera Rarity Yellow Value Sells for 12 gc Recipes Chlorophyte Bar ×15, Nitrofire ×1, Otherphase Fragment ×4, Fuel Recipes ×1 Mythril Anvil —"
   },
   {
     "id": "item-duke-fishron-medal",
@@ -2334,7 +2334,7 @@ globalThis.wikiSearchIndex = [
     "description": "10% increased true melee blade damage",
     "aliases": "地牢骨铆护手 Dungeon Bone-Riveted Guard",
     "moves": [],
-    "body": "In-game tooltip 10% increased true melee blade damage\n“Riveted to match the fittings of the Dungeon Breaker.”"
+    "body": "In-game tooltip 10% increased true melee blade damage\n“Riveted to match the fittings of the Dungeon Breaker.” Stats Type Accessory Stage Pre-Hardmode bosses"
   },
   {
     "id": "item-dungeon-breaker",
@@ -2343,7 +2343,7 @@ globalThis.wikiSearchIndex = [
     "description": "8 armor penetration",
     "aliases": "地牢破甲刃 Dungeon Breaker",
     "moves": [],
-    "body": "Obtaining After Skeletron, use 22 Bones and 10 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 8 armor penetration\nA three-stroke chain: ram the blade into the ground to send a shockwave along the floor,\nlunge with a long soul-fire thrust, then leap and slam down\nThe first two strokes crack armor; the slam shatters twice-cracked armor for 50% more damage,\nand the target takes 15% more damage for a short time"
+    "body": "Obtaining After Skeletron, use 22 Bones and 10 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 8 armor penetration\nA three-stroke chain: ram the blade into the ground to send a shockwave along the floor,\nlunge with a long soul-fire thrust, then leap and slam down\nThe first two strokes crack armor; the slam shatters twice-cracked armor for 50% more damage,\nand the target takes 15% more damage for a short time Stats Type Weapon Class Melee Base damage 36 Knockback 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc 50 sc Recipes Bone ×22, Hellstone Bar ×10 Anvils After Skeletron"
   },
   {
     "id": "item-dungeon-rib-clasp",
@@ -2352,7 +2352,7 @@ globalThis.wikiSearchIndex = [
     "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%",
     "aliases": "骨铆护肋扣 Bone-Riveted Rib Clasp",
     "moves": [],
-    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%\n12-second cooldown\n“A finger's breadth separates the bone plates until a blow closes them.”"
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%\n12-second cooldown\n“A finger's breadth separates the bone plates until a blow closes them.” Stats Type Accessory Stage Pre-Hardmode bosses"
   },
   {
     "id": "item-eater-of-worlds-medal",
@@ -2370,7 +2370,7 @@ globalThis.wikiSearchIndex = [
     "description": "Releases a short-range sound wave that pierces up to 3 enemies",
     "aliases": "残响铃 Echo Bell",
     "moves": [],
-    "body": "In-game tooltip Releases a short-range sound wave that pierces up to 3 enemies"
+    "body": "In-game tooltip Releases a short-range sound wave that pierces up to 3 enemies Stats Type Weapon Class Magic Knockback 3 Stage Early game Recipes Scattered Soul ×18, Cracked Bell Shard ×3, Iron Bar ×8 Anvils —"
   },
   {
     "id": "item-echo-chime",
@@ -2379,7 +2379,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more.",
     "aliases": "回响灵铃 Echo Chime",
     "moves": [],
-    "body": "Obtaining After Skeletron, use 3 cracked bell fragments, 12 Bones and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more."
+    "body": "Obtaining After Skeletron, use 3 cracked bell fragments, 12 Bones and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more. Stats Type Weapon Class Summon Knockback 2 Mana cost 10 Stage Pre-Hardmode bosses Value Sells for 2 gc Recipes Cracked Bell Shard ×3, Bone ×12, Fallen Star ×3 Anvils After Skeletron"
   },
   {
     "id": "item-echo-stalactite",
@@ -2406,7 +2406,7 @@ globalThis.wikiSearchIndex = [
     "description": "19% increased true melee blade damage",
     "aliases": "蚀相返锋护手 Eclipse Riposte Guard",
     "moves": [],
-    "body": "In-game tooltip 19% increased true melee blade damage\nBlade hits grant 10 defense for 3 seconds\nTaking enemy damage while guarded empowers the next blade hit within 3 seconds with 35% additional damage; 5-second cooldown\n“The ritual plates turn once around the wrist and spring home on impact.”"
+    "body": "In-game tooltip 19% increased true melee blade damage\nBlade hits grant 10 defense for 3 seconds\nTaking enemy damage while guarded empowers the next blade hit within 3 seconds with 35% additional damage; 5-second cooldown\n“The ritual plates turn once around the wrist and spring home on impact.” Stats Type Accessory Stage Post-Plantera"
   },
   {
     "id": "item-eclipse-resonator",
@@ -2415,7 +2415,7 @@ globalThis.wikiSearchIndex = [
     "description": "Melee and magic weapons benefit from both melee and magic damage bonuses",
     "aliases": "桃乐丝博士的蚀月谐振器 Dr. Dorothy's Eclipse Resonator",
     "moves": [],
-    "body": "In-game tooltip Melee and magic weapons benefit from both melee and magic damage bonuses\n10% increased melee and magic damage\nEvery 3 melee or magic hits release a lunar shockwave at the enemy\nThe shockwave deals 40 base magic damage in an area, with a 0.6 second trigger interval\nResonance fades after 3 seconds without a hit\nAccessory-generated attacks do not build resonance"
+    "body": "In-game tooltip Melee and magic weapons benefit from both melee and magic damage bonuses\n10% increased melee and magic damage\nEvery 3 melee or magic hits release a lunar shockwave at the enemy\nThe shockwave deals 40 base magic damage in an area, with a 0.6 second trigger interval\nResonance fades after 3 seconds without a hit\nAccessory-generated attacks do not build resonance Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc Recipes Warrior Emblem ×1, Sorcerer Emblem ×1, Soulof Night ×10 Tinkerers Workbench —"
   },
   {
     "id": "item-eclipse-sconce-item",
@@ -2442,7 +2442,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits Letter from the Eclipse and retains at least 150 brightness in combat",
     "aliases": "永昼挽歌 Elegy of Endless Day",
     "moves": [],
-    "body": "In-game tooltip Inherits Letter from the Eclipse and retains at least 150 brightness in combat\nAt full brightness, every fifth eligible hit fires a piercing ray for 55% of the triggering attack's source damage\nIncreases damage of your strongest combat class by 12%"
+    "body": "In-game tooltip Inherits Letter from the Eclipse and retains at least 150 brightness in combat\nAt full brightness, every fifth eligible hit fires a piercing ray for 55% of the triggering attack's source damage\nIncreases damage of your strongest combat class by 12% Stats Type Accessory Stage Post-Moon Lord Recipes Letter from the Eclipse ×1, Lunar Bar ×10, Fragment Nebula ×8, Fragment Solar ×8 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-ema-rack-decor",
@@ -2469,7 +2469,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon",
     "aliases": "无限普通炮弹箱 Endless Standard Cannonball Box",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster Recipes 600 Cannonballs Crystal Ball 1"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster Recipes 600 Cannonballs Crystal Ball 1 Stats Type Ammo Stage Post-Mechs"
   },
   {
     "id": "item-endless-gel-pump",
@@ -2478,7 +2478,7 @@ globalThis.wikiSearchIndex = [
     "description": "Provides an endless supply of gel ammo",
     "aliases": "无限凝胶生成泵 Endless Gel Pump",
     "moves": [],
-    "body": "In-game tooltip Provides an endless supply of gel ammo\nFlamethrowers: 10% shorter hit interval, +15% range\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies"
+    "body": "In-game tooltip Provides an endless supply of gel ammo\nFlamethrowers: 10% shorter hit interval, +15% range\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies Stats Type Ammo Stage Early Hardmode Rarity Light Red Value Sells for 2 gc Recipes Gel ×3996 Crystal Ball — Used to craft Endless Remnant Gel Early Hardmode"
   },
   {
     "id": "item-endless-remnant-gel",
@@ -2487,7 +2487,7 @@ globalThis.wikiSearchIndex = [
     "description": "Provides endless Remnant Gel ammo with every effect of the Endless Gel Pump and Remnant Gel",
     "aliases": "无限余孽凝胶 Endless Remnant Gel",
     "moves": [],
-    "body": "In-game tooltip Provides endless Remnant Gel ammo with every effect of the Endless Gel Pump and Remnant Gel\nFlamethrowers: 15% shorter hit interval, +25% range\n+10% of each hit as true damage; Remnant Cling and Gel Flare\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies"
+    "body": "In-game tooltip Provides endless Remnant Gel ammo with every effect of the Endless Gel Pump and Remnant Gel\nFlamethrowers: 15% shorter hit interval, +25% range\n+10% of each hit as true damage; Remnant Cling and Gel Flare\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies Stats Type Ammo Base damage 12 Stage Early Hardmode Rarity Pink Value Sells for 5 gc Recipes Endless Gel Pump ×1, Otherphase Fragment ×5 Mythril Anvil — Remnant Gel ×3996 Crystal Ball —"
   },
   {
     "id": "item-endless-sakura-cannonball-box",
@@ -2496,7 +2496,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon",
     "aliases": "无限樱花炮弹箱 Endless Sakura Cannonball Box",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Sakura Cannonball Crystal Ball 1"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Sakura Cannonball Crystal Ball 1 Stats Type Ammo Stage Post-Mechs"
   },
   {
     "id": "item-endless-stake-bag",
@@ -2514,7 +2514,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge Arrows with the same long-range discharge",
     "aliases": "无限狂涌箭袋 Endless Surge Quiver",
     "moves": [],
-    "body": "In-game tooltip Supplies unlimited Surge Arrows with the same long-range discharge"
+    "body": "In-game tooltip Supplies unlimited Surge Arrows with the same long-range discharge Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-bottle",
@@ -2523,7 +2523,7 @@ globalThis.wikiSearchIndex = [
     "description": "A reusable Surge Bottle that releases a lightning column half a second after shattering",
     "aliases": "无限狂涌瓶 Endless Surge Bottle",
     "moves": [],
-    "body": "In-game tooltip A reusable Surge Bottle that releases a lightning column half a second after shattering"
+    "body": "In-game tooltip A reusable Surge Bottle that releases a lightning column half a second after shattering Stats Type Weapon Class Ranged Base damage 85 Knockback 4 Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-bullet",
@@ -2532,7 +2532,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge Bullets with the same sixth-hit discharge",
     "aliases": "无限狂涌子弹袋 Endless Surge Bullet Pouch",
     "moves": [],
-    "body": "In-game tooltip Supplies unlimited Surge Bullets with the same sixth-hit discharge"
+    "body": "In-game tooltip Supplies unlimited Surge Bullets with the same sixth-hit discharge Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-cannonball",
@@ -2541,7 +2541,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon",
     "aliases": "无限狂涌普通炮弹箱 Endless Surge Standard Cannonball Box",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot Recipes 600 Surge Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot Recipes 600 Surge Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-gel",
@@ -2550,7 +2550,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge Gel with the same flame pressure wave",
     "aliases": "无限狂涌凝胶泵 Endless Surge Gel Pump",
     "moves": [],
-    "body": "In-game tooltip Supplies unlimited Surge Gel with the same flame pressure wave"
+    "body": "In-game tooltip Supplies unlimited Surge Gel with the same flame pressure wave Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-healing-potion",
@@ -2577,7 +2577,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge Remnant Gel with the same scorching arcs",
     "aliases": "无限狂涌余孽凝胶泵 Endless Surge Remnant Gel Pump",
     "moves": [],
-    "body": "In-game tooltip Supplies unlimited Surge Remnant Gel with the same scorching arcs"
+    "body": "In-game tooltip Supplies unlimited Surge Remnant Gel with the same scorching arcs Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-sakura-cannonball-box",
@@ -2586,7 +2586,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon",
     "aliases": "无限狂涌樱花炮弹箱 Endless Surge Sakura Cannonball Box",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Surge Sakura Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Surge Sakura Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses Stats Type Ammo Stage Post-Mechs"
   },
   {
     "id": "item-endless-surge-stake",
@@ -2595,7 +2595,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supplies unlimited piercing Surge Stakes with delayed detonations",
     "aliases": "无限狂涌尖桩袋 Endless Surge Stake Bag",
     "moves": [],
-    "body": "In-game tooltip Supplies unlimited piercing Surge Stakes with delayed detonations"
+    "body": "In-game tooltip Supplies unlimited piercing Surge Stakes with delayed detonations Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-enmusubi-charm",
@@ -2604,7 +2604,7 @@ globalThis.wikiSearchIndex = [
     "description": "4.8% increased damage",
     "aliases": "结缘御守 Bondkeeper Omamori",
     "moves": [],
-    "body": "In-game tooltip 4.8% increased damage\nAfter taking damage, gain Bondkeeper Ward for 3 seconds\nThe ward reduces incoming damage by 10% and restores 2 life per second\nTriggers at most once every 15 seconds; removing the charm removes the ward\nFound in the Huan Yue Shrine donation chest"
+    "body": "In-game tooltip 4.8% increased damage\nAfter taking damage, gain Bondkeeper Ward for 3 seconds\nThe ward reduces incoming damage by 10% and restores 2 life per second\nTriggers at most once every 15 seconds; removing the charm removes the ward\nFound in the Huan Yue Shrine donation chest Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Used to craft Covenant Kagura Bell Pillars and Tiandan"
   },
   {
     "id": "item-eternal-wick",
@@ -2649,7 +2649,7 @@ globalThis.wikiSearchIndex = [
     "description": "3% increased ranged damage",
     "aliases": "稳焰阀 Flame Regulator",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 15 Gel and 10 Torches. In-game tooltip 3% increased ranged damage\nContinuous flame streams reach 15% farther"
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 15 Gel and 10 Torches. In-game tooltip 3% increased ranged damage\nContinuous flame streams reach 15% farther Stats Type Accessory Stage Early game Recipes Gel ×15, Torch ×10, Iron Bar ×6 Anvils — Used to craft Cinder Pressure Valve Pre-Hardmode bosses"
   },
   {
     "id": "item-flowing-gauntlet",
@@ -2658,7 +2658,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a melee and a summon weapon",
     "aliases": "流转的护手 Flowing Gauntlet",
     "moves": [],
-    "body": "In-game tooltip Counts as both a melee and a summon weapon\nLeft click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen\nRight click  Spend a boss's full Black Mist for an 8x sonic blast, even mid-combo"
+    "body": "In-game tooltip Counts as both a melee and a summon weapon\nLeft click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen\nRight click  Spend a boss's full Black Mist for an 8x sonic blast, even mid-combo Stats Type Weapon Class Melee + Summon Knockback 5 Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 5 gc Recipes Black Mist Essence ×15, Broken Restraint ×8, Feral Claws ×1 Anvils —"
   },
   {
     "id": "item-flying-dutchman-medal",
@@ -2703,7 +2703,7 @@ globalThis.wikiSearchIndex = [
     "description": "6% increased ranged, magic, and summon damage",
     "aliases": "黑洞发生者 Black Hole Generator",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Mother of Fog) in Expert or Master. In-game tooltip 6% increased ranged, magic, and summon damage\nPeriodically creates a black hole at the nearest enemy\nPulls in nearby non-boss enemies and bends friendly and hostile projectiles\nOnly one black hole can exist in the world"
+    "body": "Obtaining Guaranteed from Treasure Bag (Mother of Fog) in Expert or Master. In-game tooltip 6% increased ranged, magic, and summon damage\nPeriodically creates a black hole at the nearest enemy\nPulls in nearby non-boss enemies and bends friendly and hostile projectiles\nOnly one black hole can exist in the world Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 3 gc Obtained from Treasure Bag (Mother of Fog) Treasure bag"
   },
   {
     "id": "item-fog-mother-victory-bag",
@@ -2739,7 +2739,7 @@ globalThis.wikiSearchIndex = [
     "description": "A flowing four-step combo: down cut, rising cut, spin, sweep",
     "aliases": "缚雾镰 Fogthread Sickle",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Fog Mother. Four swings and soul reaping Repeated use chains four swings. Blade reach, sweep distance and hit width are now three times their previous size. The latter portion of the fourth swing can reap up to three eligible enemies for 4 seconds. Bosses, boss segments and oversized enemies cannot be reaped. Base damage remains 31; the four swings last 11, 11, 16 and 24 ticks. In-game tooltip A flowing four-step combo: down cut, rising cut, spin, sweep\nAll four swings have triple the blade reach and hit width\nThe final sweep reaps up to 3 souls that fight for 4 seconds\nReaps hostile targets with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies"
+    "body": "Obtaining Obtain it by defeating Fog Mother. Four swings and soul reaping Repeated use chains four swings. Blade reach, sweep distance and hit width are now three times their previous size. The latter portion of the fourth swing can reap up to three eligible enemies for 4 seconds. Bosses, boss segments and oversized enemies cannot be reaped. Base damage remains 31; the four swings last 11, 11, 16 and 24 ticks. In-game tooltip A flowing four-step combo: down cut, rising cut, spin, sweep\nAll four swings have triple the blade reach and hit width\nThe final sweep reaps up to 3 souls that fight for 4 seconds\nReaps hostile targets with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies Stats Type Weapon Class Melee + Summon Base damage 31 Knockback 3 Stage Pre-Hardmode bosses Rarity Green Value Sells for 1 gc Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-fourfold-knot",
@@ -2748,7 +2748,7 @@ globalThis.wikiSearchIndex = [
     "description": "14% increased damage and 32% increased movement speed",
     "aliases": "四色祈结 Fourfold Prayer Knot",
     "moves": [],
-    "body": "In-game tooltip 14% increased damage and 32% increased movement speed\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 16% additional damage for 3 seconds"
+    "body": "In-game tooltip 14% increased damage and 32% increased movement speed\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 16% additional damage for 3 seconds Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Obtained from Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag"
   },
   {
     "id": "item-fourfold-rite-greaves",
@@ -2757,7 +2757,7 @@ globalThis.wikiSearchIndex = [
     "description": "12% increased movement speed",
     "aliases": "四音朱袴 Fourfold Rite Hakama",
     "moves": [],
-    "body": "In-game tooltip 12% increased movement speed"
+    "body": "In-game tooltip 12% increased movement speed Stats Type Armor Stage Post-Plantera Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "item-fourfold-rite-mantle",
@@ -2766,7 +2766,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases armor penetration by 4",
     "aliases": "四音白衣 Fourfold Rite Kosode",
     "moves": [],
-    "body": "In-game tooltip Increases armor penetration by 4"
+    "body": "In-game tooltip Increases armor penetration by 4 Stats Type Armor Stage Post-Plantera Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "item-fourfold-rite-mask",
@@ -2775,7 +2775,7 @@ globalThis.wikiSearchIndex = [
     "description": "4.8% increased damage",
     "aliases": "四音发结 Fourfold Rite Ribbon",
     "moves": [],
-    "body": "In-game tooltip 4.8% increased damage"
+    "body": "In-game tooltip 4.8% increased damage Stats Type Armor Stage Post-Plantera Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "item-four-seasons-shield",
@@ -2793,7 +2793,7 @@ globalThis.wikiSearchIndex = [
     "description": "Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five",
     "aliases": "引狐铃 Foxfire Bell",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five\nAim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.\nThe foxfires set out in order once the line is full or a second after the last ring\nGold leads and pierces, leaving a coil of foxfire on enemies; later foxfire hits make it flare for extra damage\nViolet splits and seeks, jade drains life, crimson bursts in an area, azure pierces"
+    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five\nAim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.\nThe foxfires set out in order once the line is full or a second after the last ring\nGold leads and pierces, leaving a coil of foxfire on enemies; later foxfire hits make it flare for extra damage\nViolet splits and seeks, jade drains life, crimson bursts in an area, azure pierces Stats Type Weapon Class Magic + Summon Base damage 86 Knockback 2.5 Mana cost 9 Stage Post-Plantera Rarity Light Purple Value Sells for 4 gc Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-fusion-archive-chest",
@@ -2811,7 +2811,7 @@ globalThis.wikiSearchIndex = [
     "description": "+10% damage and +10 armor penetration",
     "aliases": "弱者之瞳 Gaze of the Weak",
     "moves": [],
-    "body": "In-game tooltip +10% damage and +10 armor penetration"
+    "body": "In-game tooltip +10% damage and +10 armor penetration Stats Type Accessory Stage Early Hardmode Expert item Yes Rarity Expert (rainbow) Value Sells for 6 gc Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag"
   },
   {
     "id": "item-gel-of-true-sight",
@@ -2820,7 +2820,7 @@ globalThis.wikiSearchIndex = [
     "description": "It sees where the walls are thin.",
     "aliases": "真视之胶 Gel of True Sight",
     "moves": [],
-    "body": "In-game tooltip It sees where the walls are thin."
+    "body": "In-game tooltip It sees where the walls are thin. Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 6 gc Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag Used to craft World-Eater's Iris Post-Plantera"
   },
   {
     "id": "item-gel-torch",
@@ -2829,7 +2829,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold to spray flames; uses gel",
     "aliases": "凝胶喷灯 Gel Torch",
     "moves": [],
-    "body": "In-game tooltip Hold to spray flames; uses gel\nIts pilot flame lights the area\nEnemies it burns to death have a 25% chance to return 1-2 gel"
+    "body": "In-game tooltip Hold to spray flames; uses gel\nIts pilot flame lights the area\nEnemies it burns to death have a 25% chance to return 1-2 gel Stats Type Weapon Class Ranged Knockback .5 Stage Early game Value Sells for 40 sc Recipes Gel ×30, Torch ×20, Iron Bar ×8 Anvils — Used to craft Hellfire Torch Pre-Hardmode bosses"
   },
   {
     "id": "item-golem-medal",
@@ -2847,7 +2847,7 @@ globalThis.wikiSearchIndex = [
     "description": "8% increased melee, ranged, magic, and summon damage",
     "aliases": "万律圣徽 Grand Sigil of All Laws",
     "moves": [],
-    "body": "In-game tooltip 8% increased melee, ranged, magic, and summon damage\nSwitching weapon classes grants the new class 10% more damage for 4 seconds"
+    "body": "In-game tooltip 8% increased melee, ranged, magic, and summon damage\nSwitching weapon classes grants the new class 10% more damage for 4 seconds Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Lunar Bar ×10, Fragment Solar ×3, Fragment Vortex ×3, Fragment Nebula ×3, Fragment Stardust ×3 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-gravel-shortsword",
@@ -2856,7 +2856,7 @@ globalThis.wikiSearchIndex = [
     "description": "Stab twice with a long thrust, then hurl the sword flat and straight",
     "aliases": "碎石短剑 Gravel Shortsword",
     "moves": [],
-    "body": "In-game tooltip Stab twice with a long thrust, then hurl the sword flat and straight\nA thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground\nRight click to immediately recall the thrown sword, damaging enemies on its way back\nThe combo resets after 1.5 seconds of inactivity or switching items"
+    "body": "In-game tooltip Stab twice with a long thrust, then hurl the sword flat and straight\nA thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground\nRight click to immediately recall the thrown sword, damaging enemies on its way back\nThe combo resets after 1.5 seconds of inactivity or switching items Stats Type Weapon Class Melee Knockback 2.5 Stage Early game Rarity White Value Sells for 40 cc Recipes Stone Block ×12, Wood ×8 Work Benches —"
   },
   {
     "id": "item-great-chasm-maul",
@@ -2865,7 +2865,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a melee and ranged weapon",
     "aliases": "巨壑榔头锤 Great Chasm Maul",
     "moves": [],
-    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones"
+    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones Stats Type Weapon Class Melee + Ranged Knockback 12 Bonus crit 8% Stage Post-Plantera Rarity Lime Value Sells for 15 gc Recipes Pwnhammer ×1, Chlorophyte Bar ×18, Hallowed Bar ×20, Soulof Might ×15 Mythril Anvil —"
   },
   {
     "id": "item-great-roar",
@@ -2874,7 +2874,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants immunity to Silence. Inherits the Roarer's abilities, increases its roar radius by 20%, and frightens enemies including bosses for 2 seconds",
     "aliases": "巨吼 Great Roar",
     "moves": [],
-    "body": "In-game tooltip Grants immunity to Silence. Inherits the Roarer's abilities, increases its roar radius by 20%, and frightens enemies including bosses for 2 seconds"
+    "body": "In-game tooltip Grants immunity to Silence. Inherits the Roarer's abilities, increases its roar radius by 20%, and frightens enemies including bosses for 2 seconds Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 3 gc"
   },
   {
     "id": "item-greenheart-rib-clasp",
@@ -2883,7 +2883,7 @@ globalThis.wikiSearchIndex = [
     "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%",
     "aliases": "青心合萼扣 Greenheart Calyx Clasp",
     "moves": [],
-    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%\n8-second cooldown\n“The calyx shuts over the heart and opens slowly on the next breath.”"
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%\n8-second cooldown\n“The calyx shuts over the heart and opens slowly on the next breath.” Stats Type Accessory Stage Post-Plantera"
   },
   {
     "id": "item-guardian-decor",
@@ -2910,7 +2910,7 @@ globalThis.wikiSearchIndex = [
     "description": "+14 defense and +7% damage reduction",
     "aliases": "守护者伺服器 Guardian Servo",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Guardian) in Expert or Master. In-game tooltip +14 defense and +7% damage reduction"
+    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Guardian) in Expert or Master. In-game tooltip +14 defense and +7% damage reduction Stats Type Accessory Stage Post-Mechs Value Sells for 3 gc"
   },
   {
     "id": "item-guardian-trophy",
@@ -2937,7 +2937,7 @@ globalThis.wikiSearchIndex = [
     "description": "During the Pumpkin Moon, Scarecrows, Splinterlings and Hellhounds deal no contact damage to you",
     "aliases": "南瓜戏班面具 Harvest Understudy Mask",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Pumpking) in Expert or Master. In-game tooltip During the Pumpkin Moon, Scarecrows, Splinterlings and Hellhounds deal no contact damage to you\nAttacking and landing hits leave your disguise intact"
+    "body": "Obtaining Guaranteed from Treasure Bag (Pumpking) in Expert or Master. In-game tooltip During the Pumpkin Moon, Scarecrows, Splinterlings and Hellhounds deal no contact damage to you\nAttacking and landing hits leave your disguise intact Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Pumpking) Treasure bag"
   },
   {
     "id": "item-heartbreak",
@@ -2946,7 +2946,7 @@ globalThis.wikiSearchIndex = [
     "description": "20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips",
     "aliases": "断肠 Heartbreak",
     "moves": [],
-    "body": "Obtaining Guaranteed from the Treasure Bag (Summer, the Eulogizer) in Expert or Master; unavailable as a Classic drop. Effect +20% damage to melee weapon contact, ammunition other than bullets and arrows, damage over time inflicted by attacks, sentries and whips. Ordinary detached sword beams and regular minions are excluded. True Sight Gel’s effect becomes 2.5×. Each successful hit you take adds 10 damage to later hits, up to 50 extra damage. Unequipping it or dying clears the penalty. The flower’s central eye sheds bloody tears in a 48-frame animation. In-game tooltip 20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips\nEach hit you take adds 10 damage to the next one, up to 50 extra damage\nUnequipping this accessory or dying clears the extra damage\nMultiplies Gel of True Sight's damage bonuses by 2.5"
+    "body": "Obtaining Guaranteed from the Treasure Bag (Summer, the Eulogizer) in Expert or Master; unavailable as a Classic drop. Effect +20% damage to melee weapon contact, ammunition other than bullets and arrows, damage over time inflicted by attacks, sentries and whips. Ordinary detached sword beams and regular minions are excluded. True Sight Gel’s effect becomes 2.5×. Each successful hit you take adds 10 damage to later hits, up to 50 extra damage. Unequipping it or dying clears the penalty. The flower’s central eye sheds bloody tears in a 48-frame animation. In-game tooltip 20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips\nEach hit you take adds 10 damage to the next one, up to 50 extra damage\nUnequipping this accessory or dying clears the extra damage\nMultiplies Gel of True Sight's damage bonuses by 2.5 Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag"
   },
   {
     "id": "item-heart-of-permafrost",
@@ -2955,7 +2955,7 @@ globalThis.wikiSearchIndex = [
     "description": "Oath of Deep Winter's effects work in any environment",
     "aliases": "永冻之心 Heart of Permafrost",
     "moves": [],
-    "body": "In-game tooltip Oath of Deep Winter's effects work in any environment\nEnemies frozen by the Heart take 20% more damage"
+    "body": "In-game tooltip Oath of Deep Winter's effects work in any environment\nEnemies frozen by the Heart take 20% more damage Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Oath of Deep Winter ×1, Lunar Bar ×8, Fragment Stardust ×8 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-hellbound-rib-clasp",
@@ -2964,7 +2964,7 @@ globalThis.wikiSearchIndex = [
     "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%",
     "aliases": "狱铆护肋扣 Hell-Riveted Rib Clasp",
     "moves": [],
-    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%\n10-second cooldown\n“The first blow of the Pwnhammer sealed the last seam in the bone.”"
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%\n10-second cooldown\n“The first blow of the Pwnhammer sealed the last seam in the bone.” Stats Type Accessory Stage Early Hardmode"
   },
   {
     "id": "item-hellfire-torch",
@@ -2973,7 +2973,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold to spray flames; uses gel",
     "aliases": "狱焰喷灯 Hellfire Torch",
     "moves": [],
-    "body": "In-game tooltip Hold to spray flames; uses gel\nThe flame drips molten slag that pools into sticky fire for 2 seconds"
+    "body": "In-game tooltip Hold to spray flames; uses gel\nThe flame drips molten slag that pools into sticky fire for 2 seconds Stats Type Weapon Class Ranged Knockback .5 Stage Pre-Hardmode bosses Recipes Gel Torch ×1, Hellstone Bar ×12 Anvils —"
   },
   {
     "id": "item-hellforged-tide-cannon-collar",
@@ -2982,7 +2982,7 @@ globalThis.wikiSearchIndex = [
     "description": "Handheld cannonballs rebound once from a steep ground impact and leave a burning pool",
     "aliases": "熔渣坩炉 Slag Crucible",
     "moves": [],
-    "body": "In-game tooltip Handheld cannonballs rebound once from a steep ground impact and leave a burning pool\n10% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+    "body": "In-game tooltip Handheld cannonballs rebound once from a steep ground impact and leave a burning pool\n10% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus Stats Type Accessory Stage Pre-Hardmode bosses Recipes Tidecut Fin ×1, Hellstone Bar ×8, Obsidian ×6 Anvils — Used to craft Temple Breach Wedge Post-Plantera"
   },
   {
     "id": "item-hellstone-mortar",
@@ -2991,7 +2991,7 @@ globalThis.wikiSearchIndex = [
     "description": "Lobs shells over obstacles with a wider blast on impact",
     "aliases": "狱石迫击炮 Hellstone Mortar",
     "moves": [],
-    "body": "In-game tooltip Lobs shells over obstacles with a wider blast on impact\nShells drip molten slag in flight that briefly pools and burns on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box"
+    "body": "In-game tooltip Lobs shells over obstacles with a wider blast on impact\nShells drip molten slag in flight that briefly pools and burns on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box Stats Type Weapon Class Ranged Stage Pre-Hardmode bosses Recipes Ironbound Hand Cannon ×1, Hellstone Bar ×12 Anvils —"
   },
   {
     "id": "item-heterogeneous-arsenal",
@@ -3000,7 +3000,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hits with a multiform weapon can deploy an armament from an unused class",
     "aliases": "异构兵装 Heterogeneous Arsenal",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Creation No. 99 · Dorothy’s Arsenal. In-game tooltip Hits with a multiform weapon can deploy an armament from an unused class\nThe armament uses that class’s bonuses and your held weapon’s base damage\n“There is no need to leave those weapons idle.” — A. C. Dorothy"
+    "body": "Obtaining Obtain it by defeating Creation No. 99 · Dorothy’s Arsenal. In-game tooltip Hits with a multiform weapon can deploy an armament from an unused class\nThe armament uses that class’s bonuses and your held weapon’s base damage\n“There is no need to leave those weapons idle.” — A. C. Dorothy Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 3 gc Obtained from Arsenal Controller Drop or reward Treasure Bag (Dorothy’s Mechanical Arsenal) Treasure bag Used to craft Trinity Protocol Post-Mechs"
   },
   {
     "id": "item-holo-lens-shard",
@@ -3018,7 +3018,7 @@ globalThis.wikiSearchIndex = [
     "description": "11% increased true melee blade damage",
     "aliases": "蜜房折脊护手 Honeycell Guard",
     "moves": [],
-    "body": "In-game tooltip 11% increased true melee blade damage\nBlade hits grant 4 defense for 3 seconds\n“The hexagonal cells fold inward one at a time under pressure.”"
+    "body": "In-game tooltip 11% increased true melee blade damage\nBlade hits grant 4 defense for 3 seconds\n“The hexagonal cells fold inward one at a time under pressure.” Stats Type Accessory Stage Pre-Hardmode bosses"
   },
   {
     "id": "item-honeythorn-hilt",
@@ -3027,7 +3027,7 @@ globalThis.wikiSearchIndex = [
     "description": "15% increased true melee blade damage",
     "aliases": "蜜蜡尖棘护手 Waxthorn Guard",
     "moves": [],
-    "body": "In-game tooltip 15% increased true melee blade damage\n“Set the stingers between the plates while the wax is warm.”"
+    "body": "In-game tooltip 15% increased true melee blade damage\n“Set the stingers between the plates while the wax is warm.” Stats Type Accessory Stage Pre-Hardmode bosses"
   },
   {
     "id": "item-human-cannon",
@@ -3045,7 +3045,7 @@ globalThis.wikiSearchIndex = [
     "description": "6.4% increased damage",
     "aliases": "百魂灯 Hundred-Soul Lantern",
     "moves": [],
-    "body": "In-game tooltip 6.4% increased damage\nIncreases armor penetration by 4"
+    "body": "In-game tooltip 6.4% increased damage\nIncreases armor penetration by 4 Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 4 gc Recipes Condensed Soul ×20, Unreturning Silk ×4, Ectoplasm ×8 Mythril Anvil After Plantera Used to craft Prayer of the Eight Million Post-Moon Lord"
   },
   {
     "id": "item-hushforge",
@@ -3054,7 +3054,7 @@ globalThis.wikiSearchIndex = [
     "description": "Combines the Silencer and Thundering Engine. The silence field closes for 66 seconds after taking damage",
     "aliases": "寂响熔炉 Hushforge",
     "moves": [],
-    "body": "In-game tooltip Combines the Silencer and Thundering Engine. The silence field closes for 66 seconds after taking damage\nColliding with an enemy at full horizontal charge leaves tar on the ground for 2 seconds\nThe tar slows enemies and deals 30 base damage per second, scaling with generic damage"
+    "body": "In-game tooltip Combines the Silencer and Thundering Engine. The silence field closes for 66 seconds after taking damage\nColliding with an enemy at full horizontal charge leaves tar on the ground for 2 seconds\nThe tar slows enemies and deals 30 base damage per second, scaling with generic damage Stats Type Accessory Stage Early Hardmode Rarity Light Red Value Sells for 5 gc Recipes The Silencer ×1, Hellstone Bar ×10, Black Mist Essence ×8, Broken Restraint ×13 Tinkerers Workbench Hardmode Used to craft Null-Noise Reactor Post-Plantera"
   },
   {
     "id": "item-ice-queen-medal",
@@ -3099,7 +3099,7 @@ globalThis.wikiSearchIndex = [
     "description": "Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds",
     "aliases": "不摧之方舟，苟利希塔拉的设想 Indomitable Ark, Gori‘xitara's Design",
     "moves": [],
-    "body": "Obtaining Awarded on a Classic victory against Autonomous Creation · Sky Leviathan. In Expert or Master, open its treasure bag. In-game tooltip Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds\nWhen protection ends, gain 1 shield point per 1,000 damage dealt during that time\nWhile equipped, a hit that breaks any shield with hit points is fully absorbed\n“My thanks for his legacy.” — Dr. Aliena Dorothy"
+    "body": "Obtaining Awarded on a Classic victory against Autonomous Creation · Sky Leviathan. In Expert or Master, open its treasure bag. In-game tooltip Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds\nWhen protection ends, gain 1 shield point per 1,000 damage dealt during that time\nWhile equipped, a hit that breaks any shield with hit points is fully absorbed\n“My thanks for his legacy.” — Dr. Aliena Dorothy Stats Type Accessory Stage Post-Moon Lord Expert item Yes Rarity Red Value Sells for 5 gc Obtained from The Autonomous Leviathan Drop or reward Treasure Bag (Autonomous Leviathan) Treasure bag"
   },
   {
     "id": "item-iron-edgeguard",
@@ -3108,7 +3108,7 @@ globalThis.wikiSearchIndex = [
     "description": "3% increased melee damage",
     "aliases": "磨锋护指 Iron Edgeguard",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 5 Iron or Lead Bars, 12 Stone Blocks and 10 wood. In-game tooltip 3% increased melee damage\n8% increased melee attack speed\n4 melee armor penetration"
+    "body": "Obtaining At an Iron or Lead Anvil: 5 Iron or Lead Bars, 12 Stone Blocks and 10 wood. In-game tooltip 3% increased melee damage\n8% increased melee attack speed\n4 melee armor penetration Stats Type Accessory Stage Early game Recipes Stone Block ×12, Iron Bar ×5, Wood ×10 Anvils — Used to craft Bone Edgeguard Pre-Hardmode bosses"
   },
   {
     "id": "item-iron-field-cannon",
@@ -3117,7 +3117,7 @@ globalThis.wikiSearchIndex = [
     "description": "Fires a low-arc shell that bursts on impact",
     "aliases": "铁箍手炮 Ironbound Hand Cannon",
     "moves": [],
-    "body": "In-game tooltip Fires a low-arc shell that bursts on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box\nStandard cannonballs can be crafted at an anvil from stone and iron or lead"
+    "body": "In-game tooltip Fires a low-arc shell that bursts on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box\nStandard cannonballs can be crafted at an anvil from stone and iron or lead Stats Type Weapon Class Ranged Stage Early game Recipes Iron Bar ×8, Wood ×10 Anvils — Used to craft Hellstone Mortar Pre-Hardmode bosses"
   },
   {
     "id": "item-iron-scattershot-tip",
@@ -3126,7 +3126,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases ranged damage by 3%",
     "aliases": "铁霰弹头 Iron Scattershot Tip",
     "moves": [],
-    "body": "In-game tooltip Increases ranged damage by 3%\nBullets fired by guns can pierce one additional enemy\nEach different enemy pierced increases that bullet's subsequent hit damage by 10%, up to 2 stacks"
+    "body": "In-game tooltip Increases ranged damage by 3%\nBullets fired by guns can pierce one additional enemy\nEach different enemy pierced increases that bullet's subsequent hit damage by 10%, up to 2 stacks Stats Type Accessory Stage Early game Rarity Blue Value Sells for 25 sc Recipes Musket Ball ×25, Iron Bar ×8 Anvils — Used to craft Armorbreaker Core Early Hardmode"
   },
   {
     "id": "item-kagura-bell",
@@ -3135,7 +3135,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click to ring a purifying wave through up to three enemies; costs 8 mana",
     "aliases": "神乐铃 Kagura Bell",
     "moves": [],
-    "body": "In-game tooltip Left-click to ring a purifying wave through up to three enemies; costs 8 mana\nHits leave an Echo, up to 3 stacks, fading after 4 seconds\nRight-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels\nRelease deals 100% base damage plus 60% per stack; 1-second cooldown\nFound in the Huan Yue Shrine donation chest"
+    "body": "In-game tooltip Left-click to ring a purifying wave through up to three enemies; costs 8 mana\nHits leave an Echo, up to 3 stacks, fading after 4 seconds\nRight-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels\nRelease deals 100% base damage plus 60% per stack; 1-second cooldown\nFound in the Huan Yue Shrine donation chest Stats Type Weapon Class Magic Base damage 28 Knockback 2 Mana cost 8 Stage Early Hardmode Rarity Orange Value Sells for 2 gc"
   },
   {
     "id": "item-king-slime-medal",
@@ -3180,7 +3180,7 @@ globalThis.wikiSearchIndex = [
     "description": "Lights up to 12 tiles ahead of you while equipped",
     "aliases": "巡检探灯 Survey Lamp",
     "moves": [],
-    "body": "In-game tooltip Lights up to 12 tiles ahead of you while equipped\n+\t\t\t\t\tWorks underwater; solids block the beam"
+    "body": "In-game tooltip Lights up to 12 tiles ahead of you while equipped\n+\t\t\t\t\tWorks underwater; solids block the beam Stats Type Accessory Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 35 sc Recipes Survey Drone Optical Core ×2, Lens ×1, Iron Bar ×4 Anvils — Used to craft Abyssal Cartograph Pre-Hardmode bosses"
   },
   {
     "id": "item-letter-from-the-eclipse",
@@ -3189,7 +3189,7 @@ globalThis.wikiSearchIndex = [
     "description": "Stores up to 400 brightness and grants +0.48% damage per 10 points",
     "aliases": "蚀日来信 Letter from the Eclipse",
     "moves": [],
-    "body": "In-game tooltip Stores up to 400 brightness and grants +0.48% damage per 10 points\nBrightness does not fade during an eclipse\nAt full brightness, grants another +6.4% damage and calls a magic storm on hit\nThe storm jumps once to a second nearby enemy"
+    "body": "In-game tooltip Stores up to 400 brightness and grants +0.48% damage per 10 points\nBrightness does not fade during an eclipse\nAt full brightness, grants another +6.4% damage and calls a magic storm on hit\nThe storm jumps once to a second nearby enemy Stats Type Accessory Stage Post-Mechs Recipes Token of Grief ×1, Memorial Petal ×8, Broken Hero Sword ×1, Soulof Light ×15 Mythril Anvil Special condition Used to craft Elegy of Endless Day Post-Moon Lord"
   },
   {
     "id": "item-leviathan-medal",
@@ -3234,7 +3234,7 @@ globalThis.wikiSearchIndex = [
     "description": "Aim at one of your sentries and press again to summon its copy nearby",
     "aliases": "活根吊架 Living Root Harness",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Everscream) in Expert or Master. Use Use F7 to select your sentry near the cursor, then press it again to copy the sentry without spending a slot. In-game tooltip Aim at one of your sentries and press again to summon its copy nearby\nEach sentry can be copied once. Copies attack on their own and use no sentry slots"
+    "body": "Obtaining Guaranteed from Treasure Bag (Everscream) in Expert or Master. Use Use F7 to select your sentry near the cursor, then press it again to copy the sentry without spending a slot. In-game tooltip Aim at one of your sentries and press again to summon its copy nearby\nEach sentry can be copied once. Copies attack on their own and use no sentry slots Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Everscream) Treasure bag"
   },
   {
     "id": "item-lunar-cannon-collar",
@@ -3243,7 +3243,7 @@ globalThis.wikiSearchIndex = [
     "description": "Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction",
     "aliases": "月引陀螺 Moonseeker Gyroscope",
     "moves": [],
-    "body": "In-game tooltip Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction\nPierces two extra enemies\n18% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+    "body": "In-game tooltip Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction\nPierces two extra enemies\n18% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus Stats Type Accessory Stage Post-Moon Lord Recipes Temple Breach Wedge ×1, Lunar Bar ×8, Fragment Vortex ×10 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-lunatic-cultist-medal",
@@ -3270,7 +3270,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a summon and a magic weapon",
     "aliases": "少女的彩蛋加农炮 Maiden's Egg Cannon",
     "moves": [],
-    "body": "In-game tooltip Counts as both a summon and a magic weapon\nLeft click  Spend all mana on a sentry with a landing blast and auto-fire\nMore mana loads stronger shells\nRight click nearby  Kick with any item held to fire faster at the visible enemy with the most current life"
+    "body": "In-game tooltip Counts as both a summon and a magic weapon\nLeft click  Spend all mana on a sentry with a landing blast and auto-fire\nMore mana loads stronger shells\nRight click nearby  Kick with any item held to fire faster at the visible enemy with the most current life Stats Type Weapon Class Magic + Summon Base damage 59 Knockback 4.5 Stage Early Hardmode Rarity Light Red Value Sells for 5 gc Recipes Black Mist Essence ×12, Broken Restraint ×6, Hellstone Bar ×12, Pink Gel ×20, Silk ×8 Anvils —"
   },
   {
     "id": "item-mana-addled-dragon-queen",
@@ -3279,7 +3279,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both",
     "aliases": "魔瘾龙后·瓦塞奈迦娜 Mana-Addled Dragon Queen · Wassenaga",
     "moves": [],
-    "body": "Obtaining After Golem, use a Laser Rifle, Heat Ray, 10 Spectre Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both\nBolts ignore immunity frames but each deals at most 3 hits\nMana Addiction: a bolt hit drinks one mana potion from your inventory for a stack (up to 20, at most one per 0.5 s)\nThe dragon queen fires a bolt of her own with each shot (35% of its damage)\nWhen you run out of mana while firing, if you hit an enemy in the last 3 seconds,\nyour mana is fully restored and you gain a 6 second burst of +30% fire rate plus 4% per stack, up to +110% total (shots also cost that much more mana, and running dry during the burst refills again at once)"
+    "body": "Obtaining After Golem, use a Laser Rifle, Heat Ray, 10 Spectre Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both\nBolts ignore immunity frames but each deals at most 3 hits\nMana Addiction: a bolt hit drinks one mana potion from your inventory for a stack (up to 20, at most one per 0.5 s)\nThe dragon queen fires a bolt of her own with each shot (35% of its damage)\nWhen you run out of mana while firing, if you hit an enemy in the last 3 seconds,\nyour mana is fully restored and you gain a 6 second burst of +30% fire rate plus 4% per stack, up to +110% total (shots also cost that much more mana, and running dry during the burst refills again at once) Stats Type Weapon Class Magic Base damage 48 Knockback 2 Mana cost 6 Stage Post-Plantera Rarity Yellow Value Sells for 12 gc Recipes Laser Rifle ×1, Heat Ray ×1, Clockwork Prototype ×1, Spectre Bar ×10, Beetle Husk ×6 Mythril Anvil After Golem"
   },
   {
     "id": "item-many-lives",
@@ -3288,7 +3288,7 @@ globalThis.wikiSearchIndex = [
     "description": "Prevent death and restore full life when you would die",
     "aliases": "多命者 One with many lives",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Chief of the Night Parade) in Expert or Master. In-game tooltip Prevent death and restore full life when you would die\nCan trigger once per life\nHealing potions restore 50% more life and apply half the Potion Sickness duration"
+    "body": "Obtaining Guaranteed from Treasure Bag (Chief of the Night Parade) in Expert or Master. In-game tooltip Prevent death and restore full life when you would die\nCan trigger once per life\nHealing potions restore 50% more life and apply half the Potion Sickness duration Stats Type Accessory Stage Post-Plantera Value Sells for 3 gc Obtained from Treasure Bag (Chief of the Night Parade) Treasure bag"
   },
   {
     "id": "item-martian-gravity-spool",
@@ -3297,7 +3297,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold Down while falling to brake and store downward momentum",
     "aliases": "火星重力线轴 Martian Gravity Spool",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Martian Saucer) in Expert or Master. Use Hold Down while falling to store momentum, then release it and double-tap a direction to launch. In-game tooltip Hold Down while falling to brake and store downward momentum\nRelease Down to keep your charge, then double-tap one direction to launch against gravity\nRecharges on solid ground. Disabled on mounts, hooks, ropes and in water"
+    "body": "Obtaining Guaranteed from Treasure Bag (Martian Saucer) in Expert or Master. Use Hold Down while falling to store momentum, then release it and double-tap a direction to launch. In-game tooltip Hold Down while falling to brake and store downward momentum\nRelease Down to keep your charge, then double-tap one direction to launch against gravity\nRecharges on solid ground. Disabled on mounts, hooks, ropes and in water Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Martian Saucer) Treasure bag"
   },
   {
     "id": "item-martian-saucer-medal",
@@ -3324,7 +3324,7 @@ globalThis.wikiSearchIndex = [
     "description": "A sigh escapes from behind the mask",
     "aliases": "面隐祭面 Veiled Festival Mask",
     "moves": [],
-    "body": "In-game tooltip A sigh escapes from behind the mask"
+    "body": "In-game tooltip A sigh escapes from behind the mask Stats Type Armor Stage Early Hardmode Rarity Pink Value Sells for 1 gc Recipes Condensed Soul ×12, Broken Mask ×3 Mythril Anvil —"
   },
   {
     "id": "item-mechdusa-medal",
@@ -3360,7 +3360,7 @@ globalThis.wikiSearchIndex = [
     "description": "Replaces shots from native melee forms with a cloud of cherry-blossom petals",
     "aliases": "巫女的尘掸 Miko's Duster",
     "moves": [],
-    "body": "In-game tooltip Replaces shots from native melee forms with a cloud of cherry-blossom petals\nThe cloud deals 27.5% of weapon damage, and the bloom deals 75% of the cloud's damage\nThe cloud blossoms at the far end. Each phase can hit an enemy up to 9 times and ignores defense\nPetal hits do not trigger follow-up attacks from cross-class accessories"
+    "body": "In-game tooltip Replaces shots from native melee forms with a cloud of cherry-blossom petals\nThe cloud deals 27.5% of weapon damage, and the bloom deals 75% of the cloud's damage\nThe cloud blossoms at the far end. Each phase can hit an enemy up to 9 times and ignores defense\nPetal hits do not trigger follow-up attacks from cross-class accessories Stats Type Accessory Stage Early Hardmode Rarity Pink Value Sells for 2 gc"
   },
   {
     "id": "item-miko-hairpin",
@@ -3369,7 +3369,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips",
     "aliases": "巫女的发簪 Miko's Hairpin",
     "moves": [],
-    "body": "In-game tooltip Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips\nSummons using the extra slots vanish immediately when you stop holding a summon weapon or unequip the hairpin"
+    "body": "In-game tooltip Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips\nSummons using the extra slots vanish immediately when you stop holding a summon weapon or unequip the hairpin Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 4 gc"
   },
   {
     "id": "item-miko-heart",
@@ -3378,7 +3378,7 @@ globalThis.wikiSearchIndex = [
     "description": "A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells",
     "aliases": "巫女之心 Miko's Heart",
     "moves": [],
-    "body": "In-game tooltip A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells\nGain a spiritual surge every 8 seconds, each granting 12% magic damage\nSurges grant damage only while you hold a pure magic weapon (hybrid weapons do not count)\nEach active surge fades over 6 accumulated seconds, even when you are not attacking\nHolding anything else stores surges and suspends their damage bonus\nSurge damage bonuses add together, up to 3 surges at once\nUnequipping, dying or entering a world clears surges and resets the cycle"
+    "body": "In-game tooltip A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells\nGain a spiritual surge every 8 seconds, each granting 12% magic damage\nSurges grant damage only while you hold a pure magic weapon (hybrid weapons do not count)\nEach active surge fades over 6 accumulated seconds, even when you are not attacking\nHolding anything else stores surges and suspends their damage bonus\nSurge damage bonuses add together, up to 3 surges at once\nUnequipping, dying or entering a world clears surges and resets the cycle Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc"
   },
   {
     "id": "item-mist-general-medal",
@@ -3414,7 +3414,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a melee and a magic weapon",
     "aliases": "如月之华 Moon Bloom",
     "moves": [],
-    "body": "Obtaining At an Ancient Manipulator: 15 Souls of Light, 15 Souls of Night, 15 Black Mist Essence, 2 Otherphase Fragments, a True Night’s Edge, 10 Hallowed Bars and 12 Luminite Bars. In-game tooltip Counts as both a melee and a magic weapon\nLeft click  Finish a four-stage combo to gain an imprint"
+    "body": "Obtaining At an Ancient Manipulator: 15 Souls of Light, 15 Souls of Night, 15 Black Mist Essence, 2 Otherphase Fragments, a True Night’s Edge, 10 Hallowed Bars and 12 Luminite Bars. In-game tooltip Counts as both a melee and a magic weapon\nLeft click  Finish a four-stage combo to gain an imprint Stats Type Weapon Class Melee + Magic Base damage 317 Knockback 5 Stage Post-Moon Lord Rarity Red Value Sells for 12 gc Recipes Soulof Light ×15, Soulof Night ×15, Black Mist Essence ×15, Otherphase Fragment ×2, True Nights Edge ×1, Hallowed Bar ×10, Lunar Bar ×12 Lunar Crafting Station —"
   },
   {
     "id": "item-moon-lord-medal",
@@ -3432,7 +3432,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons a moonwatch spirit that flies in close to its target",
     "aliases": "月巡灯 Moonwatch Lantern",
     "moves": [],
-    "body": "Obtaining After Moon Lord, use Returning Vow Lantern, 6 Unreturning Silk, 10 Luminite Bars and 10 Stardust Fragments at an Ancient Manipulator. In-game tooltip Summons a moonwatch spirit that flies in close to its target\nIt fires a crescent, a half moon and a full moon bolt, each stronger than the last"
+    "body": "Obtaining After Moon Lord, use Returning Vow Lantern, 6 Unreturning Silk, 10 Luminite Bars and 10 Stardust Fragments at an Ancient Manipulator. In-game tooltip Summons a moonwatch spirit that flies in close to its target\nIt fires a crescent, a half moon and a full moon bolt, each stronger than the last Stats Type Weapon Class Summon Knockback 2 Mana cost 10 Stage Post-Moon Lord Value Sells for 2 gc Recipes Returning Vow Lantern ×1, Unreturning Silk ×6, Lunar Bar ×10, Fragment Stardust ×10 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-mourning-wood-medal",
@@ -3459,7 +3459,7 @@ globalThis.wikiSearchIndex = [
     "description": "Jump higher and jump twice more in midair",
     "aliases": "食人魔蹦地靴 Ogre Stomp Boots",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Ogre) in Expert or Master. In-game tooltip Jump higher and jump twice more in midair\nLand to send out a shockwave. A longer fall from your peak increases its damage and reach"
+    "body": "Obtaining Guaranteed from Treasure Bag (Ogre) in Expert or Master. In-game tooltip Jump higher and jump twice more in midair\nLand to send out a shockwave. A longer fall from your peak increases its damage and reach Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Ogre) Treasure bag"
   },
   {
     "id": "item-nebula-pillar-medal",
@@ -3504,7 +3504,7 @@ globalThis.wikiSearchIndex = [
     "description": "Your damage over time is dealt instantly when applied. Every application stacks",
     "aliases": "星云瘟疫 Nebula Plague",
     "moves": [],
-    "body": "Obtaining Open the Treasure Bag (Nebula Pillar) in Expert or Master. In-game tooltip Your damage over time is dealt instantly when applied. Every application stacks\nMagic hits inflict Nebula Wither for 5 seconds, increasing damage over time taken by 25%\nWorks in Expert and Master worlds"
+    "body": "Obtaining Open the Treasure Bag (Nebula Pillar) in Expert or Master. In-game tooltip Your damage over time is dealt instantly when applied. Every application stacks\nMagic hits inflict Nebula Wither for 5 seconds, increasing damage over time taken by 25%\nWorks in Expert and Master worlds Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Celestial Pillar Bag Loot Treasure bag"
   },
   {
     "id": "item-nebula-sentry-relic",
@@ -3513,7 +3513,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 3.",
     "aliases": "星云突触 Nebula Synapse",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3 Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
   },
   {
     "id": "item-nebula-starwell-ring",
@@ -3522,7 +3522,7 @@ globalThis.wikiSearchIndex = [
     "description": "8% increased magic damage",
     "aliases": "星云凝星指环 Nebula Starwell Ring",
     "moves": [],
-    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Oculus Starwell Ring, 6 Hallowed Bars, and 12 Nebula Fragments at an Ancient Manipulator. In-game tooltip 8% increased magic damage\n10% increased magic critical strike chance\nMagic weapons use 20% less mana"
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Oculus Starwell Ring, 6 Hallowed Bars, and 12 Nebula Fragments at an Ancient Manipulator. In-game tooltip 8% increased magic damage\n10% increased magic critical strike chance\nMagic weapons use 20% less mana Stats Type Accessory Stage Pillars and Tiandan"
   },
   {
     "id": "item-night-parade-knot",
@@ -3531,7 +3531,7 @@ globalThis.wikiSearchIndex = [
     "description": "+5% magic damage and +5% summon damage. Reduces mana cost by 8%.",
     "aliases": "狐火夜行结 Foxfire Knot",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip +5% magic damage and +5% summon damage. Reduces mana cost by 8%."
+    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip +5% magic damage and +5% summon damage. Reduces mana cost by 8%. Stats Type Accessory Stage Post-Plantera Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-nitro-fire",
@@ -3540,7 +3540,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a magic and a ranged weapon",
     "aliases": "硝火 Nitrofire",
     "moves": [],
-    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors\nHold right click  Spend mana for stronger flames and better meteor odds, even mid-stream"
+    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors\nHold right click  Spend mana for stronger flames and better meteor odds, even mid-stream Stats Type Weapon Class Ranged + Magic Knockback 1.5 Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 5 gc Recipes Black Mist Essence ×12, Broken Restraint ×6, Slime Gun ×1, Hellstone Bar ×12, Pink Gel ×20 Anvils — Used to craft Dragon's Breath · Sinking Sundial Post-Plantera"
   },
   {
     "id": "item-northern-courage",
@@ -3549,7 +3549,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies",
     "aliases": "北境勇气 Northern Courage",
     "moves": [],
-    "body": "In-game tooltip Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies\nYour next native melee attack deals 25% more damage; does not stack and is consumed even on a miss\nUnequipping or dying removes the charge"
+    "body": "In-game tooltip Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies\nYour next native melee attack deals 25% more damage; does not stack and is consumed even on a miss\nUnequipping or dying removes the charge Stats Type Accessory Stage Early game Rarity Blue Value Sells for 10 sc Recipes Ice Block ×20, Snow Block ×10, Iron Bar ×6 Work Benches — Used to craft Oath of Deep Winter Post-Plantera"
   },
   {
     "id": "item-null-noise-reactor",
@@ -3558,7 +3558,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits the Hushforge's effects and expands the silence field to a 10-tile radius",
     "aliases": "零噪反应堆 Null-Noise Reactor",
     "moves": [],
-    "body": "In-game tooltip Inherits the Hushforge's effects and expands the silence field to a 10-tile radius\nTaking damage halves the field radius for 66 seconds\nAbsorbs hostile projectiles after 1 second in the field, up to one every half second\nEach absorb adds 10 percentage points to both movement bonuses, up to their caps"
+    "body": "In-game tooltip Inherits the Hushforge's effects and expands the silence field to a 10-tile radius\nTaking damage halves the field radius for 66 seconds\nAbsorbs hostile projectiles after 1 second in the field, up to one every half second\nEach absorb adds 10 percentage points to both movement bonuses, up to their caps Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 5 gc Recipes Hushforge ×1, Chlorophyte Bar ×10, Black Mist Essence ×15, Broken Restraint ×10 Mythril Anvil After Martian Madness Used to craft Blacktide Drive Core Post-Moon Lord"
   },
   {
     "id": "item-oath-of-deep-winter",
@@ -3567,7 +3567,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Northern Courage",
     "aliases": "凛冬之誓 Oath of Deep Winter",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Northern Courage\nGrants 8 defense and 10% movement speed in Snow biomes or at the surface during Frost Moon\nWhile active, hits have a 15% chance to freeze non-boss enemies for one second"
+    "body": "In-game tooltip Retains the effects of Northern Courage\nGrants 8 defense and 10% movement speed in Snow biomes or at the surface during Frost Moon\nWhile active, hits have a 15% chance to freeze non-boss enemies for one second Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 5 gc Recipes Northern Courage ×1, Frost Core ×3, Soulof Light ×10 Mythril Anvil Special condition Used to craft Heart of Permafrost Post-Moon Lord"
   },
   {
     "id": "item-oculus-starwell-ring",
@@ -3576,7 +3576,7 @@ globalThis.wikiSearchIndex = [
     "description": "5% increased magic damage",
     "aliases": "星瞳指环 Oculus Starwell Ring",
     "moves": [],
-    "body": "Obtaining After the Eye of Cthulhu, use Starwell Ring, 2 Lenses and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip 5% increased magic damage\n7% increased magic critical strike chance\nMagic weapons use 15% less mana"
+    "body": "Obtaining After the Eye of Cthulhu, use Starwell Ring, 2 Lenses and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip 5% increased magic damage\n7% increased magic critical strike chance\nMagic weapons use 15% less mana Stats Type Accessory Stage Pre-Hardmode bosses Recipes Starwell Ring ×1, Lens ×2, Fallen Star ×3 Anvils After Eye of Cthulhu"
   },
   {
     "id": "item-ogre-medal",
@@ -3612,7 +3612,7 @@ globalThis.wikiSearchIndex = [
     "description": "+6.4% damage",
     "aliases": "厄之冠冕 Ominous Crown",
     "moves": [],
-    "body": "In-game tooltip +6.4% damage\nSet black mist; the eye on its brow has not closed yet\nCannot be equipped together with Primordial Evil or Requiem of Silence"
+    "body": "In-game tooltip +6.4% damage\nSet black mist; the eye on its brow has not closed yet\nCannot be equipped together with Primordial Evil or Requiem of Silence Stats Type Accessory Defense 3 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Obtained from Treasure Bag (Shape of Voices) Treasure bag Used to craft Primordial Evil Post-Mechs"
   },
   {
     "id": "item-omni-ballistic-core",
@@ -3621,7 +3621,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Armorbreaker Core",
     "aliases": "全向弹道核 Omni-Ballistic Core",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Armorbreaker Core\n20% chance to conserve ammo\nA ranged critical hit adds two rounds to the next ranged shot that uses ammo\nEach extra round deals 45% of the main round's damage, with at least 0.5 seconds between splits"
+    "body": "In-game tooltip Retains the effects of Armorbreaker Core\n20% chance to conserve ammo\nA ranged critical hit adds two rounds to the next ranged shot that uses ammo\nEach extra round deals 45% of the main round's damage, with at least 0.5 seconds between splits Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc Recipes Armorbreaker Core ×1, Ammo Box ×1, Hallowed Bar ×10 Tinkerers Workbench After all mechanical bosses Used to craft Vortex Ballistics Terminal Post-Moon Lord"
   },
   {
     "id": "item-omnivore-core",
@@ -3630,7 +3630,7 @@ globalThis.wikiSearchIndex = [
     "description": "When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy",
     "aliases": "吞世同化核 Omnivore Core",
     "moves": [],
-    "body": "In-game tooltip When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy\nThe eye assimilates 50% faster and restores 20% maximum life when fully assimilated\nThe terrain / enemy damage bonus extends to 6 tiles, and still activates within 4 tiles of your eye\nWhile active, gain 8% damage and another 8% melee damage"
+    "body": "In-game tooltip When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy\nThe eye assimilates 50% faster and restores 20% maximum life when fully assimilated\nThe terrain / enemy damage bonus extends to 6 tiles, and still activates within 4 tiles of your eye\nWhile active, gain 8% damage and another 8% melee damage Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes World-Eater's Iris ×1, Lunar Bar ×10, Fragment Stardust ×8, Fragment Solar ×8 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-opus-zero",
@@ -3639,7 +3639,7 @@ globalThis.wikiSearchIndex = [
     "description": "Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon",
     "aliases": "完成品·第零号 Opus Zero",
     "moves": [],
-    "body": "In-game tooltip Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon\n“Every creation of mine has a number. This one alone does not.” — A. C. Dorothy"
+    "body": "In-game tooltip Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon\n“Every creation of mine has a number. This one alone does not.” — A. C. Dorothy Stats Type Accessory Stage Post-Moon Lord Value Sells for 5 gc Recipes Overreach Protocol ×1, Lunar Bar ×12, Fragment Solar ×4, Fragment Vortex ×4, Fragment Nebula ×4, Fragment Stardust ×4 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-otherphase-fragment",
@@ -3657,7 +3657,7 @@ globalThis.wikiSearchIndex = [
     "description": "Links twin-lens crossfire, array maneuvers and auxiliary weapons through their shared coordination count",
     "aliases": "越界协议 Overreach Protocol",
     "moves": [],
-    "body": "In-game tooltip Links twin-lens crossfire, array maneuvers and auxiliary weapons through their shared coordination count\nArrays and weapons can operate together. Each crossfire beam deals 60% of the triggering hit's damage"
+    "body": "In-game tooltip Links twin-lens crossfire, array maneuvers and auxiliary weapons through their shared coordination count\nArrays and weapons can operate together. Each crossfire beam deals 60% of the triggering hit's damage Stats Type Accessory Stage Post-Plantera Value Sells for 5 gc Recipes Trinity Protocol ×1, Chlorophyte Bar ×10, Soulof Light ×15, Soulof Night ×15 Mythril Anvil After Martian Madness Used to craft Opus Zero Post-Moon Lord"
   },
   {
     "id": "item-padded-rib-clasp",
@@ -3666,7 +3666,7 @@ globalThis.wikiSearchIndex = [
     "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%",
     "aliases": "缝棉护肋扣 Padded Rib Clasp",
     "moves": [],
-    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%\n14-second cooldown\n“Thick padding covers the ribs, with the knots tied on the outside.”"
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%\n14-second cooldown\n“Thick padding covers the ribs, with the knots tied on the outside.” Stats Type Accessory Stage Early game Recipes Cobweb ×15, Wood ×6 Work Benches —"
   },
   {
     "id": "item-parade-bell",
@@ -3675,7 +3675,7 @@ globalThis.wikiSearchIndex = [
     "description": "+12% damage and +18% movement speed",
     "aliases": "百鬼巡铃 Night Parade Bell",
     "moves": [],
-    "body": "In-game tooltip +12% damage and +18% movement speed"
+    "body": "In-game tooltip +12% damage and +18% movement speed Stats Type Accessory Stage Post-Plantera Value Sells for 3 gc"
   },
   {
     "id": "item-parade-chief-medal",
@@ -3729,7 +3729,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits the Covenant Kagura Bell, Four-Spirit Procession Knot and Heavenborn Guardian",
     "aliases": "八百万神祈 Prayer of the Eight Million",
     "moves": [],
-    "body": "In-game tooltip Inherits the Covenant Kagura Bell, Four-Spirit Procession Knot and Heavenborn Guardian\nThe Guardian can negate one hit every 8 seconds\nThe four disciples appear for 4 seconds when all four knots chime\nThe disciples each cast one of their skills to protect, heal, sing or seal"
+    "body": "In-game tooltip Inherits the Covenant Kagura Bell, Four-Spirit Procession Knot and Heavenborn Guardian\nThe Guardian can negate one hit every 8 seconds\nThe four disciples appear for 4 seconds when all four knots chime\nThe disciples each cast one of their skills to protect, heal, sing or seal Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 18 gc Recipes Covenant Kagura Bell ×1, Four-Spirit Procession Knot ×1, Heavenborn Guardian ×1, Lunar Bar ×12, Heavenborn Silk ×5, Hundred-Soul Lantern ×1 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-pressure-flamer",
@@ -3738,7 +3738,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold to spray flames and build pressure; uses gel",
     "aliases": "加压火焰喷射器 Pressurised Flamethrower",
     "moves": [],
-    "body": "In-game tooltip Hold to spray flames and build pressure; uses gel\nRight click to vent it as a fan-shaped wall of fire that pushes enemies away\nMore pressure means a longer, stronger wall"
+    "body": "In-game tooltip Hold to spray flames and build pressure; uses gel\nRight click to vent it as a fan-shaped wall of fire that pushes enemies away\nMore pressure means a longer, stronger wall Stats Type Weapon Class Ranged Knockback .5 Stage Early Hardmode Recipes Flamethrower ×1, Chlorophyte Bar ×12, Remnant Gel ×50 Mythril Anvil —"
   },
   {
     "id": "item-primordial-evil",
@@ -3747,7 +3747,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits the abilities of the Tormented, the Afflicted, Great Roar, and the Ominous Crown",
     "aliases": "始源之恶 Primordial Evil",
     "moves": [],
-    "body": "In-game tooltip Inherits the abilities of the Tormented, the Afflicted, Great Roar, and the Ominous Crown\nYour right-click skill can be used once per mist transformation and switches the accessory's form\nCannot be equipped together with the Ominous Crown or Requiem of Silence"
+    "body": "In-game tooltip Inherits the abilities of the Tormented, the Afflicted, Great Roar, and the Ominous Crown\nYour right-click skill can be used once per mist transformation and switches the accessory's form\nCannot be equipped together with the Ominous Crown or Requiem of Silence Stats Type Accessory Defense 3 Stage Post-Mechs Rarity Yellow Value Sells for 12 gc Recipes Chorus of Ten Thousand Woes ×1, Ominous Crown ×1, Soulof Fright ×10 Tinkerers Workbench — Used to craft Requiem of Silence Post-Moon Lord"
   },
   {
     "id": "item-procession-knot",
@@ -3756,7 +3756,7 @@ globalThis.wikiSearchIndex = [
     "description": "9.6% increased damage, 25% increased movement speed, plus the Cherrywind Knot’s jump and safe fall bonuses",
     "aliases": "四灵巡礼结 Four-Spirit Procession Knot",
     "moves": [],
-    "body": "In-game tooltip 9.6% increased damage, 25% increased movement speed, plus the Cherrywind Knot’s jump and safe fall bonuses\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 14.4% additional damage and 12 armor penetration for 4 seconds"
+    "body": "In-game tooltip 9.6% increased damage, 25% increased movement speed, plus the Cherrywind Knot’s jump and safe fall bonuses\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 14.4% additional damage and 12 armor penetration for 4 seconds Stats Type Accessory Stage Pillars and Tiandan Recipes Cherrywind Knot ×1, Heavenborn Silk ×7 Tinkerers Workbench — Used to craft Prayer of the Eight Million Post-Moon Lord"
   },
   {
     "id": "item-pulse-pump",
@@ -3810,7 +3810,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a ranged and a magic weapon; uses gel",
     "aliases": "暴怒龙王·瓦塞兹萨克 Raging Dragon King · Wassezzak",
     "moves": [],
-    "body": "Obtaining After Golem, use an Elf Melter, Flamethrower, 10 Shroomite Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Counts as both a ranged and a magic weapon; uses gel\nA dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it\nWhen full, dragon wings unfold (+25% damage, +60% movement, wing time does not run out)\nand the heart breathes a second flame at the nearest enemy\nThis burns 12 mana per second and ends when your mana runs out"
+    "body": "Obtaining After Golem, use an Elf Melter, Flamethrower, 10 Shroomite Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Counts as both a ranged and a magic weapon; uses gel\nA dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it\nWhen full, dragon wings unfold (+25% damage, +60% movement, wing time does not run out)\nand the heart breathes a second flame at the nearest enemy\nThis burns 12 mana per second and ends when your mana runs out Stats Type Weapon Class Ranged + Magic Knockback .5 Stage Post-Plantera Recipes Elf Melter ×1, Flamethrower ×1, Clockwork Prototype ×1, Shroomite Bar ×10, Beetle Husk ×6 Mythril Anvil After Golem"
   },
   {
     "id": "item-range-target-item",
@@ -3828,7 +3828,7 @@ globalThis.wikiSearchIndex = [
     "description": "Gain the matching bonus for every class of the held weapon",
     "aliases": "熙克莱曦斯的暴风之胫 Xi’Craxis’s Storm Greaves",
     "moves": [],
-    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% horizontal speed   Ranged: +10% jump and fall speed\nMagic: +10% wing speed and flight time   Summon: +10% gravity"
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% horizontal speed   Ranged: +10% jump and fall speed\nMagic: +10% wing speed and flight time   Summon: +10% gravity Stats Type Armor Stage Post-Mechs Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "item-remnant-gel",
@@ -3837,7 +3837,7 @@ globalThis.wikiSearchIndex = [
     "description": "Flamethrower ammo, also a crafting material",
     "aliases": "余孽凝胶 Remnant Gel",
     "moves": [],
-    "body": "In-game tooltip Flamethrower ammo, also a crafting material\n15% shorter hit interval, +25% range\nEach hit deals another 10% as true damage (ignores defense)\nHits stack Remnant Cling (up to 5): each stack slows non-boss enemies by 5%\nAt 5 stacks the gel flares, dealing 50% damage within 6 tiles (once per second per target)"
+    "body": "In-game tooltip Flamethrower ammo, also a crafting material\n15% shorter hit interval, +25% range\nEach hit deals another 10% as true damage (ignores defense)\nHits stack Remnant Cling (up to 5): each stack slows non-boss enemies by 5%\nAt 5 stacks the gel flares, dealing 50% damage within 6 tiles (once per second per target) Stats Type Ammo Base damage 12 Stage Early Hardmode Rarity Pink Value Sells for 20 cc Recipes Otherphase Fragment ×1, Fuel Recipes ×1 Solidifier — Used to craft Endless Remnant Gel Early Hardmode Pressurised Flamethrower Early Hardmode"
   },
   {
     "id": "item-requiem-of-silence",
@@ -3846,7 +3846,7 @@ globalThis.wikiSearchIndex = [
     "description": "In black mist, take 85% less damage and gain immunity to most debuffs",
     "aliases": "万声归寂 Requiem of Silence",
     "moves": [],
-    "body": "In-game tooltip In black mist, take 85% less damage and gain immunity to most debuffs\nBlack mist cooldowns are halved\nWhile in black mist, right-click once to echo the last 3 seconds of damage at the original locations\nCannot be equipped together with the Ominous Crown or Primordial Evil"
+    "body": "In-game tooltip In black mist, take 85% less damage and gain immunity to most debuffs\nBlack mist cooldowns are halved\nWhile in black mist, right-click once to echo the last 3 seconds of damage at the original locations\nCannot be equipped together with the Ominous Crown or Primordial Evil Stats Type Accessory Defense 3 Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Primordial Evil ×1, Lunar Bar ×12, Fragment Solar ×5, Fragment Vortex ×5, Fragment Nebula ×5, Fragment Stardust ×5, Echo Stalactite ×5, Black Mist Essence ×20 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-research-archive-chest",
@@ -3864,7 +3864,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread",
     "aliases": "回愿灯 Returning Vow Lantern",
     "moves": [],
-    "body": "Obtaining After Plantera, use 14 condensed souls, 4 Old Wish Cord, 14 Chlorophyte Bars, and 6 Ectoplasm at a Mythril or Orichalcum Anvil. In-game tooltip Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread\nThe blade turns back soon after striking and can hit again on the way back"
+    "body": "Obtaining After Plantera, use 14 condensed souls, 4 Old Wish Cord, 14 Chlorophyte Bars, and 6 Ectoplasm at a Mythril or Orichalcum Anvil. In-game tooltip Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread\nThe blade turns back soon after striking and can hit again on the way back Stats Type Weapon Class Summon Knockback 2 Mana cost 10 Stage Post-Plantera Value Sells for 2 gc Recipes Condensed Soul ×14, Old Wish Cord ×4, Chlorophyte Bar ×14, Ectoplasm ×6 Mythril Anvil After Plantera Used to craft Moonwatch Lantern Post-Moon Lord"
   },
   {
     "id": "item-ricochet-cannon-collar",
@@ -3873,7 +3873,7 @@ globalThis.wikiSearchIndex = [
     "description": "Handheld cannonballs can bounce once off ground at a shallow angle",
     "aliases": "陆炮稳簧 Field Recoil Spring",
     "moves": [],
-    "body": "In-game tooltip Handheld cannonballs can bounce once off ground at a shallow angle\n6% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+    "body": "In-game tooltip Handheld cannonballs can bounce once off ground at a shallow angle\n6% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus Stats Type Accessory Stage Early game Recipes Gel ×4, Iron Bar ×5, Wood ×6 Anvils — Used to craft Tidecut Fin Early game"
   },
   {
     "id": "item-ritual-sigil",
@@ -3891,7 +3891,7 @@ globalThis.wikiSearchIndex = [
     "description": "7% increased true melee blade damage",
     "aliases": "行路护手 Wayfarer’s Guard",
     "moves": [],
-    "body": "In-game tooltip 7% increased true melee blade damage\n“Xi Craxis made three kinds of lining and cut all three to the same size.”"
+    "body": "In-game tooltip 7% increased true melee blade damage\n“Xi Craxis made three kinds of lining and cut all three to the same size.” Stats Type Accessory Stage Early game"
   },
   {
     "id": "item-roadworn-rib-clasp",
@@ -3900,7 +3900,7 @@ globalThis.wikiSearchIndex = [
     "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%",
     "aliases": "行路护肋扣 Wayfarer’s Rib Clasp",
     "moves": [],
-    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%\n13-second cooldown\n“Worn straps slide out from either side without lifting the plates.”"
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%\n13-second cooldown\n“Worn straps slide out from either side without lifting the plates.” Stats Type Accessory Stage Early game"
   },
   {
     "id": "item-roarer",
@@ -3909,7 +3909,7 @@ globalThis.wikiSearchIndex = [
     "description": "When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies",
     "aliases": "咆哮者 Roarer",
     "moves": [],
-    "body": "In-game tooltip When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies\nAttack while in the mist to take form early\n75 s cooldown"
+    "body": "In-game tooltip When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies\nAttack while in the mist to take form early\n75 s cooldown Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Obtained from Treasure Bag (Shape of Voices) Treasure bag Used to craft The Tormented Pre-Hardmode bosses"
   },
   {
     "id": "item-sake-decor",
@@ -3927,7 +3927,7 @@ globalThis.wikiSearchIndex = [
     "description": "Fits mounted Cannons and deals 2.25× damage in the Screech Cannon",
     "aliases": "樱花炮弹 Sakura Cannonball",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 2.25× damage in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Cannonballs, 3 Spectral Cherry Petal, 5 Sakura Fragment, 1 Cherry Blossom Gem Iron or Lead Anvil 100"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 2.25× damage in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Cannonballs, 3 Spectral Cherry Petal, 5 Sakura Fragment, 1 Cherry Blossom Gem Iron or Lead Anvil 100 Stats Type Ammo Stage Post-Mechs Used to craft Endless Sakura Cannonball Box Post-Mechs Surge Sakura Cannonball Post-Mechs"
   },
   {
     "id": "item-sakura-fragment",
@@ -3945,7 +3945,7 @@ globalThis.wikiSearchIndex = [
     "description": "Equip in the minecart slot. Both forms carry the full arsenal.",
     "aliases": "惊人的白胡子神秘老爷爷的炫狂坦克6767-bombardilo The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Santa-NK1) in Expert or Master. In-game tooltip Equip in the minecart slot. Both forms carry the full arsenal.\nHold left click to fire the chain gun and right click to fire the cannon.\nExhaust ignites enemies while driving. Reindeer rockets seek enemies automatically.\nThe tank's weapons benefit from melee, ranged, magic and summon damage bonuses.\nWhile riding in minecart form, take 50% less contact damage from enemies."
+    "body": "Obtaining Guaranteed from Treasure Bag (Santa-NK1) in Expert or Master. In-game tooltip Equip in the minecart slot. Both forms carry the full arsenal.\nHold left click to fire the chain gun and right click to fire the cannon.\nExhaust ignites enemies while driving. Reindeer rockets seek enemies automatically.\nThe tank's weapons benefit from melee, ranged, magic and summon damage bonuses.\nWhile riding in minecart form, take 50% less contact damage from enemies. Stats Type Other Stage Post-Plantera Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Treasure Bag (Santa-NK1) Treasure bag"
   },
   {
     "id": "item-santa-nk1-medal",
@@ -3990,7 +3990,7 @@ globalThis.wikiSearchIndex = [
     "description": "A sentry weapon that deploys up to two mobile cannons.",
     "aliases": "桃乐丝的啸叫大炮 Screech Cannon",
     "moves": [],
-    "body": "Deployment and relocation A ranged and summon sentry weapon. Deploy on the ground, with up to two cannons at once. Right-click to move the oldest cannon to the cursor within 900 pixels. It can keep hovering in the air. Fire rate and upgrades With no upgrades the cannon fires every 4 seconds while stationary and every 0.8 seconds while moving. With both cannons deployed, left-click to reserve an extra sentry slot and upgrade both. Each level adds 8% shot damage and 3.6 pixels per tick to base projectile speed. The stationary interval is 240 ÷ (1 + 0.05 × level) ticks, with a pre-burst minimum of 60 ticks. The stationary burst chance starts at 10%, gains 2 percentage points per level and caps at 30%; a burst reduces the next stationary wait to 30%. Each pair of upgrade slots adds one shell per volley. All shells share one recoil animation and sound. Loading It can fire without ammunition. Ammo slots are checked before the main inventory, and each shell is loaded separately. Ordinary cannonballs deal 2.25× unloaded damage; Surge cannonballs deal 3×. A loaded endless box adds another 20% damage and 10% projectile speed. Sentry status and inscriptions The cannon buff displays used and maximum sentry slots. Hover over it for cannon and upgrade counts, or right-click it to dismiss both. Repeated relocation commands retain the firing interval. Deployed cannons and their attacks keep the original inscription and follow the Multi-class damage rules. Type Sentry weapon Base damage 200 Damage classes Ranged / Summon Knockback 7 Recipes 3 Cannons, 20 Souls of Night, 30 Black Mist Essence, 1 Bird, 1 Owl Mythril or Orichalcum Anvil 1"
+    "body": "Deployment and relocation A ranged and summon sentry weapon. Deploy on the ground, with up to two cannons at once. Right-click to move the oldest cannon to the cursor within 900 pixels. It can keep hovering in the air. Fire rate and upgrades With no upgrades the cannon fires every 4 seconds while stationary and every 0.8 seconds while moving. With both cannons deployed, left-click to reserve an extra sentry slot and upgrade both. Each level adds 8% shot damage and 3.6 pixels per tick to base projectile speed. The stationary interval is 240 ÷ (1 + 0.05 × level) ticks, with a pre-burst minimum of 60 ticks. The stationary burst chance starts at 10%, gains 2 percentage points per level and caps at 30%; a burst reduces the next stationary wait to 30%. Each pair of upgrade slots adds one shell per volley. All shells share one recoil animation and sound. Loading It can fire without ammunition. Ammo slots are checked before the main inventory, and each shell is loaded separately. Ordinary cannonballs deal 2.25× unloaded damage; Surge cannonballs deal 3×. A loaded endless box adds another 20% damage and 10% projectile speed. Sentry status and inscriptions The cannon buff displays used and maximum sentry slots. Hover over it for cannon and upgrade counts, or right-click it to dismiss both. Repeated relocation commands retain the firing interval. Deployed cannons and their attacks keep the original inscription and follow the Multi-class damage rules. Type Sentry weapon Base damage 200 Damage classes Ranged / Summon Knockback 7 Recipes 3 Cannons, 20 Souls of Night, 30 Black Mist Essence, 1 Bird, 1 Owl Mythril or Orichalcum Anvil 1 Stats Type Weapon Class Ranged + Summon Base damage 200 Knockback 7 Stage Post-Mechs Rarity Yellow Value Sells for 12 gc"
   },
   {
     "id": "item-sealed-mist-charm",
@@ -3999,7 +3999,7 @@ globalThis.wikiSearchIndex = [
     "description": "+4% melee damage and +4% summon damage. Increases your max number of minions by 1.",
     "aliases": "封雾护符 Sealed Mist Charm",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Fog Mother. In-game tooltip +4% melee damage and +4% summon damage. Increases your max number of minions by 1."
+    "body": "Obtaining Obtain it by defeating Fog Mother. In-game tooltip +4% melee damage and +4% summon damage. Increases your max number of minions by 1. Stats Type Accessory Stage Pre-Hardmode bosses Obtained from Story Encounter World Drop or reward"
   },
   {
     "id": "item-second-self",
@@ -4008,7 +4008,7 @@ globalThis.wikiSearchIndex = [
     "description": "+3% damage",
     "aliases": "第二自我 Second Self",
     "moves": [],
-    "body": "In-game tooltip +3% damage\nHas every effect of Self\nPress the \"Swap with Self\" key to trade places with the projection (2 second cooldown)\nStores up to 3 swaps; one comes back every 10 seconds\nDisabled while fighting Summer"
+    "body": "In-game tooltip +3% damage\nHas every effect of Self\nPress the \"Swap with Self\" key to trade places with the projection (2 second cooldown)\nStores up to 3 swaps; one comes back every 10 seconds\nDisabled while fighting Summer Stats Type Accessory Stage Post-Plantera Rarity Red Value Sells for 20 gc Recipes Self ×1, Rodof Discord ×1 Tinkerers Workbench —"
   },
   {
     "id": "item-segment-plating",
@@ -4026,7 +4026,7 @@ globalThis.wikiSearchIndex = [
     "description": "+3% damage",
     "aliases": "自我 Self",
     "moves": [],
-    "body": "In-game tooltip +3% damage\nCreates a projection of yourself at the exact opposite of your position, mirrored through the world centre\nThe projection cannot be hit and takes 10% of every hit you take (after defense and damage reduction)\nIt never regains life, re-equipping does not refresh it; only your death resets it\nIf the projection's life runs out, you die at once\nDisabled while fighting Summer"
+    "body": "In-game tooltip +3% damage\nCreates a projection of yourself at the exact opposite of your position, mirrored through the world centre\nThe projection cannot be hit and takes 10% of every hit you take (after defense and damage reduction)\nIt never regains life, re-equipping does not refresh it; only your death resets it\nIf the projection's life runs out, you die at once\nDisabled while fighting Summer Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag Used to craft Second Self Post-Plantera"
   },
   {
     "id": "item-sentry-tripod",
@@ -4035,7 +4035,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 1.",
     "aliases": "守望炮架 Watchpost Tripod",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1 Stats Type Accessory Stage Early game Value Sells for 40 sc Recipes Torch ×4, Wood ×10, Iron Bar ×4 Work Benches —"
   },
   {
     "id": "item-shape-of-voices-medal",
@@ -4116,7 +4116,7 @@ globalThis.wikiSearchIndex = [
     "description": "Sends out a petal gust that pierces up to two enemies",
     "aliases": "折扇 Folding Fan",
     "moves": [],
-    "body": "In-game tooltip Sends out a petal gust that pierces up to two enemies"
+    "body": "In-game tooltip Sends out a petal gust that pierces up to two enemies Stats Type Weapon Class Magic Base damage 18 Knockback 3 Mana cost 2 Stage Early Hardmode Rarity Blue Value Buy 1 gc 50 sc Obtained from Bellkeeper Shop or NPC Recipes Cherry Blossom Gem ×6, Silk ×4, Wood ×6 Loom —"
   },
   {
     "id": "item-shrine-gold-item",
@@ -4269,7 +4269,7 @@ globalThis.wikiSearchIndex = [
     "description": "6.4% increased melee, ranged, magic, and summon damage",
     "aliases": "四象徽记 Sigil of the Four Symbols",
     "moves": [],
-    "body": "In-game tooltip 6.4% increased melee, ranged, magic, and summon damage\n3.2 percentage points of critical strike chance"
+    "body": "In-game tooltip 6.4% increased melee, ranged, magic, and summon damage\n3.2 percentage points of critical strike chance Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 5 gc Recipes Destroyer Emblem ×1, Beetle Husk ×5 Mythril Anvil After Golem"
   },
   {
     "id": "item-sigil-of-spirits",
@@ -4278,7 +4278,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Miko's Heart and Dr. Dorothy's Spiritseed Communicator",
     "aliases": "灵律徽记 Sigil of Spirits",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Miko's Heart and Dr. Dorothy's Spiritseed Communicator\n8% increased melee, magic, and summon damage"
+    "body": "In-game tooltip Retains the effects of Miko's Heart and Dr. Dorothy's Spiritseed Communicator\n8% increased melee, magic, and summon damage Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc"
   },
   {
     "id": "item-sigil-of-stars",
@@ -4287,7 +4287,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Dr. Dorothy's Starwoven Brood and Dr. Dorothy's Blue Fluorescent Lure Reagent",
     "aliases": "星律徽记 Sigil of Stars",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Starwoven Brood and Dr. Dorothy's Blue Fluorescent Lure Reagent\n8% increased ranged, magic, and summon damage"
+    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Starwoven Brood and Dr. Dorothy's Blue Fluorescent Lure Reagent\n8% increased ranged, magic, and summon damage Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc"
   },
   {
     "id": "item-sigil-of-war",
@@ -4296,7 +4296,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains the effects of Dr. Dorothy's Abhorrent Bowblade and Dr. Dorothy's Eclipse Resonator",
     "aliases": "战律徽记 Sigil of War",
     "moves": [],
-    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Abhorrent Bowblade and Dr. Dorothy's Eclipse Resonator\n8% increased melee, ranged, and magic damage"
+    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Abhorrent Bowblade and Dr. Dorothy's Eclipse Resonator\n8% increased melee, ranged, and magic damage Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc"
   },
   {
     "id": "item-silencer",
@@ -4305,7 +4305,7 @@ globalThis.wikiSearchIndex = [
     "description": "Envelops you in an 8-tile field of silence",
     "aliases": "静默者 The Silencer",
     "moves": [],
-    "body": "In-game tooltip Envelops you in an 8-tile field of silence\nSlows allied and hostile projectiles by 75% within the field\nTaking damage disables the field for 66 seconds"
+    "body": "In-game tooltip Envelops you in an 8-tile field of silence\nSlows allied and hostile projectiles by 75% within the field\nTaking damage disables the field for 66 seconds Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Obtained from Treasure Bag (The Tar Digger) Treasure bag The Tar Digger Drop or reward Used to craft Hushforge Early Hardmode"
   },
   {
     "id": "item-skeletron-medal",
@@ -4341,7 +4341,7 @@ globalThis.wikiSearchIndex = [
     "description": "Every 10 seconds a nonlethal solar flare hurts you and erupts around you",
     "aliases": "日耀怒放 Solar Bloom",
     "moves": [],
-    "body": "Obtaining Open the Treasure Bag (Solar Pillar) in Expert or Master. In-game tooltip Every 10 seconds a nonlethal solar flare hurts you and erupts around you\nNative melee swings heal you for 10% of the damage they deal\nTotal healing is limited to the damage dealt by the current flare\nWorks in Expert and Master worlds"
+    "body": "Obtaining Open the Treasure Bag (Solar Pillar) in Expert or Master. In-game tooltip Every 10 seconds a nonlethal solar flare hurts you and erupts around you\nNative melee swings heal you for 10% of the damage they deal\nTotal healing is limited to the damage dealt by the current flare\nWorks in Expert and Master worlds Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Celestial Pillar Bag Loot Treasure bag"
   },
   {
     "id": "item-solar-edgeguard",
@@ -4350,7 +4350,7 @@ globalThis.wikiSearchIndex = [
     "description": "8% increased melee damage",
     "aliases": "日耀护指 Solar Edgeguard",
     "moves": [],
-    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Bone Edgeguard, 6 Hallowed Bars, and 12 Solar Fragments at an Ancient Manipulator. In-game tooltip 8% increased melee damage\n16% increased melee attack speed\n13 melee armor penetration"
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Bone Edgeguard, 6 Hallowed Bars, and 12 Solar Fragments at an Ancient Manipulator. In-game tooltip 8% increased melee damage\n16% increased melee attack speed\n13 melee armor penetration Stats Type Accessory Stage Pillars and Tiandan"
   },
   {
     "id": "item-solar-pillar-medal",
@@ -4395,7 +4395,7 @@ globalThis.wikiSearchIndex = [
     "description": "Releases three seeking flames after a brief pause",
     "aliases": "渡魂灯 Soul Ferry Lantern",
     "moves": [],
-    "body": "In-game tooltip Releases three seeking flames after a brief pause\nUp to two waiting soul lanterns at once"
+    "body": "In-game tooltip Releases three seeking flames after a brief pause\nUp to two waiting soul lanterns at once Stats Type Weapon Class Magic Knockback 3 Stage Early Hardmode Recipes Soul Guide Lantern ×1, Condensed Soul ×30, Unreturning Silk ×6 Mythril Anvil —"
   },
   {
     "id": "item-soul-fire-lantern",
@@ -4422,7 +4422,7 @@ globalThis.wikiSearchIndex = [
     "description": "Releases soul flames that gently seek nearby enemies",
     "aliases": "引魂灯 Soul Guide Lantern",
     "moves": [],
-    "body": "In-game tooltip Releases soul flames that gently seek nearby enemies"
+    "body": "In-game tooltip Releases soul flames that gently seek nearby enemies Stats Type Weapon Class Magic Knockback 3 Stage Early game Recipes Scattered Soul ×18, Eternal Wick ×2, Summer And Koi ×1 Anvils — Used to craft Soul Ferry Lantern Early Hardmode"
   },
   {
     "id": "item-spectral-petal",
@@ -4440,7 +4440,7 @@ globalThis.wikiSearchIndex = [
     "description": "3% increased whip damage",
     "aliases": "驭灵鞭扣 Spirit Lash Clasp",
     "moves": [],
-    "body": "Obtaining At a loom: 3 Iron or Lead Bars, 3 Silk and 1 Fallen Star. In-game tooltip 3% increased whip damage\n18% increased whip reach\n9% increased whip attack speed"
+    "body": "Obtaining At a loom: 3 Iron or Lead Bars, 3 Silk and 1 Fallen Star. In-game tooltip 3% increased whip damage\n18% increased whip reach\n9% increased whip attack speed Stats Type Accessory Stage Early game Recipes Silk ×3, Fallen Star ×1, Iron Bar ×3 Loom — Used to craft Amber Lash Clasp Pre-Hardmode bosses"
   },
   {
     "id": "item-spiritseed-communicator",
@@ -4449,7 +4449,7 @@ globalThis.wikiSearchIndex = [
     "description": "Melee and summon weapons benefit from both melee and summon damage bonuses",
     "aliases": "桃乐丝博士的灵种沟通器 Dr. Dorothy's Spiritseed Communicator",
     "moves": [],
-    "body": "In-game tooltip Melee and summon weapons benefit from both melee and summon damage bonuses\n10% increased melee and summon damage\nMelee or summon hits release a homing soul beside you\nSouls deal 28 base summon damage, use no minion slots, and are limited to 12 at once\nSouls can be released at most once every 0.25 seconds\nThe same attack counts once per enemy per tick, including segmented enemies\nThe Flowing Gauntlet can release one soul per class, up to two per hit\nSoul hits cannot release more souls"
+    "body": "In-game tooltip Melee and summon weapons benefit from both melee and summon damage bonuses\n10% increased melee and summon damage\nMelee or summon hits release a homing soul beside you\nSouls deal 28 base summon damage, use no minion slots, and are limited to 12 at once\nSouls can be released at most once every 0.25 seconds\nThe same attack counts once per enemy per tick, including segmented enemies\nThe Flowing Gauntlet can release one soul per class, up to two per hit\nSoul hits cannot release more souls Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc Recipes Warrior Emblem ×1, Summoner Emblem ×1, Soulof Light ×10 Tinkerers Workbench —"
   },
   {
     "id": "item-stardust-concord",
@@ -4458,7 +4458,7 @@ globalThis.wikiSearchIndex = [
     "description": "Every pair of identical minions or identical sentries summons a blue stardust copy",
     "aliases": "星尘双星仪 Stardust Concord",
     "moves": [],
-    "body": "Obtaining Open the Treasure Bag (Stardust Pillar) in Expert or Master. In-game tooltip Every pair of identical minions or identical sentries summons a blue stardust copy\nCopies take no slots, seek enemies and attack on their own for 15% of the original's damage\nWorks in Expert and Master worlds"
+    "body": "Obtaining Open the Treasure Bag (Stardust Pillar) in Expert or Master. In-game tooltip Every pair of identical minions or identical sentries summons a blue stardust copy\nCopies take no slots, seek enemies and attack on their own for 15% of the original's damage\nWorks in Expert and Master worlds Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Celestial Pillar Bag Loot Treasure bag"
   },
   {
     "id": "item-stardust-lash-clasp",
@@ -4467,7 +4467,7 @@ globalThis.wikiSearchIndex = [
     "description": "8% increased whip damage",
     "aliases": "星尘鞭扣 Stardust Lash Clasp",
     "moves": [],
-    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Amber Lash Clasp, 6 Hallowed Bars, and 12 Stardust Fragments at an Ancient Manipulator. In-game tooltip 8% increased whip damage\n32% increased whip reach\n16% increased whip attack speed"
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Amber Lash Clasp, 6 Hallowed Bars, and 12 Stardust Fragments at an Ancient Manipulator. In-game tooltip 8% increased whip damage\n32% increased whip reach\n16% increased whip attack speed Stats Type Accessory Stage Pillars and Tiandan"
   },
   {
     "id": "item-stardust-nucleus",
@@ -4512,7 +4512,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 3.",
     "aliases": "星尘壁垒 Stardust Bastion",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3 Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
   },
   {
     "id": "item-stariron-badge",
@@ -4521,7 +4521,7 @@ globalThis.wikiSearchIndex = [
     "description": "5% increased damage",
     "aliases": "星铁徽记 Stariron Badge",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars and 3 Fallen Stars. In-game tooltip 5% increased damage"
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars and 3 Fallen Stars. In-game tooltip 5% increased damage Stats Type Accessory Stage Early game Rarity Blue Value Sells for 30 sc Recipes Fallen Star ×3, Iron Bar ×6 Anvils —"
   },
   {
     "id": "item-starwell-ring",
@@ -4530,7 +4530,7 @@ globalThis.wikiSearchIndex = [
     "description": "3% increased magic damage",
     "aliases": "凝星指环 Starwell Ring",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 4 Iron or Lead Bars, 1 Sapphire and 4 Fallen Stars. In-game tooltip 3% increased magic damage\n5% increased magic critical strike chance\nMagic weapons use 12% less mana"
+    "body": "Obtaining At an Iron or Lead Anvil: 4 Iron or Lead Bars, 1 Sapphire and 4 Fallen Stars. In-game tooltip 3% increased magic damage\n5% increased magic critical strike chance\nMagic weapons use 12% less mana Stats Type Accessory Stage Early game Recipes Sapphire ×1, Fallen Star ×4, Iron Bar ×4 Anvils — Used to craft Oculus Starwell Ring Pre-Hardmode bosses"
   },
   {
     "id": "item-starwoven-brood",
@@ -4539,7 +4539,7 @@ globalThis.wikiSearchIndex = [
     "description": "Ranged and summon weapons benefit from both ranged and summon damage bonuses",
     "aliases": "桃乐丝博士的群星织巢 Dr. Dorothy's Starwoven Brood",
     "moves": [],
-    "body": "In-game tooltip Ranged and summon weapons benefit from both ranged and summon damage bonuses\n10% increased ranged and summon damage\nRanged hits leave a starwoven mark for 4 seconds\nA subsequent summon hit consumes the mark to release 3 homing stars\nEach deals 18 base summon damage, with a 0.5 second trigger interval\nStars use no minion slots and are limited to 18 at once\nAccessory-generated attacks cannot apply or consume marks"
+    "body": "In-game tooltip Ranged and summon weapons benefit from both ranged and summon damage bonuses\n10% increased ranged and summon damage\nRanged hits leave a starwoven mark for 4 seconds\nA subsequent summon hit consumes the mark to release 3 homing stars\nEach deals 18 base summon damage, with a 0.5 second trigger interval\nStars use no minion slots and are limited to 18 at once\nAccessory-generated attacks cannot apply or consume marks Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc Recipes Ranger Emblem ×1, Summoner Emblem ×1, Fallen Star ×10 Tinkerers Workbench —"
   },
   {
     "id": "item-stone-lantern-decor",
@@ -4557,7 +4557,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click to fire a stalactite spike",
     "aliases": "瞬时凝火枪 Sudden FlameBurst",
     "moves": [],
-    "body": "In-game tooltip Left-click to fire a stalactite spike\nRight-click to spray gel and coat enemies in slime, even while firing spikes\nSpikes detonate on slimed enemies, dealing area damage"
+    "body": "In-game tooltip Left-click to fire a stalactite spike\nRight-click to spray gel and coat enemies in slime, even while firing spikes\nSpikes detonate on slimed enemies, dealing area damage Stats Type Weapon Class Ranged Base damage 34 Knockback 3 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Recipes Echo Stalactite ×1, Gel ×25, Slime Gun ×1, Black Mist Essence ×5, Torch ×15 Anvils —"
   },
   {
     "id": "item-summer-eulogy-summon",
@@ -4593,7 +4593,7 @@ globalThis.wikiSearchIndex = [
     "description": "+6% damage and increased life regeneration",
     "aliases": "悼念花瓣胸针 Memorial Petal Brooch",
     "moves": [],
-    "body": "In-game tooltip +6% damage and increased life regeneration"
+    "body": "In-game tooltip +6% damage and increased life regeneration Stats Type Accessory Stage Post-Plantera Value Sells for 3 gc Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag"
   },
   {
     "id": "item-summer-treasure-bag",
@@ -4629,7 +4629,7 @@ globalThis.wikiSearchIndex = [
     "description": "28% increased true melee blade damage",
     "aliases": "曜痕断锋护手 Sunscored Guard",
     "moves": [],
-    "body": "In-game tooltip 28% increased true melee blade damage\nThree qualifying blade hits against one enemy make the following hit deal 60% additional blade damage\nQualifying hits must be at least 0.2 seconds apart; marks fade after 4 seconds\n“Xi Craxis cut the grooves shallow. The sunsteel burned them through.”"
+    "body": "In-game tooltip 28% increased true melee blade damage\nThree qualifying blade hits against one enemy make the following hit deal 60% additional blade damage\nQualifying hits must be at least 0.2 seconds apart; marks fade after 4 seconds\n“Xi Craxis cut the grooves shallow. The sunsteel burned them through.” Stats Type Accessory Stage Pillars and Tiandan"
   },
   {
     "id": "item-surge-ammo-box",
@@ -4647,7 +4647,7 @@ globalThis.wikiSearchIndex = [
     "description": "Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage",
     "aliases": "狂涌箭 Surge Arrow",
     "moves": [],
-    "body": "In-game tooltip Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage"
+    "body": "In-game tooltip Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-bewitching-table",
@@ -4665,7 +4665,7 @@ globalThis.wikiSearchIndex = [
     "description": "Throw to shatter on terrain or enemies. A lightning column rises half a second later",
     "aliases": "狂涌瓶 Surge Bottle",
     "moves": [],
-    "body": "In-game tooltip Throw to shatter on terrain or enemies. A lightning column rises half a second later"
+    "body": "In-game tooltip Throw to shatter on terrain or enemies. A lightning column rises half a second later Stats Type Weapon Class Ranged Base damage 85 Knockback 4 Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-bullet",
@@ -4674,7 +4674,7 @@ globalThis.wikiSearchIndex = [
     "description": "Every sixth hit on the same enemy releases a charge for 60% of that hit’s damage",
     "aliases": "狂涌子弹 Surge Bullet",
     "moves": [],
-    "body": "In-game tooltip Every sixth hit on the same enemy releases a charge for 60% of that hit’s damage"
+    "body": "In-game tooltip Every sixth hit on the same enemy releases a charge for 60% of that hit’s damage Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-cannonball",
@@ -4683,7 +4683,7 @@ globalThis.wikiSearchIndex = [
     "description": "Loaded Screeching Cannon shots deal 3x damage with a larger blast",
     "aliases": "狂涌炮弹 Surge Cannonball",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. In-game tooltip Loaded Screeching Cannon shots deal 3x damage with a larger blast Recipes 100 Cannonballs, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. In-game tooltip Loaded Screeching Cannon shots deal 3x damage with a larger blast Recipes 100 Cannonballs, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-core",
@@ -4692,7 +4692,7 @@ globalThis.wikiSearchIndex = [
     "description": "15% increased damage and 12% increased attack speed",
     "aliases": "狂涌核心 Surge Core",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Autonomous Leviathan) in Expert or Master. In-game tooltip 15% increased damage and 12% increased attack speed\nDealing damage marks an enemy for Purge\nWhen the target falls to 15% life or less, the Autonomous Leviathan executes it from above\nAlso affects bosses"
+    "body": "Obtaining Guaranteed from Treasure Bag (Autonomous Leviathan) in Expert or Master. In-game tooltip 15% increased damage and 12% increased attack speed\nDealing damage marks an enemy for Purge\nWhen the target falls to 15% life or less, the Autonomous Leviathan executes it from above\nAlso affects bosses Stats Type Accessory Stage Post-Moon Lord Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Autonomous Leviathan) Treasure bag"
   },
   {
     "id": "item-surge-crystal-ball",
@@ -4719,7 +4719,7 @@ globalThis.wikiSearchIndex = [
     "description": "Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25%",
     "aliases": "狂涌凝胶 Surge Gel",
     "moves": [],
-    "body": "In-game tooltip Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25%"
+    "body": "In-game tooltip Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25% Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-generator-item",
@@ -4764,7 +4764,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles",
     "aliases": "狂涌余孽凝胶 Surge Remnant Gel",
     "moves": [],
-    "body": "In-game tooltip Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles"
+    "body": "In-game tooltip Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surge-sakura-cannonball",
@@ -4773,7 +4773,7 @@ globalThis.wikiSearchIndex = [
     "description": "Fits mounted Cannons and deals 3× damage with a larger blast in the Screech Cannon",
     "aliases": "狂涌樱花炮弹 Surge Sakura Cannonball",
     "moves": [],
-    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 3× damage with a larger blast in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Sakura Cannonball, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses"
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 3× damage with a larger blast in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Sakura Cannonball, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses Stats Type Ammo Stage Post-Mechs Used to craft Endless Surge Sakura Cannonball Box Post-Mechs"
   },
   {
     "id": "item-surge-sharpening-station",
@@ -4791,7 +4791,7 @@ globalThis.wikiSearchIndex = [
     "description": "Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy",
     "aliases": "狂涌尖桩 Surge Stake",
     "moves": [],
-    "body": "In-game tooltip Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy"
+    "body": "In-game tooltip Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy Stats Type Ammo Stage Post-Mechs Rarity Light Purple"
   },
   {
     "id": "item-surging-chimera",
@@ -4800,7 +4800,7 @@ globalThis.wikiSearchIndex = [
     "description": "Has every effect of The Final Chimera and the Surge Core in a single accessory slot",
     "aliases": "狂涌嵌合体 Surging Chimera",
     "moves": [],
-    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Has every effect of The Final Chimera and the Surge Core in a single accessory slot\nThe Autonomous Leviathan executes purged targets at 20% life instead of 15%"
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Has every effect of The Final Chimera and the Surge Core in a single accessory slot\nThe Autonomous Leviathan executes purged targets at 20% life instead of 15% Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 24 gc Recipes The Final Chimera ×1, Lunar Ore ×24 Lunar Crafting Station Special condition"
   },
   {
     "id": "item-swampdile-acid-log",
@@ -4845,7 +4845,7 @@ globalThis.wikiSearchIndex = [
     "description": "While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill",
     "aliases": "复仇 Revenge",
     "moves": [],
-    "body": "In-game tooltip While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill\nStores the 5 latest kills. Each new kill replaces the oldest record\nRecords reset when you leave the world"
+    "body": "In-game tooltip While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill\nStores the 5 latest kills. Each new kill replaces the oldest record\nRecords reset when you leave the world Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag"
   },
   {
     "id": "item-swampdile-sample",
@@ -4863,7 +4863,7 @@ globalThis.wikiSearchIndex = [
     "description": "Builds up power while near an active boss",
     "aliases": "巨鳄之泪 Swampdile's Tear",
     "moves": [],
-    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Builds up power while near an active boss\nAfter 30 seconds, newly fired damaging projectiles are 50% larger\nUp to 20% increased damage, 20 defense, and 10% damage reduction\nLasts 10 seconds after combat before gradually fading"
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Builds up power while near an active boss\nAfter 30 seconds, newly fired damaging projectiles are 50% larger\nUp to 20% increased damage, 20 defense, and 10% damage reduction\nLasts 10 seconds after combat before gradually fading Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 8 gc Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag Used to craft Chimeric Ascendant Post-Plantera"
   },
   {
     "id": "item-swampdile-treasure-bag",
@@ -4917,7 +4917,7 @@ globalThis.wikiSearchIndex = [
     "description": "Melee / ranged / magic weapon",
     "aliases": "忒洛玛穆之脊 Spine of Teloma'mu",
     "moves": [],
-    "body": "Obtaining Craft from materials dropped by Envoy #5 · Mishmashed Swampdile and The Amalgamation of Abomination, together with Souls of Night, Black Mist Essence and Revenge. In-game tooltip Melee / ranged / magic weapon\nThe spine grows from your back while held. Hold attack to charge; only its light rises\nA three-stage hunt: Nail, Bind, Execute\nNail: the spike flies out on a steel cable and nails the target. The cable stays\nBind: the tail rides the cable, coils the target, tightens and slams it down\nExecute: the vertebrae fire down the cable into the nail and burst\nA missed Nail breaks the chain\nThis piece of the Mishmashed Swampdile's body radiates boundless hatred and a bone-deep chill"
+    "body": "Obtaining Craft from materials dropped by Envoy #5 · Mishmashed Swampdile and The Amalgamation of Abomination, together with Souls of Night, Black Mist Essence and Revenge. In-game tooltip Melee / ranged / magic weapon\nThe spine grows from your back while held. Hold attack to charge; only its light rises\nA three-stage hunt: Nail, Bind, Execute\nNail: the spike flies out on a steel cable and nails the target. The cable stays\nBind: the tail rides the cable, coils the target, tightens and slams it down\nExecute: the vertebrae fire down the cable into the nail and burst\nA missed Nail breaks the chain\nThis piece of the Mishmashed Swampdile's body radiates boundless hatred and a bone-deep chill Stats Type Weapon Class Melee + Ranged + Magic Base damage 164 Knockback 8 Stage Post-Plantera Rarity Yellow Value Sells for 13 gc Recipes Swampdile Specimen ×3, Otherphase Fragment ×3, Soulof Night ×12, Black Mist Essence ×15, Fused Tissue Sample ×10 Mythril Anvil —"
   },
   {
     "id": "item-temple-cannon-collar",
@@ -4926,7 +4926,7 @@ globalThis.wikiSearchIndex = [
     "description": "Handheld cannonballs ricochet once off a wall and pierce one extra enemy",
     "aliases": "神庙破壁楔 Temple Breach Wedge",
     "moves": [],
-    "body": "In-game tooltip Handheld cannonballs ricochet once off a wall and pierce one extra enemy\n14% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+    "body": "In-game tooltip Handheld cannonballs ricochet once off a wall and pierce one extra enemy\n14% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus Stats Type Accessory Stage Post-Plantera Recipes Slag Crucible ×1, Beetle Husk ×8, Chlorophyte Bar ×6 Mythril Anvil After Golem Used to craft Moonseeker Gyroscope Post-Moon Lord"
   },
   {
     "id": "item-the-final-chimera",
@@ -4935,7 +4935,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits Chimeric Ascendant and grants +24% damage at full charge",
     "aliases": "终焉嵌合体 The Final Chimera",
     "moves": [],
-    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits Chimeric Ascendant and grants +24% damage at full charge\nEach unique boss defeated in this world grants +0.8% damage, up to +8%\nAt full charge, unleashes a random part rampage every 12 seconds during a boss fight"
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits Chimeric Ascendant and grants +24% damage at full charge\nEach unique boss defeated in this world grants +0.8% damage, up to +8%\nAt full charge, unleashes a random part rampage every 12 seconds during a boss fight Stats Type Accessory Stage Post-Moon Lord Recipes Chimeric Ascendant ×1, Lunar Bar ×10, Fragment Solar ×8, Fragment Vortex ×8 Lunar Crafting Station After Moon Lord Used to craft Surging Chimera Post-Moon Lord"
   },
   {
     "id": "item-thundering-engine",
@@ -4944,7 +4944,7 @@ globalThis.wikiSearchIndex = [
     "description": "25% increased movement speed",
     "aliases": "轰鸣者 Thundering Engine",
     "moves": [],
-    "body": "In-game tooltip 25% increased movement speed\nMoving purely horizontally or vertically builds speed along that axis\nAfter 0.75 seconds, movement along that axis is up to 100% faster\nEach bonus fades when you stop moving along its axis"
+    "body": "In-game tooltip 25% increased movement speed\nMoving purely horizontally or vertically builds speed along that axis\nAfter 0.75 seconds, movement along that axis is up to 100% faster\nEach bonus fades when you stop moving along its axis Stats Type Accessory Stage Pre-Hardmode bosses Expert item Yes Rarity Expert (rainbow) Value Sells for 2 gc Obtained from Treasure Bag (The Tar Digger) Treasure bag"
   },
   {
     "id": "item-tiandan-guardian",
@@ -4953,7 +4953,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants all the effects of the Ankh Shield",
     "aliases": "天诞之守护 Heavenborn Guardian",
     "moves": [],
-    "body": "In-game tooltip Grants all the effects of the Ankh Shield\nNegates the next direct non-PvP hit every 12 seconds, even a lethal one\nRestores half the damage from each of the next three hits over 3 seconds"
+    "body": "In-game tooltip Grants all the effects of the Ankh Shield\nNegates the next direct non-PvP hit every 12 seconds, even a lethal one\nRestores half the damage from each of the next three hits over 3 seconds Stats Type Accessory Stage Pillars and Tiandan Rarity Yellow Value Sells for 12 gc Recipes Soulof Light ×15, Soulof Night ×15, Votive Bell ×1, Heavenborn Silk ×5, Ankh Shield ×1 Tinkerers Workbench — Used to craft Prayer of the Eight Million Post-Moon Lord"
   },
   {
     "id": "item-tiandan-medal",
@@ -4989,7 +4989,7 @@ globalThis.wikiSearchIndex = [
     "description": "Handheld cannonballs accelerate forward on their first shallow water skip",
     "aliases": "潮切导鳍 Tidecut Fin",
     "moves": [],
-    "body": "In-game tooltip Handheld cannonballs accelerate forward on their first shallow water skip\n8% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+    "body": "In-game tooltip Handheld cannonballs accelerate forward on their first shallow water skip\n8% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus Stats Type Accessory Stage Early game Recipes Field Recoil Spring ×1, Coral ×6, Seashell ×8, Shark Fin ×1 Anvils — Used to craft Slag Crucible Pre-Hardmode bosses"
   },
   {
     "id": "item-token-of-grief",
@@ -4998,7 +4998,7 @@ globalThis.wikiSearchIndex = [
     "description": "A letter that was never sent, sealed with a rose",
     "aliases": "悲恸信物 Token of Grief",
     "moves": [],
-    "body": "Difficulty and drops Drops directly from Summer, the Eulogizer in Classic, and is guaranteed inside the Treasure Bag (Summer, the Eulogizer) in Expert or Master. Available in every difficulty. In-game tooltip A letter that was never sent, sealed with a rose\nLight at your position, including Shine and nearby lights, sets your Brightness (0–300)\nEmits a faint light that grows on hit and begins fading back after 3 seconds without a hit\n+0.68% damage per 10 Brightness (+20.4% at 300)\nAt 300 Brightness: +9.6% extra damage, and hits call down a Magic Light Storm\nEach storm deals 50% of the hit's source damage and ignores defense, up to 8 storms per second"
+    "body": "Difficulty and drops Drops directly from Summer, the Eulogizer in Classic, and is guaranteed inside the Treasure Bag (Summer, the Eulogizer) in Expert or Master. Available in every difficulty. In-game tooltip A letter that was never sent, sealed with a rose\nLight at your position, including Shine and nearby lights, sets your Brightness (0–300)\nEmits a faint light that grows on hit and begins fading back after 3 seconds without a hit\n+0.68% damage per 10 Brightness (+20.4% at 300)\nAt 300 Brightness: +9.6% extra damage, and hits call down a Magic Light Storm\nEach storm deals 50% of the hit's source damage and ignores defense, up to 8 storms per second Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 5 gc Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag Used to craft Letter from the Eclipse Post-Mechs"
   },
   {
     "id": "item-tormented",
@@ -5007,7 +5007,7 @@ globalThis.wikiSearchIndex = [
     "description": "Inherits the abilities of the Roarer and Wailer",
     "aliases": "受刑者 The Tormented",
     "moves": [],
-    "body": "In-game tooltip Inherits the abilities of the Roarer and Wailer\nGrants immunity to hot blocks and lava\nWhile standing still, you cannot use weapons and take 1 fire damage every 3 seconds\nThis self-inflicted burn does not trigger the Roarer"
+    "body": "In-game tooltip Inherits the abilities of the Roarer and Wailer\nGrants immunity to hot blocks and lava\nWhile standing still, you cannot use weapons and take 1 fire damage every 3 seconds\nThis self-inflicted burn does not trigger the Roarer Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 4 gc Recipes Roarer ×1, Wailer ×1, Lava Skull ×1, Target Dummy ×1 Tinkerers Workbench — Used to craft Chorus of Ten Thousand Woes Early Hardmode"
   },
   {
     "id": "item-trifold-ballistic-hinge",
@@ -5016,7 +5016,7 @@ globalThis.wikiSearchIndex = [
     "description": "Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it",
     "aliases": "三轮折向枢 Trifold Ballistic Hinge",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Mechdusa) in Expert or Master. In-game tooltip Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it\nYour straight arrows and bullets turn once when they cross its ring. An armed hinge lasts 12 seconds"
+    "body": "Obtaining Guaranteed from Treasure Bag (Mechdusa) in Expert or Master. In-game tooltip Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it\nYour straight arrows and bullets turn once when they cross its ring. An armed hinge lasts 12 seconds Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Mechdusa) Treasure bag"
   },
   {
     "id": "item-trinity-protocol",
@@ -5025,7 +5025,7 @@ globalThis.wikiSearchIndex = [
     "description": "Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal",
     "aliases": "三位一体协议 Trinity Protocol",
     "moves": [],
-    "body": "In-game tooltip Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal\nEach activation advances the shared coordination count and speeds up the other systems"
+    "body": "In-game tooltip Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal\nEach activation advances the shared coordination count and speeds up the other systems Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc Recipes Twin-Lens Gimbal ×1, Array Protocol ×1, Heterogeneous Arsenal ×1, Hallowed Bar ×12, Soulof Fright ×10, Soulof Might ×10, Soulof Sight ×10 Mythril Anvil After all mechanical bosses Used to craft Overreach Protocol Post-Plantera"
   },
   {
     "id": "item-triune-spellarm",
@@ -5034,7 +5034,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left click chains three attacks. A skill takes the place of one attack.",
     "aliases": "三相法腕 Threefold Spellarm",
     "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
+    "body": "Current status New drops or use are disabled for this content. Stats Type Weapon Class Ranged + Magic Stage Post-Moon Lord"
   },
   {
     "id": "item-turret-barrel-part",
@@ -5079,7 +5079,7 @@ globalThis.wikiSearchIndex = [
     "description": "7% increased attack speed and +5% critical strike chance",
     "aliases": "双镜云台 Twin-Lens Gimbal",
     "moves": [],
-    "body": "Obtaining Obtain it by defeating Sample 18 · The Twins. In-game tooltip 7% increased attack speed and +5% critical strike chance"
+    "body": "Obtaining Obtain it by defeating Sample 18 · The Twins. In-game tooltip 7% increased attack speed and +5% critical strike chance Stats Type Accessory Stage Post-Mechs Value Sells for 3 gc Obtained from Treasure Bag (Twin Lens) Treasure bag Used to craft Trinity Protocol Post-Mechs"
   },
   {
     "id": "item-twin-lens-medal",
@@ -5106,7 +5106,7 @@ globalThis.wikiSearchIndex = [
     "description": "10% increased attack speed and +8% critical strike chance",
     "aliases": "双镜同调仪 Twin-Lens Synchronizer",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Twin Lens) in Expert or Master. In-game tooltip 10% increased attack speed and +8% critical strike chance\nAlternate combat classes against the same enemy to call in crossfire from Lens-A and Lens-D\nEach beam deals 40% of the triggering hit's damage"
+    "body": "Obtaining Guaranteed from Treasure Bag (Twin Lens) in Expert or Master. In-game tooltip 10% increased attack speed and +8% critical strike chance\nAlternate combat classes against the same enemy to call in crossfire from Lens-A and Lens-D\nEach beam deals 40% of the triggering hit's damage Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc"
   },
   {
     "id": "item-twin-lens-trophy",
@@ -5133,7 +5133,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible.",
     "aliases": "双宿守灵面具 Twin Ward Mask",
     "moves": [],
-    "body": "Obtaining After all three mechanical bosses, use 12 Hallowed Bars and 5 each of Souls of Might, Sight and Fright at a Mythril or Orichalcum Anvil. In-game tooltip Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible."
+    "body": "Obtaining After all three mechanical bosses, use 12 Hallowed Bars and 5 each of Souls of Might, Sight and Fright at a Mythril or Orichalcum Anvil. In-game tooltip Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible. Stats Type Weapon Class Summon Knockback 2 Mana cost 10 Stage Post-Mechs Value Sells for 2 gc Recipes Hallowed Bar ×12, Soulof Might ×5, Soulof Sight ×5, Soulof Fright ×5 Mythril Anvil After all mechanical bosses"
   },
   {
     "id": "item-undead-drill-book",
@@ -5142,7 +5142,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left click to place a grimoire that claims all sentry slots",
     "aliases": "亡军操演书 Manual of the Dead",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Dark Mage) in Expert or Master. In-game tooltip Left click to place a grimoire that claims all sentry slots\nHold right click and move to record up to 4 seconds, then release to send a knight along your route\nCharges repeat every 2.5 seconds or after the knight finishes a longer route\nPlacing another sentry dismisses the grimoire\nYour maximum sentry slots strengthen the charge. The knight changes at two and three slots"
+    "body": "Obtaining Guaranteed from Treasure Bag (Dark Mage) in Expert or Master. In-game tooltip Left click to place a grimoire that claims all sentry slots\nHold right click and move to record up to 4 seconds, then release to send a knight along your route\nCharges repeat every 2.5 seconds or after the knight finishes a longer route\nPlacing another sentry dismisses the grimoire\nYour maximum sentry slots strengthen the charge. The knight changes at two and three slots Stats Type Weapon Class Summon Knockback 2 Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 2 gc Obtained from Treasure Bag (Dark Mage) Treasure bag"
   },
   {
     "id": "item-universal-lure-emitter",
@@ -5196,7 +5196,7 @@ globalThis.wikiSearchIndex = [
     "description": "Retains Omni-Ballistic Core's effects and raises bullet and arrow armor penetration to 16",
     "aliases": "星旋弹道终端 Vortex Ballistics Terminal",
     "moves": [],
-    "body": "In-game tooltip Retains Omni-Ballistic Core's effects and raises bullet and arrow armor penetration to 16\nEvery eighth ranged shot using ammo fires a homing Vortex round"
+    "body": "In-game tooltip Retains Omni-Ballistic Core's effects and raises bullet and arrow armor penetration to 16\nEvery eighth ranged shot using ammo fires a homing Vortex round Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Omni-Ballistic Core ×1, Lunar Bar ×10, Fragment Vortex ×12 Lunar Crafting Station After Moon Lord"
   },
   {
     "id": "item-vortex-flame-regulator",
@@ -5205,7 +5205,7 @@ globalThis.wikiSearchIndex = [
     "description": "8% increased ranged damage",
     "aliases": "星旋稳焰阀 Vortex Flame Regulator",
     "moves": [],
-    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Cinder Pressure Valve, 6 Hallowed Bars, and 12 Vortex Fragments at an Ancient Manipulator. In-game tooltip 8% increased ranged damage\nContinuous flame streams reach 30% farther"
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Cinder Pressure Valve, 6 Hallowed Bars, and 12 Vortex Fragments at an Ancient Manipulator. In-game tooltip 8% increased ranged damage\nContinuous flame streams reach 30% farther Stats Type Accessory Stage Pillars and Tiandan"
   },
   {
     "id": "item-vortex-flux-core",
@@ -5223,7 +5223,7 @@ globalThis.wikiSearchIndex = [
     "description": "Become invisible for 3 seconds every 12 seconds",
     "aliases": "星旋之呼唤 Vortex Call",
     "moves": [],
-    "body": "Obtaining Open the Treasure Bag (Vortex Pillar) in Expert or Master. In-game tooltip Become invisible for 3 seconds every 12 seconds\nRanged damage is increased by 10% while invisible\nNegate the first damage you take while invisible, ending this invisibility\nWorks in Expert and Master worlds"
+    "body": "Obtaining Open the Treasure Bag (Vortex Pillar) in Expert or Master. In-game tooltip Become invisible for 3 seconds every 12 seconds\nRanged damage is increased by 10% while invisible\nNegate the first damage you take while invisible, ending this invisibility\nWorks in Expert and Master worlds Stats Type Accessory Stage Pillars and Tiandan Expert item Yes Rarity Expert (rainbow) Value Sells for 8 gc Obtained from Celestial Pillar Bag Loot Treasure bag"
   },
   {
     "id": "item-vortex-pillar-medal",
@@ -5259,7 +5259,7 @@ globalThis.wikiSearchIndex = [
     "description": "14 defense and 4 life regeneration per second",
     "aliases": "祈愿铃 Votive Bell",
     "moves": [],
-    "body": "In-game tooltip 14 defense and 4 life regeneration per second\nHalves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds\n12-second chime cooldown"
+    "body": "In-game tooltip 14 defense and 4 life regeneration per second\nHalves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds\n12-second chime cooldown Stats Type Accessory Stage Pillars and Tiandan Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag Used to craft Covenant Kagura Bell Pillars and Tiandan Heavenborn Guardian Pillars and Tiandan"
   },
   {
     "id": "item-votive-silk",
@@ -5277,7 +5277,7 @@ globalThis.wikiSearchIndex = [
     "description": "Taking damage grants protection for one hit",
     "aliases": "哀嚎者 Wailer",
     "moves": [],
-    "body": "In-game tooltip Taking damage grants protection for one hit\nYour next hit deals only 1 damage to you and consumes the protection\nProtection cannot recharge for 8 seconds after being spent"
+    "body": "In-game tooltip Taking damage grants protection for one hit\nYour next hit deals only 1 damage to you and consumes the protection\nProtection cannot recharge for 8 seconds after being spent Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Obtained from Wailer Loot Drop or reward Used to craft The Tormented Pre-Hardmode bosses"
   },
   {
     "id": "item-wall-of-flesh-medal",
@@ -5295,7 +5295,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases your sentry capacity by 1.",
     "aliases": "醒目炮架 Watchful Tripod",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1"
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
   },
   {
     "id": "item-water-pavilion-decor",
@@ -5313,7 +5313,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as melee and ranged for dual-class accessory effects",
     "aliases": "失准的巡星铳 Wayward Starlock",
     "moves": [],
-    "body": "In-game tooltip Counts as melee and ranged for dual-class accessory effects\nLeft click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial\nRight click to fire a small burning meteorite without consuming ammo, even during a slash\nAfter three shots, a violet warning signals a stronger shot that steers itself\nThe wayward shot turns toward a nearby enemy or veers to one side\nThe dial resets after four seconds without firing"
+    "body": "In-game tooltip Counts as melee and ranged for dual-class accessory effects\nLeft click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial\nRight click to fire a small burning meteorite without consuming ammo, even during a slash\nAfter three shots, a violet warning signals a stronger shot that steers itself\nThe wayward shot turns toward a nearby enemy or veers to one side\nThe dial resets after four seconds without firing Stats Type Weapon Class Melee + Ranged Base damage 46 Knockback 4 Stage Early Hardmode Rarity Orange Value Sells for 4 gc Recipes Black Mist Essence ×10, Broken Restraint ×5, Meteorite Bar ×8, Fallen Star ×5 Anvils —"
   },
   {
     "id": "item-windseeker-staff",
@@ -5322,7 +5322,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark.",
     "aliases": "逐风灵杖 Windseeker Staff",
     "moves": [],
-    "body": "Obtaining In Hardmode, at a Mythril or Orichalcum Anvil: 10 Souls of Light, 6 Souls of Flight, and 12 Crystal Shards. In-game tooltip Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark."
+    "body": "Obtaining In Hardmode, at a Mythril or Orichalcum Anvil: 10 Souls of Light, 6 Souls of Flight, and 12 Crystal Shards. In-game tooltip Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark. Stats Type Weapon Class Summon Knockback 2 Mana cost 10 Stage Early Hardmode Value Sells for 2 gc Recipes Soulof Light ×10, Soulof Flight ×6, Crystal Shard ×12 Mythril Anvil Hardmode"
   },
   {
     "id": "item-wishbell-cord",
@@ -5331,7 +5331,7 @@ globalThis.wikiSearchIndex = [
     "description": "5 summon tag damage",
     "aliases": "结愿铃绳 Wishbell Cord",
     "moves": [],
-    "body": "Obtaining In Hardmode, use 3 Old Wish Cord, 2 cracked bell fragments, 8 condensed souls and 6 Souls of Light at a Mythril or Orichalcum Anvil. In-game tooltip 5 summon tag damage\nYour summons will focus targets you strike"
+    "body": "Obtaining In Hardmode, use 3 Old Wish Cord, 2 cracked bell fragments, 8 condensed souls and 6 Souls of Light at a Mythril or Orichalcum Anvil. In-game tooltip 5 summon tag damage\nYour summons will focus targets you strike Stats Type Weapon Class Summon Stage Early Hardmode Rarity Light Red Value Sells for 2 gc Recipes Old Wish Cord ×3, Cracked Bell Shard ×2, Condensed Soul ×8, Soulof Light ×6 Mythril Anvil Hardmode"
   },
   {
     "id": "item-wish-plaque",
@@ -5340,7 +5340,7 @@ globalThis.wikiSearchIndex = [
     "description": "After 10 hits, reduces the next incoming damage by 20%",
     "aliases": "结愿绘马 Wish Plaque",
     "moves": [],
-    "body": "In-game tooltip After 10 hits, reduces the next incoming damage by 20%\nHits build charge at most once every third of a second\n15 second cooldown after activation; unequipping clears charge"
+    "body": "In-game tooltip After 10 hits, reduces the next incoming damage by 20%\nHits build charge at most once every third of a second\n15 second cooldown after activation; unequipping clears charge Stats Type Accessory Stage Early Hardmode Rarity Pink Value Sells for 2 gc Recipes Condensed Soul ×24, Old Wish Cord ×3, Wood ×20 Mythril Anvil —"
   },
   {
     "id": "item-wisp-bottle",
@@ -5349,7 +5349,7 @@ globalThis.wikiSearchIndex = [
     "description": "Increases movement speed by 5%",
     "aliases": "游魂瓶 Wisp Bottle",
     "moves": [],
-    "body": "In-game tooltip Increases movement speed by 5%\nLeaves tiny wisps while moving"
+    "body": "In-game tooltip Increases movement speed by 5%\nLeaves tiny wisps while moving Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 40 sc Recipes Scattered Soul ×15, Bottle ×1 Work Benches —"
   },
   {
     "id": "item-wolf-head-maul",
@@ -5358,7 +5358,7 @@ globalThis.wikiSearchIndex = [
     "description": "Counts as both a melee and ranged weapon",
     "aliases": "狼头锤 Wolf Head Maul",
     "moves": [],
-    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones"
+    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones Stats Type Weapon Class Melee + Ranged Base damage 12 Knockback 5 Stage Pre-Hardmode bosses Rarity White Value Sells for 1 sc Recipes Stone Block ×20, Wood ×12 Work Benches —"
   },
   {
     "id": "item-world-eaters-iris",
@@ -5367,7 +5367,7 @@ globalThis.wikiSearchIndex = [
     "description": "Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses",
     "aliases": "噬界之瞳 World-Eater's Iris",
     "moves": [],
-    "body": "In-game tooltip Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses\nThe eye assimilates 50% faster and restores 15% maximum life when fully assimilated\nWithin 3 tiles of solid terrain or an enemy, gain 8% damage and another 8% melee damage"
+    "body": "In-game tooltip Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses\nThe eye assimilates 50% faster and restores 15% maximum life when fully assimilated\nWithin 3 tiles of solid terrain or an enemy, gain 8% damage and another 8% melee damage Stats Type Accessory Stage Post-Plantera Rarity Yellow Value Sells for 5 gc Recipes Otherphase Fragment ×6, Gel of True Sight ×1, Chlorophyte Bar ×12, Life Fruit ×2 Mythril Anvil After Plantera Used to craft Omnivore Core Post-Moon Lord"
   },
   {
     "id": "item-xi-craxis-electric-module",
@@ -5376,7 +5376,7 @@ globalThis.wikiSearchIndex = [
     "description": "Opens a dedicated weapon slot in your inventory while equipped",
     "aliases": "熙克莱曦斯的电元模块 Xi Craxis's Electric Module",
     "moves": [],
-    "body": "In-game tooltip Opens a dedicated weapon slot in your inventory while equipped\nThe stored weapon follows you and attacks automatically using its own moves and projectiles\nGains additional summon damage bonuses\nAccepts weapons without a summon damage class"
+    "body": "In-game tooltip Opens a dedicated weapon slot in your inventory while equipped\nThe stored weapon follows you and attacks automatically using its own moves and projectiles\nGains additional summon damage bonuses\nAccepts weapons without a summon damage class Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 5 gc Recipes Lunar Bar ×8, Fragment Vortex ×6, Fragment Stardust ×6 Lunar Crafting Station —"
   },
   {
     "id": "item-xi-craxis-immortal-skeleton",
@@ -5385,7 +5385,7 @@ globalThis.wikiSearchIndex = [
     "description": "Gain the matching bonus for every class of the held weapon",
     "aliases": "熙克莱曦斯的不朽之躯 Xi’Craxis’s Immortal Skeleton",
     "moves": [],
-    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +8% attack speed   Ranged: +10% bullet damage\nMagic: +8% critical strike chance   Summon: +8 armor penetration"
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +8% attack speed   Ranged: +10% bullet damage\nMagic: +8% critical strike chance   Summon: +8 armor penetration Stats Type Armor Stage Post-Mechs Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "item-xi-craxis-masterwork",
@@ -5394,7 +5394,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold left click to attack. The tool changes after every third stroke",
     "aliases": "熙克莱曦斯的万象锤 Xi'Craxis's Masterwork",
     "moves": [],
-    "body": "In-game tooltip Hold left click to attack. The tool changes after every third stroke\nForging Hammer: whirl → uppercut a billet → spinning slam forges it into a star\nRivet Bow: nail volley → chain rivet links the nails → molten rivet detonates the chain\nEngraver: incise → engrave the seal ring → the seal falls\nClockwork Case: release swallows → swallow vortex → they merge into a forge phoenix\nHold right click to swing the hammer into a great cyclone that keeps growing. It strikes 3 times a second and every enemy hit bursts into sparks that hurt nearby enemies\nEvery move deals omni damage"
+    "body": "In-game tooltip Hold left click to attack. The tool changes after every third stroke\nForging Hammer: whirl → uppercut a billet → spinning slam forges it into a star\nRivet Bow: nail volley → chain rivet links the nails → molten rivet detonates the chain\nEngraver: incise → engrave the seal ring → the seal falls\nClockwork Case: release swallows → swallow vortex → they merge into a forge phoenix\nHold right click to swing the hammer into a great cyclone that keeps growing. It strikes 3 times a second and every enemy hit bursts into sparks that hurt nearby enemies\nEvery move deals omni damage Stats Type Weapon Class Melee + Ranged + Magic + Summon Base damage 146 Knockback 7 Stage Post-Mechs Rarity Red Value Sells for 16 gc"
   },
   {
     "id": "item-xi-craxis-old-god-eye",
@@ -5403,7 +5403,7 @@ globalThis.wikiSearchIndex = [
     "description": "Gain the matching bonus for every class of the held weapon",
     "aliases": "熙克莱曦斯的古神之目 Xi’Craxis’s Old God Eye",
     "moves": [],
-    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% mana regeneration   Ranged: 10% chance to conserve bullets\nMagic: −10% mana cost   Summon: +1 minion slot"
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% mana regeneration   Ranged: 10% chance to conserve bullets\nMagic: −10% mana cost   Summon: +1 minion slot Stats Type Armor Stage Post-Mechs Rarity Yellow Value Sells for 4 gc"
   },
   {
     "id": "equipment-effects",
@@ -5431,5 +5431,455 @@ globalThis.wikiSearchIndex = [
     "aliases": "武器、弹药与盔甲分类 weapon ammo armor multi-class",
     "moves": [],
     "body": "How to read it Each group is sorted by the earliest stage you can get the item. Single-class weapons are split by attack style. Weapons that count as two or more classes are under Multi-class; tags show which class bonuses they use (multiplied). Melee · Swing (4) Echo Foldblade Pre-Hardmode bosses Each swing leaves a stationary echo that cuts again after 0.3 seconds; The echo deals 65% weapon damage Melee Slag Furrow Pre-Hardmode bosses Swings fling a slag cinder forward Melee Riftclaw Blade Pre-Hardmode bosses Hewn from the claws of a corrupted cave beast Melee Skywyrm Expanding Blade Post-Mechs Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground; Hits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground Melee Melee · Thrust (2) Gravel Shortsword Early game Stab twice with a long thrust, then hurl the sword flat and straight; A thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground; Right click to immediately recall the … Melee Dungeon Breaker Pre-Hardmode bosses 8 armor penetration; One unbroken chain: dash in with a thrust, carve a wide crescent sweep and launch the foe skyward,; leap after it for three aerial slashes, then plunge into a ground-shaking impact Melee Melee · Throw (1) Riftskate Barb Post-Moon Lord Throws a piercing barb that rakes enemies with its tether on the way back Melee Ranged · Flamethrowers (3) —  Longer continuous flames.  Gel Torch Early game Hold to spray flames; uses gel; Its pilot flame lights the area; Enemies it burns to death have a 25% chance to return 1-2 gel Ranged Hellfire Torch Pre-Hardmode bosses Hold to spray flames; uses gel; The flame drips molten slag that pools into sticky fire for 2 seconds Ranged Pressurised Flamethrower Early Hardmode Hold to spray flames and build pressure; uses gel; Right click to vent it as a fan-shaped wall of fire that pushes enemies away; More pressure means a longer, stronger wall Ranged Ranged · Cannons (3) —  Cannonball ricochets. Only the highest base bonus applies when stacked.  Ironbound Hand Cannon Early game Fires a low-arc shell that bursts on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box; Standard cannonballs can be crafted at an anvil from stone and iron or lead Ranged Hellstone Mortar Pre-Hardmode bosses Lobs shells over obstacles with a wider blast on impact; Shells drip molten slag in flight that briefly pools and burns on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box Ranged Cloudburst Mortar Post-Moon Lord Launches a shell that splits into 5 explosive fragments on impact or after a short flight; Consumes no ammo Ranged Ranged · Guns (4) Camera No. D Early game Fires a paw rocket at every visible enemy in the photo within 40 tiles; Each enemy can hold up to 4 locks. Each photo fires one replay rocket per prior lock; Hold left-click to take up to 5 photos. Taking 2 or more an… Expert, Ranged Refraction Calibrator Pre-Hardmode bosses Converts bullets into rounds that ricochet once off solid terrain; Ricocheted rounds deal 35% more damage Ranged Sudden FlameBurst Pre-Hardmode bosses Left-click to fire a stalactite spike; Right-click to spray gel and coat enemies in slime, even while firing spikes; Spikes detonate on slimed enemies, dealing area damage Ranged Prism Railcaster Post-Moon Lord Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit; Consumes no ammo Ranged Ranged · Bows (3) Kiln Repeater Pre-Hardmode bosses Fires arrows from a cooled furnace frame Ranged Riftback Bow Pre-Hardmode bosses A sturdy bow strung between rock scutes Ranged Skywyrm Echo Bow Post-Mechs Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself; The Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst; A quick shot also fires … Ranged Ranged · Thrown (3) Surge Bottle Post-Mechs Throw to shatter on terrain or enemies. A lightning column rises half a second later Ranged Endless Surge Bottle Post-Mechs A reusable Surge Bottle that releases a lightning column half a second after shattering Ranged Bottled Acid Post-Plantera Shatters when thrown, dealing a single burst of damage without leaving a pool. Ranged Magic weapons (10) Soul Guide Lantern Early game Releases soul flames that gently seek nearby enemies Magic Echo Bell Early game Releases a short-range sound wave that pierces up to 3 enemies Magic Moonweb Shuttle Pre-Hardmode bosses Pin silk to a wall to draw a damaging thread from the casting point; Threads last 1.2 seconds. Up to two shuttles or threads at once Magic Fogshard Staff Pre-Hardmode bosses Fires a shard that pierces up to two enemies Magic Soul Ferry Lantern Early Hardmode Releases three seeking flames after a brief pause; Up to two waiting soul lanterns at once Magic Folding Fan Early Hardmode Left-click unfolds a cherry-blossom screen and throws fan ribs that stick in enemies; right-click folds the fan, yanking the ribs back and lifting enemies with 3+ ribs in a petal whirlwind Magic Kagura Bell Early Hardmode Left-click to fling three small bells; costs 8 mana; Bells hang on enemies as Echoes, up to 3 stacks, fading after 4 seconds; Right-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels Magic Mana-Addled Dragon Queen · Wassenaga Post-Plantera Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both; Bolts ignore immunity frames but each deals at most 3 hits; Mana Addiction: a bolt hit drinks one mana potion fro… Magic True Qiankun Post-Moon Lord Hold left click for Heaven's Radiance, a piercing white-gold beam; Hold right click for Earth's Abyss, twin spirals of violet energy; At full charge, switch attack buttons to unleash Heaven and Earth United Magic Tide Eye Scepter Post-Moon Lord Casts an eye that homes after a short delay and inflicts Shadowflame; On hit, the eyes around the impact fire piercing lances from three sides Magic Summon · Minions (6) Cherrybinding Branch Early game Summons a cherry spirit that raises thorns beneath enemies Summon Echo Chime Pre-Hardmode bosses Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more. Summon Windseeker Staff Early Hardmode Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark. Summon Twin Ward Mask Post-Mechs Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible. Summon Returning Vow Lantern Post-Plantera Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread; The blade turns back soon after striking and can hit again on the way back Summon Moonwatch Lantern Post-Moon Lord Summons a moonwatch spirit that flies in close to its target; It fires a crescent, a half moon and a full moon bolt, each stronger than the last Summon Summon · Sentries (1) Manual of the Dead Pillars and Tiandan Left click to place a grimoire that claims all sentry slots; Hold right click and move to record up to 4 seconds, then release to send a knight along your route; Charges repeat every 2.5 seconds or after the knight fi… Expert, Summon Summon · Whips (1) Wishbell Cord Early Hardmode 5 summon tag damage; Your summons will focus targets you strike Summon Multi-class · Melee + Ranged (8) —  Uses both class bonuses, multiplied.  Rainbow Catblade Mini Early game Swings a tiny blade and launches a bouncing rainbow kitten; Right-click to hiss and drive enemies away Melee, Ranged CarapaceCleaver Early game See the item page. Melee, Ranged Wolf Head Maul Pre-Hardmode bosses Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Wayward Starlock Early Hardmode Counts as melee and ranged for dual-class accessory effects; Left click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial; Right click to fire a small burning … Melee, Ranged FrostwoolMaul Early Hardmode See the item page. Melee, Ranged ReboundLauncher Early Hardmode See the item page. Melee, Ranged Containment Scattergun Post-Mechs Fires three hard-light pulses in a spread, no ammo needed; Three pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit; When the pod breaks, the burst uses twice the strongest stored … Melee, Ranged Great Chasm Maul Post-Plantera Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Multi-class · Melee + Magic (3) Wickbrand Early game See the item page. Melee, Magic HourglassSaber Early Hardmode See the item page. Melee, Magic Moon Bloom Post-Moon Lord Counts as both a melee and a magic weapon; Left click  Finish a four-stage combo to gain an imprint Melee, Magic Multi-class · Melee + Summon (2) Flowing Gauntlet Pre-Hardmode bosses Counts as both a melee and a summon weapon; Left click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen; Right click  Spend a boss's full Black Mist for an 8x sonic blast, even… Melee, Summon Fogthread Sickle Pre-Hardmode bosses A flowing four-step combo: down cut, rising cut, spin, sweep; All four swings have triple the blade reach and hit width; The final sweep reaps up to 3 souls that fight for 4 seconds Melee, Summon Multi-class · Ranged + Magic (8) SurveyRepeater Early game See the item page. Ranged, Magic Nitrofire Pre-Hardmode bosses Counts as both a magic and a ranged weapon; Hold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors; Hold right click  Spend mana for stronger flames and better meteor odds, eve… Ranged, Magic GlassEchoStaff Early Hardmode See the item page. Ranged, Magic RainfinScepter Early Hardmode See the item page. Ranged, Magic Dragon's Breath · Sinking Sundial Post-Plantera Counts as both a magic and a ranged weapon; Hold left click to spray sunset flames; uses gel; After 2 seconds the flame coils up into an S and a dragon's head grows from its tip Ranged, Magic Raging Dragon King · Wassezzak Post-Plantera Counts as both a ranged and a magic weapon; uses gel; A dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it; When full, dragon wings unfold (+25% magic / ranged damage, +60% movement, wing… Ranged, Magic True Dracula Terminator Post-Plantera Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded; Each loaded stake boosts the whole volley by 5%. Loading also increases flight speed; Only the first load spends your curre… Expert, Ranged, Magic Threefold Spellarm Post-Moon Lord Left click chains three attacks. A skill takes the place of one attack.; Hold left click to keep Hollowfrost spinning.; Press and hold left click during the lightning flurry to charge the remaining thrusts into one. Ranged, Magic Multi-class · Ranged + Summon (1) Screech Cannon Post-Mechs See the item page. Ranged, Summon Multi-class · Magic + Summon (6) SporecapStaff Early game See the item page. Magic, Summon Infernal Alchemy Furnace Pre-Hardmode bosses Casts fire seeds that can strike enemies or fuel your own furnace; Right click to place your only furnace, using one sentry slot; Three seeds ignite the furnace for 15 seconds, firing one explosive pill per second at … Magic, Summon Maiden's Egg Cannon Early Hardmode Counts as both a summon and a magic weapon; Left click  Spend all mana on a sentry with a landing blast and auto-fire; More mana loads stronger shells Magic, Summon EchowingChime Early Hardmode See the item page. Magic, Summon Foxfire Bell Post-Plantera Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five; Aim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.; … Magic, Summon Defilement Post-Plantera Counts as both a magic and a summon weapon; Keeps calling down the boulder that crushed Koi onto your cursor; it shatters into shards where it lands; After 4 seconds of casting without a break you weep blood: Magic, Summon Multi-class · Three-class weapons (1) Spine of Teloma'mu Post-Plantera Melee / ranged / magic weapon; The spine grows from your back while held. Hold attack to charge; only its light rises; A three-stage hunt: Nail, Bind, Execute Melee, Ranged, Magic Multi-class · Four-class weapons (1) Xi'Craxis's Masterwork Post-Mechs Hold left click to attack. The tool changes after every third stroke; Forging Hammer: whirl → uppercut a billet → spinning slam forges it into a star; Rivet Bow: nail volley → chain rivet links the nails → molten rive… Melee, Ranged, Magic, Summon Ammo · Cannonballs (7) Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.25× damage in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Sakura Cannonball Box Post-Mechs Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; A direct hit releases 10 petals, each dealing 4% of the impa… — Surge Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.5× damage with a 128-pixel blast in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Surge Sakura Cannonball Box Post-Mechs Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks ene… — Endless Standard Cannonball Box Post-Mechs Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus — Surge Cannonball Post-Mechs Loaded Screeching Cannon shots deal 1.5x damage with a 128-pixel blast — Endless Surge Standard Cannonball Box Post-Mechs Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks enemies ba… — Ammo · Surge ammo (6) Surge Bullet Post-Mechs Every 6th hit on the same enemy discharges for an extra 60% of that hit's damage — Endless Surge Bullet Pouch Post-Mechs Supplies unlimited Surge Bullets with the same sixth-hit discharge — Surge Arrow Post-Mechs Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage — Endless Surge Quiver Post-Mechs Supplies unlimited Surge Arrows with the same long-range discharge — Surge Stake Post-Mechs Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy — Endless Surge Stake Bag Post-Mechs Supplies unlimited piercing Surge Stakes with delayed detonations — Ammo · Gel (7) Remnant Gel Early Hardmode Flamethrower ammo, also a crafting material; 15% shorter hit interval, +25% range; Each hit deals another 10% as true damage (ignores defense) — Endless Gel Pump Early Hardmode Provides an endless supply of gel ammo; Flamethrowers: 10% shorter hit interval, +15% range; +15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies — Endless Remnant Gel Early Hardmode Provides endless Remnant Gel ammo; Flamethrowers: 15% shorter hit interval, +25% range; +10% of each hit as true damage; hits stack Remnant Cling, slowing non-boss enemies by 5% per stack (up to 5) — Surge Gel Post-Mechs Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25% — Endless Surge Gel Pump Post-Mechs Supplies unlimited Surge Gel with the same flame pressure wave — Surge Remnant Gel Post-Mechs Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles — Endless Surge Remnant Gel Pump Post-Mechs Supplies unlimited Surge Remnant Gel with the same scorching arcs — Armor (7) Veiled Festival Mask Early Hardmode A sigh escapes from behind the mask Head Xi’Craxis’s Old God Eye Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% mana regeneration   Ranged: 10% chance to conserve bullets; Magic: −10% mana cost   Summon: +1 minion slot Head Xi’Craxis’s Immortal Skeleton Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +8% attack speed   Ranged: +10% bullet damage; Magic: +8% critical strike chance   Summon: +8 armor penetration Body Xi’Craxis’s Storm Greaves Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% horizontal speed   Ranged: +10% jump and fall speed; Magic: +10% wing speed and flight time   Summon: +10% gravity Legs Fourfold Rite Ribbon Post-Plantera 4.8% increased damage Head Fourfold Rite Kosode Post-Plantera Increases armor penetration by 4 Body Fourfold Rite Hakama Post-Plantera 12% increased movement speed Legs Mounts (1) The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo Post-Plantera Equip in the minecart slot. Both forms carry the full arsenal.; Hold left click to fire the chain gun and right click to fire the cannon.; Exhaust ignites enemies while driving. Reindeer rockets seek enemies automatic… —"
+  },
+  {
+    "id": "item-reclaimer-capacitor",
+    "title": "Reclaimer Capacitor",
+    "category": "Equipment and items",
+    "description": "+8% ranged attack speed while moving horizontally at 4 pixels per tick or faster",
+    "aliases": "回收触发电容 回收触发电容",
+    "moves": [],
+    "body": "In-game tooltip +8% ranged attack speed while moving horizontally at 4 pixels per tick or faster Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-miko-shinpu",
+    "title": "Miko's Sacred Talisman",
+    "category": "Equipment and items",
+    "description": "Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage; Each shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave;…",
+    "aliases": "巫女神符 巫女神符",
+    "moves": [],
+    "body": "In-game tooltip Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage\nEach shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave\nThe talismans travel up to 120 tiles in the aimed direction\nDamage and target limits vary by weapon type. Later targets take reduced damage\nHold flamethrowers to fire continuously, consuming their normal fuel Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 4 gc"
+  },
+  {
+    "id": "item-xi-craxis-temperance",
+    "title": "Xi Craxis's Temperance",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "熙克莱曦斯的节制 熙克莱曦斯的节制",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Early game Recipes Fallen Star ×5, Amethyst ×3, Chain ×4 Anvils —"
+  },
+  {
+    "id": "item-dorothy-grace",
+    "title": "Dorothy's Grace",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "桃乐丝的优雅 桃乐丝的优雅",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Early Hardmode"
+  },
+  {
+    "id": "item-guardian-loyalty",
+    "title": "Guardian's Loyalty",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "守护者的忠诚 守护者的忠诚",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Post-Mechs"
+  },
+  {
+    "id": "item-amalgam-forbearance",
+    "title": "Amalgam's Forbearance",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "聚合体的隐忍 聚合体的隐忍",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Post-Plantera"
+  },
+  {
+    "id": "item-heavenborn-mercy",
+    "title": "Heavenborn's Mercy",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "天诞的慈悲 天诞的慈悲",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Pillars and Tiandan"
+  },
+  {
+    "id": "item-gori-xitara-divinity",
+    "title": "Gori‘xitara's Divinity",
+    "category": "Equipment and items",
+    "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
+    "aliases": "苟利希塔拉的神性 苟利希塔拉的神性",
+    "moves": [],
+    "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Pillars and Tiandan"
+  },
+  {
+    "id": "item-stardust-in-a-sphere",
+    "title": "Stardust in a Sphere",
+    "category": "Equipment and items",
+    "description": "+1 sentry slot; 16% increased sentry damage; When the occupied slot count is odd, gain 7% personal weapon damage per occupied slot",
+    "aliases": "球中星尘 球中星尘",
+    "moves": [],
+    "body": "In-game tooltip +1 sentry slot\n16% increased sentry damage\nWhen the occupied slot count is odd, gain 7% personal weapon damage per occupied slot\nEven occupied slots grant 4 defense per occupied slot Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
+  },
+  {
+    "id": "item-dragon-codex",
+    "title": "Dragon Codex",
+    "category": "Equipment and items",
+    "description": "+0.4% to all damage per active buff or debuff; Opens to a random page when equipped. Turns to a new page every 30 seconds",
+    "aliases": "龙之宝典 龙之宝典",
+    "moves": [],
+    "body": "In-game tooltip +0.4% to all damage per active buff or debuff\nOpens to a random page when equipped. Turns to a new page every 30 seconds Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 3 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
+  },
+  {
+    "id": "item-royal-etiquette",
+    "title": "Royal Etiquette",
+    "category": "Equipment and items",
+    "description": "Take 90% less damage from each enemy's first hit; +50% damage to that enemy for the next 3 seconds",
+    "aliases": "皇家礼仪 皇家礼仪",
+    "moves": [],
+    "body": "In-game tooltip Take 90% less damage from each enemy's first hit\n+50% damage to that enemy for the next 3 seconds Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
+  },
+  {
+    "id": "item-contrail-gyroscope",
+    "title": "Contrail Gyroscope",
+    "category": "Equipment and items",
+    "description": "Adds 0.75 seconds of wing flight time while unmounted; Increases damage by 10% while rising or falling with wings and no mount",
+    "aliases": "双阵尾迹仪 双阵尾迹仪",
+    "moves": [],
+    "body": "In-game tooltip Adds 0.75 seconds of wing flight time while unmounted\nIncreases damage by 10% while rising or falling with wings and no mount Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 10 gc Obtained from Anomaly Boss Drop or reward Recipes Vector Alloy ×12, Mist Nacre ×12 Lunar Crafting Station —"
+  },
+  {
+    "id": "item-rift-scale-mirror",
+    "title": "Rift-Scale Return Mirror",
+    "category": "Equipment and items",
+    "description": "Enemy hits leave a rift where you were struck for 2.5 seconds; Hit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift; The echo strikes after 0.2 seconds with base damage equal to 50…",
+    "aliases": "隙鳞回镜 隙鳞回镜",
+    "moves": [],
+    "body": "In-game tooltip Enemy hits leave a rift where you were struck for 2.5 seconds\nHit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift\nThe echo strikes after 0.2 seconds with base damage equal to 50% of the triggering hit's damage, up to 90\nLeaves one rift every 6 seconds. Minions, sentries and accessory effects cannot trigger the echo Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 3 gc Recipes Riftmarked Dragon Scale ×12, Soulof Night ×6, Obsidian ×4 Mythril Anvil —"
+  },
+  {
+    "id": "item-molten-shell-carapace",
+    "title": "Molten Shell Carapace",
+    "category": "Equipment and items",
+    "description": "+5 defense; 15% less damage from hits behind you",
+    "aliases": "熔壳背甲 熔壳背甲",
+    "moves": [],
+    "body": "In-game tooltip +5 defense\n15% less damage from hits behind you Stats Type Accessory Defense 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Recipes Molten Shell Plate ×12, Warden's Hearth ×1, Banked Ember ×8 Anvils —"
+  },
+  {
+    "id": "item-burrower-clasp",
+    "title": "Burrower Clasp",
+    "category": "Equipment and items",
+    "description": "8% increased movement speed and 2 defense",
+    "aliases": "穴兽爪扣 穴兽爪扣",
+    "moves": [],
+    "body": "In-game tooltip 8% increased movement speed and 2 defense Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 50 sc Obtained from Treasure Bag (Riftback Burrower) Treasure bag Riftback Burrower Drop or reward"
+  },
+  {
+    "id": "item-queen-star",
+    "title": "Queen's Star",
+    "category": "Equipment and items",
+    "description": "Unrolls a walkable ice carpet up to 36 tiles in the direction you face; At full extension, a gust bursts from its head and sweeps up and away past its tail; shots it catches freeze, fall and shatter, including friendl…",
+    "aliases": "女王之星 女王之星",
+    "moves": [],
+    "body": "In-game tooltip Unrolls a walkable ice carpet up to 36 tiles in the direction you face\nAt full extension, a gust bursts from its head and sweeps up and away past its tail; shots it catches freeze, fall and shatter, including friendly shots\nThe carpet lasts 6 seconds after extension, with a 16-second cooldown. Expert and Master only Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Ice Queen) Treasure bag"
+  },
+  {
+    "id": "item-kiln-ward",
+    "title": "Kiln Ward",
+    "category": "Equipment and items",
+    "description": "Immunity to burning blocks and the On Fire debuff; Grants 2 seconds of lava protection",
+    "aliases": "熄炉护符 熄炉护符",
+    "moves": [],
+    "body": "In-game tooltip Immunity to burning blocks and the On Fire debuff\nGrants 2 seconds of lava protection Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Obsidian ×10 Anvils —"
+  },
+  {
+    "id": "item-ashstep-seal",
+    "title": "Ashstep Seal",
+    "category": "Equipment and items",
+    "description": "8% increased movement speed in the Underworld; Immune to On Fire!",
+    "aliases": "灰步印 灰步印",
+    "moves": [],
+    "body": "In-game tooltip 8% increased movement speed in the Underworld\nImmune to On Fire! Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 80 sc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-tidemoon-wings",
+    "title": "Tidemoon Dragonwings",
+    "category": "Equipment and items",
+    "description": "Fly for up to 3 seconds and fall slowly",
+    "aliases": "汐月龙翼 汐月龙翼",
+    "moves": [],
+    "body": "In-game tooltip Fly for up to 3 seconds and fall slowly Stats Type Accessory Stage Post-Plantera Rarity Lime Value Sells for 9 gc Recipes Fishron Wings ×1, Tidemoon Scale ×20 Mythril Anvil After Plantera"
+  },
+  {
+    "id": "item-parallel-protocol",
+    "title": "Vector Return Wings",
+    "category": "Equipment and items",
+    "description": "Steer against fast horizontal movement to burst back in midair; Launch speed: 30–38 px/tick. Thrust lasts 0.2 seconds; On the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails",
+    "aliases": "矢量回航翼 矢量回航翼",
+    "moves": [],
+    "body": "In-game tooltip Steer against fast horizontal movement to burst back in midair\nLaunch speed: 30–38 px/tick. Thrust lasts 0.2 seconds\nOn the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails\n1.2 second cooldown Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag The Autonomous Air Wing Drop or reward"
+  },
+  {
+    "id": "item-fogbound-carapace",
+    "title": "Fogbound Carapace",
+    "category": "Equipment and items",
+    "description": "8 defense and immunity to knockback; Double tap any direction to charge up to 60 tiles; Take 90% less damage during the charge",
+    "aliases": "雾缚甲壳 雾缚甲壳",
+    "moves": [],
+    "body": "In-game tooltip 8 defense and immunity to knockback\nDouble tap any direction to charge up to 60 tiles\nTake 90% less damage during the charge\nRebound on enemy contact; 3-second cooldown Stats Type Accessory Stage Pre-Hardmode bosses Expert item Yes Rarity Expert (rainbow) Value Sells for 1 gc Obtained from Treasure Bag (Riftback Burrower) Treasure bag"
+  },
+  {
+    "id": "item-quest-fish-filter",
+    "title": "QuestFishFilter",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "QuestFishFilter QuestFishFilter",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Accessory Stage Early game Rarity Light Red Value Sells for 4 gc Recipes Golden Seawater Filter ×1, Balloon Pufferfish ×1 Anvils —"
+  },
+  {
+    "id": "item-golden-seawater-filter",
+    "title": "Golden Seawater Filter",
+    "category": "Equipment and items",
+    "description": "Drinking Bottled Water restores 25 life and returns an empty Bottle; Filtered water does not inflict Potion Sickness; Each Waterlogged stack multiplies running speed by 86%, with no stack limit",
+    "aliases": "黄金海水过滤器 黄金海水过滤器",
+    "moves": [],
+    "body": "In-game tooltip Drinking Bottled Water restores 25 life and returns an empty Bottle\nFiltered water does not inflict Potion Sickness\nEach Waterlogged stack multiplies running speed by 86%, with no stack limit\nOne stack wears off every 7 seconds after you stop drinking\nOutside boss fights, all stacks clear after 5 seconds without drinking or taking damage Stats Type Accessory Stage Post-Mechs Rarity Orange Value Sells for 2 gc Recipes Clockwork Prototype ×1, metal ×6, Coral ×3 Anvils — Used to craft QuestFishFilter Early game"
+  },
+  {
+    "id": "item-hunt-universal-module",
+    "title": "Skyborne Universal Module",
+    "category": "Equipment and items",
+    "description": "Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned",
+    "aliases": "天狩的万用模块 天狩的万用模块",
+    "moves": [],
+    "body": "In-game tooltip Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned Stats Type Accessory Stage Post-Moon Lord Expert item Yes Rarity Expert (rainbow) Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag"
+  },
+  {
+    "id": "item-echo-fold-blade",
+    "title": "Echo Foldblade",
+    "category": "Equipment and items",
+    "description": "Each swing leaves a stationary echo that cuts again after 0.3 seconds; The echo deals 65% weapon damage",
+    "aliases": "回声折刃 回声折刃",
+    "moves": [],
+    "body": "In-game tooltip Each swing leaves a stationary echo that cuts again after 0.3 seconds\nThe echo deals 65% weapon damage Stats Type Weapon Class Melee Base damage 23 Knockback 3.2 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 85 sc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-refraction-carbine",
+    "title": "Refraction Calibrator",
+    "category": "Equipment and items",
+    "description": "Converts bullets into rounds that ricochet once off solid terrain; Ricocheted rounds deal 35% more damage",
+    "aliases": "折光校准器 折光校准器",
+    "moves": [],
+    "body": "In-game tooltip Converts bullets into rounds that ricochet once off solid terrain\nRicocheted rounds deal 35% more damage Stats Type Weapon Class Ranged Base damage 35 Knockback 2.5 Stage Pre-Hardmode bosses Rarity Pink Value Sells for 3 gc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-moonweb-shuttle",
+    "title": "Moonweb Shuttle",
+    "category": "Equipment and items",
+    "description": "Pin silk to a wall to draw a damaging thread from the casting point; Threads last 1.2 seconds. Up to two shuttles or threads at once",
+    "aliases": "络月丝梭 络月丝梭",
+    "moves": [],
+    "body": "In-game tooltip Pin silk to a wall to draw a damaging thread from the casting point\nThreads last 1.2 seconds. Up to two shuttles or threads at once Stats Type Weapon Class Magic Base damage 39 Knockback 1.1 Mana cost 12 Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 2 gc 50 sc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-slag-furrow",
+    "title": "Slag Furrow",
+    "category": "Equipment and items",
+    "description": "Swings fling a slag cinder forward",
+    "aliases": "渣沟 渣沟",
+    "moves": [],
+    "body": "In-game tooltip Swings fling a slag cinder forward Stats Type Weapon Class Melee Base damage 25 Knockback 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 92 sc Obtained from Event Spoil Drops Drop or reward"
+  },
+  {
+    "id": "item-infernal-alchemy-furnace",
+    "title": "Infernal Alchemy Furnace",
+    "category": "Equipment and items",
+    "description": "Casts fire seeds that can strike enemies or fuel your own furnace; Right click to place your only furnace, using one sentry slot; Three seeds ignite the furnace for 15 seconds, firing one explosive pill per second at …",
+    "aliases": "地狱炼丹炉 地狱炼丹炉",
+    "moves": [],
+    "body": "In-game tooltip Casts fire seeds that can strike enemies or fuel your own furnace\nRight click to place your only furnace, using one sentry slot\nThree seeds ignite the furnace for 15 seconds, firing one explosive pill per second at reachable enemies\nScales with magic and summon damage Stats Type Weapon Class Magic + Summon Base damage 19 Knockback 1.5 Mana cost 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Obsidian ×8 Anvils After Skeletron Used to craft True Qiankun Post-Moon Lord"
+  },
+  {
+    "id": "item-kiln-repeater",
+    "title": "Kiln Repeater",
+    "category": "Equipment and items",
+    "description": "Fires arrows from a cooled furnace frame",
+    "aliases": "熄炉连弩 熄炉连弩",
+    "moves": [],
+    "body": "In-game tooltip Fires arrows from a cooled furnace frame Stats Type Weapon Class Ranged Base damage 24 Knockback 2 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Hellstone Bar ×6 Anvils —"
+  },
+  {
+    "id": "item-true-qiankun",
+    "title": "True Qiankun",
+    "category": "Equipment and items",
+    "description": "Hold left click for Heaven's Radiance, a piercing white-gold beam; Hold right click for Earth's Abyss, twin spirals of violet energy; At full charge, switch attack buttons to unleash Heaven and Earth United",
+    "aliases": "真·乾坤 真·乾坤",
+    "moves": [],
+    "body": "In-game tooltip Hold left click for Heaven's Radiance, a piercing white-gold beam\nHold right click for Earth's Abyss, twin spirals of violet energy\nAt full charge, switch attack buttons to unleash Heaven and Earth United Stats Type Weapon Class Magic Base damage 98 Knockback 2 Mana cost 9 Stage Post-Moon Lord Rarity Yellow Value Sells for 12 gc Recipes Infernal Alchemy Furnace ×1, Taiji Seal ×1, Soulof Light ×12, Soulof Night ×12, Heavenborn Silk ×3, Lunar Bar ×8 Lunar Crafting Station —"
+  },
+  {
+    "id": "item-riftclaw-blade",
+    "title": "Riftclaw Blade",
+    "category": "Equipment and items",
+    "description": "Hewn from the claws of a corrupted cave beast",
+    "aliases": "裂爪刃 裂爪刃",
+    "moves": [],
+    "body": "In-game tooltip Hewn from the claws of a corrupted cave beast Stats Type Weapon Class Melee Base damage 29 Knockback 5 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10 Anvils —"
+  },
+  {
+    "id": "item-riftback-bow",
+    "title": "Riftback Bow",
+    "category": "Equipment and items",
+    "description": "A sturdy bow strung between rock scutes",
+    "aliases": "岩脊弓 岩脊弓",
+    "moves": [],
+    "body": "In-game tooltip A sturdy bow strung between rock scutes Stats Type Weapon Class Ranged Base damage 23 Knockback 3 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10 Anvils —"
+  },
+  {
+    "id": "item-fogshard-staff",
+    "title": "Fogshard Staff",
+    "category": "Equipment and items",
+    "description": "Fires a shard that pierces up to two enemies",
+    "aliases": "雾晶法杖 雾晶法杖",
+    "moves": [],
+    "body": "In-game tooltip Fires a shard that pierces up to two enemies Stats Type Weapon Class Magic Base damage 23 Knockback 2 Mana cost 12 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10, Fallen Star ×2 Anvils —"
+  },
+  {
+    "id": "item-prism-railcaster",
+    "title": "Prism Railcaster",
+    "category": "Equipment and items",
+    "description": "Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit; Consumes no ammo",
+    "aliases": "棱镜轨枪 棱镜轨枪",
+    "moves": [],
+    "body": "In-game tooltip Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit\nConsumes no ammo Stats Type Weapon Class Ranged Base damage 320 Use time 25 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Anomaly Loot Drop or reward"
+  },
+  {
+    "id": "item-cloudburst-mortar",
+    "title": "Cloudburst Mortar",
+    "category": "Equipment and items",
+    "description": "Launches a shell that splits into 5 explosive fragments on impact or after a short flight; Consumes no ammo",
+    "aliases": "裂云高射炮 裂云高射炮",
+    "moves": [],
+    "body": "In-game tooltip Launches a shell that splits into 5 explosive fragments on impact or after a short flight\nConsumes no ammo Stats Type Weapon Class Ranged Base damage 430 Use time 34 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Anomaly Loot Drop or reward"
+  },
+  {
+    "id": "item-tide-eye-scepter",
+    "title": "Tide Eye Scepter",
+    "category": "Equipment and items",
+    "description": "Casts an eye that homes after a short delay and inflicts Shadowflame; On hit, the eyes around the impact fire piercing lances from three sides",
+    "aliases": "雾潮眼杖 雾潮眼杖",
+    "moves": [],
+    "body": "In-game tooltip Casts an eye that homes after a short delay and inflicts Shadowflame\nOn hit, the eyes around the impact fire piercing lances from three sides Stats Type Weapon Class Magic Base damage 265 Use time 24 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Anomaly Loot Drop or reward"
+  },
+  {
+    "id": "item-riftskate-barb",
+    "title": "Riftskate Barb",
+    "category": "Equipment and items",
+    "description": "Throws a piercing barb that rakes enemies with its tether on the way back",
+    "aliases": "裂翼回钩 裂翼回钩",
+    "moves": [],
+    "body": "In-game tooltip Throws a piercing barb that rakes enemies with its tether on the way back Stats Type Weapon Class Melee Base damage 500 Use time 23 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Anomaly Loot Drop or reward"
+  },
+  {
+    "id": "item-carapace-cleaver",
+    "title": "CarapaceCleaver",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "CarapaceCleaver CarapaceCleaver",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Melee + Ranged Stage Early game"
+  },
+  {
+    "id": "item-frostwool-maul",
+    "title": "FrostwoolMaul",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "FrostwoolMaul FrostwoolMaul",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Melee + Ranged Stage Early Hardmode"
+  },
+  {
+    "id": "item-hourglass-saber",
+    "title": "HourglassSaber",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "HourglassSaber HourglassSaber",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Melee + Magic Stage Early Hardmode"
+  },
+  {
+    "id": "item-glass-echo-staff",
+    "title": "GlassEchoStaff",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "GlassEchoStaff GlassEchoStaff",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Ranged + Magic Mana cost 8 Stage Early Hardmode"
+  },
+  {
+    "id": "item-rebound-launcher",
+    "title": "ReboundLauncher",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "ReboundLauncher ReboundLauncher",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Melee + Ranged Stage Early Hardmode"
+  },
+  {
+    "id": "item-rainfin-scepter",
+    "title": "RainfinScepter",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "RainfinScepter RainfinScepter",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Ranged + Magic Mana cost 10 Stage Early Hardmode"
+  },
+  {
+    "id": "item-echowing-chime",
+    "title": "EchowingChime",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "EchowingChime EchowingChime",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Magic + Summon Mana cost 10 Stage Early Hardmode"
+  },
+  {
+    "id": "item-survey-repeater",
+    "title": "SurveyRepeater",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "SurveyRepeater SurveyRepeater",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Ranged + Magic Use time 6 ticks Stage Early game"
+  },
+  {
+    "id": "item-wickbrand",
+    "title": "Wickbrand",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "Wickbrand Wickbrand",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Melee + Magic Stage Early game"
+  },
+  {
+    "id": "item-sporecap-staff",
+    "title": "SporecapStaff",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "SporecapStaff SporecapStaff",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Weapon Class Magic + Summon Mana cost 8 Stage Early game"
+  },
+  {
+    "id": "item-tidemoon-bow",
+    "title": "Skywyrm Echo Bow",
+    "category": "Equipment and items",
+    "description": "Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself; The Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst; A quick shot also fires …",
+    "aliases": "天龙响弓 天龙响弓",
+    "moves": [],
+    "body": "In-game tooltip Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself\nThe Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst\nA quick shot also fires a moon arrow for 45% of the shot's damage Stats Type Weapon Class Ranged Base damage 49 Knockback 3.5 Stage Post-Mechs Rarity Lime Value Sells for 7 gc Recipes Tidemoon Royal Insignia ×4, Tidemoon Scale ×12, Chlorophyte Bar ×6 Mythril Anvil After Plantera"
+  },
+  {
+    "id": "item-tidemoon-expanding-sword",
+    "title": "Skywyrm Expanding Blade",
+    "category": "Equipment and items",
+    "description": "Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground; Hits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground",
+    "aliases": "天龙扩剑 天龙扩剑",
+    "moves": [],
+    "body": "In-game tooltip Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground\nHits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground Stats Type Weapon Class Melee Base damage 120 Knockback 6 Stage Post-Mechs Rarity Lime Value Sells for 7 gc Recipes Tidemoon Royal Insignia ×4, Tidemoon Scale ×14, Chlorophyte Bar ×8 Mythril Anvil After Plantera"
   }
 ];
