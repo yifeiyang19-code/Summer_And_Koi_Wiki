@@ -1,0 +1,5435 @@
+globalThis.wikiSearchIndex = [
+  {
+    "id": "mysterious-watcher",
+    "title": "Envoy #6 · The Mysterious Watcher",
+    "category": "Bosses",
+    "description": "The Mysterious Watcher is an early-game boss who remembers every photographed position until the fight ends.",
+    "aliases": "第 6 号使徒 · 神秘观察者 Envoy #6 · The Mysterious Watcher",
+    "moves": [
+      "禁区！",
+      "Restricted Zone!",
+      "抓拍！",
+      "Snapshot!",
+      "发射！",
+      "Fire!",
+      "三连飞弹！",
+      "Triple Missile!",
+      "嘀嘀！",
+      "Beep Beep!"
+    ],
+    "body": "Summoning Use the reusable Watcher's Camera on the Surface at any time. A nearby visible open space is required. No prior boss defeat is required. Behavior The Watcher patrols, takes three photos, fires rockets at every recorded location, then launches three more missiles from its tail. Earlier marks remain targets in later volleys. Coins and potions The boss drops coins in Classic. In Expert and Master, coins come from the treasure bag. Lesser Healing Potions follow the vanilla boss drop rules. Type Boss Single-player life Classic 5,000 / Expert 6,667 / Master 8,333 Defense 2 Classic contact damage 12 Drops Rainbow Catblade Mini 1 100% Classic · Direct drop Unruly Cowlick 3–5 100% Classic · Direct drop Fallen Star 1–2 100% Classic · Direct drop Gel 10–16 100% Classic · Direct drop Mysterious Watcher Treasure Bag 1 100% Expert or Master · Per eligible player Mysterious Watcher Trophy 1 100% Master · Direct drop Brief warning zones remain in the flight path. Entering a zone adds an immediate photo to the next volley. Move around the old flight path. The Watcher raises its camera. Each flash leaves a target frame. Three regular photos record positions for later volleys. Move away after each flash and avoid doubling back into older frames. Gold frames mark new targets; purple frames mark earlier ones. The backpack launches a paw rocket at each recorded position. Watch the corner brackets and move through clear space. The tail bats out each missile and closing brackets mark its target. Three missiles target the player’s positions in sequence and burst on impact. Move sideways as each target appears and leave room for the next shot. An expanding radar ring emits from the backpack. The ring photographs each player it touches once and adds that position to the next volley. Pull away as the ring starts, or leave the mark after being photographed."
+  },
+  {
+    "id": "item-watcher-beacon",
+    "title": "Watcher's Camera",
+    "category": "Equipment and items",
+    "description": "Hold up the camera on the Surface to summon the Envoy #6 · The Mysterious Watcher.",
+    "aliases": "观察者的相机 Watcher's Camera",
+    "moves": [],
+    "body": "Type Boss summon Consumable No Recipes 5 Iron or Lead Bars By hand 1"
+  },
+  {
+    "id": "item-watcher-treasure-bag",
+    "title": "Mysterious Watcher Treasure Bag",
+    "category": "Equipment and items",
+    "description": "Each eligible player gets a bag after defeating the Envoy #6 · The Mysterious Watcher in Expert or Master.",
+    "aliases": "神秘观察者宝藏袋 Mysterious Watcher Treasure Bag",
+    "moves": [],
+    "body": "Type Treasure bag Bag contents Rainbow Catblade Mini 1 100% Unruly Cowlick 3–5 100% Fallen Star 1–2 100% Gel 10–16 100% Camera No. D 1 100% Mysterious Watcher Medal 1 100%"
+  },
+  {
+    "id": "item-rainbow-cat-mini",
+    "title": "Rainbow Catblade Mini",
+    "category": "Equipment and items",
+    "description": "Left-click to swing and launch a rainbow kitten that bounces twice. Right-click to hiss and drive back enemies in front.",
+    "aliases": "彩虹猫之刃 Mini Rainbow Catblade Mini",
+    "moves": [],
+    "body": "Obtaining Drops from the Envoy #6 · The Mysterious Watcher in Classic or from the Mysterious Watcher Treasure Bag in Expert and Master. Type Weapon Base damage 14 Damage classes Melee / Ranged Use time 24 ticks"
+  },
+  {
+    "id": "item-camera-d",
+    "title": "Camera No. D",
+    "category": "Equipment and items",
+    "description": "Photographs lock onto visible enemies within the frame and 35 tiles of the player.",
+    "aliases": "编号为D的照相机 Camera No. D",
+    "moves": [],
+    "body": "Use Each photo fires a full-damage rocket at each newly photographed target, and a replay rocket for each prior lock on each living target. Hold left-click to take up to five photos. Two or more photos trigger a 10-second cooldown. Obtaining Guaranteed from the Mysterious Watcher Treasure Bag. Base damage 7 Damage class Ranged"
+  },
+  {
+    "id": "item-unruly-cowlick",
+    "title": "Unruly Cowlick",
+    "category": "Equipment and items",
+    "description": "Crafting material for a Cloud in a Bottle or a Lunar Hook.",
+    "aliases": "无羁呆毛 Unruly Cowlick",
+    "moves": [],
+    "body": "Obtaining Obtain 3–5 from the Envoy #6 · The Mysterious Watcher or the Mysterious Watcher Treasure Bag. Type Crafting material"
+  },
+  {
+    "id": "item-watcher-medal",
+    "title": "Mysterious Watcher Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall.",
+    "aliases": "神秘观察者奖章 Mysterious Watcher Medal",
+    "moves": [],
+    "body": "Obtaining Guaranteed from the Mysterious Watcher Treasure Bag."
+  },
+  {
+    "id": "item-watcher-trophy",
+    "title": "Mysterious Watcher Trophy",
+    "category": "Equipment and items",
+    "description": "A gilded figure of the Mysterious Watcher that can be placed on the ground.",
+    "aliases": "神秘观察者金像奖杯 Mysterious Watcher Trophy",
+    "moves": [],
+    "body": "Obtaining Drops directly from the Envoy #6 · The Mysterious Watcher in Master Mode."
+  },
+  {
+    "id": "multi-class-damage",
+    "title": "Multi-class damage",
+    "category": "Guides",
+    "description": "Since 1.5.213, generic percentage damage applies once for each distinct class a weapon uses.",
+    "aliases": "多职业伤害 Multi-class damage",
+    "moves": [],
+    "body": "Calculation For each class, calculate 1 plus generic percentage damage plus its class-specific percentage bonus. Multiply the factors together. With only +15% generic damage, a two-class weapon gets a 1.3225 multiplier. A class granted by both an inscription and an accessory only counts once. Persistent weapons and tooltips The rule also applies to ongoing minions, sentries and their attacks. Weapons such as the Screech Cannon keep their inscription after deployment. Tooltips list the native primary class first."
+  },
+  {
+    "id": "getting-started",
+    "title": "Getting started",
+    "category": "Guides",
+    "description": "",
+    "aliases": "新手指南 进度 开荒 安装 Getting Started",
+    "moves": [],
+    "body": "Install the mod Enable Summer and Koi in tModLoader. Make a new world if you want naturally generated shrines and underground facilities. Before Hardmode Talk to the Shrine Bellkeeper at the Yumesuzu Shrine. Early accessories include the Soulflame Sachet and Cherry Spirit Knot. The Experiment No. 07 · Tar Digger is an early boss. Hardmode Use the vanilla mechanical summons at night to face Sample 18 · The Twins, Lifeform No. 91 · Dorothy’s Guardian and Creation No. 99 · Dorothy’s Arsenal. Defeating any mechanical boss opens Containment Breach. The shrine altar After the Lunatic Cultist, head below the shrine and speak to the altar attendant to fight Envoy #4 · Heavenborn, Shadow of the Deity. First boss Craft a Watcher's Camera by hand with 5 Iron or Lead Bars. Use it on the Surface to challenge the Envoy #6 · The Mysterious Watcher. No other boss defeat is required."
+  },
+  {
+    "id": "digger",
+    "title": "Experiment No. 07 · Tar Digger",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "07 号实验体 · 焦油挖掘者 焦油挖掘机 Tar Digger Digger 07号诱饵",
+    "moves": [
+      "疾冲",
+      "Rushing passes",
+      "破土",
+      "Breach",
+      "黑雾隧道",
+      "Black-mist tunnel",
+      "锁链扫击",
+      "Chain lash",
+      "变身后的疾冲",
+      "Black-mist rushes",
+      "过载喷流与停机",
+      "Overload jets and shutdown"
+    ],
+    "body": "Summoning Craft the Bait No. 07 with six iron or lead bars, twenty stone blocks and three chains at an anvil. Use it within 30 tiles vertically of the local surface. Shared health The head and segments share health. Destroying a vent only disables that vent. The head turns and draws the next track. Three passes follow, with the head the most dangerous part. Wait for each new track to lock before moving across it. An upward warning marks the exit column. Roughly one second later the drill erupts along it. Step sideways and wait for the tail to pass. Cracks form in the floor along its underground path. The cracks erupt in sequence and hit above the floor. Jump away from the cracks or cross the line. A fast breach can send a chain out from a front segment. The chain sweeps the space around the moving body. Give the front segments some room after the head passes. Armor sheds along the body. Each pass still gets a track. There are four passes and the wake erupts after a delay. Stay outside both the track and the wake until it erupts. Watch the segment vents and the drill during overload. Jets can hurt. Enough direct head damage at full overload shuts it down for three seconds. Stay clear of the jets and concentrate fire on the head."
+  },
+  {
+    "id": "shape-of-voices",
+    "title": "The Shape of Voices",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "声之形 Shape of Voices Voice Envoy 咆哮者 裂响透镜",
+    "moves": [
+      "低语鞭",
+      "Whisper Lash",
+      "黑雾结",
+      "Mist Knots",
+      "夜枭环击",
+      "Owl rings",
+      "夜枭扇击",
+      "Owl fan",
+      "羽弹散射",
+      "Feather scatter",
+      "夜枭掠袭",
+      "Owl swoop",
+      "大合唱",
+      "Grand Chorus",
+      "啃咬",
+      "Bites",
+      "炮击",
+      "Cannon",
+      "蛙跃",
+      "Leap",
+      "吐舌",
+      "Tongue strikes",
+      "两形分开行动",
+      "Independent forms",
+      "联动大合唱",
+      "Split Chorus"
+    ],
+    "body": "Summoning Craft the Echo Fuse from three amethysts and a fallen star at an anvil. It is reusable. Rewards Loot is delivered after returning from the arena. It includes the Roarer and Cracked Echo Lens. A full curve lights up while the creature moves to its starting point. Two passes hurt along separately aimed arcs. Read the second arc after dodging the first. Mist gathers at three spots in succession. Each knot bursts on its own timer. Go around the tightening knots until the last one bursts. A bright ring expands from the beak. The leading ring deals damage and can be blocked. Its faint afterglow is safe. Use terrain or block as the bright edge reaches you. The beak points along a warned cone. Sound fills the cone and can break some tiles. Step across the edge of the cone instead of backing along its center. The owl fixes its aim and gathers shots at its beak. It launches uneven clusters of feathers, then swoops. Take the thinner edge and keep moving into the next tell. The owl lifts slightly and traces its next arc. Its body sweeps the marked curve. Move off the curve before it takes off. Below 80% life, the arena falls quiet as mouths and eyes appear along its walls. The wall mouths attack in groups, followed by a large final roar. Clear active mouths and leave room for the final roar. The mouth opens and winds up for widening bites. Repeated bites hurt near the mouth. Keep to the side or behind it. The toad locks its mouth direction and charges. The long blast hurts and can break some tiles. Leave the line early and don't rely on tiles directly in it. The toad crouches before leaping toward a fixed spot. Landing sends a ground wave in each direction. Clear the landing point and jump the approaching wave. The tongue lines up on the player twice. Each thrust follows its locked line. Read the second aim before dodging again. The split sequence begins at 60% life. The forms attack separately and take 20% more final damage. Attack the easier target without losing the other form's tells. Below 30% combined life, both forms can enter the Chorus from their waiting state. The wall mouths attack in groups and a large final roar follows. Dodge the fresh mouths in turn and leave room for the roar."
+  },
+  {
+    "id": "heavenborn",
+    "title": "Envoy #4 · Heavenborn, Shadow of the Deity",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "第 4 号使徒 · 天诞神明之影 天诞 Heavenborn Shadow of the Deity 祭官 天诞神绢",
+    "moves": [
+      "持续扫射",
+      "Sweeping beam",
+      "反弹光弹与鸟居",
+      "Torii and ricochets",
+      "符咒爆破",
+      "Talisman bursts",
+      "四色光环",
+      "Four-color ring",
+      "禁魔咒",
+      "Binding charm",
+      "生人勿近",
+      "Repelling wave",
+      "渡魂引",
+      "Guiding wisps",
+      "信徒施法",
+      "Follower casts"
+    ],
+    "body": "Summoning Defeat the Lunatic Cultist. Ask the Shrine Bellkeeper for directions, then stand on the altar pressure plate and speak to the lantern-bearing attendant. Blessing After the fight, each character can ask for a one-time permanent blessing giving life regeneration and a 40-point shield. Treasure bag The Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) includes Votive Bell, Fourfold Prayer Knot, Four Seasons Shield, 8–11 Heavenborn Silk, and a medal. A dotted line sets up on one side. The Spokesperson can ready another from the other side. The beams alternate and sweep repeatedly. Cross during the dark window or fill the interrupt bar by damaging Heavenborn. Gold lines and arrows show the approaching gate. A row of light crosses the room and some shots bounce and split. Use a gap in the gate, then watch ricochets off the walls. Circular marks and talismans appear near you. The circles burst, and touching distinct leftover cords stacks slow. Leave each circle and avoid crossing multiple cords. Two endpoints outline the hazardous arc and its opening. The expanding ring rotates, acquiring colors from fallen followers. Align yourself with the gap and follow it as it turns. A separate talisman tell holds on the ground briefly. It creates a slowing zone after a delay. Leave early before a main cast reaches it. Gold light marks the incoming wave. It knocks back nearby players and refreshes her shield, which is thicker at low life. Back off at the tell and return after it passes. Blue flames appear at the sides of the arena. They home slowly on a separate timer. Leave room at the edges while dodging the main cast. Prayer raises both hands and Offering lifts a bowl. Singer or Spokesperson can join the pair. They protect, heal, speed casts up or duplicate attacks. Interrupt progress is slower while they remain. Remove the follower making the current cast hardest to handle."
+  },
+  {
+    "id": "sample-18",
+    "title": "Sample 18 · The Twins",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "18 号样本 · 双子魔眼 双子魔眼 桃乐丝之目 The Twins Sample 18",
+    "moves": [
+      "交叉封锁",
+      "Cross Lock",
+      "互锁增幅",
+      "Interlock Boost",
+      "棱镜扫掠",
+      "Prism Sweep",
+      "连续截击",
+      "Repeated Intercept",
+      "裂隙光墙",
+      "Rift Wall",
+      "三重光栅",
+      "Triple Grating",
+      "镜面弹返",
+      "Mirror Ricochet",
+      "感应雷阵",
+      "Proximity Mines",
+      "坍缩光环",
+      "Collapsing Rings",
+      "棱镜换位",
+      "Prism Exchange",
+      "间隔收紧",
+      "Tighter timing",
+      "断链回放",
+      "Disconnect Replay",
+      "真空走廊",
+      "Vacuum Corridor"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Summoning Use a Mechanical Eye at night. Both lenses withdraw at dawn. Rewards and exceptions Defeating both lenses counts as a Twins victory and drops the Twin Control Terminal. Get fixed boi and the Mechdusa fight retain vanilla behavior. Red lens 25000 37500 47813 Green lens 28750 43125 54983 Red draws a beam line while green marks a separate charge lane. Green charges after the laser. Overload brings them closer together. Find somewhere outside both paths. White pulses travel from the donor to the receiver. The receiver gains protection and follows with a stronger laser or rush. Damage the donor enough to break that charge. The arc endpoints and sweep direction appear first. Red sweeps a beam while green adds a side volley. Check green's shots before moving to the side the beam already crossed. Green marks a fresh line ahead of your movement each time. It charges twice, or three times during overload, with red firing between passes. Change height after each lock. A moving gate marks its gap and two delayed beam lines. The wall moves across, with extra shots above and below the opening. Line up with the middle of the narrower overload gap. Three parallel lanes light up in sequence. The middle fires first and green adds slow shots. Cross an extinguished line and stay off the next active one. Reflector panels and both sides of the bend are marked. Projectiles turn at the reflector. Stay clear of both legs, especially the bend. Green plants mines near your predicted position and their claws open. The mines detonate after a delay. Overload adds one farther away. Leave the circles while reading red's covering volley. Both rings share a marked opening. The rings close in sequence and a mine threatens the center. Exit through the gap early. Both lenses circle halfway around you. Wide spreads arrive in waves with visible gaps. Move through a gap and reacquire both lenses after the swap. The lenses enter their overload transition. Cross Lock overlaps more, the sweep is wider and the wall gap narrows. Plan for both lanes earlier than in the first half. A red projection lights up on the empty side and the surviving lens marks a green path. The charge arrives around the end of the projection beam. Stay outside both marked lanes. At low life, two red lanes frame mines lighting from behind you. The beams shut off the sides and the mines erupt in order. Run toward the marked exit."
+  },
+  {
+    "id": "guardian-91",
+    "title": "Lifeform No. 91 · Dorothy’s Guardian",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "第 91 号生命体 · 桃乐丝的守护者 毁灭者 机械蠕虫 Guardian 91 The Destroyer",
+    "moves": [
+      "扣合冲锋",
+      "Linked charge",
+      "单节点射",
+      "Single shot",
+      "双节轮射",
+      "Twin volley",
+      "三节点射",
+      "Triad fire",
+      "护航探针",
+      "Escort probes",
+      "倒三角阵列",
+      "Inverted triangle",
+      "逐节推进",
+      "Segment advance"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Summoning Use a Mechanical Worm at night. Victory counts as defeating the Destroyer. Rewards Its rewards include the Array Protocol and Treasure Bag (Dorothy’s Guardian). Lifeform No. 91 · Dorothy’s Guardian 49000 73500 93713 The head and a segment flash orange and trace a red lane after docking. Both parts can hurt during the charge. Change height after the line locks. One segment lights its cyan gun. Its center gun fires a fast shot. Move diagonally off the aim when the light comes on. Two segments mark parallel lanes. They fire in order. Cross the lane that already fired, or break a segment to stop that formation. Three guns form a triangle and light in sequence. Each corner fires in turn. Read the next light or break one corner to cancel their attack. Probes hover near a segment with a lit gun. They add follow-up shots just after the segment fires. Don't turn back into the lane after the first shot. The modules form a triangle and feed energy into its marked tip. A large beam fills the space between the gold warning edges and persists once fired. Break the marked tip before release or leave the full warning band. Segments spread around you and mark individual red lines. Each surges along its own lane in turn. Read the lines in order. Breaking a segment cancels just its pass."
+  },
+  {
+    "id": "arsenal-99",
+    "title": "Creation No. 99 · Dorothy’s Arsenal",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "第 99 号造物 · 桃乐丝的机械武器库 机械骷髅王 机械骷髅头 Arsenal 99 Skeletron Prime",
+    "moves": [
+      "重型转轮炮",
+      "Rotary cannon",
+      "电磁轨道炮",
+      "Railgun",
+      "集束导弹舱",
+      "Cluster missile bay",
+      "液压重锤",
+      "Hydraulic hammer",
+      "高温等离子喷射器",
+      "Plasma jet",
+      "电弧布设器",
+      "Arc deployer",
+      "高速切割轮",
+      "Cutting wheel",
+      "中央超重炮",
+      "Central heavy cannon",
+      "浮游机部署舱",
+      "Drone bay",
+      "分节机械刃",
+      "Segmented blade",
+      "重型爆裂炮",
+      "Heavy burst cannon",
+      "分布式炮阵",
+      "Distributed gun array",
+      "联合测试",
+      "Joint test",
+      "未完成实验兵装",
+      "Unfinished weapon",
+      "极限测试",
+      "Limit test"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Summoning Use a Mechanical Skull at night. Victory counts as defeating Skeletron Prime. Rewards The fight awards the Heterogeneous Arsenal. Expert and Master also award the Treasure Bag (Dorothy’s Mechanical Arsenal). Creation No. 99 · Dorothy’s Arsenal 66500 99750 127180 The barrels spin up on a fixed angle. The stream gets denser before the gun changes aim. Leave the firing axis and read the next turn. The rails extend and charge along a narrow line. A fast heavy round travels along that line. Sidestep once it locks. The bay opens and displays split points. Missiles divide into smaller rounds at those points. Leave space around each split point and the fan it creates. The arm lifts the hammer overhead. The slam sends ground shockwaves sideways. Move off the landing point and jump the waves. The nozzle goes white-hot along a fixed axis. The jet grows and then shrinks. Go around the side and wait for it to contract. Three electrodes land and two dotted connections appear. Both connections hurt after they power up. Cross before the lines turn live. The wheel spins up and traces a return path. It can detach and cut along the path in both directions. Stay outside the whole path. The center opens, side weapons pause, and a wide lane appears. A large energy round follows the locked aim. Get off the axis and fire during recoil. The door opens and three drones take position. They fire together and can be hit individually. Use the volley gaps and target the drone blocking your route. Seven sections unfold in order. The blade sweeps the warned outer arc. Clear the edge warning and wait for the blade to fold. A slow shell brightens and paints its split paths. It bursts into smaller shots along those lines. Use the gap between two marked directions. Three groups detach and show individual tells. They fire in turn. Destroying the host slot removes the group. Leave the next warning even after the first gun falls silent. All four slots link to the center and warn in sequence. The current loadout fires in order, then the center cannon follows. Move in the gaps or disable a slot early. Exposed wiring and alarms unfold with the slot. It may fire, overheat or fail to start. React to the actual weapon and warning path. The prototype bay opens and its braces extend. The attack can run to completion or cut power early. Leave the warning area and return when the frame cools."
+  },
+  {
+    "id": "swampdile",
+    "title": "Envoy #5 · Mishmashed Swampdile",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "第 5 号使徒 · 融合巨鳄 Mishmashed Swampdile 巨鳄之泪 复仇",
+    "moves": [
+      "脉冲嘴炮",
+      "Pulse cannon",
+      "巨爪重锤",
+      "Claw smash",
+      "石化凝视",
+      "Petrifying gaze",
+      "藤蔓牵引",
+      "Vine pull",
+      "双首捕食",
+      "Twin jaws",
+      "地热钻击",
+      "Geothermal drill",
+      "地底围猎",
+      "Subterranean hunt",
+      "离体弹射",
+      "Detached tail",
+      "机械冲撞",
+      "Mechanical charge"
+    ],
+    "body": "Summoning Use the Laboratory Access Key inside the Fusion Laboratory and confirm the challenge. First victory The first win removes construction protection and lets you collect the lab acid. See Underground Archives and Fusion Laboratory for the other facilities. The legs and tail brace while the mouth charges. A sustained beam causes small bursts where it strikes solids. Get off the locked axis and stay away from its impact wall. The foreclaw rises over its landing point. Land produces a ring and fragments. Acid produces waves in both directions. Clear the claw first, then dodge the ground or acid follow-up. The eye lights up and turns toward you. Meeting the gaze can petrify you before the follow-up tail sweep. Face away, tap movement keys if caught, or hit the eye to make it shut. Vines latch onto surfaces and tighten before pulling. They suddenly drag the boss and change its path. Leave the space between the anchor and body, or break the vine. The plant head rises from behind the shoulder and locks a landing point. The first bite briefly drags its victim. The crocodile follows. Move off the first landing point and leave room for the lower follow-up. A drill leg plants in the floor and the site heats up. Lava pillars spread out on both sides in groups. Cross behind a spent pillar or leave the path early. Entry tells can appear on the floor, walls or ceiling. Lesser worms emerge first, then the main worm bites. Get off each mouth's path. Fire chips away at worm durability quickly. The tail separates on a tether and warns again after rebounds. The spike can hurt on a rebound or when pulled across the arena. Read each line and stay off the tether's return path. Drill legs brace and the head and shoulders lower. The head surges along a fixed lane, then brakes. Clear the lane sideways and attack after it passes."
+  },
+  {
+    "id": "amalgamation",
+    "title": "The Amalgamation of Abomination",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "余孽聚合体 Amalgamation 真视之胶 弱者之瞳 余孽残片",
+    "moves": [
+      "魔线",
+      "Line cast",
+      "扩张",
+      "Expansion",
+      "场地咬合",
+      "Arena bites",
+      "裂口与熔池",
+      "Fissures and lava pools",
+      "落岩",
+      "Falling rock",
+      "孢子云",
+      "Spore clouds",
+      "猩红波",
+      "Crimson front",
+      "腐化回击",
+      "Corruption return",
+      "地牢骷髅",
+      "Dungeon skull",
+      "天空风带",
+      "Sky wind band"
+    ],
+    "body": "Summoning Use the reusable Amalgam Seed in Hardmode. Its starting form depends on the biome. Recovery It regenerates 0.5% of maximum life per second. A successful arena bite heals it for another 4%–6%. Loot Expert and Master award the Treasure Bag (The Amalgamation of Abomination). A curve opens between arena edges through your projected path. The current form's threat follows the curve and can trigger terrain hazards. Cross away from the line rather than running along it. A cast eye lights up and marks an origin. A growing hazard advances outward in the current form's shape. Watch the moving edge and keep out of its route. Visible tissue grows along the edge near you. A bite pushes you away and heals the boss for 4%–6% of max life. Move out of the growing edge and avoid lingering against the wall. Cracks brighten along the floor before hot air surges up. Lava erupts and leaves a temporary pool. Go around the crack and wait for the pool to clear. The ceiling loosens and dangerous pieces have amber edges. The marked rocks can hit as they fall. Step out from under the marked areas. A warning traces the cloud as spores begin to swell. The formed cloud deals damage for a short time. Leave as soon as the bright rim appears. A lip and heads emerge at the front of a flesh wave. The lip and active heads can hit. The trailing neck is safe. Read the active front and move behind it once it passes. An attack reaches the corrupted wall and lights a return tell. A second attack can come back from the impact side. Check the wall for the delayed tell after the first pass. A dungeon skull lines up before dashing. Only its active dash deals damage. Step off its line and return after it passes. A directional wind band becomes visible. The air current bends projectile paths. Read the deflected leg when choosing where to move."
+  },
+  {
+    "id": "leviathan",
+    "title": "Autonomous Creation · Sky Leviathan",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "自律型造物 · 空天利维坦 Sky Leviathan",
+    "moves": [
+      "高能贯射",
+      "High-energy beam",
+      "聚能爆破",
+      "Concentrated blast",
+      "分束扫描",
+      "Split scan",
+      "能量坍缩",
+      "Energy collapse",
+      "反射与过热",
+      "Reflection and overheat",
+      "突发增生",
+      "Sudden growth",
+      "双臂合拢",
+      "Closing arms",
+      "放射增生",
+      "Radial growth",
+      "连续延展",
+      "Chain extension",
+      "旋转扩展",
+      "Rotating extension",
+      "质点释放与阵列",
+      "Particle release and array",
+      "极性传递与自体极化",
+      "Transfer and self-polarization",
+      "双极湮灭",
+      "Annihilation",
+      "天穹裁决",
+      "Sky Verdict",
+      "天空裂隙",
+      "Sky Rift",
+      "黑雾雷达",
+      "Black Mist Radar",
+      "格障脉冲与半区换位",
+      "Grid pulse and alternating halves",
+      "斜扫与追扫",
+      "Diagonal and running sweeps",
+      "螺旋、夹击与收缩",
+      "Spiral, squeeze and contraction",
+      "纵深轰鸣",
+      "Depth barrage",
+      "空天交错",
+      "Cross-layer beams",
+      "装甲星群",
+      "Armor swarm",
+      "空域逆转",
+      "Airspace reversal",
+      "深空回响",
+      "Deep-space echoes",
+      "空天兵装全展开",
+      "Full armament deployment"
+    ],
+    "body": "Summoning Use the Leviathan Command Signal within 30 tiles of the local surface. The current recipe is a test recipe. Rewards Expert and Master award the Treasure Bag (Autonomous Leviathan), which includes the Surge Core and Indomitable Ark, Gori‘xitara's Design. The Energy Module turns its emitter and locks a straight line. A sustained laser fills the lane. Step across the lane once it locks. Ports open and show the orbs' destinations. Orbs pause before detonating. Leave the marked circles until the last burst. Three glowing fins unfold. Narrow beams sweep their separate sectors. Read the sweep and move with a gap. Hollow orbs appear and shrink inward. Each orb then explodes. Leave the marked outer rings early. The emitter brightens, and staying close can prime a shockwave. A reflected beam tracks slowly and the shockwave drives you away. Circle away from the beam and wait out the shockwave. An arm outline appears off one side of the Growth Module. The arm rapidly extends along it. Step off the extension path. Two bent arms open on either side. They clamp toward the middle. Leave through the gap near the ends. Tip outlines show up in several directions. Multiple arms thrust outward. Stay in a gap between two arms. One end glows along the growth route. Segments extend down the same path. Cross away from the extension rather than racing it. Three mechanical arms extend together. They rotate and vary in length. Move with a gap between neighboring arms. The antimatter core shows a polarity or holds particles in a ring. Released particles home and apply polarity on contact. Break them early and stay away from units with opposite polarity. A target module or the core shows a polarity symbol. Particles polarize modules, or the core polarizes itself and releases opposite particles. Read the symbols and stay clear of opposite-polarity pairs. Opposite groups converge over a marked circle. The impact deals area damage. Leave the circle before they meet. The armament lights and warns several vertical lanes. Columns fire in sequence along fixed lines. Use the gap between columns. A bright distant rift forms a slanted curtain. The curtain sweeps slowly across the field. Follow the gap between curtains. A field-wide scan is followed by target markers. The scan itself is safe, but the marked explosions hurt. Move clear when the blast area appears. The grid lights in groups, alternating lanes or halves. Active cells obstruct movement and deal damage. Move through unlit cells toward a gold-lens drone. The warnings travel diagonally or horizontally. Bands of barriers activate in order. Move to the spent side instead of following the active band. Barriers unfurl in a spiral or close inward from the sides. The edges cut off old positions, sometimes with radar or columns layered in. Take an open exit before it closes and reacquire gold lenses after the reset. Growing flashes appear near the distant hull. Shells arrive in the playable layer and burst on impact. Dodge the landing markers rather than the distant visuals. Several beam groups appear on distant and near layers. The damaging intersections occur in the playable layer. Track those intersections. Armor plates detach and grow larger as they approach. Solid plates enter the arena and can be destroyed. Dodge or shoot the nearest plate. The hull banks and thrusters light in order. The exhaust forms a hazardous band. Cross out of the warned band. Gravity stays the same. Rings with visible breaks form in the distance. Three rings enter the playable layer in turn. Pass through each ring's opening. The hull opens its weapons and the lighting changes. Several layered attacks lead into a final wave with a gap. Follow each active hazard and fire at the targetable hull when clear."
+  },
+  {
+    "id": "summer",
+    "title": "Summer, the Eulogizer",
+    "category": "Bosses",
+    "description": "Summer and her reflection share a health bar in the Mirror Hall.",
+    "aliases": "夏 · 悼亡者 夏桃桃 Summer 花束 悼念者",
+    "moves": [
+      "荆棘玫瑰",
+      "Thorned Rose",
+      "安魂钟罩",
+      "Requiem Bell",
+      "拯救者之光",
+      "Savior's Light",
+      "颂词长卷",
+      "Scripture Scrolls",
+      "悲哀之触",
+      "Death's Touch",
+      "洪水与烛海",
+      "Flood and Candle Sea",
+      "墓地之力",
+      "Graveyard",
+      "悲恸刻钟",
+      "Grief Clock",
+      "彩窗碎片",
+      "Glass Splinter",
+      "悲恸薄雾",
+      "Grief Mist",
+      "玫瑰指针",
+      "Rose Hand Beam",
+      "康乃馨",
+      "Carnation",
+      "红线抽击",
+      "Red Thread Lash",
+      "安魂短钟",
+      "Requiem Chime",
+      "荆棘萌芽",
+      "Thorn Sprout",
+      "吊灯落烛",
+      "Chandelier Candle"
+    ],
+    "body": "Summoning Craft the reusable Eulogy Bouquet at a Crystal Ball with 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks and 5 Souls of Light. The encounter is currently enabled. Moving between reflections Press F by default to exchange places with your reflection at the same horizontal position. The cooldown is 2 seconds; the pane beneath you must be intact. The lower hall reverses gravity. Look at the warnings on both sides before swapping: many attacks put danger on one side and a gap on the other. Reading the fight Major attacks alternate with shorter attacks. Below 35% life, short-attack warnings are reduced to 75% of their usual length, and some attacks double up. Cracked panes temporarily prevent swapping, so keep an intact pane within reach. Rewards After the death sequence, eligible participants each receive one Treasure Bag (Summer, the Eulogizer) in Expert or Master. It always includes Heartbreak and Token of Grief. In Classic, Token of Grief drops directly. Entrance The first completed entrance in a world takes about 71.6 seconds. Later entrances in that world take 1.5 seconds. Single-player life Classic 85,000 / Expert 115,000 / Master 133,000 Progression After Golem, before the Celestial Pillars Drops Token of Grief 1 100% Classic · Direct drop Memorial Petal 10–14 100% Classic · Direct drop Memorial Petal Brooch 1 100% Classic · Instanced drop Treasure Bag (Summer, the Eulogizer) 1 100% Expert or Master · Per eligible player Summer’s Trophy 1 100% Master · Direct drop Summer raises her rose staff. A vine tip follows your recent route, and buds glow before opening. The growing tip hurts above; blooming roses hurt on their marked side and crack the panes. Avoid retracing your route. Read which side each bud marks, or strike the growing tip once to stop it and gain about 1.2 seconds to retaliate. Summer moves to the locked position. A gold dome outline flashes above and a violet tide line appears below. On the toll, the dome interior hurts above, while the tide outside the central gap hurts below. Edge panes crack. Choose a side after reading the current radius. Strike the gold bell during warning to ring early at 60% radius, or hit the taut lower thread to delay the tide by 0.5 seconds. A window flashes white. Its projection follows you, then locks. In the finale the floor rose lights from outside inward. The first shafts strike the locked projections. The finale rains light outside the pillar bands above and fills only those bands below. Leave after the projection locks. Hit the flashing window three times to cancel its strike. In the finale, stand in a band above or outside it below. Pages fly toward mirror cells. Each cell flashes white and shows the scroll’s outline. A tall scroll rises on one side with a short stub on the other. After two runs, a final chord raises many at once. Move through gaps and swap when a tall scroll marks your cell. For the final chord, read the gap near your projection rather than following the previous page. Hooked tendrils form in the lower clouds with flashing pale rims; matching gold lance arcs appear above. Three strikes lean toward your previous dodge direction, followed later by a wide pincer. Do not retreat the same way every time; cut back on the third strike. Hit the glowing red thread three times to pull the cloud home and stun her for about 1.4 seconds. Swap up before the wide pincer. End windows crack below while candles rise across the upper centre. The far-end wave gathers first. Black waves advance alternately from both ends. Upper candle flames hurt too, then gather into a central flame column. Watch for extinguished candles: they go out before the wave reaches that stretch below, giving you time to swap. Three hits on a cracking window reduce its wave height by 20%. Avoid camping in the centre. A fine aim line appears from the floor rose. A red thread then lifts a tombstone, paired with a gold reliquary bell above; filled bands warn each swing. Floor shockwaves lead into a low sweep, aimed overhead chop, low lash and advancing spin. The planted stone also changes your footing. Jump the low attacks and move sideways after the chop locks. Read your side’s warning each time. Hit the taut thread three times before the final spin to drop the stone and cancel it. The floor dial lights its quarters. Long hands glow within their assigned quarters, which change after the turn. Long rays sweep with the hands, meet in a wide burst, then finish with black light over the upper-left and lower-right halves. Track the long tip’s side. During pauses in the second sequence, hit its glowing glass tip three times to shorten later rays. For the final beat, move to the opposite half. Glass dust falls from a high window. A hovering shard glints with an aim line and floor mark. The shard dives into its locked spot and cracks the pane; at low life a second may follow. Move after the mark locks and keep watching for a second shard before returning. Mist seeps from the lower glass and gathers into a violet-eyed wisp. Once formed it follows your horizontal position and hurts on contact. Move early or swap above through an intact pane; do not wait inside its reach. The rose hand rises, its bud glows and two floor ranges flicker. A beam sweeps outward, briefly damaging the marked range and cracking panes. Leave your side’s flashing range or swap after checking the other side, before the sweep reaches you. A carnation arcs down to a violet lower ring; a slightly offset gold ring appears above. The flower and its golden counterpart burst in small areas on their respective sides. The two landing spots are offset. Leave your own side’s ring before deciding whether to swap. A glowing dashed red thread stretches along the lower floor. It snaps white, striking the whole stretch and cracking its panes. Leave the stretch during the warning, or swap above through intact glass. The floor rose rings and edge chevrons show opposite wave directions on the two sides. A thin moving wavefront hurts near the glass. Read the direction and jump over the front; check the other wave before swapping. Adjacent panes bulge and glow with rising glass dust; the opposite side marks neighbouring cells. Short thorns stab out, retract and crack the glass. Move onto an unmarked pane, or swap after checking the offset cells on the other side. A high chandelier sways. A falling candle leaves a fiery trail and an expanding circle at its landing spot. Wax and flame briefly damage the landing area and crack the pane. Step out of the circle before impact instead of waiting beneath the chandelier."
+  },
+  {
+    "id": "mist-general",
+    "title": "Envoy #7 · The Unresting Mist-Cursed General",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "第 6 号使徒 · 不休的雾诅骷髅将军 Mist General 旧将兵符 雾诅将军",
+    "moves": [
+      "腕花、回首、游龙、折骨",
+      "Wrist, Turn, Wyrm and Fold",
+      "掠水、星落、燕返、挑影",
+      "Water, Falling Star, Swallow and Shadow",
+      "残花、点墨、飞白、收锋",
+      "Petals, Ink Dot, Flying White and Finish",
+      "垂瀑、半月、回风、坠月",
+      "Waterfall, Crescent, Backwind and Falling Moon",
+      "逆刀、断流、卷锋、横墨",
+      "Reverse, Sever, Curl and Cross Ink",
+      "沉锋、翻山、孤峰、落款",
+      "Sink, Mountain, Peak and Signature",
+      "双环、错身、双刃合、回身连斩",
+      "Double Ring, Sidestep, Joined Blades and Turn Slash",
+      "浓淡相生、双燕、交墨、归骨",
+      "Light and Dark, Twin Swallows, Crossing Ink and Rejoin",
+      "双绝同舞、回身错骨、断体连斩",
+      "Twin Dance, Twisted Bones and Severing Combo",
+      "旋身长卷、落月、山河成画",
+      "Long Scroll, Falling Moon and Painted Landscape",
+      "无声、一线、墨月、重见",
+      "Silence, One Line, Ink Moon and Return"
+    ],
+    "body": "Current status The encounter and its exclusive summons, loot and decorations are disabled. The defeat record is retained in existing worlds. A narrow sword line traces the selected swing. The blade crosses that space and can follow a turn. Leave the warned strip before circling the body. The sword takes a low or high angle. Falling Star warns three times. Successive sword strokes cover the marked heights. Read the next height after the first pass. The thin strokes separate, with a tip tell for Ink Dot. Ink Dot hurts at the tip. Flying White has two strokes. Use the break between strokes and avoid the tip marker. The sabre draws a thicker sweep and lifts higher for a heavy strike. Its hit area is wider, with a heavy Falling Moon finish. Give the heavy stroke room after direction locks. The sabre draws back, with new tells for the follow-up in some moves. A second stroke can follow the first. Watch for the extra tell before approaching. The thick tell starts low or overhead depending on the move. The live blade follows the edge. Signature's final ink spots are harmless. Dodge based on height and cross after the blade stops. The sword and sabre show separate tells. Two weapons sweep different widths in turn. Leave both paths and wait for the second blade. Light and dark strokes alternate as the body changes pose. Live blades hurt, while afterimages do not. Watch the weapons and follow their actual edges. The long combos show separate tells for each hand. One blade can follow while the other is recovering. Counter only after both blades finish. The attacks show separate strokes, a high lift or a four-stroke sequence. Each stroke has its own live window. Wait out the full sequence and use the recovery after Falling Moon. The dungeon dims before a sword line and the sabre's overhead arc. Silence itself is harmless, followed by live blade windows. Read the bright weapon edges and cross after both finish."
+  },
+  {
+    "id": "soulflame-sachet",
+    "title": "Soulflame Sachet",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "魂火香囊 Soulflame Sachet 法师 散魂 不熄灯芯",
+    "moves": [],
+    "body": "Obtaining Use 12 scattered souls, 2 Everlasting Wicks and 3 silk at a loom. The Lantern Keeper Soul can also drop it at 4%. Effect +20 maximum mana and +6% magic damage. Below 60% mana, a magic hit restores 4 mana, at most once per half-second."
+  },
+  {
+    "id": "cherry-spirit-knot",
+    "title": "Cherry Spirit Knot",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "樱灵结 Cherry Spirit Knot 召唤师 散魂 幽樱瓣",
+    "moves": [],
+    "body": "Obtaining Use 12 scattered souls, 12 ghost cherry petals and 3 silk at a loom. The Cherrybound Soul can also drop it at 4%. Effect Adds one minion slot."
+  },
+  {
+    "id": "shrine-return",
+    "title": "Shrine Return Talisman",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "归社符 神社传送 Shrine Return Talisman",
+    "moves": [],
+    "body": "Obtaining Buy it from the Shrine Bellkeeper for a base price of 50 silver. Use Returns you to the Yumesuzu Shrine in the current world."
+  },
+  {
+    "id": "shrine",
+    "title": "Yumesuzu Shrine",
+    "category": "Locations",
+    "description": "",
+    "aliases": "梦铃神社 幻月神社 Yumesuzu Shrine 西院",
+    "moves": [],
+    "body": "West court Follow the stone approach past the ema gallery, shrine office and bell tower. Right-click the bell at the top. Older worlds keep their original layout. Directions The underground altar is below the main hall. Ask the Shrine Bellkeeper to mark it, or use the Shrine Return Talisman for repeat visits. Equipment Local spirits drop ingredients for the Soulflame Sachet and Cherry Spirit Knot. The underground arena hosts Envoy #4 · Heavenborn, Shadow of the Deity."
+  },
+  {
+    "id": "archives",
+    "title": "Underground Archives and Fusion Laboratory",
+    "category": "Locations",
+    "description": "",
+    "aliases": "地下档案与融合实验室 地下设施 工坊 残卷 Underground Archives",
+    "moves": [],
+    "body": "Facilities Five artisan workshops, six Dorothy facilities and one fusion lab generate underground. Each site has a special item and a journal in its themed chest. Journals and exhibits Hold a journal and left-click to read and turn pages. Right-click or Escape to close. Some wall exhibits also respond to right-click. Related entries See Doctor Dorothy, Xi Craxis and Envoy #5 · Mishmashed Swampdile."
+  },
+  {
+    "id": "bellkeeper",
+    "title": "Shrine Bellkeeper",
+    "category": "Characters",
+    "description": "",
+    "aliases": "神社守铃人 守铃人 巫女 Bellkeeper",
+    "moves": [],
+    "body": "Directions and shop Right-click her at the Yumesuzu Shrine. Ask for directions to mark the nearest loaded offering box and the underground altar. Her shop sells the Shrine Return Talisman."
+  },
+  {
+    "id": "dorothy",
+    "title": "Doctor Dorothy",
+    "category": "Characters",
+    "description": "",
+    "aliases": "桃乐丝博士 Dorothy 城镇 NPC",
+    "moves": [],
+    "body": "Housing Leave a valid empty house for her to move in. Research Find her records in the Underground Archives and Fusion Laboratory and earn research progress by capturing specimens during Containment Breach."
+  },
+  {
+    "id": "artisan",
+    "title": "Xi Craxis",
+    "category": "Characters",
+    "description": "",
+    "aliases": "熙克莱曦斯 Xi Craxis 工匠 武器刻印",
+    "moves": [],
+    "body": "Housing Defeat any boss and have a valid empty house ready. Workshop He can engrave weapons. His journals are scattered through the workshops in Underground Archives and Fusion Laboratory."
+  },
+  {
+    "id": "fog-tide",
+    "title": "Black Mist Tide",
+    "category": "Events",
+    "description": "",
+    "aliases": "黑雾潮汐 Black Fog Tide 雾源引火 雾之母",
+    "moves": [],
+    "body": "Starting it Before Hardmode, defeat The Shape of Voices or Experiment No. 07 · Tar Digger. Use the Fog Wick at night or wait for the event to occur. Sealing the sources Find three marked sources on the map. Stay within 92 world pixels for a total of 12 seconds at each. Fog Mother appears above the last one sealed."
+  },
+  {
+    "id": "containment",
+    "title": "Containment Breach",
+    "category": "Events",
+    "description": "",
+    "aliases": "收容失效 Containment Breach 收容信标 收容主管 失败样本",
+    "moves": [],
+    "body": "Starting it Defeat a mechanical boss in Hardmode, then use a Containment Beacon. Capture Get a specimen to 25% life or lower, approach within seven tiles with a clear line of sight, and press the interaction key (V by default). Final encounter Resolve 24 specimens or wait for the alarm to reach 180 seconds to face Containment Director."
+  },
+  {
+    "id": "night-parade",
+    "title": "Night Parade",
+    "category": "Events",
+    "description": "",
+    "aliases": "百鬼夜行 Night Parade 神轿路烛 百鬼之首",
+    "moves": [],
+    "body": "Starting it In Hardmode, a parade can occur in the first half of a full-moon night. Use a Procession Candle in the first half of any Hardmode night. Offering or battle Within 8.5 tiles of the palanquin, press the interaction key (V by default) to offer an unfavorited Fallen Star. Attacking the procession instead brings out the Parade Chief."
+  },
+  {
+    "id": "fog-mother",
+    "title": "Fog Mother",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "雾之母 万影的宿主 Fog Mother",
+    "moves": [
+      "扇形雾弹",
+      "Fog fan",
+      "召唤雾影",
+      "Summon Shades"
+    ],
+    "body": "Where it appears Seal all three sources in Black Mist Tide. Mod loot Drops 18 Shadow Scales, 4 gold, Fogthread Sickle and Sealed Mist Charm. The Expert and Master bag contains Black Hole Generator. Two purple-white strokes draw inward beside the claw before it swings. Three volleys fire at your position as each cast releases. Move sideways with each tell. The claws fold in, then a cyan ring flashes as the ribs open. New Shades can join, up to six in play. Clear shades blocking your route and stay away from the spawn."
+  },
+  {
+    "id": "containment-director",
+    "title": "Containment Director",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "收容主管 最后一道收容锁 Containment Director",
+    "moves": [
+      "扇形碎片",
+      "Fan shards",
+      "交叉射击",
+      "Crossfire",
+      "横向扫射",
+      "Horizontal sweep",
+      "收容锁",
+      "Containment lock",
+      "释放样本",
+      "Release specimens",
+      "红色分裂弹",
+      "Splitting red shards"
+    ],
+    "body": "Where it appears Resolve 24 specimens or reach 180 seconds of alarm in Containment Breach. Mod loot Drops 12 Hallowed Bars, plus up to 16 for captures. If the Twins are defeated it also drops 10 Souls of Sight, plus up to 12 for captures. Expert and Master award Director Keycard through the bag. The arms pull inward and the narrow eye opens sideways. Three fans fire in sequence. Move along the edge of the fan and leave room for the next burst. Both shoulders lift and the arms extend outward. Two shot groups intersect toward the middle. Leave both firing lanes near their crossing. The eye pivots from left to center to right. Three bursts follow the turns. Move toward the side that has already fired. Both arms lower and close inward. A hardlight cage forms at your feet and hurts as it closes. Move off the site as soon as the arms lower. The belly doors slide open. Failed specimens enter and crowd your route. Watch the bay and keep a route clear behind you. Shards start glowing red. They can split into smaller shots in flight. Make room for the spread before it divides."
+  },
+  {
+    "id": "parade-chief",
+    "title": "Parade Chief",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "百鬼之首 引百鬼渡夜的九尾 Parade Chief",
+    "moves": [
+      "神乐铃·扇",
+      "Kagura Bell Fan",
+      "狐火九连",
+      "Nine foxfires",
+      "狐面俯冲",
+      "Masked dive",
+      "狐灯九星阵",
+      "Nine-star lantern array",
+      "百鬼过境",
+      "Parade crossing",
+      "双轮铃弹",
+      "Double bell fan",
+      "九星阵追加狐火",
+      "Lantern array with foxfire",
+      "地空两队",
+      "Two procession lanes"
+    ],
+    "body": "Where it appears Attack the palanquin or a member of the Night Parade to provoke the fight. Mod loot Drops 15 Ectoplasm, 12 gold, Foxfire Bell and Foxfire Knot. Expert and Master offer One with many lives in the treasure bag. She tucks the bell into her sleeve and flicks outward. Bell shots spread in a fan. Move along the fan's edge. Lights show up on the tail tips one after another. Nine homing foxfires leave in sequence. Lead them on a broad arc instead of turning back into them. She pulls back before lowering into a dive. The dive follows a pink-violet path. Sidestep on the windup and attack after she passes. She lifts the bell and nine lights take position. The connecting star lines ignite and can hit. Stay out of the connecting lines. The bell marks a fixed lane along the ground. A phantom procession races along the lane. Change height before it arrives. After the mask breaks, a second flick follows the first quickly. The second fan catches a premature turn. Wait for the second gap before crossing back. Several tails light up after the nine lamps form. Extra homing fire follows inside the array. Move out toward clear space instead of waiting beside a star line. One sleeve push is horizontal and the next rises. A ground line and airborne line pass, then foxfires follow. Use the opening between the two warned bands."
+  },
+  {
+    "id": "dark-mage",
+    "title": "Dark Mage",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "黑暗魔法师 Dark Mage",
+    "moves": [
+      "召唤骷髅",
+      "Skeletons",
+      "暗影弹",
+      "Dark bolts",
+      "治疗",
+      "Healing"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Old One’s Army, tiers 1 and 3. Mod loot Expert and Master: Treasure Bag (Dark Mage) contains Manual of the Dead. Tier 1 1440 2880 3672 Tier 3 12000 24000 30600 The mage stops and raises its staff. Skeletons advance toward the crystal and players. Intercept any that cross your line, then resume firing at the mage. Dark purple light gathers by the staff. The released bolts deal ranged damage. Change height once you see the firing direction. Nearby attackers show healing during the cast. Surviving attackers regain health. Focus the caster instead of spreading shots around the healed wave."
+  },
+  {
+    "id": "ogre",
+    "title": "Ogre",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "食人魔 Ogre",
+    "moves": [
+      "挥棍与震地",
+      "Club swing and stomp",
+      "吐黏液",
+      "Spit"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Old One’s Army, tiers 2 and 3. Mod loot Expert and Master: Treasure Bag (Ogre) contains Ogre Stomp Boots. Tier 2 12500 25000 31875 Tier 3 39000 78000 99450 The Ogre raises its club before swiping or hammering the ground. The club and shockwave both hurt. Back off at the lift and jump clear of the ground. The Ogre stops to spit a glob toward you. The glob slows you and makes the next dodge harder. Step off the projectile path and leave room to jump."
+  },
+  {
+    "id": "betsy",
+    "title": "Betsy",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "双足翼龙 Betsy",
+    "moves": [
+      "掠过冲撞",
+      "Swooping charge",
+      "火球扫射",
+      "Fireball sweep"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Final wave of Old One’s Army tier 3. Mod loot The vanilla Expert and Master bag includes Betsy’s medal. Betsy 175000 262500 334688 Betsy turns in the air and lines up a pass. Her body deals contact damage on the way through. Leave her altitude before the pass, then shoot back. She pulls away, turns and sends fireballs toward her target. The volley covers spots along her flight path and aim. Move across the path toward the thinner side of the volley."
+  },
+  {
+    "id": "flying-dutchman",
+    "title": "Flying Dutchman",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "荷兰飞盗船 荷兰飞人号 Flying Dutchman",
+    "moves": [
+      "舰炮",
+      "Cannons",
+      "投放海盗",
+      "Pirate drops"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Pirate Invasion. Mod loot Expert and Master: Treasure Bag (Flying Dutchman) contains Human Cannon. Ship 150 300 450 Cannon 6000 12000 18000 The ship closes in and its four turrets fire. Cannonballs can approach at several heights, including near the hull. Destroy the nearest turrets first. Pirates appear beneath the ship as it passes over land. They pursue from the ground. Use a higher platform and clear pirates at your landing spot."
+  },
+  {
+    "id": "martian-saucer",
+    "title": "Martian Saucer",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "火星飞碟 Martian Saucer",
+    "moves": [
+      "激光齐射",
+      "Laser barrage",
+      "追踪导弹",
+      "Homing missiles",
+      "死亡射线",
+      "Deathray",
+      "追踪扫线",
+      "Tracking deathray"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Martian Madness. Mod loot Expert and Master: Treasure Bag (Martian Saucer) contains Martian Gravity Spool. Saucer 350 700 1050 Core 35000 70000 105000 Turret 12500 25000 37500 Cannon 8750 17500 26250 The saucer shifts diagonally above you and concentrates its guns. Several direct shots overlap along nearby paths. Move out of those paths before returning fire. The saucer launches a group of missiles that turn after release. They chase and explode on contact. Lead them in a wide arc before changing direction. The saucer moves overhead and charges downward. A vertical beam sweeps the area and passes through terrain. Move sideways quickly. A roof cannot stop it. With turrets gone, the core moves above you more aggressively. The deathray becomes the main threat. Stay off the beam and react when the saucer turns."
+  },
+  {
+    "id": "mourning-wood",
+    "title": "Mourning Wood",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "哀木 Mourning Wood",
+    "moves": [
+      "远处火钉",
+      "Flaming projectiles",
+      "地面火流",
+      "Lingering flame"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Pumpkin Moon. Mod loot Expert and Master: one in three Treasure Bag (Mourning Wood) openings gives True Dracula Terminator. Mourning Wood 42000 54600 69615 Mourning Wood stops and aims from its trunk. Burning projectiles fly at you and can pass through tiles. Change elevation when it aims. Walls are unreliable cover. A short jet of flame comes from its head. The flame lingers and hurts on contact. Take a platform until the floor clears."
+  },
+  {
+    "id": "pumpking",
+    "title": "Pumpking",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "南瓜王 Pumpking",
+    "moves": [
+      "镰刀挥扫",
+      "Scythe swing",
+      "旋转刀弹",
+      "Spinning blades",
+      "吐火",
+      "Flame spit"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Pumpkin Moon. Mod loot Expert and Master: Treasure Bag (Pumpking) contains Harvest Understudy Mask. Pumpking 91000 118300 150833 The face changes and the scythe arms spread. The arms sweep in and deal contact damage. Watch the gaps between the arms and cross after the swing. The arms flick outward and throw spinning blades. The blades block a band of space at their height. Change levels instead of running along a blade path. The mouth points down and starts spitting flame. The flames linger on the ground. Get out from under the head and check the floor before landing."
+  },
+  {
+    "id": "everscream",
+    "title": "Everscream",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "常绿尖叫怪 Everscream",
+    "moves": [
+      "松针扇弹",
+      "Pine needle spread",
+      "装饰球",
+      "Ornaments"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Frost Moon. Mod loot Expert and Master: Treasure Bag (Everscream) contains Living Root Harness. Everscream 39000 50700 64641 Everscream stops and sprays outward. Needles fan across the area. Move along the edge and change level through a gap. Round ornaments arc into the air. They explode after coming down. Land on a different platform from their impact point."
+  },
+  {
+    "id": "santa-tank",
+    "title": "Santa-NK1",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "圣诞坦克 Santa-NK1 Santa Tank",
+    "moves": [
+      "机枪",
+      "Machine gun",
+      "导弹与礼物",
+      "Missiles and presents"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Frost Moon. Mod loot Expert and Master: Treasure Bag (Santa-NK1) contains The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo. Santa-NK1 54000 70200 89505 The tank stops and turns its gun toward you. A stream of bullets follows its aim. Change elevation before the burst starts. Missiles launch or presents arc out above the tank. Missiles pursue and presents threaten the ground where they land. Lead the missiles in a wide turn and avoid the landing spots."
+  },
+  {
+    "id": "ice-queen",
+    "title": "Ice Queen",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "冰雪女王 Ice Queen",
+    "moves": [
+      "横飞冰波",
+      "Frost Wave pass",
+      "悬停冰雨",
+      "Ice rain",
+      "原地旋冰",
+      "Spinning shards"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Frost Moon. Mod loot Expert and Master award the Treasure Bag (Ice Queen). Ice Queen 119000 154700 197243 The Queen pulls to one side and flies across. She aims Frost Waves at you during the pass. Change height and leave room for the next pass. She hovers over you. Frost Shards fall from underneath her. Move sideways when she stops overhead. She stops in the air and spins. Shards fly in many directions and then arc downward. Watch the sparse gaps and attack from range while she stays still."
+  },
+  {
+    "id": "solar-pillar",
+    "title": "Solar Pillar",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "日耀柱 Solar Pillar",
+    "moves": [
+      "千足蜈蚣",
+      "Crawltipede",
+      "近地冲锋",
+      "Ground charges"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Defeat the Lunatic Cultist, then clear enemies until the shield drops. Mod loot Drops 4–6 Solar Moltensteel. The Expert and Master bag contains Solar Bloom. Solar Pillar 60000 60000 60000 It approaches from above and targets players high off the ground. The body hurts on contact and the tail is its weak point. Stay low or aim at the tail if you need to fight it. Solar enemies pursue along the floor and lunge. They cut off ground routes and some reflect shots. Get off their direct route and wait out the reflection pose."
+  },
+  {
+    "id": "vortex-pillar",
+    "title": "Vortex Pillar",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "星旋柱 Vortex Pillar",
+    "moves": [
+      "远程集火",
+      "Ranged crossfire",
+      "传送门与扭曲",
+      "Portals and Distorted"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Defeat the Lunatic Cultist, then clear enemies until the shield drops. Mod loot Drops 4–6 Vortex Flux Cores. The Expert and Master bag contains Vortex Call. Vortex Pillar 60000 60000 60000 Vortex shooters stop to aim at you. Bursts can arrive from different elevations. Keep the shooters on the same side and change height. Portals or lightning appear while the Hornets close in. Some hits inflict Distorted and interfere with vertical movement. Avoid active portals and keep extra room if movement becomes erratic."
+  },
+  {
+    "id": "nebula-pillar",
+    "title": "Nebula Pillar",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "星云柱 Nebula Pillar",
+    "moves": [
+      "传送与追踪弹",
+      "Teleports and homing shots",
+      "附脸脑怪",
+      "Brain Sucklers"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Defeat the Lunatic Cultist, then clear enemies until the shield drops. Mod loot Drops 4–6 Nebula Prisms. The Expert and Master bag contains Nebula Plague. Nebula Pillar 60000 60000 60000 Floaters vanish and return while other Nebula enemies launch seekers. The attack direction can change suddenly. Check the sides when a Floater vanishes and pull homing fire away from your route. Small brain creatures fly for your head. A latch interferes with vision and threatens your life. Clear the closest one before returning to the group."
+  },
+  {
+    "id": "stardust-pillar",
+    "title": "Stardust Pillar",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "星尘柱 Stardust Pillar",
+    "moves": [
+      "星细胞裂殖",
+      "Star Cell division",
+      "空中围攻",
+      "Airborne pressure"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Defeat the Lunatic Cultist, then clear enemies until the shield drops. Mod loot Drops 4–6 Stardust Star Cores. The Expert and Master bag contains Stardust Concord. Stardust Pillar 60000 60000 60000 A large cell breaks into several small cells. They pursue and can grow again if left alone. Use area attacks to clear the small cells promptly. The pillar's flying enemies approach from above and some rush in. Multiple bodies can hit from different sides. Clear the closest enemies, then withdraw toward open space."
+  },
+  {
+    "id": "stitched-colossus",
+    "title": "Stitched Colossus",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "缝合巨像 Stitched Colossus 融合实验室",
+    "moves": [
+      "跃步与放弹",
+      "Lunge and projectiles",
+      "脱落部件追赶",
+      "Detached parts"
+    ],
+    "body": "Where it appears Rarely found near the Fusion Laboratory. Exposed parts rise as the Colossus opens up. Intact parts enable lunges and projectiles. Move off the raised part's path and disable whichever attack blocks your route. Destroyed parts break away from the body. They can pursue independently and surround you. Sidestep, clear the parts, then return to the Colossus."
+  },
+  {
+    "id": "blast-door-warden",
+    "title": "Blast Door Warden",
+    "category": "Minibosses",
+    "description": "",
+    "aliases": "防爆门卫兵 Blast Door Warden 末日地堡",
+    "moves": [
+      "正面举盾",
+      "Frontal shield",
+      "短程冲锋",
+      "Short rush"
+    ],
+    "body": "Where it appears Appears by the shaft in powered bunker areas and in the command center after all three mechanical bosses fall. Mod loot Drops 3–5 of the local bunker material. The command center version drops Hardlight Core. The front glows warm as the Warden advances slowly. Frontal projectiles are blocked and body contact still hurts. Go behind it or wait for the shield to drop. The shield drops and the body leans forward. The Warden surges ahead and then brakes. Dodge sideways or upward and strike during recovery."
+  },
+  {
+    "id": "lunatic-cultist",
+    "title": "Lunatic Cultist",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "拜月教邪教徒 Lunatic Cultist",
+    "moves": [
+      "火球、冰雾与闪电",
+      "Fireballs, ice mist and lightning",
+      "远古光芒与厄运",
+      "Ancient Light and Ancient Doom",
+      "辨认真身",
+      "Find the real Cultist"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Defeat Golem, then defeat the cultists at the Dungeon entrance. Mod loot The Expert and Master Treasure Bag (Lunatic Cultist) gives Backread Scripture. Lunatic Cultist 112000 168000 214200 The cast produces flame, an ice mist or a lightning orb. Fireballs chase or fly toward you, the mist sends out shards, and the orb produces lightning. Arc away from fireballs, give mist room and keep moving past the orb. Later casts can produce light motes or a dark sigil. Light motes fly outward and Doom attacks along four axes. Move off those axes and leave the sigil room to fire. The real Cultist and copies hold a circle formation. Hitting a copy or letting the ritual finish adds a Phantasm Dragon or its follow-up enemy. Pause stray fire and aim carefully at the real Cultist."
+  },
+  {
+    "id": "mechdusa",
+    "title": "Mechdusa",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "机械美杜莎 Mechdusa 奥库瑞姆剃刀",
+    "moves": [
+      "双眼的火线",
+      "The Twins' fire lanes",
+      "毁灭者与探测器",
+      "Destroyer and probes",
+      "骷髅王头与机械臂",
+      "Prime head and arms"
+    ],
+    "body": "Where it appears Use Ocram’s Razor in a get fixed boi world. Mod loot The Expert and Master Treasure Bag (Mechdusa) contains Trifold Ballistic Hinge. Mod scaling Its mechanical parts receive the same mod life, attack and defense increases as the reworked mechanical bosses. The values elsewhere in this wiki use a normal single-player world; get fixed boi and multiplayer add their own scaling first. The red eye aims from above while the green eye lines up nearer your height. Lasers, cursed fire and eye charges can overlap. Keep both eyes in view and change levels to dodge rushes. The worm turns out of the ground and damaged segments can release probes. The body hurts on contact and probes fire lasers. Move off the head's exit path and clear probes clogging your retreat. The head begins spinning and the arms swing into position. Rams, arm contact and weapon fire overlap the other bosses' attacks. Circle the group and avoid getting wedged behind an arm."
+  },
+  {
+    "id": "king-slime",
+    "title": "King Slime",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "史莱姆王 King Slime",
+    "moves": [
+      "跳跃与高跳",
+      "Hops and high leaps",
+      "散出史莱姆",
+      "Slime reinforcements",
+      "传送",
+      "Teleport"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Use a Slime Crown. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. King Slime 3000 4200 5355 The crown drops as the slime compresses. Its body hurts on contact in the air and at landing. Pass underneath high jumps and leave room to change direction. Small slimes spill out as the boss shrinks under fire. They block escape routes. Expert and Master can add projectile-firing Spiked Slimes. Clear the floor as well as your platform so you have a safe landing. The boss shrinks out of sight if it cannot reach you. It grows back near you and can deal contact damage. Keep moving until you know where it reappeared."
+  },
+  {
+    "id": "eye-of-cthulhu",
+    "title": "Eye of Cthulhu",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "克苏鲁之眼 Eye of Cthulhu",
+    "moves": [
+      "召唤小眼",
+      "Servants",
+      "三连冲撞",
+      "Three charges",
+      "张口追撞",
+      "Maw charges",
+      "低血量急冲",
+      "Low-health dashes"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Use a Suspicious Looking Eye at night. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Eye of Cthulhu 4480 5824 7426 The Eye hovers diagonally above you. Servants fly toward you and deal contact damage. Pick them off while moving so they don't block your next dodge. The Eye lines up after hovering. It makes three contact-damage charges. Go below the path or up to a platform. Check its position again after each pass. The Eye spins and opens into a mouth. It repeatedly rushes you with stronger contact damage. Let it line up with your height, then change levels. In Expert and Master, the pauses between turns get shorter. Several very fast dashes arrive in succession. Keep changing height and save room for another dodge after landing."
+  },
+  {
+    "id": "eater-of-worlds",
+    "title": "Eater of Worlds",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "世界吞噬怪 世界吞噬者 Eater of Worlds",
+    "moves": [
+      "钻地折返",
+      "Burrow and turn",
+      "多条虫夹击",
+      "Split worms",
+      "恶毒唾液",
+      "Vile Spit"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported.\nThese are per-segment values, not the combined life of the entire worm. Where it appears Use Worm Food in the Corruption or break the third Shadow Orb. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Head 263 368 467 Body segment 263 368 467 Tail 263 368 467 Only a few segments may be above ground while the head turns underneath. The emerging worm hurts on contact, especially at the head. Move away from its last exit point and hit segments after the head passes. Breaking a middle segment can leave a new head on either side. Each worm turns independently and can cut you off. Clear nearby short worms and keep track of the heads left after piercing attacks. In Expert and Master, surface segments can launch spit. The projectile adds a ranged threat to the contact damage. Keep moving and break the spit with attacks if it blocks your route."
+  },
+  {
+    "id": "brain-of-cthulhu",
+    "title": "Brain of Cthulhu",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "克苏鲁之脑 Brain of Cthulhu",
+    "moves": [
+      "小眼球冲撞",
+      "Creeper rush",
+      "传送贴身",
+      "Teleport and close in",
+      "幻影包围",
+      "Illusions"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Use a Bloody Spine in the Crimson or break the third Crimson Heart. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Brain of Cthulhu 2188 3719 4741 The Creepers cluster around the Brain before streaming away. The Creepers hurt on contact. The Brain is still protected. Clear them with piercing or area attacks while moving off their approach. The Brain fades out and reappears nearby. It floats toward you and hurts on contact. Keep moving through the fade and fire at the body as it appears. Expert and Master add increasingly convincing copies. The real Brain deals contact damage and gets harder to spot at low health. Take the open side and use a probing shot to identify the damageable body."
+  },
+  {
+    "id": "queen-bee",
+    "title": "Queen Bee",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "蜂王 Queen Bee",
+    "moves": [
+      "平飞冲撞",
+      "Horizontal charge",
+      "放蜂",
+      "Bee release",
+      "尖刺射击",
+      "Stinger fire"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Break a larva in the Underground Jungle or use an Abeemination in the Jungle. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Queen Bee 6120 8568 10924 The Queen lines up near your height and turns toward you. She crosses the arena at speed and hurts on contact. Change height once she has lined up. The Queen pauses above you. Small bees chase and can clog the arena. Clear the bees while she hovers, then return fire at her. She holds diagonally above you and turns her abdomen toward you. The stingers deal projectile damage and can poison. Keep moving sideways and arc around the volley."
+  },
+  {
+    "id": "skeletron",
+    "title": "Skeletron",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "骷髅王 Skeletron",
+    "moves": [
+      "手掌挥击",
+      "Hand swipe",
+      "旋头冲撞",
+      "Spinning head",
+      "飞行骷髅",
+      "Homing skulls"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Speak to the Old Man at the Dungeon entrance at night. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Head 8800 17600 22440 Hand 900 2340 2984 A hand pulls out to the side and sweeps in. The hand hurts on contact. Watch both hands and move in to hit one after its sweep. The skull starts spinning rapidly and chases you. Contact deals heavy damage and the head keeps pursuing. Circle away across platforms and wait for the spin to stop. During its hovering cycle the head sends out small skulls. The projectiles curve toward you. Change levels and keep them from piling up around you."
+  },
+  {
+    "id": "deerclops",
+    "title": "Deerclops",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "独眼巨鹿 Deerclops",
+    "moves": [
+      "地面冰刺",
+      "Ground spikes",
+      "抛冰",
+      "Ice toss",
+      "影手",
+      "Shadow hands"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Use a Deer Thing in the Snow biome. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Deerclops 14000 23800 30344 Deerclops raises an arm and slams the ground. A trail of ice spikes advances outward. Leave the ground until the wave has passed. An upward swing throws chunks of ice into the air. The falling ice hits farther from the boss. Read the arc and move toward the open side. Hands emerge near you when you stay far away or linger behind it. They force you away from a stationary firing spot. Keep moving and stay within a distance where you can read the boss."
+  },
+  {
+    "id": "wall-of-flesh",
+    "title": "Wall of Flesh",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "血肉墙 肉山 Wall of Flesh",
+    "moves": [
+      "横向推进",
+      "Advance",
+      "眼睛激光",
+      "Eye lasers",
+      "饿鬼与水蛭",
+      "Hungries and Leeches"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Wall 18000 25200 32130 Eye 18000 25200 32130 The eyes and mouth share the same vertical line. The Wall closes in faster as its life falls. Retreat along a long, cleared route with room to dodge. An eye faces you before firing a straight laser. Lasers become more frequent as the fight goes on. Change height as you retreat. Hungries stretch toward you, and the mouth can release Leeches. They crowd the space ahead of the Wall and deal contact damage. Clear the nearest Hungry and leave room for Leeches on the ground."
+  },
+  {
+    "id": "queen-slime",
+    "title": "Queen Slime",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "史莱姆皇后 Queen Slime",
+    "moves": [
+      "跳跃与下砸",
+      "Hop and slam",
+      "水晶弹与小史莱姆",
+      "Crystals and minions",
+      "空中射击与下砸",
+      "Airborne volley and slam"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Use a Gelatin Crystal in the Hallow. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Queen Slime 45000 72000 91800 The Queen bunches up before jumping, sometimes pausing above you. The body and landing deal contact damage. Move sideways out from under her. She pauses to scatter crystals and drops slimes when hit. Crystals bounce and minions approach from different heights. Change levels and clear the closest minions. With wings out, she flies above you and drops when lined up. Crystals rain down and the slam hits directly below her. Circle to the side instead of doubling back under her."
+  },
+  {
+    "id": "plantera",
+    "title": "Plantera",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "世纪之花 Plantera",
+    "moves": [
+      "种子齐射",
+      "Seed fire",
+      "反弹刺球",
+      "Bouncing thorn balls",
+      "触手与孢子",
+      "Tentacles and spores"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Break a Plantera’s Bulb after defeating the mechanical bosses. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Plantera 67500 94500 120488 The bulb turns and spits seeds, adding poisonous ones later. The shots hurt and poison seeds can inflict Poisoned. Circle while watching where its next hook pulls it. Larger balls emerge and rebound off walls and floors. They linger and can hit you repeatedly along the floor. Use platforms and keep away from corners where they collect. The petals fall off, tentacles spread, and spores drift out. The tentacles and body hurt on contact and spores can cut off a later dodge. Widen your loop and clear tentacles that block the next turn."
+  },
+  {
+    "id": "golem",
+    "title": "Golem",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "石巨人 Golem",
+    "moves": [
+      "飞拳",
+      "Extending fists",
+      "火球与眼束",
+      "Fireballs and eye beams",
+      "本体跳砸",
+      "Body slams"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported.\nThe body and head are separate stages. Detached-head life repeats the head’s value and is not another health bar to add. Fists have their own life. Where it appears Use a Lihzahrd Power Cell at the Temple altar after Plantera. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Body 45000 67500 86061 Head 75000 112500 143436 Detached head 48000 72000 91800 Left fist 25000 37500 47813 Right fist 25000 37500 47813 A fist points toward you, launches and retracts. The extension and return can both clip you. Step off its line and break the fists to remove them from the fight. The mouth fires while the eyes begin shooting as it takes damage. Fireballs rebound and eye beams travel straight. Stay away from rebound corners and change height off the beam line. The body jumps more aggressively once the head floats free. The body hurts at landing and the airborne head keeps firing. Move out from under the jump and keep shooting the damageable body."
+  },
+  {
+    "id": "duke-fishron",
+    "title": "Duke Fishron",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "猪龙鱼公爵 Duke Fishron",
+    "moves": [
+      "连续突进",
+      "Repeated charges",
+      "气泡与鲨鱼龙卷",
+      "Bubbles and Sharknados",
+      "绕圈散泡与克苏鲁龙卷",
+      "Bubble spiral and Cthulhunado",
+      "隐身再冲",
+      "Invisible rushes"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Fish in the Ocean with a Truffle Worm. The mod keeps the bait when summoning. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Duke Fishron 180000 234000 298350 The Duke turns toward you and pauses briefly. Several fast passes deal heavy contact damage. Change position across the line once it commits. Between charges, it pauses to produce bubbles or the Sharknado setup. Bubbles chase and can be popped. Sharknados hold an area and send out sharks. Pop close bubbles and leave the future tornado location. It circles rapidly or releases a moving tornado setup. The circle fills with bubbles and a larger tornado takes up more space. Exit the circling path and lead the tornado away from the route you want to use. The arena darkens and the body is hard to see, but the eyes still give it away. It repositions between strings of quick charges. Read the eyes and make room for the one-, two-, then three-charge pattern."
+  },
+  {
+    "id": "empress-of-light",
+    "title": "Empress of Light",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "光之女皇 Empress of Light",
+    "moves": [
+      "棱彩矢",
+      "Prismatic Bolts",
+      "太阳舞",
+      "Sun Dance",
+      "永恒彩虹",
+      "Everlasting Rainbow",
+      "冲刺",
+      "Dash",
+      "幻光长枪",
+      "Ethereal Lances",
+      "重现与连段加速",
+      "Reappearance and faster sequence"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported. Where it appears Kill a Prismatic Lacewing in the Hallow after Plantera. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Empress of Light 245000 343000 437325 Colored points hang around the Empress before chasing. Homing bolts approach from multiple directions. Lead them outward before taking a wide turn. The Empress stops and rays spread out like spokes. Rotating rays and later sets damage on contact. Move away from the center and follow a gap between rays. Colored stars fan out and circle around a point. They leave hazardous trails for a while. Wait for the arc to clear the route before crossing behind it. She shifts to the side and lines up with your height. The straight pass hurts on contact. Rise or drop once she has lined up. Thin colored lines appear before the spears move. Lances follow those lines. Placement and timing change in phase two. Find a gap in the whole row and watch for the next set. The Empress vanishes before appearing again. Attacks come closer together in a new order. Daytime hits are especially deadly. Read the new tells instead of keeping the old dodge rhythm."
+  },
+  {
+    "id": "moon-lord",
+    "title": "Moon Lord",
+    "category": "Bosses",
+    "description": "",
+    "aliases": "月亮领主 Moon Lord",
+    "moves": [
+      "幻影死光",
+      "Phantasmal Deathray",
+      "幻影眼与幻影球",
+      "Phantasmal Eyes and Spheres",
+      "舌头与月蛭",
+      "Tongue and Moon Leech",
+      "真眼追击",
+      "True Eyes"
+    ],
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. Summoning, progression and vanilla equipment remain supported.\nThe hand row is for each hand. The exposed core becomes vulnerable only after the head and both hands are defeated. Where it appears Destroy the four Celestial Pillars. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Core 200000 300000 382500 Head 180000 270000 344248 Each hand 100000 150000 191248 The forehead eye opens and charges. A long beam sweeps from the head. Watch the forehead and pass over the head toward the already swept side. An open hand eye releases small eyes or a cluster of spheres. The eye shots home and the spheres follow with their own attack. Keep clear of the hand and sidestep as the spheres leave it. A tongue reaches out from the mouth. Moon Leech interferes with life steal and clots can head back to the mouth. Keep space to move and break clots on their way back. A True Eye leaves each destroyed eye socket. It continues to fire phantasmal attacks, including its own beam. Attack the exposed core while reading the beams from the eyes around it."
+  },
+  {
+    "id": "enemy-mistbound-husk",
+    "title": "Mistbound Husk",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "雾缚躯壳 Mistbound Husk",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It pursues along the ground. When it falls, attack the escaped mist before it reaches another host."
+  },
+  {
+    "id": "enemy-tar-crawler",
+    "title": "Tar Crawler",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "焦油爬行者 Tar Crawler",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It trails tar that lasts about six seconds. Torchlight, lava and fire projectiles can set it alight."
+  },
+  {
+    "id": "enemy-echo-mimic",
+    "title": "Echo Mimic",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "回声拟态 Echo Mimic",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It looks like a rabbit until you come within about three tiles. A hit that reveals it also deals that hit’s damage back to the attacker."
+  },
+  {
+    "id": "enemy-eyeless-listener",
+    "title": "Eyeless Listener",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "静听者 Eyeless Listener",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It detects nearby running, jumping and attacks. Hold Down and walk slowly without attacking to get past it."
+  },
+  {
+    "id": "enemy-fog-crow",
+    "title": "Fog Crow",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "雾鸦群 Fog Crow",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior The leader winds up and dives while the other three follow. Defeating the leader disperses the flock. Look for it on the surface at night."
+  },
+  {
+    "id": "enemy-gravelamp",
+    "title": "Gravelamp",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "墓灯 Gravelamp",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Kills near the lit lamp can create Mist Shades. Put out the lamp first."
+  },
+  {
+    "id": "enemy-tar-vent",
+    "title": "Tar Vent",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "焦油泉眼 Tar Vent",
+    "moves": [],
+    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior This cavern vent fires a tar ball about every 1.7 seconds. Place a solid tile directly over the opening to plug it."
+  },
+  {
+    "id": "enemy-calibration-sentinel",
+    "title": "Calibration Sentinel",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "校准哨兵 Calibration Sentinel",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior It sights with a red light before firing. Its shot marks you for six seconds, making other incoming hits more dangerous."
+  },
+  {
+    "id": "enemy-failed-specimen",
+    "title": "Failed Specimen",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "失败样本 Failed Specimen",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Its color changes after a hit. For two seconds it takes 25% less damage from that class. The first hit from a different class deals full damage."
+  },
+  {
+    "id": "enemy-hardlight-echo",
+    "title": "Hardlight Echo",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "硬光残影 Hardlight Echo",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Follow the visible link. The tower reduces its damage taken by 35%. Break the tower or move it out of range."
+  },
+  {
+    "id": "enemy-reclaimer",
+    "title": "Reclaimer",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "回收机 Reclaimer",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior It takes up to five unattended item or coin stacks and flees. Catch it to get them back. If it escapes, the goods drop where it left."
+  },
+  {
+    "id": "enemy-coupled-specimen",
+    "title": "Coupled Specimen",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "双联样本 Coupled Specimen",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Reduce both health bars before finishing one. The survivor moves and fires more aggressively for five seconds."
+  },
+  {
+    "id": "enemy-segment-crawler",
+    "title": "Segment Crawler",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "节段爬虫 Segment Crawler",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior A hit dealing at least 110 damage can split it into three independently pursuing pieces. Leave room to dodge before using a heavy hit."
+  },
+  {
+    "id": "enemy-mirror-guard",
+    "title": "Mirror Guard",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "镜面护卫 Mirror Guard",
+    "moves": [],
+    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior A normal projectile approaching the front prompts a return shot. Your shot still flies. Attack from the side or use a whip, spear or summon."
+  },
+  {
+    "id": "enemy-lantern-child",
+    "title": "Lantern Child",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "提灯童子 Lantern Child",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior The lit lantern shoots fire and has its own health. Put it out and the child stops attacking, leaves one gold and departs."
+  },
+  {
+    "id": "enemy-umbrella-yokai",
+    "title": "Umbrella Yokai",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "唐伞妖 Umbrella Yokai",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior It opens the umbrella for about 0.9 seconds after jumping and blocks projectiles. Fire after it closes. It spawns naturally on the surface in rain."
+  },
+  {
+    "id": "enemy-jorogumo",
+    "title": "Jorogumo",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "络新妇 Jorogumo",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior Avoid the bright strand. It latches to terrain or hangs in the air and drags you toward the web origin. It can also spawn in caverns at night or in rain."
+  },
+  {
+    "id": "enemy-triune-wisp",
+    "title": "Triune Wisp",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "鬼火三连 Triune Wisp",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior Hit the lit one. The two side flames activate in turn before the main flame. Shots pass through dark flames and minions target only the lit one."
+  },
+  {
+    "id": "enemy-mask-tsukumogami",
+    "title": "Mask Tsukumogami",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "面具付丧神 Mask Tsukumogami",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior The purple tell reads your weapon class. It answers melee with a rush, ranged with a direct shot, magic with a fan, and summons with a Shade."
+  },
+  {
+    "id": "enemy-foxfire-messenger",
+    "title": "Foxfire Messenger",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "狐火信使 Foxfire Messenger",
+    "moves": [],
+    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior It flees without attacking. Catch it for four minutes of 10% damage reduction. Killing it applies a two-minute curse that raises damage taken by 15%."
+  },
+  {
+    "id": "enemy-grafted-hound",
+    "title": "Grafted Hound",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "嫁接猎犬 Grafted Hound",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Its loose parts provide pounces, direct shots and spreads. Break a part to remove the attack it supplies."
+  },
+  {
+    "id": "enemy-acid-float",
+    "title": "Acid Float",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "酸液漂浮囊 Acid Float",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior A burst sack leaves a pool for about 5.5 seconds. The acid can hurt both players and enemies."
+  },
+  {
+    "id": "enemy-vat-escapee",
+    "title": "Vat Escapee",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "培养槽脱逃体 Vat Escapee",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It eats nearby ordinary enemies, growing up to five times and gaining remaining life and contact damage. Fight it away from other enemies."
+  },
+  {
+    "id": "enemy-spore-stitch",
+    "title": "Spore Stitch",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "孢子拼接体 Spore Stitch",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It seeds spores beside a wall or rock. The marked circle explodes after about 1.6 seconds."
+  },
+  {
+    "id": "enemy-lost-shrine-soul",
+    "title": "Lost Shrine Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "迷途游魂 Lost Shrine Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior It hovers above you, pauses, then darts straight toward your prior position. Change direction during the pause."
+  },
+  {
+    "id": "enemy-lantern-keeper-soul",
+    "title": "Lantern Keeper Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "灯守幽魂 Lantern Keeper Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior It hangs back and fires three amber flames with a clear line of sight. Can drop the Soulflame Sachet."
+  },
+  {
+    "id": "enemy-cherrybound-soul",
+    "title": "Cherrybound Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "樱缚灵 Cherrybound Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior Roots and buds show underfoot before three spikes rise together. Move once the buds light up. It can drop the Cherry Spirit Knot or Cherrybinding Branch."
+  },
+  {
+    "id": "enemy-echo-shrine-soul",
+    "title": "Echo Shrine Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "残响灵 Echo Shrine Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior It releases one horizontal sound wave to each side. Change height as it winds up."
+  },
+  {
+    "id": "enemy-masked-wraith",
+    "title": "Masked Wraith",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "面隐怨魂 Masked Wraith",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior This Hardmode spirit slows down at your upper side right before a fast dash. Leave room to sidestep."
+  },
+  {
+    "id": "enemy-wishbound-soul",
+    "title": "Wishbound Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "结愿灵 Wishbound Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior This Hardmode spirit links to an ally and reduces that ally’s damage taken by 20%. Hit the spirit itself to break the tether. It drops Old Wish Cord."
+  },
+  {
+    "id": "enemy-unreturning-soul",
+    "title": "Unreturning Soul",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "无归祭魂 Unreturning Soul",
+    "moves": [],
+    "body": "Habitat Within the Yumesuzu Shrine. Behavior On Hardmode nights it fires three purple ritual flames and then dives after a short pause. It can drop Unreturning Silk."
+  },
+  {
+    "id": "enemy-acid-vat-eel",
+    "title": "Acid Vat Eel",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "槽底酸鳗 Acid Vat Eel",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior The gills light before it dashes. It hits only while dashing at players still in the pool. Base drop: 50% chance for 1–2 gill membranes."
+  },
+  {
+    "id": "enemy-lab-survey-drone",
+    "title": "Lab Survey Drone",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "吊台巡检机 Lab Survey Drone",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Its lens lights and locks before firing a green pulse. Walls stop the pulse and the chassis is safe to touch. Base drop: one in three for a light core."
+  },
+  {
+    "id": "enemy-bunker-scavenger",
+    "title": "Bunker Scavenger",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "拾荒机器人 Bunker Scavenger",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It pauses just before it pounces. It can appear on the unpowered first floor and drops a discarded circuit board."
+  },
+  {
+    "id": "enemy-bunker-wall-turret",
+    "title": "Bunker Wall Turret",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "墙嵌炮塔 Bunker Wall Turret",
+    "moves": [],
+    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior An orange line marks all three shots. Do not cross after only one. Turning power off silences the first-floor turret."
+  },
+  {
+    "id": "enemy-mist-wisp",
+    "title": "Mist Wisp",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "寄生黑雾 Mist Wisp",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior It escapes a defeated Mistbound Husk and has up to three seconds to reach a new host. Attack it before contact."
+  },
+  {
+    "id": "enemy-mist-shade",
+    "title": "Mist Shade",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "雾影 Mist Shade",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior It approaches and strikes at close range. Parade shades look like paper shikigami and extend a claw as they get close."
+  },
+  {
+    "id": "enemy-light-emitter",
+    "title": "Light Emitter",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "硬光发射塔 Light Emitter",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior It protects a linked echo. A shield tower stops normal shots while its wall is up, and other towers can use grenades or flames."
+  },
+  {
+    "id": "enemy-crawler-section",
+    "title": "Crawler Section",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "爬虫节段 Crawler Section",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior These independently pursue once the Segment Crawler splits. Clear the nearest section first."
+  },
+  {
+    "id": "enemy-lantern-flame",
+    "title": "Lantern Flame",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "童子灯焰 Lantern Flame",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior The Lantern Child carries this flame. It can be targeted separately. Extinguishing it stops the child attacking."
+  },
+  {
+    "id": "enemy-grafted-part",
+    "title": "Grafted Part",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "嫁接部件 Grafted Part",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior Break attached parts to disable attacks. Detached pieces from the Stitched Colossus can still crawl after you."
+  },
+  {
+    "id": "enemy-guardian-probe",
+    "title": "Guardian Probe",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "第91号探针 Guardian Probe",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior In Containment Breach its shots can hit both players and specimens. In the Lifeform No. 91 · Dorothy’s Guardian fight the escort probes fire just after linked segments."
+  },
+  {
+    "id": "enemy-parade-palanquin",
+    "title": "Parade Palanquin",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "夜行神轿 Parade Palanquin",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior In Night Parade you can let it pass or make an offering. Attack the procession and the Parade Chief emerges."
+  },
+  {
+    "id": "enemy-containment-pod",
+    "title": "Containment Pod",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "坠落的收容舱 Containment Pod",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior Find the landing marker in Containment Breach. It releases up to three specimens per wave and pauses when eight are active."
+  },
+  {
+    "id": "enemy-lev-grid-drone",
+    "title": "Core Grid Drone",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "核心网格无人机 Core Grid Drone",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior In Autonomous Creation · Sky Leviathan phase two, gold lenses and health bars mark which drones you can hit. Wait for the marks to return after a reset."
+  },
+  {
+    "id": "enemy-tiandan-prayer",
+    "title": "Tiandan Prayer Disciple",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "祈祷者 Tiandan Prayer Disciple",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior Prayer raises both hands and protects Heavenborn and other followers. Look for the glow around protected targets during Envoy #4 · Heavenborn, Shadow of the Deity."
+  },
+  {
+    "id": "enemy-tiandan-offering",
+    "title": "Tiandan Offering Disciple",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "供奉者 Tiandan Offering Disciple",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior The follower holds a bowl overhead while healing and helping Envoy #4 · Heavenborn, Shadow of the Deity. Defeat it to stop the healing."
+  },
+  {
+    "id": "enemy-tiandan-singer",
+    "title": "Tiandan Singer Disciple",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "歌颂者 Tiandan Singer Disciple",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior Its presence speeds up casts and strengthens some of Heavenborn’s moves."
+  },
+  {
+    "id": "enemy-tiandan-spokesperson",
+    "title": "Tiandan Spokesperson Disciple",
+    "category": "Enemies",
+    "description": "",
+    "aliases": "代言者 Tiandan Spokesperson Disciple",
+    "moves": [],
+    "body": "Habitat Spawns as part of an encounter. Behavior It mirrors some of Heavenborn’s beams, light shots and talismans. Its ricocheting shots vanish when it falls."
+  },
+  {
+    "id": "item-abyssal-cartograph",
+    "title": "Abyssal Cartograph",
+    "category": "Equipment and items",
+    "description": "Reports nearby enemies and the most valuable nearby ore",
+    "aliases": "深渊测绘仪 Abyssal Cartograph",
+    "moves": [],
+    "body": "In-game tooltip Reports nearby enemies and the most valuable nearby ore\nWhile equipped, lights up to 16 tiles ahead, underwater and up to the first wall"
+  },
+  {
+    "id": "item-acid-bottle",
+    "title": "Bottled Acid",
+    "category": "Equipment and items",
+    "description": "Shatters when thrown, dealing a single burst of damage without leaving a pool.",
+    "aliases": "酸液瓶 Bottled Acid",
+    "moves": [],
+    "body": "In-game tooltip Shatters when thrown, dealing a single burst of damage without leaving a pool."
+  },
+  {
+    "id": "item-acid-bucket",
+    "title": "Bucket of Laboratory Acid",
+    "category": "Equipment and items",
+    "description": "Pour to create an acid pool. Use an empty bucket to gather acid.",
+    "aliases": "实验室酸液桶 Bucket of Laboratory Acid",
+    "moves": [],
+    "body": "In-game tooltip Pour to create an acid pool. Use an empty bucket to gather acid."
+  },
+  {
+    "id": "item-acid-eel-gill-membrane",
+    "title": "Acid Eel Gill Membrane",
+    "category": "Equipment and items",
+    "description": "Its layered folds retain the yellow-green tint of the acid vat.",
+    "aliases": "酸鳗鳃膜 Acid Eel Gill Membrane",
+    "moves": [],
+    "body": "In-game tooltip Its layered folds retain the yellow-green tint of the acid vat."
+  },
+  {
+    "id": "item-acid-resistance-potion",
+    "title": "Acid Resistance Potion",
+    "category": "Equipment and items",
+    "description": "Halves corrosion buildup and ongoing damage from acid water.",
+    "aliases": "耐酸药剂 Acid Resistance Potion",
+    "moves": [],
+    "body": "In-game tooltip Halves corrosion buildup and ongoing damage from acid water."
+  },
+  {
+    "id": "item-afflicted",
+    "title": "The Afflicted",
+    "category": "Equipment and items",
+    "description": "Grants immunity to Darkness",
+    "aliases": "受难者 The Afflicted",
+    "moves": [],
+    "body": "In-game tooltip Grants immunity to Darkness\nTaking damage grants protection that reduces the next hit to 1 damage; it cannot recharge for 8 seconds after being spent\nAdds 15% personal light, doubled to 30% while protection is charged"
+  },
+  {
+    "id": "item-amalgam-carapace-relay",
+    "title": "Amalgam Carapace Relay",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 2.",
+    "aliases": "余孽壳甲枢 Amalgam Carapace Relay",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+  },
+  {
+    "id": "item-amalgam-medal",
+    "title": "Amalgamation of Abomination Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of the Amalgamation of Abomination",
+    "aliases": "余孽聚合体奖章 Amalgamation of Abomination Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of the Amalgamation of Abomination\nHang on a background wall to display"
+  },
+  {
+    "id": "item-amalgam-mind-relay",
+    "title": "Amalgam Mind Relay",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 2.",
+    "aliases": "余孽心智枢 Amalgam Mind Relay",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+  },
+  {
+    "id": "item-amalgam-seed",
+    "title": "Amalgam Seed",
+    "category": "Equipment and items",
+    "description": "Summons Envoy #3, The Amalgamation of Abomination",
+    "aliases": "融合之种子 Amalgam Seed",
+    "moves": [],
+    "body": "Obtaining At a Mythril or Orichalcum Anvil: 25 Gel, 2 Hellstone Bars, 3 Souls of Night, 3 Iron or Lead Bars, 10 Glowing Mushrooms, 3 Souls of Flight, and 10 Bones. Reusable in Hardmode. In-game tooltip Summons Envoy #3, The Amalgamation of Abomination\nNot consumed"
+  },
+  {
+    "id": "item-amalgam-treasure-bag",
+    "title": "Treasure Bag (The Amalgamation of Abomination)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "余孽聚合体宝藏袋 Treasure Bag (The Amalgamation of Abomination)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating The Amalgamation of Abomination in Expert or Master. In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-amalgam-trophy",
+    "title": "Amalgamation of Abomination Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "余孽聚合体奖杯 Amalgamation of Abomination Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-amber-lash-clasp",
+    "title": "Amber Lash Clasp",
+    "category": "Equipment and items",
+    "description": "5% increased whip damage",
+    "aliases": "蜜晶鞭扣 Amber Lash Clasp",
+    "moves": [],
+    "body": "Obtaining After Queen Bee, use Spirit Lash Clasp, 8 Bee Wax and 2 Stingers at a loom. In-game tooltip 5% increased whip damage\n24% increased whip reach\n12% increased whip attack speed"
+  },
+  {
+    "id": "item-apprentice-hilt",
+    "title": "Apprentice’s Wooden Guard",
+    "category": "Equipment and items",
+    "description": "4% increased true melee blade damage",
+    "aliases": "学徒木护手 Apprentice’s Wooden Guard",
+    "moves": [],
+    "body": "In-game tooltip 4% increased true melee blade damage\n“The first shaving from a practice blade is still caught under the wrap.”"
+  },
+  {
+    "id": "item-archive-apparatus-artisan-item",
+    "title": "Maker’s Stamp Press",
+    "category": "Equipment and items",
+    "description": "Right-click to drop the ram and strike a glowing maker’s mark.",
+    "aliases": "刻印冲床 Maker’s Stamp Press",
+    "moves": [],
+    "body": "In-game tooltip Right-click to drop the ram and strike a glowing maker’s mark."
+  },
+  {
+    "id": "item-archive-apparatus-bell-workshop-item",
+    "title": "Three-Bell Sounding Rack",
+    "category": "Equipment and items",
+    "description": "Right-click to sound the three bells in succession.",
+    "aliases": "听钢共鸣架 Three-Bell Sounding Rack",
+    "moves": [],
+    "body": "In-game tooltip Right-click to sound the three bells in succession."
+  },
+  {
+    "id": "item-archive-apparatus-containment-lab-item",
+    "title": "Isolation Shutter",
+    "category": "Equipment and items",
+    "description": "Right-click to close the shutter and bolt the observation window.",
+    "aliases": "隔离锁门机 Isolation Shutter",
+    "moves": [],
+    "body": "In-game tooltip Right-click to close the shutter and bolt the observation window."
+  },
+  {
+    "id": "item-archive-apparatus-edge-workshop-item",
+    "title": "Blade Profile Comparator",
+    "category": "Equipment and items",
+    "description": "Right-click to run the gauge along the blade samples. Watch for sparks at each edge.",
+    "aliases": "刃样比对仪 Blade Profile Comparator",
+    "moves": [],
+    "body": "In-game tooltip Right-click to run the gauge along the blade samples. Watch for sparks at each edge."
+  },
+  {
+    "id": "item-archive-apparatus-field-lab-item",
+    "title": "Water-Level Recorder",
+    "category": "Equipment and items",
+    "description": "Right-click to run the recorder. Follow the float and the line on the chart drum.",
+    "aliases": "水位记录仪 Water-Level Recorder",
+    "moves": [],
+    "body": "In-game tooltip Right-click to run the recorder. Follow the float and the line on the chart drum."
+  },
+  {
+    "id": "item-archive-apparatus-fusion-item",
+    "title": "Twin-Vessel Reactor",
+    "category": "Equipment and items",
+    "description": "Right-click to connect the vessels and watch their pulses meet in the middle.",
+    "aliases": "双槽融合釜 Twin-Vessel Reactor",
+    "moves": [],
+    "body": "In-game tooltip Right-click to connect the vessels and watch their pulses meet in the middle."
+  },
+  {
+    "id": "item-archive-apparatus-optics-lab-item",
+    "title": "Rotating Prism Bench",
+    "category": "Equipment and items",
+    "description": "Right-click to turn the prism and split one beam into three.",
+    "aliases": "分光转镜仪 Rotating Prism Bench",
+    "moves": [],
+    "body": "In-game tooltip Right-click to turn the prism and split one beam into three."
+  },
+  {
+    "id": "item-archive-apparatus-quench-workshop-item",
+    "title": "Quenching Hoist",
+    "category": "Equipment and items",
+    "description": "Right-click to lower the hot ring and send ripples across the trough.",
+    "aliases": "淬火吊环机 Quenching Hoist",
+    "moves": [],
+    "body": "In-game tooltip Right-click to lower the hot ring and send ripples across the trough."
+  },
+  {
+    "id": "item-archive-apparatus-relay-lab-item",
+    "title": "Pulse Relay Panel",
+    "category": "Equipment and items",
+    "description": "Right-click to send a pulse through all three banks of relay contacts.",
+    "aliases": "脉冲继电盘 Pulse Relay Panel",
+    "moves": [],
+    "body": "In-game tooltip Right-click to send a pulse through all three banks of relay contacts."
+  },
+  {
+    "id": "item-archive-apparatus-research-item",
+    "title": "Twin-Lens Focuser",
+    "category": "Equipment and items",
+    "description": "Right-click to bring the red and green lenses onto a single point.",
+    "aliases": "双镜追焦仪 Twin-Lens Focuser",
+    "moves": [],
+    "body": "In-game tooltip Right-click to bring the red and green lenses onto a single point."
+  },
+  {
+    "id": "item-archive-apparatus-spring-workshop-item",
+    "title": "Hairspring Winder",
+    "category": "Equipment and items",
+    "description": "Right-click to wind the blued spring tight and watch it spring back.",
+    "aliases": "游丝绕线机 Hairspring Winder",
+    "moves": [],
+    "body": "In-game tooltip Right-click to wind the blued spring tight and watch it spring back."
+  },
+  {
+    "id": "item-archive-apparatus-tracking-lab-item",
+    "title": "Reversing Target Trolley",
+    "category": "Equipment and items",
+    "description": "Right-click to send the target racing down the track and back.",
+    "aliases": "往复靶车 Reversing Target Trolley",
+    "moves": [],
+    "body": "In-game tooltip Right-click to send the target racing down the track and back."
+  },
+  {
+    "id": "item-armorbreaker-core",
+    "title": "Armorbreaker Core",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Iron Scattershot Tip and Bursting Arrowhead",
+    "aliases": "破甲弹芯 Armorbreaker Core",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Iron Scattershot Tip and Bursting Arrowhead\nBullets and arrows gain 10 armor penetration"
+  },
+  {
+    "id": "item-array-protocol",
+    "title": "Array Protocol",
+    "category": "Equipment and items",
+    "description": "Land three hits in alternating damage classes to activate the array",
+    "aliases": "阵列协议 Array Protocol",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Lifeform No. 91 · Dorothy’s Guardian. In-game tooltip Land three hits in alternating damage classes to activate the array\nTwo classes launch three thruster charges. Three classes fire the array cannon\n“Different units need not do the same work.”"
+  },
+  {
+    "id": "item-arsenal-capacitor",
+    "title": "Arsenal Capacitor",
+    "category": "Equipment and items",
+    "description": "+12% damage and attack speed",
+    "aliases": "武器库电容 Arsenal Capacitor",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Mechanical Arsenal) in Expert or Master. In-game tooltip +12% damage and attack speed"
+  },
+  {
+    "id": "item-arsenal-medal",
+    "title": "Dorothy’s Mechanical Arsenal Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of Creation No. 99",
+    "aliases": "桃乐丝的机械武器库奖章 Dorothy’s Mechanical Arsenal Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of Creation No. 99\nHang on a background wall to display"
+  },
+  {
+    "id": "item-arsenal-trophy",
+    "title": "Dorothy’s Mechanical Arsenal Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "桃乐丝的机械武器库奖杯 Dorothy’s Mechanical Arsenal Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-arsenal-victory-bag",
+    "title": "Treasure Bag (Dorothy’s Mechanical Arsenal)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "桃乐丝的机械武器库宝藏袋 Treasure Bag (Dorothy’s Mechanical Arsenal)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Creation No. 99 · Dorothy’s Arsenal in Expert or Master."
+  },
+  {
+    "id": "item-artisan-archive-chest",
+    "title": "Artisan's Marked Coffer",
+    "category": "Equipment and items",
+    "description": "A single gold notch marks the clasp",
+    "aliases": "工匠的刻印匣 Artisan's Marked Coffer",
+    "moves": [],
+    "body": "In-game tooltip A single gold notch marks the clasp"
+  },
+  {
+    "id": "item-artisan-survey-compass",
+    "title": "Xi’Craxis’s Survey Compass",
+    "category": "Equipment and items",
+    "description": "Teleports you to a random underground survey workshop of Xi’Craxis’s",
+    "aliases": "熙克莱曦斯的寻站罗盘 Xi’Craxis’s Survey Compass",
+    "moves": [],
+    "body": "In-game tooltip Teleports you to a random underground survey workshop of Xi’Craxis’s"
+  },
+  {
+    "id": "item-backread-scripture",
+    "title": "Backread Scripture",
+    "category": "Equipment and items",
+    "description": "Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown.",
+    "aliases": "倒读祷书 Backread Scripture",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Lunatic Cultist) in Expert or Master. Use F6 retraces your footsteps by default. New blocks in the route stop the movement. Cooldown: 12 seconds. In-game tooltip Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown."
+  },
+  {
+    "id": "item-bell-decor",
+    "title": "Shrine Bell and Bellpull",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "神乐铃与铃绳 Shrine Bell and Bellpull",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-betsy-medal",
+    "title": "Betsy Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Betsy",
+    "aliases": "双足翼龙奖章 Betsy Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Betsy\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-black-mist-essence",
+    "title": "Black Mist Essence",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "黑雾精华 Black Mist Essence",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-blacktide-drive-core",
+    "title": "Blacktide Drive Core",
+    "category": "Equipment and items",
+    "description": "Expands the silence field to 12 tiles and slows projectiles inside it by 80%",
+    "aliases": "黑潮驱动核 Blacktide Drive Core",
+    "moves": [],
+    "body": "In-game tooltip Expands the silence field to 12 tiles and slows projectiles inside it by 80%\nRaises the maximum movement bonuses to 150% horizontal and 120% vertical\nDouble-tap a direction to dash 16 tiles and leave a damaging trail of black mist\nThe dash grants 0.3 seconds of invulnerability and has a 3-second cooldown\nEvery 10 hostile projectiles absorbed grants 12% more generic damage for 5 seconds"
+  },
+  {
+    "id": "item-blue-fluorescent-reagent",
+    "title": "Dr. Dorothy's Blue Fluorescent Lure Reagent",
+    "category": "Equipment and items",
+    "description": "Summon and magic weapons benefit from both summon and magic damage bonuses",
+    "aliases": "桃乐丝博士的蓝色荧光诱引试剂 Dr. Dorothy's Blue Fluorescent Lure Reagent",
+    "moves": [],
+    "body": "In-game tooltip Summon and magic weapons benefit from both summon and magic damage bonuses\n10% increased summon and magic damage\nAfter spending mana, this accessory grants 15% damage instead for 5 seconds\nSpending mana again refreshes the duration\nThe Maiden's Egg Cannon gets this bonus for each of its two classes"
+  },
+  {
+    "id": "item-bone-edgeguard",
+    "title": "Bone Edgeguard",
+    "category": "Equipment and items",
+    "description": "5% increased melee damage",
+    "aliases": "骨锋护指 Bone Edgeguard",
+    "moves": [],
+    "body": "Obtaining After Skeletron, use Iron Edgeguard, 14 Bones and 5 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 5% increased melee damage\n12% increased melee attack speed\n7 melee armor penetration"
+  },
+  {
+    "id": "item-brain-of-cthulhu-medal",
+    "title": "Brain of Cthulhu Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Brain of Cthulhu",
+    "aliases": "克苏鲁之脑奖章 Brain of Cthulhu Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Brain of Cthulhu\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-briar-hilt",
+    "title": "Split Calyx Guard",
+    "category": "Equipment and items",
+    "description": "21% increased true melee blade damage",
+    "aliases": "裂萼护手 Split Calyx Guard",
+    "moves": [],
+    "body": "In-game tooltip 21% increased true melee blade damage\n“The pressed calyx still splits toward the point.”"
+  },
+  {
+    "id": "item-broken-mask",
+    "title": "Broken Mask",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "裂面 Broken Mask",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-broken-restraint",
+    "title": "Broken Restraint",
+    "category": "Equipment and items",
+    "description": "Still riveted. A little black mist lingers in the break",
+    "aliases": "断裂的约束环 Broken Restraint",
+    "moves": [],
+    "body": "In-game tooltip Still riveted. A little black mist lingers in the break"
+  },
+  {
+    "id": "item-bunker-hardlight-core",
+    "title": "Hardlight Core",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "硬光核心 Hardlight Core",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-bunker-monitor-item",
+    "title": "Surveillance Monitor",
+    "category": "Equipment and items",
+    "description": "Left-click the screen, then choose an area to monitor live on the world map",
+    "aliases": "中控监视器 Surveillance Monitor",
+    "moves": [],
+    "body": "In-game tooltip Left-click the screen, then choose an area to monitor live on the world map"
+  },
+  {
+    "id": "item-bunker-vault",
+    "title": "Bunker Strongbox",
+    "category": "Equipment and items",
+    "description": "Right-click the upper or lower half to open its 40-slot drawer",
+    "aliases": "地堡双层保险箱 Bunker Strongbox",
+    "moves": [],
+    "body": "In-game tooltip Right-click the upper or lower half to open its 40-slot drawer"
+  },
+  {
+    "id": "item-bursting-arrowhead",
+    "title": "Bursting Arrowhead",
+    "category": "Equipment and items",
+    "description": "Increases ranged damage by 3%",
+    "aliases": "爆裂箭头 Bursting Arrowhead",
+    "moves": [],
+    "body": "In-game tooltip Increases ranged damage by 3%\nArrows fired by bows can pierce one additional enemy\nEach different enemy pierced increases that arrow's subsequent hit damage by 10%, up to 2 stacks"
+  },
+  {
+    "id": "item-cerebral-sentry-relay",
+    "title": "Cerebral Relay",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 2.",
+    "aliases": "脑波炮枢 Cerebral Relay",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+  },
+  {
+    "id": "item-cherry-binding-branch",
+    "title": "Cherrybinding Branch",
+    "category": "Equipment and items",
+    "description": "Summons a cherry spirit that raises thorns beneath enemies",
+    "aliases": "樱缚枝 Cherrybinding Branch",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 18 scattered souls, 20 ghost cherry petals and 15 wood. Can also drop from Cherrybound Soul. In-game tooltip Summons a cherry spirit that raises thorns beneath enemies"
+  },
+  {
+    "id": "item-cherry-blossom-gem",
+    "title": "Cherry Blossom Gem",
+    "category": "Equipment and items",
+    "description": "A little blossom rests beneath its facets. Used to craft the Folding Fan",
+    "aliases": "樱花宝石 Cherry Blossom Gem",
+    "moves": [],
+    "body": "In-game tooltip A little blossom rests beneath its facets. Used to craft the Folding Fan"
+  },
+  {
+    "id": "item-cherrywind-knot",
+    "title": "Cherrywind Knot",
+    "category": "Equipment and items",
+    "description": "Increases jump height",
+    "aliases": "樱风结 Cherrywind Knot",
+    "moves": [],
+    "body": "In-game tooltip Increases jump height\nIncreases safe falling distance by 8 tiles\n6% increased movement speed\n3.2% increased damage"
+  },
+  {
+    "id": "item-chimeric-ascendant",
+    "title": "Chimeric Ascendant",
+    "category": "Equipment and items",
+    "description": "Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)",
+    "aliases": "嵌合进化体 Chimeric Ascendant",
+    "moves": [],
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)\nBuilds up power over 20 seconds near an active boss, gaining up to +20% damage, +20 defense and 10% damage reduction"
+  },
+  {
+    "id": "item-chitin-sentry-relay",
+    "title": "Chitin Relay",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 2.",
+    "aliases": "蚀甲炮枢 Chitin Relay",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2"
+  },
+  {
+    "id": "item-chorus-of-ten-thousand-woes",
+    "title": "Chorus of Ten Thousand Woes",
+    "category": "Equipment and items",
+    "description": "Inherits the Tormented's effects and grants immunity to Silence and Darkness",
+    "aliases": "万哀共鸣 Chorus of Ten Thousand Woes",
+    "moves": [],
+    "body": "In-game tooltip Inherits the Tormented's effects and grants immunity to Silence and Darkness\nThe roar is 20% larger and frightens enemies and bosses for 2 seconds\nTaking damage grants two charges of protection, each reducing one subsequent hit to 1 damage\nAdds 15% personal light, doubled to 30% while protection is charged"
+  },
+  {
+    "id": "item-cinder-flame-regulator",
+    "title": "Cinder Pressure Valve",
+    "category": "Equipment and items",
+    "description": "5% increased ranged damage",
+    "aliases": "余烬增压阀 Cinder Pressure Valve",
+    "moves": [],
+    "body": "Obtaining After the Eater of Worlds or Brain of Cthulhu, use Flame Regulator, 8 Meteorite Bars and 10 Obsidian at an Iron or Lead Anvil. In-game tooltip 5% increased ranged damage\nContinuous flame streams reach 22% farther"
+  },
+  {
+    "id": "item-clear-vessel-wine",
+    "title": "Clear-Vessel Wine",
+    "category": "Equipment and items",
+    "description": "Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes",
+    "aliases": "净瓶酒 Clear-Vessel Wine",
+    "moves": [],
+    "body": "In-game tooltip Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes"
+  },
+  {
+    "id": "item-commanders-tally",
+    "title": "Worn Commander's Tally",
+    "category": "Equipment and items",
+    "description": "Summons the Restless Mist-Cursed General in the Dungeon",
+    "aliases": "旧将兵符 Worn Commander's Tally",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-condensed-soul",
+    "title": "Condensed Soul",
+    "category": "Equipment and items",
+    "description": "Many lingering wishes gathered into one",
+    "aliases": "凝魂 Condensed Soul",
+    "moves": [],
+    "body": "In-game tooltip Many lingering wishes gathered into one\nCan be broken into 3 Scattered Souls"
+  },
+  {
+    "id": "item-containment-director-medal",
+    "title": "Containment Director Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Containment Director",
+    "aliases": "收容主管奖章 Containment Director Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Containment Director\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-containment-director-trophy",
+    "title": "Containment Director Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "收容主管奖杯 Containment Director Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-containment-director-victory-bag",
+    "title": "Treasure Bag (Containment Director)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "收容主管宝藏袋 Treasure Bag (Containment Director)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Containment Director in Expert or Master."
+  },
+  {
+    "id": "item-containment-scattergun",
+    "title": "Containment Scattergun",
+    "category": "Equipment and items",
+    "description": "Fires three hard-light pulses in a spread, no ammo needed",
+    "aliases": "收容散射枪 Containment Scattergun",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip Fires three hard-light pulses in a spread, no ammo needed\nThree pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit\nWhen the pod breaks, the burst uses twice the strongest stored pulse damage before defense\nSeals hostile enemies with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies"
+  },
+  {
+    "id": "item-containment-signal",
+    "title": "Containment Beacon",
+    "category": "Equipment and items",
+    "description": "Request a containment pod after defeating any mechanical boss in Hardmode. Reusable. Containment rewards include Souls of Sight after the Twins have been defeated.",
+    "aliases": "收容信标 Containment Beacon",
+    "moves": [],
+    "body": "Obtaining At an anvil: 5 Wire and 1 Hallowed Bar. In-game tooltip Request a containment pod after defeating any mechanical boss in Hardmode. Reusable. Containment rewards include Souls of Sight after the Twins have been defeated."
+  },
+  {
+    "id": "item-covenant-bell",
+    "title": "Covenant Kagura Bell",
+    "category": "Equipment and items",
+    "description": "18 defense, 6 life regeneration per second, and 4.8% increased damage",
+    "aliases": "结缘神乐铃 Covenant Kagura Bell",
+    "moves": [],
+    "body": "In-game tooltip 18 defense, 6 life regeneration per second, and 4.8% increased damage\nReduces your next non-PvP hit of at least 40 damage by 60%, then grants 20 extra life regeneration per second for 4 seconds\n10-second chime cooldown. Retains the Enmusubi Charm’s ward on taking damage"
+  },
+  {
+    "id": "item-cracked-bell-shard",
+    "title": "Cracked Bell Shard",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "裂纹铃片 Cracked Bell Shard",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-cracked-echo-lens",
+    "title": "Cracked Echo Lens",
+    "category": "Equipment and items",
+    "description": "+8 armor penetration and +8% critical strike chance",
+    "aliases": "裂响透镜 Cracked Echo Lens",
+    "moves": [],
+    "body": "In-game tooltip +8 armor penetration and +8% critical strike chance"
+  },
+  {
+    "id": "item-crocsteel-hilt",
+    "title": "Crocsteel Lamellar Guard",
+    "category": "Equipment and items",
+    "description": "15% increased true melee blade damage",
+    "aliases": "鳄脊错片护手 Crocsteel Lamellar Guard",
+    "moves": [],
+    "body": "In-game tooltip 15% increased true melee blade damage\nBlade hits grant 7 defense for 3 seconds\n“Dorothy reversed the overlapping plates to route the shock past the wrist.”"
+  },
+  {
+    "id": "item-dark-mage-medal",
+    "title": "Dark Mage Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Dark Mage",
+    "aliases": "黑暗魔法师奖章 Dark Mage Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Dark Mage\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-dark-mage-victory-bag",
+    "title": "Treasure Bag (Dark Mage)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "黑暗魔法师宝藏袋 Treasure Bag (Dark Mage)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Dark Mage in Expert or Master."
+  },
+  {
+    "id": "item-deerclops-medal",
+    "title": "Deerclops Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Deerclops",
+    "aliases": "独眼巨鹿奖章 Deerclops Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Deerclops\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-defilement",
+    "title": "Defilement",
+    "category": "Equipment and items",
+    "description": "Counts as both a magic and a summon weapon",
+    "aliases": "玷污 Defilement",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-destroyer-medal",
+    "title": "The Destroyer Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating The Destroyer",
+    "aliases": "毁灭者奖章 The Destroyer Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating The Destroyer\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-digger-bag",
+    "title": "Treasure Bag (The Tar Digger)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "宝藏袋（焦油挖掘机） Treasure Bag (The Tar Digger)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Experiment No. 07 · Tar Digger in Expert or Master. In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-digger-summon",
+    "title": "Bait No. 07",
+    "category": "Equipment and items",
+    "description": "An amber lure core suspended in tar inside a battered steel canister",
+    "aliases": "07号诱饵 Bait No. 07",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 20 Stone Blocks, 3 Chains. Use within 30 tiles vertically of the local surface. In-game tooltip An amber lure core suspended in tar inside a battered steel canister\nCan be reused to summon the Tar Digger"
+  },
+  {
+    "id": "item-director-insignia",
+    "title": "Director’s Insignia",
+    "category": "Equipment and items",
+    "description": "+5% melee damage and +5% ranged damage. +4 defense.",
+    "aliases": "主管徽章 Director’s Insignia",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Containment Director. In-game tooltip +5% melee damage and +5% ranged damage. +4 defense."
+  },
+  {
+    "id": "item-director-keycard",
+    "title": "Director Keycard",
+    "category": "Equipment and items",
+    "description": "Open two linked blue-black portals on solid surfaces",
+    "aliases": "主管通行卡 Director Keycard",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Containment Director) in Expert or Master. Use Press P by default to place two connected gates on solid surfaces. Use either one once both are active. In-game tooltip Open two linked blue-black portals on solid surfaces\nEnter either portal to exit from the other\nNo placement distance limit. Portals close when unequipped or on death"
+  },
+  {
+    "id": "item-dorothy-bowblade",
+    "title": "Dr. Dorothy's Abhorrent Bowblade",
+    "category": "Equipment and items",
+    "description": "Melee and ranged weapons benefit from both melee and ranged damage bonuses",
+    "aliases": "桃乐丝博士的憎恶弓刃 Dr. Dorothy's Abhorrent Bowblade",
+    "moves": [],
+    "body": "In-game tooltip Melee and ranged weapons benefit from both melee and ranged damage bonuses\n10% increased melee and ranged weapon damage\n8% increased critical strike chance"
+  },
+  {
+    "id": "item-dorothy-transit-lens",
+    "title": "Dorothy’s Transit Lens",
+    "category": "Equipment and items",
+    "description": "Teleports you to a random underground lab of Dorothy’s, including the Fusion Laboratory",
+    "aliases": "桃乐丝的折径双镜 Dorothy’s Transit Lens",
+    "moves": [],
+    "body": "In-game tooltip Teleports you to a random underground lab of Dorothy’s, including the Fusion Laboratory"
+  },
+  {
+    "id": "item-dracula-terminator",
+    "title": "True Dracula Terminator",
+    "category": "Equipment and items",
+    "description": "Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded",
+    "aliases": "真·德古拉终结者 True Dracula Terminator",
+    "moves": [],
+    "body": "Obtaining One in three Treasure Bag (Mourning Wood) openings in Expert or Master. In-game tooltip Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded\nEach loaded stake boosts the whole volley by 5%. Loading also increases flight speed\nOnly the first load spends your current mana. The entire volley gains another 0.5% damage per mana spent\nEach damaging stake hit restores 3 mana. Knocks back vulnerable enemies and launches smaller foes\nConsumes one stake ammo per trigger pull"
+  },
+  {
+    "id": "item-dragons-breath-sunset",
+    "title": "Dragon's Breath · Sinking Sundial",
+    "category": "Equipment and items",
+    "description": "Counts as both a magic and a ranged weapon",
+    "aliases": "巨龙之息·沉晷 Dragon's Breath · Sinking Sundial",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click to spray sunset flames; uses gel\nAfter 2 seconds the flame coils up into an S and a dragon's head grows from its tip\nThe dragon roars, then breathes at your cursor; its breath deals 20% more damage"
+  },
+  {
+    "id": "item-duke-fishron-medal",
+    "title": "Duke Fishron Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Duke Fishron",
+    "aliases": "猪龙鱼公爵奖章 Duke Fishron Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Duke Fishron\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-dungeon-bone-hilt",
+    "title": "Dungeon Bone-Riveted Guard",
+    "category": "Equipment and items",
+    "description": "10% increased true melee blade damage",
+    "aliases": "地牢骨铆护手 Dungeon Bone-Riveted Guard",
+    "moves": [],
+    "body": "In-game tooltip 10% increased true melee blade damage\n“Riveted to match the fittings of the Dungeon Breaker.”"
+  },
+  {
+    "id": "item-dungeon-breaker",
+    "title": "Dungeon Breaker",
+    "category": "Equipment and items",
+    "description": "8 armor penetration",
+    "aliases": "地牢破甲刃 Dungeon Breaker",
+    "moves": [],
+    "body": "Obtaining After Skeletron, use 22 Bones and 10 Hellstone Bars at an Iron or Lead Anvil. In-game tooltip 8 armor penetration\nA three-stroke chain: ram the blade into the ground to send a shockwave along the floor,\nlunge with a long soul-fire thrust, then leap and slam down\nThe first two strokes crack armor; the slam shatters twice-cracked armor for 50% more damage,\nand the target takes 15% more damage for a short time"
+  },
+  {
+    "id": "item-dungeon-rib-clasp",
+    "title": "Bone-Riveted Rib Clasp",
+    "category": "Equipment and items",
+    "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%",
+    "aliases": "骨铆护肋扣 Bone-Riveted Rib Clasp",
+    "moves": [],
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%\n12-second cooldown\n“A finger's breadth separates the bone plates until a blow closes them.”"
+  },
+  {
+    "id": "item-eater-of-worlds-medal",
+    "title": "Eater of Worlds Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Eater of Worlds",
+    "aliases": "世界吞噬怪奖章 Eater of Worlds Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Eater of Worlds\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-echo-bell",
+    "title": "Echo Bell",
+    "category": "Equipment and items",
+    "description": "Releases a short-range sound wave that pierces up to 3 enemies",
+    "aliases": "残响铃 Echo Bell",
+    "moves": [],
+    "body": "In-game tooltip Releases a short-range sound wave that pierces up to 3 enemies"
+  },
+  {
+    "id": "item-echo-chime",
+    "title": "Echo Chime",
+    "category": "Equipment and items",
+    "description": "Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more.",
+    "aliases": "回响灵铃 Echo Chime",
+    "moves": [],
+    "body": "Obtaining After Skeletron, use 3 cracked bell fragments, 12 Bones and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more."
+  },
+  {
+    "id": "item-echo-stalactite",
+    "title": "Echo Stalactite",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "回声钟乳石 Echo Stalactite",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-eclipse-dynamo-item",
+    "title": "Eclipse Dynamo",
+    "category": "Equipment and items",
+    "description": "Slow-turning brass flywheel. Right-click on the bunker first floor to switch its defenses on or off.",
+    "aliases": "日蚀飞轮机 Eclipse Dynamo",
+    "moves": [],
+    "body": "In-game tooltip Slow-turning brass flywheel. Right-click on the bunker first floor to switch its defenses on or off."
+  },
+  {
+    "id": "item-eclipse-hilt",
+    "title": "Eclipse Riposte Guard",
+    "category": "Equipment and items",
+    "description": "19% increased true melee blade damage",
+    "aliases": "蚀相返锋护手 Eclipse Riposte Guard",
+    "moves": [],
+    "body": "In-game tooltip 19% increased true melee blade damage\nBlade hits grant 10 defense for 3 seconds\nTaking enemy damage while guarded empowers the next blade hit within 3 seconds with 35% additional damage; 5-second cooldown\n“The ritual plates turn once around the wrist and spring home on impact.”"
+  },
+  {
+    "id": "item-eclipse-resonator",
+    "title": "Dr. Dorothy's Eclipse Resonator",
+    "category": "Equipment and items",
+    "description": "Melee and magic weapons benefit from both melee and magic damage bonuses",
+    "aliases": "桃乐丝博士的蚀月谐振器 Dr. Dorothy's Eclipse Resonator",
+    "moves": [],
+    "body": "In-game tooltip Melee and magic weapons benefit from both melee and magic damage bonuses\n10% increased melee and magic damage\nEvery 3 melee or magic hits release a lunar shockwave at the enemy\nThe shockwave deals 40 base magic damage in an area, with a 0.6 second trigger interval\nResonance fades after 3 seconds without a hit\nAccessory-generated attacks do not build resonance"
+  },
+  {
+    "id": "item-eclipse-sconce-item",
+    "title": "Sun Seal Sconce",
+    "category": "Equipment and items",
+    "description": "Mount on a background wall for warm light",
+    "aliases": "日轮壁灯 Sun Seal Sconce",
+    "moves": [],
+    "body": "In-game tooltip Mount on a background wall for warm light"
+  },
+  {
+    "id": "item-eclipse-standard-item",
+    "title": "Eclipse Standard",
+    "category": "Equipment and items",
+    "description": "Mount on a background wall",
+    "aliases": "日蚀垂旗 Eclipse Standard",
+    "moves": [],
+    "body": "In-game tooltip Mount on a background wall"
+  },
+  {
+    "id": "item-elegy-of-endless-day",
+    "title": "Elegy of Endless Day",
+    "category": "Equipment and items",
+    "description": "Inherits Letter from the Eclipse and retains at least 150 brightness in combat",
+    "aliases": "永昼挽歌 Elegy of Endless Day",
+    "moves": [],
+    "body": "In-game tooltip Inherits Letter from the Eclipse and retains at least 150 brightness in combat\nAt full brightness, every fifth eligible hit fires a piercing ray for 55% of the triggering attack's source damage\nIncreases damage of your strongest combat class by 12%"
+  },
+  {
+    "id": "item-ema-rack-decor",
+    "title": "Ema Votive Rack",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "绘马架 Ema Votive Rack",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-empress-of-light-medal",
+    "title": "Empress of Light Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Empress of Light",
+    "aliases": "光之女皇奖章 Empress of Light Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Empress of Light\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-endless-cannonball-box",
+    "title": "Endless Standard Cannonball Box",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon",
+    "aliases": "无限普通炮弹箱 Endless Standard Cannonball Box",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster Recipes 600 Cannonballs Crystal Ball 1"
+  },
+  {
+    "id": "item-endless-gel-pump",
+    "title": "Endless Gel Pump",
+    "category": "Equipment and items",
+    "description": "Provides an endless supply of gel ammo",
+    "aliases": "无限凝胶生成泵 Endless Gel Pump",
+    "moves": [],
+    "body": "In-game tooltip Provides an endless supply of gel ammo\nFlamethrowers: 10% shorter hit interval, +15% range\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies"
+  },
+  {
+    "id": "item-endless-remnant-gel",
+    "title": "Endless Remnant Gel",
+    "category": "Equipment and items",
+    "description": "Provides endless Remnant Gel ammo with every effect of the Endless Gel Pump and Remnant Gel",
+    "aliases": "无限余孽凝胶 Endless Remnant Gel",
+    "moves": [],
+    "body": "In-game tooltip Provides endless Remnant Gel ammo with every effect of the Endless Gel Pump and Remnant Gel\nFlamethrowers: 15% shorter hit interval, +25% range\n+10% of each hit as true damage; Remnant Cling and Gel Flare\n+15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies"
+  },
+  {
+    "id": "item-endless-sakura-cannonball-box",
+    "title": "Endless Sakura Cannonball Box",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon",
+    "aliases": "无限樱花炮弹箱 Endless Sakura Cannonball Box",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. In-game tooltip Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Sakura Cannonball Crystal Ball 1"
+  },
+  {
+    "id": "item-endless-stake-bag",
+    "title": "Endless Stake Bag",
+    "category": "Equipment and items",
+    "description": "An endless supply of stake ammo",
+    "aliases": "无限尖桩储物袋 Endless Stake Bag",
+    "moves": [],
+    "body": "In-game tooltip An endless supply of stake ammo\nStakes fired with this ammo deal 20% more damage, have 20% more knockback, and pierce one additional enemy"
+  },
+  {
+    "id": "item-endless-surge-arrow",
+    "title": "Endless Surge Quiver",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge Arrows with the same long-range discharge",
+    "aliases": "无限狂涌箭袋 Endless Surge Quiver",
+    "moves": [],
+    "body": "In-game tooltip Supplies unlimited Surge Arrows with the same long-range discharge"
+  },
+  {
+    "id": "item-endless-surge-bottle",
+    "title": "Endless Surge Bottle",
+    "category": "Equipment and items",
+    "description": "A reusable Surge Bottle that releases a lightning column half a second after shattering",
+    "aliases": "无限狂涌瓶 Endless Surge Bottle",
+    "moves": [],
+    "body": "In-game tooltip A reusable Surge Bottle that releases a lightning column half a second after shattering"
+  },
+  {
+    "id": "item-endless-surge-bullet",
+    "title": "Endless Surge Bullet Pouch",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge Bullets with the same sixth-hit discharge",
+    "aliases": "无限狂涌子弹袋 Endless Surge Bullet Pouch",
+    "moves": [],
+    "body": "In-game tooltip Supplies unlimited Surge Bullets with the same sixth-hit discharge"
+  },
+  {
+    "id": "item-endless-surge-cannonball",
+    "title": "Endless Surge Standard Cannonball Box",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon",
+    "aliases": "无限狂涌普通炮弹箱 Endless Surge Standard Cannonball Box",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot Recipes 600 Surge Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses"
+  },
+  {
+    "id": "item-endless-surge-gel",
+    "title": "Endless Surge Gel Pump",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge Gel with the same flame pressure wave",
+    "aliases": "无限狂涌凝胶泵 Endless Surge Gel Pump",
+    "moves": [],
+    "body": "In-game tooltip Supplies unlimited Surge Gel with the same flame pressure wave"
+  },
+  {
+    "id": "item-endless-surge-healing-potion",
+    "title": "Endless Surge Healing Potion",
+    "category": "Equipment and items",
+    "description": "Restores 120 life and 40 after the first nonfatal hit within six seconds. Applies Potion Sickness",
+    "aliases": "无限狂涌药水 Endless Surge Healing Potion",
+    "moves": [],
+    "body": "In-game tooltip Restores 120 life and 40 after the first nonfatal hit within six seconds. Applies Potion Sickness"
+  },
+  {
+    "id": "item-endless-surge-mana-potion",
+    "title": "Endless Surge Mana Potion",
+    "category": "Equipment and items",
+    "description": "Restores 160 mana and 40 when casting leaves you below 40 within eight seconds. Applies Mana Sickness",
+    "aliases": "无限狂涌魔力药水 Endless Surge Mana Potion",
+    "moves": [],
+    "body": "In-game tooltip Restores 160 mana and 40 when casting leaves you below 40 within eight seconds. Applies Mana Sickness"
+  },
+  {
+    "id": "item-endless-surge-remnant-gel",
+    "title": "Endless Surge Remnant Gel Pump",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge Remnant Gel with the same scorching arcs",
+    "aliases": "无限狂涌余孽凝胶泵 Endless Surge Remnant Gel Pump",
+    "moves": [],
+    "body": "In-game tooltip Supplies unlimited Surge Remnant Gel with the same scorching arcs"
+  },
+  {
+    "id": "item-endless-surge-sakura-cannonball-box",
+    "title": "Endless Surge Sakura Cannonball Box",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon",
+    "aliases": "无限狂涌樱花炮弹箱 Endless Surge Sakura Cannonball Box",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. Endless ammunition The box is not consumed. Shells actually loaded from this box gain 20% damage and 10% launch speed. Merely carrying an unused box does not grant the bonus. Surge aftershock After the explosion, a green ring expands from radius 76 to 152 pixels over 18 ticks, dealing 35% of the shell’s damage with 1.5× knockback. It hits each enemy once and skips the direct-hit target and its shared-health segments. In-game tooltip Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon\nCannonballs loaded from this box deal 20% more damage and fly 10% faster\nExplosions send out a Surge aftershock that knocks enemies back and deals 35% of the shell's damage\nThe aftershock skips the direct target and hits each other enemy once per shot\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 600 Surge Sakura Cannonball, 1,200 Surge Particle Crystal Ball 1 Defeat all three mechanical bosses"
+  },
+  {
+    "id": "item-endless-surge-stake",
+    "title": "Endless Surge Stake Bag",
+    "category": "Equipment and items",
+    "description": "Supplies unlimited piercing Surge Stakes with delayed detonations",
+    "aliases": "无限狂涌尖桩袋 Endless Surge Stake Bag",
+    "moves": [],
+    "body": "In-game tooltip Supplies unlimited piercing Surge Stakes with delayed detonations"
+  },
+  {
+    "id": "item-enmusubi-charm",
+    "title": "Bondkeeper Omamori",
+    "category": "Equipment and items",
+    "description": "4.8% increased damage",
+    "aliases": "结缘御守 Bondkeeper Omamori",
+    "moves": [],
+    "body": "In-game tooltip 4.8% increased damage\nAfter taking damage, gain Bondkeeper Ward for 3 seconds\nThe ward reduces incoming damage by 10% and restores 2 life per second\nTriggers at most once every 15 seconds; removing the charm removes the ward\nFound in the Huan Yue Shrine donation chest"
+  },
+  {
+    "id": "item-eternal-wick",
+    "title": "Eternal Wick",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "不熄灯芯 Eternal Wick",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-everscream-medal",
+    "title": "Everscream Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Everscream",
+    "aliases": "常绿尖叫怪奖章 Everscream Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Everscream\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-everscream-victory-bag",
+    "title": "Treasure Bag (Everscream)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "常绿尖叫怪宝藏袋 Treasure Bag (Everscream)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Everscream in Expert or Master."
+  },
+  {
+    "id": "item-eye-of-cthulhu-medal",
+    "title": "Eye of Cthulhu Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Eye of Cthulhu",
+    "aliases": "克苏鲁之眼奖章 Eye of Cthulhu Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Eye of Cthulhu\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-flame-regulator",
+    "title": "Flame Regulator",
+    "category": "Equipment and items",
+    "description": "3% increased ranged damage",
+    "aliases": "稳焰阀 Flame Regulator",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 15 Gel and 10 Torches. In-game tooltip 3% increased ranged damage\nContinuous flame streams reach 15% farther"
+  },
+  {
+    "id": "item-flowing-gauntlet",
+    "title": "Flowing Gauntlet",
+    "category": "Equipment and items",
+    "description": "Counts as both a melee and a summon weapon",
+    "aliases": "流转的护手 Flowing Gauntlet",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a melee and a summon weapon\nLeft click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen\nRight click  Spend a boss's full Black Mist for an 8x sonic blast, even mid-combo"
+  },
+  {
+    "id": "item-flying-dutchman-medal",
+    "title": "Flying Dutchman Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Flying Dutchman",
+    "aliases": "荷兰飞盗船奖章 Flying Dutchman Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Flying Dutchman\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-flying-dutchman-victory-bag",
+    "title": "Treasure Bag (Flying Dutchman)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "荷兰飞盗船宝藏袋 Treasure Bag (Flying Dutchman)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Flying Dutchman in Expert or Master."
+  },
+  {
+    "id": "item-fog-mother-medal",
+    "title": "Mother of Fog Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Mother of Fog",
+    "aliases": "雾之母奖章 Mother of Fog Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Mother of Fog\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-fog-mother-trophy",
+    "title": "Mother of Fog Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "雾之母奖杯 Mother of Fog Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-fog-mother-veil",
+    "title": "Black Hole Generator",
+    "category": "Equipment and items",
+    "description": "6% increased ranged, magic, and summon damage",
+    "aliases": "黑洞发生者 Black Hole Generator",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Mother of Fog) in Expert or Master. In-game tooltip 6% increased ranged, magic, and summon damage\nPeriodically creates a black hole at the nearest enemy\nPulls in nearby non-boss enemies and bends friendly and hostile projectiles\nOnly one black hole can exist in the world"
+  },
+  {
+    "id": "item-fog-mother-victory-bag",
+    "title": "Treasure Bag (Mother of Fog)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "雾之母宝藏袋 Treasure Bag (Mother of Fog)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Fog Mother in Expert or Master."
+  },
+  {
+    "id": "item-fog-relay",
+    "title": "Fog Suppression Relay",
+    "category": "Equipment and items",
+    "description": "Use on solid ground within 6 tiles. Warms up for 1 second, then suppresses fog buffs and possession within 16 tiles for 12 seconds. Recharges in 45 seconds.",
+    "aliases": "止雾中继器 Fog Suppression Relay",
+    "moves": [],
+    "body": "In-game tooltip Use on solid ground within 6 tiles. Warms up for 1 second, then suppresses fog buffs and possession within 16 tiles for 12 seconds. Recharges in 45 seconds."
+  },
+  {
+    "id": "item-fog-signal",
+    "title": "Fog Wick",
+    "category": "Equipment and items",
+    "description": "Call the Black Fog Tide early at night before Hardmode, after defeating the Shape of Voices or Tar Digger. Reusable.",
+    "aliases": "雾源引火 Fog Wick",
+    "moves": [],
+    "body": "Obtaining At a Work Bench: 3 Torches and 1 Fallen Star. In-game tooltip Call the Black Fog Tide early at night before Hardmode, after defeating the Shape of Voices or Tar Digger. Reusable."
+  },
+  {
+    "id": "item-fogthread-sickle",
+    "title": "Fogthread Sickle",
+    "category": "Equipment and items",
+    "description": "A flowing four-step combo: down cut, rising cut, spin, sweep",
+    "aliases": "缚雾镰 Fogthread Sickle",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Fog Mother. Four swings and soul reaping Repeated use chains four swings. Blade reach, sweep distance and hit width are now three times their previous size. The latter portion of the fourth swing can reap up to three eligible enemies for 4 seconds. Bosses, boss segments and oversized enemies cannot be reaped. Base damage remains 31; the four swings last 11, 11, 16 and 24 ticks. In-game tooltip A flowing four-step combo: down cut, rising cut, spin, sweep\nAll four swings have triple the blade reach and hit width\nThe final sweep reaps up to 3 souls that fight for 4 seconds\nReaps hostile targets with more than 5 max life and no side over 10 tiles, excluding bosses and segmented enemies"
+  },
+  {
+    "id": "item-fourfold-knot",
+    "title": "Fourfold Prayer Knot",
+    "category": "Equipment and items",
+    "description": "14% increased damage and 32% increased movement speed",
+    "aliases": "四色祈结 Fourfold Prayer Knot",
+    "moves": [],
+    "body": "In-game tooltip 14% increased damage and 32% increased movement speed\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 16% additional damage for 3 seconds"
+  },
+  {
+    "id": "item-fourfold-rite-greaves",
+    "title": "Fourfold Rite Hakama",
+    "category": "Equipment and items",
+    "description": "12% increased movement speed",
+    "aliases": "四音朱袴 Fourfold Rite Hakama",
+    "moves": [],
+    "body": "In-game tooltip 12% increased movement speed"
+  },
+  {
+    "id": "item-fourfold-rite-mantle",
+    "title": "Fourfold Rite Kosode",
+    "category": "Equipment and items",
+    "description": "Increases armor penetration by 4",
+    "aliases": "四音白衣 Fourfold Rite Kosode",
+    "moves": [],
+    "body": "In-game tooltip Increases armor penetration by 4"
+  },
+  {
+    "id": "item-fourfold-rite-mask",
+    "title": "Fourfold Rite Ribbon",
+    "category": "Equipment and items",
+    "description": "4.8% increased damage",
+    "aliases": "四音发结 Fourfold Rite Ribbon",
+    "moves": [],
+    "body": "In-game tooltip 4.8% increased damage"
+  },
+  {
+    "id": "item-four-seasons-shield",
+    "title": "Radiant Shield of Four Seasons",
+    "category": "Equipment and items",
+    "description": "+12 defense while held",
+    "aliases": "耀丽四时盾 Radiant Shield of Four Seasons",
+    "moves": [],
+    "body": "Obtaining Open the Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity). In-game tooltip +12 defense while held\nHold left click to block. Absorbs up to 1,000 damage after defense and damage reduction. Excess damage reaches you.\nFully blocking a hit sends a wave forward that damages and knocks back enemies and intercepts hostile shots.\nRestores 60 shield per second, or 30 while a boss is active."
+  },
+  {
+    "id": "item-foxfire-bell",
+    "title": "Foxfire Bell",
+    "category": "Equipment and items",
+    "description": "Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five",
+    "aliases": "引狐铃 Foxfire Bell",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five\nAim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.\nThe foxfires set out in order once the line is full or a second after the last ring\nGold leads and pierces, leaving a coil of foxfire on enemies; later foxfire hits make it flare for extra damage\nViolet splits and seeks, jade drains life, crimson bursts in an area, azure pierces"
+  },
+  {
+    "id": "item-fusion-archive-chest",
+    "title": "Sealed Specimen Chest",
+    "category": "Equipment and items",
+    "description": "Copper straps press the lid against a thick gasket",
+    "aliases": "融合实验室的密封样本箱 Sealed Specimen Chest",
+    "moves": [],
+    "body": "In-game tooltip Copper straps press the lid against a thick gasket"
+  },
+  {
+    "id": "item-gaze-of-the-weak",
+    "title": "Gaze of the Weak",
+    "category": "Equipment and items",
+    "description": "+10% damage and +10 armor penetration",
+    "aliases": "弱者之瞳 Gaze of the Weak",
+    "moves": [],
+    "body": "In-game tooltip +10% damage and +10 armor penetration"
+  },
+  {
+    "id": "item-gel-of-true-sight",
+    "title": "Gel of True Sight",
+    "category": "Equipment and items",
+    "description": "It sees where the walls are thin.",
+    "aliases": "真视之胶 Gel of True Sight",
+    "moves": [],
+    "body": "In-game tooltip It sees where the walls are thin."
+  },
+  {
+    "id": "item-gel-torch",
+    "title": "Gel Torch",
+    "category": "Equipment and items",
+    "description": "Hold to spray flames; uses gel",
+    "aliases": "凝胶喷灯 Gel Torch",
+    "moves": [],
+    "body": "In-game tooltip Hold to spray flames; uses gel\nIts pilot flame lights the area\nEnemies it burns to death have a 25% chance to return 1-2 gel"
+  },
+  {
+    "id": "item-golem-medal",
+    "title": "Golem Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Golem",
+    "aliases": "石巨人奖章 Golem Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Golem\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-grand-sigil-of-all-laws",
+    "title": "Grand Sigil of All Laws",
+    "category": "Equipment and items",
+    "description": "8% increased melee, ranged, magic, and summon damage",
+    "aliases": "万律圣徽 Grand Sigil of All Laws",
+    "moves": [],
+    "body": "In-game tooltip 8% increased melee, ranged, magic, and summon damage\nSwitching weapon classes grants the new class 10% more damage for 4 seconds"
+  },
+  {
+    "id": "item-gravel-shortsword",
+    "title": "Gravel Shortsword",
+    "category": "Equipment and items",
+    "description": "Stab twice with a long thrust, then hurl the sword flat and straight",
+    "aliases": "碎石短剑 Gravel Shortsword",
+    "moves": [],
+    "body": "In-game tooltip Stab twice with a long thrust, then hurl the sword flat and straight\nA thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground\nRight click to immediately recall the thrown sword, damaging enemies on its way back\nThe combo resets after 1.5 seconds of inactivity or switching items"
+  },
+  {
+    "id": "item-great-chasm-maul",
+    "title": "Great Chasm Maul",
+    "category": "Equipment and items",
+    "description": "Counts as both a melee and ranged weapon",
+    "aliases": "巨壑榔头锤 Great Chasm Maul",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones"
+  },
+  {
+    "id": "item-great-roar",
+    "title": "Great Roar",
+    "category": "Equipment and items",
+    "description": "Grants immunity to Silence. Inherits the Roarer's abilities, increases its roar radius by 20%, and frightens enemies including bosses for 2 seconds",
+    "aliases": "巨吼 Great Roar",
+    "moves": [],
+    "body": "In-game tooltip Grants immunity to Silence. Inherits the Roarer's abilities, increases its roar radius by 20%, and frightens enemies including bosses for 2 seconds"
+  },
+  {
+    "id": "item-greenheart-rib-clasp",
+    "title": "Greenheart Calyx Clasp",
+    "category": "Equipment and items",
+    "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%",
+    "aliases": "青心合萼扣 Greenheart Calyx Clasp",
+    "moves": [],
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%\n8-second cooldown\n“The calyx shuts over the heart and opens slowly on the next breath.”"
+  },
+  {
+    "id": "item-guardian-decor",
+    "title": "Komainu Guardian",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "狛犬石像 Komainu Guardian",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-guardian-medal",
+    "title": "Dorothy’s Guardian Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of Lifeform No. 91",
+    "aliases": "桃乐丝的守护者奖章 Dorothy’s Guardian Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of Lifeform No. 91\nHang on a background wall to display"
+  },
+  {
+    "id": "item-guardian-servo",
+    "title": "Guardian Servo",
+    "category": "Equipment and items",
+    "description": "+14 defense and +7% damage reduction",
+    "aliases": "守护者伺服器 Guardian Servo",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Dorothy’s Guardian) in Expert or Master. In-game tooltip +14 defense and +7% damage reduction"
+  },
+  {
+    "id": "item-guardian-trophy",
+    "title": "Dorothy’s Guardian Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "桃乐丝的守护者奖杯 Dorothy’s Guardian Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-guardian-victory-bag",
+    "title": "Treasure Bag (Dorothy’s Guardian)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "桃乐丝的守护者宝藏袋 Treasure Bag (Dorothy’s Guardian)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Lifeform No. 91 · Dorothy’s Guardian in Expert or Master."
+  },
+  {
+    "id": "item-harvest-understudy-mask",
+    "title": "Harvest Understudy Mask",
+    "category": "Equipment and items",
+    "description": "During the Pumpkin Moon, Scarecrows, Splinterlings and Hellhounds deal no contact damage to you",
+    "aliases": "南瓜戏班面具 Harvest Understudy Mask",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Pumpking) in Expert or Master. In-game tooltip During the Pumpkin Moon, Scarecrows, Splinterlings and Hellhounds deal no contact damage to you\nAttacking and landing hits leave your disguise intact"
+  },
+  {
+    "id": "item-heartbreak",
+    "title": "Heartbreak",
+    "category": "Equipment and items",
+    "description": "20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips",
+    "aliases": "断肠 Heartbreak",
+    "moves": [],
+    "body": "Obtaining Guaranteed from the Treasure Bag (Summer, the Eulogizer) in Expert or Master; unavailable as a Classic drop. Effect +20% damage to melee weapon contact, ammunition other than bullets and arrows, damage over time inflicted by attacks, sentries and whips. Ordinary detached sword beams and regular minions are excluded. True Sight Gel’s effect becomes 2.5×. Each successful hit you take adds 10 damage to later hits, up to 50 extra damage. Unequipping it or dying clears the penalty. The flower’s central eye sheds bloody tears in a 48-frame animation. In-game tooltip 20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips\nEach hit you take adds 10 damage to the next one, up to 50 extra damage\nUnequipping this accessory or dying clears the extra damage\nMultiplies Gel of True Sight's damage bonuses by 2.5"
+  },
+  {
+    "id": "item-heart-of-permafrost",
+    "title": "Heart of Permafrost",
+    "category": "Equipment and items",
+    "description": "Oath of Deep Winter's effects work in any environment",
+    "aliases": "永冻之心 Heart of Permafrost",
+    "moves": [],
+    "body": "In-game tooltip Oath of Deep Winter's effects work in any environment\nEnemies frozen by the Heart take 20% more damage"
+  },
+  {
+    "id": "item-hellbound-rib-clasp",
+    "title": "Hell-Riveted Rib Clasp",
+    "category": "Equipment and items",
+    "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%",
+    "aliases": "狱铆护肋扣 Hell-Riveted Rib Clasp",
+    "moves": [],
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%\n10-second cooldown\n“The first blow of the Pwnhammer sealed the last seam in the bone.”"
+  },
+  {
+    "id": "item-hellfire-torch",
+    "title": "Hellfire Torch",
+    "category": "Equipment and items",
+    "description": "Hold to spray flames; uses gel",
+    "aliases": "狱焰喷灯 Hellfire Torch",
+    "moves": [],
+    "body": "In-game tooltip Hold to spray flames; uses gel\nThe flame drips molten slag that pools into sticky fire for 2 seconds"
+  },
+  {
+    "id": "item-hellforged-tide-cannon-collar",
+    "title": "Slag Crucible",
+    "category": "Equipment and items",
+    "description": "Handheld cannonballs rebound once from a steep ground impact and leave a burning pool",
+    "aliases": "熔渣坩炉 Slag Crucible",
+    "moves": [],
+    "body": "In-game tooltip Handheld cannonballs rebound once from a steep ground impact and leave a burning pool\n10% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+  },
+  {
+    "id": "item-hellstone-mortar",
+    "title": "Hellstone Mortar",
+    "category": "Equipment and items",
+    "description": "Lobs shells over obstacles with a wider blast on impact",
+    "aliases": "狱石迫击炮 Hellstone Mortar",
+    "moves": [],
+    "body": "In-game tooltip Lobs shells over obstacles with a wider blast on impact\nShells drip molten slag in flight that briefly pools and burns on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box"
+  },
+  {
+    "id": "item-heterogeneous-arsenal",
+    "title": "Heterogeneous Arsenal",
+    "category": "Equipment and items",
+    "description": "Hits with a multiform weapon can deploy an armament from an unused class",
+    "aliases": "异构兵装 Heterogeneous Arsenal",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Creation No. 99 · Dorothy’s Arsenal. In-game tooltip Hits with a multiform weapon can deploy an armament from an unused class\nThe armament uses that class’s bonuses and your held weapon’s base damage\n“There is no need to leave those weapons idle.” — A. C. Dorothy"
+  },
+  {
+    "id": "item-holo-lens-shard",
+    "title": "Holo Lens Shard",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "全息透镜片 Holo Lens Shard",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-honeycell-hilt",
+    "title": "Honeycell Guard",
+    "category": "Equipment and items",
+    "description": "11% increased true melee blade damage",
+    "aliases": "蜜房折脊护手 Honeycell Guard",
+    "moves": [],
+    "body": "In-game tooltip 11% increased true melee blade damage\nBlade hits grant 4 defense for 3 seconds\n“The hexagonal cells fold inward one at a time under pressure.”"
+  },
+  {
+    "id": "item-honeythorn-hilt",
+    "title": "Waxthorn Guard",
+    "category": "Equipment and items",
+    "description": "15% increased true melee blade damage",
+    "aliases": "蜜蜡尖棘护手 Waxthorn Guard",
+    "moves": [],
+    "body": "In-game tooltip 15% increased true melee blade damage\n“Set the stingers between the plates while the wax is warm.”"
+  },
+  {
+    "id": "item-human-cannon",
+    "title": "Human Cannon",
+    "category": "Equipment and items",
+    "description": "Left-click to load yourself and open the world map",
+    "aliases": "人间大炮 Human Cannon",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Flying Dutchman) in Expert or Master. Use Hold the cannon, open the fullscreen map, and choose a landing point in the same world. In-game tooltip Left-click to load yourself and open the world map\nRight-click to aim, scroll to zoom, then left-click to fire"
+  },
+  {
+    "id": "item-hundred-soul-lantern",
+    "title": "Hundred-Soul Lantern",
+    "category": "Equipment and items",
+    "description": "6.4% increased damage",
+    "aliases": "百魂灯 Hundred-Soul Lantern",
+    "moves": [],
+    "body": "In-game tooltip 6.4% increased damage\nIncreases armor penetration by 4"
+  },
+  {
+    "id": "item-hushforge",
+    "title": "Hushforge",
+    "category": "Equipment and items",
+    "description": "Combines the Silencer and Thundering Engine. The silence field closes for 66 seconds after taking damage",
+    "aliases": "寂响熔炉 Hushforge",
+    "moves": [],
+    "body": "In-game tooltip Combines the Silencer and Thundering Engine. The silence field closes for 66 seconds after taking damage\nColliding with an enemy at full horizontal charge leaves tar on the ground for 2 seconds\nThe tar slows enemies and deals 30 base damage per second, scaling with generic damage"
+  },
+  {
+    "id": "item-ice-queen-medal",
+    "title": "Ice Queen Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Ice Queen",
+    "aliases": "冰雪女王奖章 Ice Queen Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Ice Queen\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-ice-queen-victory-bag",
+    "title": "Treasure Bag (Ice Queen)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "冰雪女王宝藏袋 Treasure Bag (Ice Queen)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Ice Queen in Expert or Master."
+  },
+  {
+    "id": "item-imperial-command-seat-item",
+    "title": "Last Sovereign’s Chair",
+    "category": "Equipment and items",
+    "description": "Right-click to sit",
+    "aliases": "末代指挥座 Last Sovereign’s Chair",
+    "moves": [],
+    "body": "In-game tooltip Right-click to sit"
+  },
+  {
+    "id": "item-imperial-seal-press-item",
+    "title": "Imperial Seal Press",
+    "category": "Equipment and items",
+    "description": "Works as a Heavy Work Bench",
+    "aliases": "御印压机 Imperial Seal Press",
+    "moves": [],
+    "body": "In-game tooltip Works as a Heavy Work Bench"
+  },
+  {
+    "id": "item-indomitable-ark",
+    "title": "Indomitable Ark, Gori‘xitara's Design",
+    "category": "Equipment and items",
+    "description": "Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds",
+    "aliases": "不摧之方舟，苟利希塔拉的设想 Indomitable Ark, Gori‘xitara's Design",
+    "moves": [],
+    "body": "Obtaining Awarded on a Classic victory against Autonomous Creation · Sky Leviathan. In Expert or Master, open its treasure bag. In-game tooltip Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds\nWhen protection ends, gain 1 shield point per 1,000 damage dealt during that time\nWhile equipped, a hit that breaks any shield with hit points is fully absorbed\n“My thanks for his legacy.” — Dr. Aliena Dorothy"
+  },
+  {
+    "id": "item-iron-edgeguard",
+    "title": "Iron Edgeguard",
+    "category": "Equipment and items",
+    "description": "3% increased melee damage",
+    "aliases": "磨锋护指 Iron Edgeguard",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 5 Iron or Lead Bars, 12 Stone Blocks and 10 wood. In-game tooltip 3% increased melee damage\n8% increased melee attack speed\n4 melee armor penetration"
+  },
+  {
+    "id": "item-iron-field-cannon",
+    "title": "Ironbound Hand Cannon",
+    "category": "Equipment and items",
+    "description": "Fires a low-arc shell that bursts on impact",
+    "aliases": "铁箍手炮 Ironbound Hand Cannon",
+    "moves": [],
+    "body": "In-game tooltip Fires a low-arc shell that bursts on impact\nAccepts standard, Sakura and Surge cannonballs or any cannonball box\nStandard cannonballs can be crafted at an anvil from stone and iron or lead"
+  },
+  {
+    "id": "item-iron-scattershot-tip",
+    "title": "Iron Scattershot Tip",
+    "category": "Equipment and items",
+    "description": "Increases ranged damage by 3%",
+    "aliases": "铁霰弹头 Iron Scattershot Tip",
+    "moves": [],
+    "body": "In-game tooltip Increases ranged damage by 3%\nBullets fired by guns can pierce one additional enemy\nEach different enemy pierced increases that bullet's subsequent hit damage by 10%, up to 2 stacks"
+  },
+  {
+    "id": "item-kagura-bell",
+    "title": "Kagura Bell",
+    "category": "Equipment and items",
+    "description": "Left-click to ring a purifying wave through up to three enemies; costs 8 mana",
+    "aliases": "神乐铃 Kagura Bell",
+    "moves": [],
+    "body": "In-game tooltip Left-click to ring a purifying wave through up to three enemies; costs 8 mana\nHits leave an Echo, up to 3 stacks, fading after 4 seconds\nRight-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels\nRelease deals 100% base damage plus 60% per stack; 1-second cooldown\nFound in the Huan Yue Shrine donation chest"
+  },
+  {
+    "id": "item-king-slime-medal",
+    "title": "King Slime Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating King Slime",
+    "aliases": "史莱姆王奖章 King Slime Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating King Slime\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-lab-access-key",
+    "title": "Laboratory Access Key",
+    "category": "Equipment and items",
+    "description": "Before victory, use outside the laboratory to open a passage. Use twice in the main hall to challenge. After victory, use twice in the field to challenge or right-click for passage.",
+    "aliases": "实验室通行钥匙 Laboratory Access Key",
+    "moves": [],
+    "body": "Obtaining Found in a chest in the Fusion Laboratory preparation room. Use it inside the lab to request the fight. In-game tooltip Before victory, use outside the laboratory to open a passage. Use twice in the main hall to challenge. After victory, use twice in the field to challenge or right-click for passage."
+  },
+  {
+    "id": "item-lab-drone-optical-core",
+    "title": "Survey Drone Optical Core",
+    "category": "Equipment and items",
+    "description": "A faceted lens core salvaged from a laboratory survey drone.",
+    "aliases": "巡检机光芯 Survey Drone Optical Core",
+    "moves": [],
+    "body": "In-game tooltip A faceted lens core salvaged from a laboratory survey drone."
+  },
+  {
+    "id": "item-lab-pump-item",
+    "title": "Laboratory Acid Pump",
+    "category": "Equipment and items",
+    "description": "Right-click to load empty buckets and collect acid buckets after defeating the Mishmashed Swampdile.",
+    "aliases": "实验室酸液泵 Laboratory Acid Pump",
+    "moves": [],
+    "body": "In-game tooltip Right-click to load empty buckets and collect acid buckets after defeating the Mishmashed Swampdile."
+  },
+  {
+    "id": "item-lab-survey-lamp",
+    "title": "Survey Lamp",
+    "category": "Equipment and items",
+    "description": "Lights up to 12 tiles ahead of you while equipped",
+    "aliases": "巡检探灯 Survey Lamp",
+    "moves": [],
+    "body": "In-game tooltip Lights up to 12 tiles ahead of you while equipped\n+\t\t\t\t\tWorks underwater; solids block the beam"
+  },
+  {
+    "id": "item-letter-from-the-eclipse",
+    "title": "Letter from the Eclipse",
+    "category": "Equipment and items",
+    "description": "Stores up to 400 brightness and grants +0.48% damage per 10 points",
+    "aliases": "蚀日来信 Letter from the Eclipse",
+    "moves": [],
+    "body": "In-game tooltip Stores up to 400 brightness and grants +0.48% damage per 10 points\nBrightness does not fade during an eclipse\nAt full brightness, grants another +6.4% damage and calls a magic storm on hit\nThe storm jumps once to a second nearby enemy"
+  },
+  {
+    "id": "item-leviathan-medal",
+    "title": "Sky Leviathan Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of the Sky Leviathan",
+    "aliases": "空天利维坦奖章 Sky Leviathan Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of the Sky Leviathan\nHang on a background wall to display"
+  },
+  {
+    "id": "item-leviathan-signal",
+    "title": "Leviathan Command Signal",
+    "category": "Equipment and items",
+    "description": "Summons Dorothy's Final Creation: The Autonomous Leviathan",
+    "aliases": "利维坦指令信标 Leviathan Command Signal",
+    "moves": [],
+    "body": "Obtaining Current test recipe at an Ancient Manipulator: 8 Luminite Bars and 5 each of Souls of Might, Sight and Fright. Use within 30 tiles of the local surface. In-game tooltip Summons Dorothy's Final Creation: The Autonomous Leviathan\nTest item: the real summon condition is not decided yet"
+  },
+  {
+    "id": "item-leviathan-treasure-bag",
+    "title": "Treasure Bag (Autonomous Leviathan)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "宝藏袋（空天利维坦） Treasure Bag (Autonomous Leviathan)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Autonomous Creation · Sky Leviathan in Expert or Master. In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-leviathan-trophy",
+    "title": "Sky Leviathan Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "空天利维坦奖杯 Sky Leviathan Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-living-root-harness",
+    "title": "Living Root Harness",
+    "category": "Equipment and items",
+    "description": "Aim at one of your sentries and press again to summon its copy nearby",
+    "aliases": "活根吊架 Living Root Harness",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Everscream) in Expert or Master. Use Use F7 to select your sentry near the cursor, then press it again to copy the sentry without spending a slot. In-game tooltip Aim at one of your sentries and press again to summon its copy nearby\nEach sentry can be copied once. Copies attack on their own and use no sentry slots"
+  },
+  {
+    "id": "item-lunar-cannon-collar",
+    "title": "Moonseeker Gyroscope",
+    "category": "Equipment and items",
+    "description": "Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction",
+    "aliases": "月引陀螺 Moonseeker Gyroscope",
+    "moves": [],
+    "body": "In-game tooltip Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction\nPierces two extra enemies\n18% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+  },
+  {
+    "id": "item-lunatic-cultist-medal",
+    "title": "Lunatic Cultist Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Lunatic Cultist",
+    "aliases": "拜月教邪教徒奖章 Lunatic Cultist Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Lunatic Cultist\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-lunatic-cultist-victory-bag",
+    "title": "Treasure Bag (Lunatic Cultist)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "拜月教邪教徒宝藏袋 Treasure Bag (Lunatic Cultist)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Lunatic Cultist in Expert or Master."
+  },
+  {
+    "id": "item-maiden-egg-cannon",
+    "title": "Maiden's Egg Cannon",
+    "category": "Equipment and items",
+    "description": "Counts as both a summon and a magic weapon",
+    "aliases": "少女的彩蛋加农炮 Maiden's Egg Cannon",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a summon and a magic weapon\nLeft click  Spend all mana on a sentry with a landing blast and auto-fire\nMore mana loads stronger shells\nRight click nearby  Kick with any item held to fire faster at the visible enemy with the most current life"
+  },
+  {
+    "id": "item-mana-addled-dragon-queen",
+    "title": "Mana-Addled Dragon Queen · Wassenaga",
+    "category": "Equipment and items",
+    "description": "Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both",
+    "aliases": "魔瘾龙后·瓦塞奈迦娜 Mana-Addled Dragon Queen · Wassenaga",
+    "moves": [],
+    "body": "Obtaining After Golem, use a Laser Rifle, Heat Ray, 10 Spectre Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both\nBolts ignore immunity frames but each deals at most 3 hits\nMana Addiction: a bolt hit drinks one mana potion from your inventory for a stack (up to 20, at most one per 0.5 s)\nThe dragon queen fires a bolt of her own with each shot (35% of its damage)\nWhen you run out of mana while firing, if you hit an enemy in the last 3 seconds,\nyour mana is fully restored and you gain a 6 second burst of +30% fire rate plus 4% per stack, up to +110% total (shots also cost that much more mana, and running dry during the burst refills again at once)"
+  },
+  {
+    "id": "item-many-lives",
+    "title": "One with many lives",
+    "category": "Equipment and items",
+    "description": "Prevent death and restore full life when you would die",
+    "aliases": "多命者 One with many lives",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Chief of the Night Parade) in Expert or Master. In-game tooltip Prevent death and restore full life when you would die\nCan trigger once per life\nHealing potions restore 50% more life and apply half the Potion Sickness duration"
+  },
+  {
+    "id": "item-martian-gravity-spool",
+    "title": "Martian Gravity Spool",
+    "category": "Equipment and items",
+    "description": "Hold Down while falling to brake and store downward momentum",
+    "aliases": "火星重力线轴 Martian Gravity Spool",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Martian Saucer) in Expert or Master. Use Hold Down while falling to store momentum, then release it and double-tap a direction to launch. In-game tooltip Hold Down while falling to brake and store downward momentum\nRelease Down to keep your charge, then double-tap one direction to launch against gravity\nRecharges on solid ground. Disabled on mounts, hooks, ropes and in water"
+  },
+  {
+    "id": "item-martian-saucer-medal",
+    "title": "Martian Saucer Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Martian Saucer",
+    "aliases": "火星飞碟奖章 Martian Saucer Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Martian Saucer\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-martian-saucer-victory-bag",
+    "title": "Treasure Bag (Martian Saucer)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "火星飞碟宝藏袋 Treasure Bag (Martian Saucer)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Martian Saucer in Expert or Master."
+  },
+  {
+    "id": "item-mask-veil",
+    "title": "Veiled Festival Mask",
+    "category": "Equipment and items",
+    "description": "A sigh escapes from behind the mask",
+    "aliases": "面隐祭面 Veiled Festival Mask",
+    "moves": [],
+    "body": "In-game tooltip A sigh escapes from behind the mask"
+  },
+  {
+    "id": "item-mechdusa-medal",
+    "title": "Mechdusa Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Mechdusa",
+    "aliases": "机械美杜莎奖章 Mechdusa Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Mechdusa\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-mechdusa-trophy",
+    "title": "Mechdusa Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "机械美杜莎奖杯 Mechdusa Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-mechdusa-victory-bag",
+    "title": "Treasure Bag (Mechdusa)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "机械美杜莎宝藏袋 Treasure Bag (Mechdusa)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Mechdusa in Expert or Master."
+  },
+  {
+    "id": "item-miko-duster",
+    "title": "Miko's Duster",
+    "category": "Equipment and items",
+    "description": "Replaces shots from native melee forms with a cloud of cherry-blossom petals",
+    "aliases": "巫女的尘掸 Miko's Duster",
+    "moves": [],
+    "body": "In-game tooltip Replaces shots from native melee forms with a cloud of cherry-blossom petals\nThe cloud deals 27.5% of weapon damage, and the bloom deals 75% of the cloud's damage\nThe cloud blossoms at the far end. Each phase can hit an enemy up to 9 times and ignores defense\nPetal hits do not trigger follow-up attacks from cross-class accessories"
+  },
+  {
+    "id": "item-miko-hairpin",
+    "title": "Miko's Hairpin",
+    "category": "Equipment and items",
+    "description": "Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips",
+    "aliases": "巫女的发簪 Miko's Hairpin",
+    "moves": [],
+    "body": "In-game tooltip Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips\nSummons using the extra slots vanish immediately when you stop holding a summon weapon or unequip the hairpin"
+  },
+  {
+    "id": "item-miko-heart",
+    "title": "Miko's Heart",
+    "category": "Equipment and items",
+    "description": "A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells",
+    "aliases": "巫女之心 Miko's Heart",
+    "moves": [],
+    "body": "In-game tooltip A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells\nGain a spiritual surge every 8 seconds, each granting 12% magic damage\nSurges grant damage only while you hold a pure magic weapon (hybrid weapons do not count)\nEach active surge fades over 6 accumulated seconds, even when you are not attacking\nHolding anything else stores surges and suspends their damage bonus\nSurge damage bonuses add together, up to 3 surges at once\nUnequipping, dying or entering a world clears surges and resets the cycle"
+  },
+  {
+    "id": "item-mist-general-medal",
+    "title": "Mist-Cursed General Medal",
+    "category": "Equipment and items",
+    "description": "Can be hung on a background wall for display",
+    "aliases": "雾诅将军奖章 Mist-Cursed General Medal",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-mist-general-trophy",
+    "title": "Mist-Cursed General Trophy",
+    "category": "Equipment and items",
+    "description": "A gilded likeness of the Restless Mist-Cursed General",
+    "aliases": "雾诅将军奖杯 Mist-Cursed General Trophy",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-mist-general-victory-bag",
+    "title": "Treasure Bag (The Restless Mist-Cursed General)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "不休的雾诅骷髅将军宝藏袋 Treasure Bag (The Restless Mist-Cursed General)",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-moon-bloom",
+    "title": "Moon Bloom",
+    "category": "Equipment and items",
+    "description": "Counts as both a melee and a magic weapon",
+    "aliases": "如月之华 Moon Bloom",
+    "moves": [],
+    "body": "Obtaining At an Ancient Manipulator: 15 Souls of Light, 15 Souls of Night, 15 Black Mist Essence, 2 Otherphase Fragments, a True Night’s Edge, 10 Hallowed Bars and 12 Luminite Bars. In-game tooltip Counts as both a melee and a magic weapon\nLeft click  Finish a four-stage combo to gain an imprint"
+  },
+  {
+    "id": "item-moon-lord-medal",
+    "title": "Moon Lord Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Moon Lord",
+    "aliases": "月亮领主奖章 Moon Lord Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Moon Lord\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-moonwatch-lantern",
+    "title": "Moonwatch Lantern",
+    "category": "Equipment and items",
+    "description": "Summons a moonwatch spirit that flies in close to its target",
+    "aliases": "月巡灯 Moonwatch Lantern",
+    "moves": [],
+    "body": "Obtaining After Moon Lord, use Returning Vow Lantern, 6 Unreturning Silk, 10 Luminite Bars and 10 Stardust Fragments at an Ancient Manipulator. In-game tooltip Summons a moonwatch spirit that flies in close to its target\nIt fires a crescent, a half moon and a full moon bolt, each stronger than the last"
+  },
+  {
+    "id": "item-mourning-wood-medal",
+    "title": "Mourning Wood Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Mourning Wood",
+    "aliases": "哀木奖章 Mourning Wood Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Mourning Wood\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-mourning-wood-victory-bag",
+    "title": "Treasure Bag (Mourning Wood)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "哀木宝藏袋 Treasure Bag (Mourning Wood)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Mourning Wood in Expert or Master."
+  },
+  {
+    "id": "item-mudwall-spurs",
+    "title": "Ogre Stomp Boots",
+    "category": "Equipment and items",
+    "description": "Jump higher and jump twice more in midair",
+    "aliases": "食人魔蹦地靴 Ogre Stomp Boots",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Ogre) in Expert or Master. In-game tooltip Jump higher and jump twice more in midair\nLand to send out a shockwave. A longer fall from your peak increases its damage and reach"
+  },
+  {
+    "id": "item-nebula-pillar-medal",
+    "title": "Nebula Pillar Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Nebula Pillar",
+    "aliases": "星云柱奖章 Nebula Pillar Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Nebula Pillar\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-nebula-pillar-trophy",
+    "title": "Nebula Pillar Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星云柱奖杯 Nebula Pillar Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-nebula-pillar-victory-bag",
+    "title": "Treasure Bag (Nebula Pillar)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星云柱宝藏袋 Treasure Bag (Nebula Pillar)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Nebula Pillar in Expert or Master."
+  },
+  {
+    "id": "item-nebula-prism",
+    "title": "Nebula Prism",
+    "category": "Equipment and items",
+    "description": "Evolves the Amalgam Mind Relay",
+    "aliases": "星云棱晶 Nebula Prism",
+    "moves": [],
+    "body": "In-game tooltip Evolves the Amalgam Mind Relay\nCan also be refined into 3 Nebula Fragments"
+  },
+  {
+    "id": "item-nebula-reservoir",
+    "title": "Nebula Plague",
+    "category": "Equipment and items",
+    "description": "Your damage over time is dealt instantly when applied. Every application stacks",
+    "aliases": "星云瘟疫 Nebula Plague",
+    "moves": [],
+    "body": "Obtaining Open the Treasure Bag (Nebula Pillar) in Expert or Master. In-game tooltip Your damage over time is dealt instantly when applied. Every application stacks\nMagic hits inflict Nebula Wither for 5 seconds, increasing damage over time taken by 25%\nWorks in Expert and Master worlds"
+  },
+  {
+    "id": "item-nebula-sentry-relic",
+    "title": "Nebula Synapse",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 3.",
+    "aliases": "星云突触 Nebula Synapse",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3"
+  },
+  {
+    "id": "item-nebula-starwell-ring",
+    "title": "Nebula Starwell Ring",
+    "category": "Equipment and items",
+    "description": "8% increased magic damage",
+    "aliases": "星云凝星指环 Nebula Starwell Ring",
+    "moves": [],
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Oculus Starwell Ring, 6 Hallowed Bars, and 12 Nebula Fragments at an Ancient Manipulator. In-game tooltip 8% increased magic damage\n10% increased magic critical strike chance\nMagic weapons use 20% less mana"
+  },
+  {
+    "id": "item-night-parade-knot",
+    "title": "Foxfire Knot",
+    "category": "Equipment and items",
+    "description": "+5% magic damage and +5% summon damage. Reduces mana cost by 8%.",
+    "aliases": "狐火夜行结 Foxfire Knot",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Parade Chief. In-game tooltip +5% magic damage and +5% summon damage. Reduces mana cost by 8%."
+  },
+  {
+    "id": "item-nitro-fire",
+    "title": "Nitrofire",
+    "category": "Equipment and items",
+    "description": "Counts as both a magic and a ranged weapon",
+    "aliases": "硝火 Nitrofire",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a magic and a ranged weapon\nHold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors\nHold right click  Spend mana for stronger flames and better meteor odds, even mid-stream"
+  },
+  {
+    "id": "item-northern-courage",
+    "title": "Northern Courage",
+    "category": "Equipment and items",
+    "description": "Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies",
+    "aliases": "北境勇气 Northern Courage",
+    "moves": [],
+    "body": "In-game tooltip Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies\nYour next native melee attack deals 25% more damage; does not stack and is consumed even on a miss\nUnequipping or dying removes the charge"
+  },
+  {
+    "id": "item-null-noise-reactor",
+    "title": "Null-Noise Reactor",
+    "category": "Equipment and items",
+    "description": "Inherits the Hushforge's effects and expands the silence field to a 10-tile radius",
+    "aliases": "零噪反应堆 Null-Noise Reactor",
+    "moves": [],
+    "body": "In-game tooltip Inherits the Hushforge's effects and expands the silence field to a 10-tile radius\nTaking damage halves the field radius for 66 seconds\nAbsorbs hostile projectiles after 1 second in the field, up to one every half second\nEach absorb adds 10 percentage points to both movement bonuses, up to their caps"
+  },
+  {
+    "id": "item-oath-of-deep-winter",
+    "title": "Oath of Deep Winter",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Northern Courage",
+    "aliases": "凛冬之誓 Oath of Deep Winter",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Northern Courage\nGrants 8 defense and 10% movement speed in Snow biomes or at the surface during Frost Moon\nWhile active, hits have a 15% chance to freeze non-boss enemies for one second"
+  },
+  {
+    "id": "item-oculus-starwell-ring",
+    "title": "Oculus Starwell Ring",
+    "category": "Equipment and items",
+    "description": "5% increased magic damage",
+    "aliases": "星瞳指环 Oculus Starwell Ring",
+    "moves": [],
+    "body": "Obtaining After the Eye of Cthulhu, use Starwell Ring, 2 Lenses and 3 Fallen Stars at an Iron or Lead Anvil. In-game tooltip 5% increased magic damage\n7% increased magic critical strike chance\nMagic weapons use 15% less mana"
+  },
+  {
+    "id": "item-ogre-medal",
+    "title": "Ogre Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Ogre",
+    "aliases": "食人魔奖章 Ogre Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Ogre\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-ogre-victory-bag",
+    "title": "Treasure Bag (Ogre)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "食人魔宝藏袋 Treasure Bag (Ogre)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Ogre in Expert or Master."
+  },
+  {
+    "id": "item-old-wish-cord",
+    "title": "Old Wish Cord",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "旧愿绳 Old Wish Cord",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-ominous-crown",
+    "title": "Ominous Crown",
+    "category": "Equipment and items",
+    "description": "+6.4% damage",
+    "aliases": "厄之冠冕 Ominous Crown",
+    "moves": [],
+    "body": "In-game tooltip +6.4% damage\nSet black mist; the eye on its brow has not closed yet\nCannot be equipped together with Primordial Evil or Requiem of Silence"
+  },
+  {
+    "id": "item-omni-ballistic-core",
+    "title": "Omni-Ballistic Core",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Armorbreaker Core",
+    "aliases": "全向弹道核 Omni-Ballistic Core",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Armorbreaker Core\n20% chance to conserve ammo\nA ranged critical hit adds two rounds to the next ranged shot that uses ammo\nEach extra round deals 45% of the main round's damage, with at least 0.5 seconds between splits"
+  },
+  {
+    "id": "item-omnivore-core",
+    "title": "Omnivore Core",
+    "category": "Equipment and items",
+    "description": "When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy",
+    "aliases": "吞世同化核 Omnivore Core",
+    "moves": [],
+    "body": "In-game tooltip When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy\nThe eye assimilates 50% faster and restores 20% maximum life when fully assimilated\nThe terrain / enemy damage bonus extends to 6 tiles, and still activates within 4 tiles of your eye\nWhile active, gain 8% damage and another 8% melee damage"
+  },
+  {
+    "id": "item-opus-zero",
+    "title": "Opus Zero",
+    "category": "Equipment and items",
+    "description": "Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon",
+    "aliases": "完成品·第零号 Opus Zero",
+    "moves": [],
+    "body": "In-game tooltip Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon\n“Every creation of mine has a number. This one alone does not.” — A. C. Dorothy"
+  },
+  {
+    "id": "item-otherphase-fragment",
+    "title": "Otherphase Fragment",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "异相残片 Otherphase Fragment",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-overreach-protocol",
+    "title": "Overreach Protocol",
+    "category": "Equipment and items",
+    "description": "Links twin-lens crossfire, array maneuvers and auxiliary weapons through their shared coordination count",
+    "aliases": "越界协议 Overreach Protocol",
+    "moves": [],
+    "body": "In-game tooltip Links twin-lens crossfire, array maneuvers and auxiliary weapons through their shared coordination count\nArrays and weapons can operate together. Each crossfire beam deals 60% of the triggering hit's damage"
+  },
+  {
+    "id": "item-padded-rib-clasp",
+    "title": "Padded Rib Clasp",
+    "category": "Equipment and items",
+    "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%",
+    "aliases": "缝棉护肋扣 Padded Rib Clasp",
+    "moves": [],
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%\n14-second cooldown\n“Thick padding covers the ribs, with the knots tied on the outside.”"
+  },
+  {
+    "id": "item-parade-bell",
+    "title": "Night Parade Bell",
+    "category": "Equipment and items",
+    "description": "+12% damage and +18% movement speed",
+    "aliases": "百鬼巡铃 Night Parade Bell",
+    "moves": [],
+    "body": "In-game tooltip +12% damage and +18% movement speed"
+  },
+  {
+    "id": "item-parade-chief-medal",
+    "title": "Chief of the Night Parade Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Chief of the Night Parade",
+    "aliases": "百鬼之首奖章 Chief of the Night Parade Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Chief of the Night Parade\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-parade-chief-trophy",
+    "title": "Chief of the Night Parade Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "百鬼之首奖杯 Chief of the Night Parade Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-parade-chief-victory-bag",
+    "title": "Treasure Bag (Chief of the Night Parade)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "百鬼之首宝藏袋 Treasure Bag (Chief of the Night Parade)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Parade Chief in Expert or Master."
+  },
+  {
+    "id": "item-parade-signal",
+    "title": "Procession Candle",
+    "category": "Equipment and items",
+    "description": "Call the Night Parade on any Hardmode night, in the first half of the night. Reusable, once per night.",
+    "aliases": "神轿路烛 Procession Candle",
+    "moves": [],
+    "body": "Obtaining At a loom: 3 Silk and 1 Fallen Star. In-game tooltip Call the Night Parade on any Hardmode night, in the first half of the night. Reusable, once per night."
+  },
+  {
+    "id": "item-plantera-medal",
+    "title": "Plantera Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Plantera",
+    "aliases": "世纪之花奖章 Plantera Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Plantera\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-prayer-of-the-eight-million",
+    "title": "Prayer of the Eight Million",
+    "category": "Equipment and items",
+    "description": "Inherits the Covenant Kagura Bell, Four-Spirit Procession Knot and Heavenborn Guardian",
+    "aliases": "八百万神祈 Prayer of the Eight Million",
+    "moves": [],
+    "body": "In-game tooltip Inherits the Covenant Kagura Bell, Four-Spirit Procession Knot and Heavenborn Guardian\nThe Guardian can negate one hit every 8 seconds\nThe four disciples appear for 4 seconds when all four knots chime\nThe disciples each cast one of their skills to protect, heal, sing or seal"
+  },
+  {
+    "id": "item-pressure-flamer",
+    "title": "Pressurised Flamethrower",
+    "category": "Equipment and items",
+    "description": "Hold to spray flames and build pressure; uses gel",
+    "aliases": "加压火焰喷射器 Pressurised Flamethrower",
+    "moves": [],
+    "body": "In-game tooltip Hold to spray flames and build pressure; uses gel\nRight click to vent it as a fan-shaped wall of fire that pushes enemies away\nMore pressure means a longer, stronger wall"
+  },
+  {
+    "id": "item-primordial-evil",
+    "title": "Primordial Evil",
+    "category": "Equipment and items",
+    "description": "Inherits the abilities of the Tormented, the Afflicted, Great Roar, and the Ominous Crown",
+    "aliases": "始源之恶 Primordial Evil",
+    "moves": [],
+    "body": "In-game tooltip Inherits the abilities of the Tormented, the Afflicted, Great Roar, and the Ominous Crown\nYour right-click skill can be used once per mist transformation and switches the accessory's form\nCannot be equipped together with the Ominous Crown or Requiem of Silence"
+  },
+  {
+    "id": "item-procession-knot",
+    "title": "Four-Spirit Procession Knot",
+    "category": "Equipment and items",
+    "description": "9.6% increased damage, 25% increased movement speed, plus the Cherrywind Knot’s jump and safe fall bonuses",
+    "aliases": "四灵巡礼结 Four-Spirit Procession Knot",
+    "moves": [],
+    "body": "In-game tooltip 9.6% increased damage, 25% increased movement speed, plus the Cherrywind Knot’s jump and safe fall bonuses\nDamaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit\nLighting all four grants 14.4% additional damage and 12 armor penetration for 4 seconds"
+  },
+  {
+    "id": "item-pulse-pump",
+    "title": "Twin-Chamber Pulse Pump",
+    "category": "Equipment and items",
+    "description": "The flywheel starts turning when placed. Right-click to vent steam or wire a switch to start and stop it",
+    "aliases": "双槽脉冲泵 Twin-Chamber Pulse Pump",
+    "moves": [],
+    "body": "In-game tooltip The flywheel starts turning when placed. Right-click to vent steam or wire a switch to start and stop it"
+  },
+  {
+    "id": "item-pumpking-medal",
+    "title": "Pumpking Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Pumpking",
+    "aliases": "南瓜王奖章 Pumpking Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Pumpking\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-pumpking-victory-bag",
+    "title": "Treasure Bag (Pumpking)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "南瓜王宝藏袋 Treasure Bag (Pumpking)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Pumpking in Expert or Master."
+  },
+  {
+    "id": "item-queen-bee-medal",
+    "title": "Queen Bee Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Queen Bee",
+    "aliases": "蜂王奖章 Queen Bee Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Queen Bee\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-queen-slime-medal",
+    "title": "Queen Slime Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Queen Slime",
+    "aliases": "史莱姆皇后奖章 Queen Slime Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Queen Slime\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-raging-dragon-king",
+    "title": "Raging Dragon King · Wassezzak",
+    "category": "Equipment and items",
+    "description": "Counts as both a ranged and a magic weapon; uses gel",
+    "aliases": "暴怒龙王·瓦塞兹萨克 Raging Dragon King · Wassezzak",
+    "moves": [],
+    "body": "Obtaining After Golem, use an Elf Melter, Flamethrower, 10 Shroomite Bars and 6 Beetle Husks at a Mythril or Orichalcum Anvil. In-game tooltip Counts as both a ranged and a magic weapon; uses gel\nA dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it\nWhen full, dragon wings unfold (+25% damage, +60% movement, wing time does not run out)\nand the heart breathes a second flame at the nearest enemy\nThis burns 12 mana per second and ends when your mana runs out"
+  },
+  {
+    "id": "item-range-target-item",
+    "title": "Wall-Mounted Range Target",
+    "category": "Equipment and items",
+    "description": "Hang on a background wall. Rings and flashes when hit by a shot.",
+    "aliases": "壁挂射击靶 Wall-Mounted Range Target",
+    "moves": [],
+    "body": "In-game tooltip Hang on a background wall. Rings and flashes when hit by a shot."
+  },
+  {
+    "id": "item-rapid-bones",
+    "title": "Xi’Craxis’s Storm Greaves",
+    "category": "Equipment and items",
+    "description": "Gain the matching bonus for every class of the held weapon",
+    "aliases": "熙克莱曦斯的暴风之胫 Xi’Craxis’s Storm Greaves",
+    "moves": [],
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% horizontal speed   Ranged: +10% jump and fall speed\nMagic: +10% wing speed and flight time   Summon: +10% gravity"
+  },
+  {
+    "id": "item-remnant-gel",
+    "title": "Remnant Gel",
+    "category": "Equipment and items",
+    "description": "Flamethrower ammo, also a crafting material",
+    "aliases": "余孽凝胶 Remnant Gel",
+    "moves": [],
+    "body": "In-game tooltip Flamethrower ammo, also a crafting material\n15% shorter hit interval, +25% range\nEach hit deals another 10% as true damage (ignores defense)\nHits stack Remnant Cling (up to 5): each stack slows non-boss enemies by 5%\nAt 5 stacks the gel flares, dealing 50% damage within 6 tiles (once per second per target)"
+  },
+  {
+    "id": "item-requiem-of-silence",
+    "title": "Requiem of Silence",
+    "category": "Equipment and items",
+    "description": "In black mist, take 85% less damage and gain immunity to most debuffs",
+    "aliases": "万声归寂 Requiem of Silence",
+    "moves": [],
+    "body": "In-game tooltip In black mist, take 85% less damage and gain immunity to most debuffs\nBlack mist cooldowns are halved\nWhile in black mist, right-click once to echo the last 3 seconds of damage at the original locations\nCannot be equipped together with the Ominous Crown or Primordial Evil"
+  },
+  {
+    "id": "item-research-archive-chest",
+    "title": "Dorothy's Twin-Lens Archive Case",
+    "category": "Equipment and items",
+    "description": "A red lens and a green one are set into the two clasps",
+    "aliases": "桃乐丝的双镜档案箱 Dorothy's Twin-Lens Archive Case",
+    "moves": [],
+    "body": "In-game tooltip A red lens and a green one are set into the two clasps"
+  },
+  {
+    "id": "item-returning-vow-lantern",
+    "title": "Returning Vow Lantern",
+    "category": "Equipment and items",
+    "description": "Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread",
+    "aliases": "回愿灯 Returning Vow Lantern",
+    "moves": [],
+    "body": "Obtaining After Plantera, use 14 condensed souls, 4 Old Wish Cord, 14 Chlorophyte Bars, and 6 Ectoplasm at a Mythril or Orichalcum Anvil. In-game tooltip Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread\nThe blade turns back soon after striking and can hit again on the way back"
+  },
+  {
+    "id": "item-ricochet-cannon-collar",
+    "title": "Field Recoil Spring",
+    "category": "Equipment and items",
+    "description": "Handheld cannonballs can bounce once off ground at a shallow angle",
+    "aliases": "陆炮稳簧 Field Recoil Spring",
+    "moves": [],
+    "body": "In-game tooltip Handheld cannonballs can bounce once off ground at a shallow angle\n6% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+  },
+  {
+    "id": "item-ritual-sigil",
+    "title": "Ritual Sigil",
+    "category": "Equipment and items",
+    "description": "White stone with a glowing pink flower sigil",
+    "aliases": "祭祀符印 Ritual Sigil",
+    "moves": [],
+    "body": "In-game tooltip White stone with a glowing pink flower sigil"
+  },
+  {
+    "id": "item-roadworn-hilt",
+    "title": "Wayfarer’s Guard",
+    "category": "Equipment and items",
+    "description": "7% increased true melee blade damage",
+    "aliases": "行路护手 Wayfarer’s Guard",
+    "moves": [],
+    "body": "In-game tooltip 7% increased true melee blade damage\n“Xi Craxis made three kinds of lining and cut all three to the same size.”"
+  },
+  {
+    "id": "item-roadworn-rib-clasp",
+    "title": "Wayfarer’s Rib Clasp",
+    "category": "Equipment and items",
+    "description": "After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%",
+    "aliases": "行路护肋扣 Wayfarer’s Rib Clasp",
+    "moves": [],
+    "body": "In-game tooltip After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%\n13-second cooldown\n“Worn straps slide out from either side without lifting the plates.”"
+  },
+  {
+    "id": "item-roarer",
+    "title": "Roarer",
+    "category": "Equipment and items",
+    "description": "When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies",
+    "aliases": "咆哮者 Roarer",
+    "moves": [],
+    "body": "In-game tooltip When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies\nAttack while in the mist to take form early\n75 s cooldown"
+  },
+  {
+    "id": "item-sake-decor",
+    "title": "Shrine Offering Table",
+    "category": "Equipment and items",
+    "description": "Supports bottles, books and other tabletop objects",
+    "aliases": "神社供桌 Shrine Offering Table",
+    "moves": [],
+    "body": "In-game tooltip Supports bottles, books and other tabletop objects"
+  },
+  {
+    "id": "item-sakura-cannonball",
+    "title": "Sakura Cannonball",
+    "category": "Equipment and items",
+    "description": "Fits mounted Cannons and deals 2.25× damage in the Screech Cannon",
+    "aliases": "樱花炮弹 Sakura Cannonball",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 2.25× damage in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Cannonballs, 3 Spectral Cherry Petal, 5 Sakura Fragment, 1 Cherry Blossom Gem Iron or Lead Anvil 100"
+  },
+  {
+    "id": "item-sakura-fragment",
+    "title": "Sakura Fragment",
+    "category": "Equipment and items",
+    "description": "Petal fragments collected by the Bellkeeper for crafting Sakura Cannonballs",
+    "aliases": "樱花碎 Sakura Fragment",
+    "moves": [],
+    "body": "In-game tooltip Petal fragments collected by the Bellkeeper for crafting Sakura Cannonballs"
+  },
+  {
+    "id": "item-santa-mega-tank6767",
+    "title": "The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo",
+    "category": "Equipment and items",
+    "description": "Equip in the minecart slot. Both forms carry the full arsenal.",
+    "aliases": "惊人的白胡子神秘老爷爷的炫狂坦克6767-bombardilo The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Santa-NK1) in Expert or Master. In-game tooltip Equip in the minecart slot. Both forms carry the full arsenal.\nHold left click to fire the chain gun and right click to fire the cannon.\nExhaust ignites enemies while driving. Reindeer rockets seek enemies automatically.\nThe tank's weapons benefit from melee, ranged, magic and summon damage bonuses.\nWhile riding in minecart form, take 50% less contact damage from enemies."
+  },
+  {
+    "id": "item-santa-nk1-medal",
+    "title": "Santa-NK1 Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Santa-NK1",
+    "aliases": "圣诞坦克奖章 Santa-NK1 Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Santa-NK1\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-santa-nk1-victory-bag",
+    "title": "Treasure Bag (Santa-NK1)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "圣诞坦克宝藏袋 Treasure Bag (Santa-NK1)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Santa-NK1 in Expert or Master."
+  },
+  {
+    "id": "item-scattered-soul",
+    "title": "Scattered Soul",
+    "category": "Equipment and items",
+    "description": "A faint light still searching for home",
+    "aliases": "散魂 Scattered Soul",
+    "moves": [],
+    "body": "In-game tooltip A faint light still searching for home"
+  },
+  {
+    "id": "item-scrap-circuit",
+    "title": "Scrap Circuit",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "废弃电路板 Scrap Circuit",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-screech-cannon",
+    "title": "Screech Cannon",
+    "category": "Equipment and items",
+    "description": "A sentry weapon that deploys up to two mobile cannons.",
+    "aliases": "桃乐丝的啸叫大炮 Screech Cannon",
+    "moves": [],
+    "body": "Deployment and relocation A ranged and summon sentry weapon. Deploy on the ground, with up to two cannons at once. Right-click to move the oldest cannon to the cursor within 900 pixels. It can keep hovering in the air. Fire rate and upgrades With no upgrades the cannon fires every 4 seconds while stationary and every 0.8 seconds while moving. With both cannons deployed, left-click to reserve an extra sentry slot and upgrade both. Each level adds 8% shot damage and 3.6 pixels per tick to base projectile speed. The stationary interval is 240 ÷ (1 + 0.05 × level) ticks, with a pre-burst minimum of 60 ticks. The stationary burst chance starts at 10%, gains 2 percentage points per level and caps at 30%; a burst reduces the next stationary wait to 30%. Each pair of upgrade slots adds one shell per volley. All shells share one recoil animation and sound. Loading It can fire without ammunition. Ammo slots are checked before the main inventory, and each shell is loaded separately. Ordinary cannonballs deal 2.25× unloaded damage; Surge cannonballs deal 3×. A loaded endless box adds another 20% damage and 10% projectile speed. Sentry status and inscriptions The cannon buff displays used and maximum sentry slots. Hover over it for cannon and upgrade counts, or right-click it to dismiss both. Repeated relocation commands retain the firing interval. Deployed cannons and their attacks keep the original inscription and follow the Multi-class damage rules. Type Sentry weapon Base damage 200 Damage classes Ranged / Summon Knockback 7 Recipes 3 Cannons, 20 Souls of Night, 30 Black Mist Essence, 1 Bird, 1 Owl Mythril or Orichalcum Anvil 1"
+  },
+  {
+    "id": "item-sealed-mist-charm",
+    "title": "Sealed Mist Charm",
+    "category": "Equipment and items",
+    "description": "+4% melee damage and +4% summon damage. Increases your max number of minions by 1.",
+    "aliases": "封雾护符 Sealed Mist Charm",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Fog Mother. In-game tooltip +4% melee damage and +4% summon damage. Increases your max number of minions by 1."
+  },
+  {
+    "id": "item-second-self",
+    "title": "Second Self",
+    "category": "Equipment and items",
+    "description": "+3% damage",
+    "aliases": "第二自我 Second Self",
+    "moves": [],
+    "body": "In-game tooltip +3% damage\nHas every effect of Self\nPress the \"Swap with Self\" key to trade places with the projection (2 second cooldown)\nStores up to 3 swaps; one comes back every 10 seconds\nDisabled while fighting Summer"
+  },
+  {
+    "id": "item-segment-plating",
+    "title": "Segment Plating",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "节段装甲片 Segment Plating",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-self",
+    "title": "Self",
+    "category": "Equipment and items",
+    "description": "+3% damage",
+    "aliases": "自我 Self",
+    "moves": [],
+    "body": "In-game tooltip +3% damage\nCreates a projection of yourself at the exact opposite of your position, mirrored through the world centre\nThe projection cannot be hit and takes 10% of every hit you take (after defense and damage reduction)\nIt never regains life, re-equipping does not refresh it; only your death resets it\nIf the projection's life runs out, you die at once\nDisabled while fighting Summer"
+  },
+  {
+    "id": "item-sentry-tripod",
+    "title": "Watchpost Tripod",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 1.",
+    "aliases": "守望炮架 Watchpost Tripod",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1"
+  },
+  {
+    "id": "item-shape-of-voices-medal",
+    "title": "Shape of Voices Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of the Shape of Voices",
+    "aliases": "声之形奖章 Shape of Voices Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of the Shape of Voices\nHang on a background wall to display"
+  },
+  {
+    "id": "item-shape-of-voices-trophy",
+    "title": "Shape of Voices Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "声之形奖杯 Shape of Voices Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shimenawa-decor",
+    "title": "Shimenawa and Shide",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "注连绳与纸垂 Shimenawa and Shide",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-shrine-art-wall-item",
+    "title": "Shrine Art Wall Item",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社绘饰墙 Shrine Art Wall Item",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-bamboo-large",
+    "title": "Tall Bamboo Clump",
+    "category": "Equipment and items",
+    "description": "A tall stand of shrine bamboo that sways in the wind. You can walk through it",
+    "aliases": "高竹丛 Tall Bamboo Clump",
+    "moves": [],
+    "body": "In-game tooltip A tall stand of shrine bamboo that sways in the wind. You can walk through it"
+  },
+  {
+    "id": "item-shrine-bamboo-medium",
+    "title": "Bamboo Clump",
+    "category": "Equipment and items",
+    "description": "A stand of shrine bamboo that sways in the wind. You can walk through it",
+    "aliases": "竹丛 Bamboo Clump",
+    "moves": [],
+    "body": "In-game tooltip A stand of shrine bamboo that sways in the wind. You can walk through it"
+  },
+  {
+    "id": "item-shrine-bamboo-small",
+    "title": "Small Bamboo Clump",
+    "category": "Equipment and items",
+    "description": "A small stand of shrine bamboo that sways in the wind. You can walk through it",
+    "aliases": "小竹丛 Small Bamboo Clump",
+    "moves": [],
+    "body": "In-game tooltip A small stand of shrine bamboo that sways in the wind. You can walk through it"
+  },
+  {
+    "id": "item-shrine-bell",
+    "title": "Great Shrine Bell",
+    "category": "Equipment and items",
+    "description": "A bronze temple bell. Hang it under a beam and right-click to ring it",
+    "aliases": "神社铜钟 Great Shrine Bell",
+    "moves": [],
+    "body": "In-game tooltip A bronze temple bell. Hang it under a beam and right-click to ring it"
+  },
+  {
+    "id": "item-shrine-folding-fan",
+    "title": "Folding Fan",
+    "category": "Equipment and items",
+    "description": "Sends out a petal gust that pierces up to two enemies",
+    "aliases": "折扇 Folding Fan",
+    "moves": [],
+    "body": "In-game tooltip Sends out a petal gust that pierces up to two enemies"
+  },
+  {
+    "id": "item-shrine-gold-item",
+    "title": "Shrine Gilded Trim",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社鎏金饰砖 Shrine Gilded Trim",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-lantern",
+    "title": "Stone Shrine Lantern",
+    "category": "Equipment and items",
+    "description": "A kasuga stone lantern with a warm, flickering light",
+    "aliases": "神社石灯笼 Stone Shrine Lantern",
+    "moves": [],
+    "body": "In-game tooltip A kasuga stone lantern with a warm, flickering light"
+  },
+  {
+    "id": "item-shrine-lantern-item",
+    "title": "Shrine Lantern Block",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社灯砖 Shrine Lantern Block",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-lattice-wall-item",
+    "title": "Shrine Lattice Wall Item",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社格栅墙 Shrine Lattice Wall Item",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-living-wood-item",
+    "title": "Shrine Living Wood Item",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社灵木 Shrine Living Wood Item",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-moss-wall-item",
+    "title": "Shrine Moss Wall Item",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社苔石墙 Shrine Moss Wall Item",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-offertory-box-item",
+    "title": "Shrine Offertory Box",
+    "category": "Equipment and items",
+    "description": "A spacious wooden offering box",
+    "aliases": "赛钱箱 Shrine Offertory Box",
+    "moves": [],
+    "body": "In-game tooltip A spacious wooden offering box\nStores items like an ordinary chest"
+  },
+  {
+    "id": "item-shrine-petal-item",
+    "title": "Shrine Cherry Blossom",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社樱簇 Shrine Cherry Blossom",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-plaster-wall-item",
+    "title": "Shrine Plaster Wall Item",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社灰泥墙 Shrine Plaster Wall Item",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-roof-item",
+    "title": "Shrine Glazed Roof Tile",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社琉璃瓦 Shrine Glazed Roof Tile",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-rune-item",
+    "title": "Shrine Inlaid Brick",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社嵌纹砖 Shrine Inlaid Brick",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-sanctuary-wall-item",
+    "title": "Shrine Sanctuary Wall",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "神社祭坛壁 Shrine Sanctuary Wall",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-shrine-stone-item",
+    "title": "Shrine Pale Brick",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社白石砖 Shrine Pale Brick",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-stone-wall-item",
+    "title": "Shrine Masonry Wall",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社石砌墙 Shrine Masonry Wall",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-wood-item",
+    "title": "Shrine Vermilion Timber",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社朱漆木 Shrine Vermilion Timber",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-shrine-wood-wall-item",
+    "title": "Shrine Timber Wall",
+    "category": "Equipment and items",
+    "description": "Building material of the yumesuzu jinja",
+    "aliases": "神社朱木墙 Shrine Timber Wall",
+    "moves": [],
+    "body": "In-game tooltip Building material of the yumesuzu jinja"
+  },
+  {
+    "id": "item-sigil-of-four-symbols",
+    "title": "Sigil of the Four Symbols",
+    "category": "Equipment and items",
+    "description": "6.4% increased melee, ranged, magic, and summon damage",
+    "aliases": "四象徽记 Sigil of the Four Symbols",
+    "moves": [],
+    "body": "In-game tooltip 6.4% increased melee, ranged, magic, and summon damage\n3.2 percentage points of critical strike chance"
+  },
+  {
+    "id": "item-sigil-of-spirits",
+    "title": "Sigil of Spirits",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Miko's Heart and Dr. Dorothy's Spiritseed Communicator",
+    "aliases": "灵律徽记 Sigil of Spirits",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Miko's Heart and Dr. Dorothy's Spiritseed Communicator\n8% increased melee, magic, and summon damage"
+  },
+  {
+    "id": "item-sigil-of-stars",
+    "title": "Sigil of Stars",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Dr. Dorothy's Starwoven Brood and Dr. Dorothy's Blue Fluorescent Lure Reagent",
+    "aliases": "星律徽记 Sigil of Stars",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Starwoven Brood and Dr. Dorothy's Blue Fluorescent Lure Reagent\n8% increased ranged, magic, and summon damage"
+  },
+  {
+    "id": "item-sigil-of-war",
+    "title": "Sigil of War",
+    "category": "Equipment and items",
+    "description": "Retains the effects of Dr. Dorothy's Abhorrent Bowblade and Dr. Dorothy's Eclipse Resonator",
+    "aliases": "战律徽记 Sigil of War",
+    "moves": [],
+    "body": "In-game tooltip Retains the effects of Dr. Dorothy's Abhorrent Bowblade and Dr. Dorothy's Eclipse Resonator\n8% increased melee, ranged, and magic damage"
+  },
+  {
+    "id": "item-silencer",
+    "title": "The Silencer",
+    "category": "Equipment and items",
+    "description": "Envelops you in an 8-tile field of silence",
+    "aliases": "静默者 The Silencer",
+    "moves": [],
+    "body": "In-game tooltip Envelops you in an 8-tile field of silence\nSlows allied and hostile projectiles by 75% within the field\nTaking damage disables the field for 66 seconds"
+  },
+  {
+    "id": "item-skeletron-medal",
+    "title": "Skeletron Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Skeletron",
+    "aliases": "骷髅王奖章 Skeletron Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Skeletron\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-skeletron-prime-medal",
+    "title": "Skeletron Prime Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Skeletron Prime",
+    "aliases": "机械骷髅王奖章 Skeletron Prime Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Skeletron Prime\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-skybound-feather",
+    "title": "Skybound Feather",
+    "category": "Equipment and items",
+    "description": "Permanently unlocks a movement accessory slot for this character",
+    "aliases": "翔空羽 Skybound Feather",
+    "moves": [],
+    "body": "In-game tooltip Permanently unlocks a movement accessory slot for this character"
+  },
+  {
+    "id": "item-solar-aegis",
+    "title": "Solar Bloom",
+    "category": "Equipment and items",
+    "description": "Every 10 seconds a nonlethal solar flare hurts you and erupts around you",
+    "aliases": "日耀怒放 Solar Bloom",
+    "moves": [],
+    "body": "Obtaining Open the Treasure Bag (Solar Pillar) in Expert or Master. In-game tooltip Every 10 seconds a nonlethal solar flare hurts you and erupts around you\nNative melee swings heal you for 10% of the damage they deal\nTotal healing is limited to the damage dealt by the current flare\nWorks in Expert and Master worlds"
+  },
+  {
+    "id": "item-solar-edgeguard",
+    "title": "Solar Edgeguard",
+    "category": "Equipment and items",
+    "description": "8% increased melee damage",
+    "aliases": "日耀护指 Solar Edgeguard",
+    "moves": [],
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Bone Edgeguard, 6 Hallowed Bars, and 12 Solar Fragments at an Ancient Manipulator. In-game tooltip 8% increased melee damage\n16% increased melee attack speed\n13 melee armor penetration"
+  },
+  {
+    "id": "item-solar-pillar-medal",
+    "title": "Solar Pillar Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Solar Pillar",
+    "aliases": "日耀柱奖章 Solar Pillar Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Solar Pillar\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-solar-pillar-trophy",
+    "title": "Solar Pillar Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "日耀柱奖杯 Solar Pillar Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-solar-pillar-victory-bag",
+    "title": "Treasure Bag (Solar Pillar)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "日耀柱宝藏袋 Treasure Bag (Solar Pillar)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Solar Pillar in Expert or Master."
+  },
+  {
+    "id": "item-solar-sunsteel",
+    "title": "Sunsteel Shard",
+    "category": "Equipment and items",
+    "description": "Refines into 3 Solar Fragments at the Ancient Manipulator",
+    "aliases": "日耀熔钢 Sunsteel Shard",
+    "moves": [],
+    "body": "In-game tooltip Refines into 3 Solar Fragments at the Ancient Manipulator"
+  },
+  {
+    "id": "item-soul-ferry-lantern",
+    "title": "Soul Ferry Lantern",
+    "category": "Equipment and items",
+    "description": "Releases three seeking flames after a brief pause",
+    "aliases": "渡魂灯 Soul Ferry Lantern",
+    "moves": [],
+    "body": "In-game tooltip Releases three seeking flames after a brief pause\nUp to two waiting soul lanterns at once"
+  },
+  {
+    "id": "item-soul-fire-lantern",
+    "title": "Spiritfire Lantern",
+    "category": "Equipment and items",
+    "description": "Can be placed",
+    "aliases": "灵火灯 Spiritfire Lantern",
+    "moves": [],
+    "body": "In-game tooltip Can be placed\nA lantern that needs no oil"
+  },
+  {
+    "id": "item-soul-glow-jar",
+    "title": "Soul Glow Jar",
+    "category": "Equipment and items",
+    "description": "Can be placed",
+    "aliases": "魂光瓶 Soul Glow Jar",
+    "moves": [],
+    "body": "In-game tooltip Can be placed\nA bottled soul lights the surrounding area"
+  },
+  {
+    "id": "item-soul-guide-lantern",
+    "title": "Soul Guide Lantern",
+    "category": "Equipment and items",
+    "description": "Releases soul flames that gently seek nearby enemies",
+    "aliases": "引魂灯 Soul Guide Lantern",
+    "moves": [],
+    "body": "In-game tooltip Releases soul flames that gently seek nearby enemies"
+  },
+  {
+    "id": "item-spectral-petal",
+    "title": "Spectral Cherry Petal",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "幽樱瓣 Spectral Cherry Petal",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-spirit-lash-clasp",
+    "title": "Spirit Lash Clasp",
+    "category": "Equipment and items",
+    "description": "3% increased whip damage",
+    "aliases": "驭灵鞭扣 Spirit Lash Clasp",
+    "moves": [],
+    "body": "Obtaining At a loom: 3 Iron or Lead Bars, 3 Silk and 1 Fallen Star. In-game tooltip 3% increased whip damage\n18% increased whip reach\n9% increased whip attack speed"
+  },
+  {
+    "id": "item-spiritseed-communicator",
+    "title": "Dr. Dorothy's Spiritseed Communicator",
+    "category": "Equipment and items",
+    "description": "Melee and summon weapons benefit from both melee and summon damage bonuses",
+    "aliases": "桃乐丝博士的灵种沟通器 Dr. Dorothy's Spiritseed Communicator",
+    "moves": [],
+    "body": "In-game tooltip Melee and summon weapons benefit from both melee and summon damage bonuses\n10% increased melee and summon damage\nMelee or summon hits release a homing soul beside you\nSouls deal 28 base summon damage, use no minion slots, and are limited to 12 at once\nSouls can be released at most once every 0.25 seconds\nThe same attack counts once per enemy per tick, including segmented enemies\nThe Flowing Gauntlet can release one soul per class, up to two per hit\nSoul hits cannot release more souls"
+  },
+  {
+    "id": "item-stardust-concord",
+    "title": "Stardust Concord",
+    "category": "Equipment and items",
+    "description": "Every pair of identical minions or identical sentries summons a blue stardust copy",
+    "aliases": "星尘双星仪 Stardust Concord",
+    "moves": [],
+    "body": "Obtaining Open the Treasure Bag (Stardust Pillar) in Expert or Master. In-game tooltip Every pair of identical minions or identical sentries summons a blue stardust copy\nCopies take no slots, seek enemies and attack on their own for 15% of the original's damage\nWorks in Expert and Master worlds"
+  },
+  {
+    "id": "item-stardust-lash-clasp",
+    "title": "Stardust Lash Clasp",
+    "category": "Equipment and items",
+    "description": "8% increased whip damage",
+    "aliases": "星尘鞭扣 Stardust Lash Clasp",
+    "moves": [],
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Amber Lash Clasp, 6 Hallowed Bars, and 12 Stardust Fragments at an Ancient Manipulator. In-game tooltip 8% increased whip damage\n32% increased whip reach\n16% increased whip attack speed"
+  },
+  {
+    "id": "item-stardust-nucleus",
+    "title": "Stardust Nucleus",
+    "category": "Equipment and items",
+    "description": "Evolves the Amalgam Carapace Relay",
+    "aliases": "星尘星核 Stardust Nucleus",
+    "moves": [],
+    "body": "In-game tooltip Evolves the Amalgam Carapace Relay\nCan also be refined into 3 Stardust Fragments"
+  },
+  {
+    "id": "item-stardust-pillar-medal",
+    "title": "Stardust Pillar Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Stardust Pillar",
+    "aliases": "星尘柱奖章 Stardust Pillar Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Stardust Pillar\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-stardust-pillar-trophy",
+    "title": "Stardust Pillar Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星尘柱奖杯 Stardust Pillar Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-stardust-pillar-victory-bag",
+    "title": "Treasure Bag (Stardust Pillar)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星尘柱宝藏袋 Treasure Bag (Stardust Pillar)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Stardust Pillar in Expert or Master."
+  },
+  {
+    "id": "item-stardust-sentry-relic",
+    "title": "Stardust Bastion",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 3.",
+    "aliases": "星尘壁垒 Stardust Bastion",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3"
+  },
+  {
+    "id": "item-stariron-badge",
+    "title": "Stariron Badge",
+    "category": "Equipment and items",
+    "description": "5% increased damage",
+    "aliases": "星铁徽记 Stariron Badge",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars and 3 Fallen Stars. In-game tooltip 5% increased damage"
+  },
+  {
+    "id": "item-starwell-ring",
+    "title": "Starwell Ring",
+    "category": "Equipment and items",
+    "description": "3% increased magic damage",
+    "aliases": "凝星指环 Starwell Ring",
+    "moves": [],
+    "body": "Obtaining At an Iron or Lead Anvil: 4 Iron or Lead Bars, 1 Sapphire and 4 Fallen Stars. In-game tooltip 3% increased magic damage\n5% increased magic critical strike chance\nMagic weapons use 12% less mana"
+  },
+  {
+    "id": "item-starwoven-brood",
+    "title": "Dr. Dorothy's Starwoven Brood",
+    "category": "Equipment and items",
+    "description": "Ranged and summon weapons benefit from both ranged and summon damage bonuses",
+    "aliases": "桃乐丝博士的群星织巢 Dr. Dorothy's Starwoven Brood",
+    "moves": [],
+    "body": "In-game tooltip Ranged and summon weapons benefit from both ranged and summon damage bonuses\n10% increased ranged and summon damage\nRanged hits leave a starwoven mark for 4 seconds\nA subsequent summon hit consumes the mark to release 3 homing stars\nEach deals 18 base summon damage, with a 0.5 second trigger interval\nStars use no minion slots and are limited to 18 at once\nAccessory-generated attacks cannot apply or consume marks"
+  },
+  {
+    "id": "item-stone-lantern-decor",
+    "title": "Stone Toro Lantern",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "石灯笼 Stone Toro Lantern",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-sudden-dirt-burst",
+    "title": "Sudden FlameBurst",
+    "category": "Equipment and items",
+    "description": "Left-click to fire a stalactite spike",
+    "aliases": "瞬时凝火枪 Sudden FlameBurst",
+    "moves": [],
+    "body": "In-game tooltip Left-click to fire a stalactite spike\nRight-click to spray gel and coat enemies in slime, even while firing spikes\nSpikes detonate on slimed enemies, dealing area damage"
+  },
+  {
+    "id": "item-summer-eulogy-summon",
+    "title": "Eulogy Bouquet",
+    "category": "Equipment and items",
+    "description": "A bouquet of white and pink carnations, cradled in both hands",
+    "aliases": "悼亡花束 Eulogy Bouquet",
+    "moves": [],
+    "body": "Crafting and use At a Crystal Ball: 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks and 5 Souls of Light. Reusable; opens Summer, the Eulogizer’s Mirror Hall encounter when no Summer encounter is active. In-game tooltip A bouquet of white and pink carnations, cradled in both hands\nSummons Envoy #2, Summer, the Eulogizer Recipes 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks, 5 Souls of Light Crystal Ball 1"
+  },
+  {
+    "id": "item-summer-medal",
+    "title": "Summer’s Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of Summer, the Eulogizer",
+    "aliases": "夏的奖章 Summer’s Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of Summer, the Eulogizer\nHang on a background wall to display"
+  },
+  {
+    "id": "item-summer-memorial-petal",
+    "title": "Memorial Petal",
+    "category": "Equipment and items",
+    "description": "A crafting material left by the Eulogizer",
+    "aliases": "悼念花瓣 Memorial Petal",
+    "moves": [],
+    "body": "In-game tooltip A crafting material left by the Eulogizer"
+  },
+  {
+    "id": "item-summer-petal-brooch",
+    "title": "Memorial Petal Brooch",
+    "category": "Equipment and items",
+    "description": "+6% damage and increased life regeneration",
+    "aliases": "悼念花瓣胸针 Memorial Petal Brooch",
+    "moves": [],
+    "body": "In-game tooltip +6% damage and increased life regeneration"
+  },
+  {
+    "id": "item-summer-treasure-bag",
+    "title": "Treasure Bag (Summer, the Eulogizer)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "夏·悼亡者宝藏袋 Treasure Bag (Summer, the Eulogizer)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Summer, the Eulogizer in Expert or Master. Current rewards Summer’s Mirror Hall encounter is enabled. After the death sequence, each eligible participant receives one bag in Expert or Master. Every bag contains one Heartbreak and one Token of Grief. In-game tooltip <right> to open Bag contents Heartbreak 1 100% Token of Grief 1 100% Memorial Petal Brooch 1 100% Self 1 100% Memorial Petal 10–14 100% Summer’s Medal 1 100%"
+  },
+  {
+    "id": "item-summer-trophy",
+    "title": "Summer’s Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "夏的奖杯 Summer’s Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-sun-moon-dial",
+    "title": "Sun-Moon Dial",
+    "category": "Equipment and items",
+    "description": "Use during the day to bring on nightfall",
+    "aliases": "日月轮 Sun-Moon Dial",
+    "moves": [],
+    "body": "In-game tooltip Use during the day to bring on nightfall\nUse at night to bring on sunrise\nCannot be used during boss fights or invasions\nNot consumable"
+  },
+  {
+    "id": "item-sunscored-hilt",
+    "title": "Sunscored Guard",
+    "category": "Equipment and items",
+    "description": "28% increased true melee blade damage",
+    "aliases": "曜痕断锋护手 Sunscored Guard",
+    "moves": [],
+    "body": "In-game tooltip 28% increased true melee blade damage\nThree qualifying blade hits against one enemy make the following hit deal 60% additional blade damage\nQualifying hits must be at least 0.2 seconds apart; marks fade after 4 seconds\n“Xi Craxis cut the grooves shallow. The sunsteel burned them through.”"
+  },
+  {
+    "id": "item-surge-ammo-box",
+    "title": "Surge Ammo Box",
+    "category": "Equipment and items",
+    "description": "Right-click for a 25% chance to save ammo and 20% extra damage on the first hit of every ninth shot",
+    "aliases": "狂涌弹药箱 Surge Ammo Box",
+    "moves": [],
+    "body": "In-game tooltip Right-click for a 25% chance to save ammo and 20% extra damage on the first hit of every ninth shot"
+  },
+  {
+    "id": "item-surge-arrow",
+    "title": "Surge Arrow",
+    "category": "Equipment and items",
+    "description": "Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage",
+    "aliases": "狂涌箭 Surge Arrow",
+    "moves": [],
+    "body": "In-game tooltip Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage"
+  },
+  {
+    "id": "item-surge-bewitching-table",
+    "title": "Surge Bewitching Table",
+    "category": "Equipment and items",
+    "description": "Right-click for one extra minion. The first minion hit on a whip-marked target adds 35% damage, with a two-second cooldown",
+    "aliases": "狂涌施法桌 Surge Bewitching Table",
+    "moves": [],
+    "body": "In-game tooltip Right-click for one extra minion. The first minion hit on a whip-marked target adds 35% damage, with a two-second cooldown"
+  },
+  {
+    "id": "item-surge-bottle",
+    "title": "Surge Bottle",
+    "category": "Equipment and items",
+    "description": "Throw to shatter on terrain or enemies. A lightning column rises half a second later",
+    "aliases": "狂涌瓶 Surge Bottle",
+    "moves": [],
+    "body": "In-game tooltip Throw to shatter on terrain or enemies. A lightning column rises half a second later"
+  },
+  {
+    "id": "item-surge-bullet",
+    "title": "Surge Bullet",
+    "category": "Equipment and items",
+    "description": "Every sixth hit on the same enemy releases a charge for 60% of that hit’s damage",
+    "aliases": "狂涌子弹 Surge Bullet",
+    "moves": [],
+    "body": "In-game tooltip Every sixth hit on the same enemy releases a charge for 60% of that hit’s damage"
+  },
+  {
+    "id": "item-surge-cannonball",
+    "title": "Surge Cannonball",
+    "category": "Equipment and items",
+    "description": "Loaded Screeching Cannon shots deal 3x damage with a larger blast",
+    "aliases": "狂涌炮弹 Surge Cannonball",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. In-game tooltip Loaded Screeching Cannon shots deal 3x damage with a larger blast Recipes 100 Cannonballs, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses"
+  },
+  {
+    "id": "item-surge-core",
+    "title": "Surge Core",
+    "category": "Equipment and items",
+    "description": "15% increased damage and 12% increased attack speed",
+    "aliases": "狂涌核心 Surge Core",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Autonomous Leviathan) in Expert or Master. In-game tooltip 15% increased damage and 12% increased attack speed\nDealing damage marks an enemy for Purge\nWhen the target falls to 15% life or less, the Autonomous Leviathan executes it from above\nAlso affects bosses"
+  },
+  {
+    "id": "item-surge-crystal-ball",
+    "title": "Surge Crystal Ball",
+    "category": "Equipment and items",
+    "description": "Right-click for Clairvoyance. Spend 120 mana to reduce the next three paid casts by 25%",
+    "aliases": "狂涌水晶球 Surge Crystal Ball",
+    "moves": [],
+    "body": "In-game tooltip Right-click for Clairvoyance. Spend 120 mana to reduce the next three paid casts by 25%"
+  },
+  {
+    "id": "item-surge-feast",
+    "title": "Surge Feast",
+    "category": "Equipment and items",
+    "description": "Grants Exquisitely Stuffed for 20 minutes. Move for two seconds to add 12% damage to the next active hit, at most once every six seconds",
+    "aliases": "狂涌大餐 Surge Feast",
+    "moves": [],
+    "body": "In-game tooltip Grants Exquisitely Stuffed for 20 minutes. Move for two seconds to add 12% damage to the next active hit, at most once every six seconds"
+  },
+  {
+    "id": "item-surge-gel",
+    "title": "Surge Gel",
+    "category": "Equipment and items",
+    "description": "Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25%",
+    "aliases": "狂涌凝胶 Surge Gel",
+    "moves": [],
+    "body": "In-game tooltip Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25%"
+  },
+  {
+    "id": "item-surge-generator-item",
+    "title": "Surge Energy Generation Sequence",
+    "category": "Equipment and items",
+    "description": "Generates 1 Surge Particle every 5 seconds while the world is running. Stores up to 120 particles. Right-click to collect them.",
+    "aliases": "狂涌能量生成序列 Surge Energy Generation Sequence",
+    "moves": [],
+    "body": "In-game tooltip Generates 1 Surge Particle every 5 seconds while the world is running. Stores up to 120 particles. Right-click to collect them."
+  },
+  {
+    "id": "item-surge-healing-potion",
+    "title": "Surge Healing Potion",
+    "category": "Equipment and items",
+    "description": "Restores 120 life immediately and 40 after the first nonfatal hit within six seconds",
+    "aliases": "狂涌药水 Surge Healing Potion",
+    "moves": [],
+    "body": "In-game tooltip Restores 120 life immediately and 40 after the first nonfatal hit within six seconds"
+  },
+  {
+    "id": "item-surge-mana-potion",
+    "title": "Surge Mana Potion",
+    "category": "Equipment and items",
+    "description": "Restores 160 mana immediately and 40 the first time casting leaves you below 40 mana within eight seconds",
+    "aliases": "狂涌魔力药水 Surge Mana Potion",
+    "moves": [],
+    "body": "In-game tooltip Restores 160 mana immediately and 40 the first time casting leaves you below 40 mana within eight seconds"
+  },
+  {
+    "id": "item-surge-particle",
+    "title": "Surge Particle",
+    "category": "Equipment and items",
+    "description": "A condensed pulse of surge energy.",
+    "aliases": "狂涌粒子 Surge Particle",
+    "moves": [],
+    "body": "In-game tooltip A condensed pulse of surge energy."
+  },
+  {
+    "id": "item-surge-remnant-gel",
+    "title": "Surge Remnant Gel",
+    "category": "Equipment and items",
+    "description": "Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles",
+    "aliases": "狂涌余孽凝胶 Surge Remnant Gel",
+    "moves": [],
+    "body": "In-game tooltip Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles"
+  },
+  {
+    "id": "item-surge-sakura-cannonball",
+    "title": "Surge Sakura Cannonball",
+    "category": "Equipment and items",
+    "description": "Fits mounted Cannons and deals 3× damage with a larger blast in the Screech Cannon",
+    "aliases": "狂涌樱花炮弹 Surge Sakura Cannonball",
+    "moves": [],
+    "body": "Compatible weapons Used by the vanilla placed Cannon, mod handheld cannons and Screech Cannon. Select the ammo and left-click a placed Cannon within interaction range. The Screech Cannon loads automatically, checking ammo slots first. Sakura impact A direct hit releases 10 petals. Each deals one tenth of the actual direct-hit damage, rounded down with a minimum of 1. Petals from one shell can hit a single enemy at most four times; shared-health segments count together. Petals cannot crit. Wall impacts and splash damage do not release petals. Ghost Cherry Petals drop from Cherrybound Souls; the Bellkeeper sells Cherry Shards and Cherry Gems. In-game tooltip Fits mounted Cannons and deals 3× damage with a larger blast in the Screech Cannon\nA direct hit releases 10 petals, each dealing one tenth of the impact damage\nPetals from one shot can damage each enemy up to four times Recipes 100 Sakura Cannonball, 1,200 Surge Particle Mythril or Orichalcum Anvil 100 Defeat all three mechanical bosses"
+  },
+  {
+    "id": "item-surge-sharpening-station",
+    "title": "Surge Sharpening Station",
+    "category": "Equipment and items",
+    "description": "Right-click for 16 melee armor penetration. A second hit on the same target within three seconds adds 12 more",
+    "aliases": "狂涌磨刀台 Surge Sharpening Station",
+    "moves": [],
+    "body": "In-game tooltip Right-click for 16 melee armor penetration. A second hit on the same target within three seconds adds 12 more"
+  },
+  {
+    "id": "item-surge-stake",
+    "title": "Surge Stake",
+    "category": "Equipment and items",
+    "description": "Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy",
+    "aliases": "狂涌尖桩 Surge Stake",
+    "moves": [],
+    "body": "In-game tooltip Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy"
+  },
+  {
+    "id": "item-surging-chimera",
+    "title": "Surging Chimera",
+    "category": "Equipment and items",
+    "description": "Has every effect of The Final Chimera and the Surge Core in a single accessory slot",
+    "aliases": "狂涌嵌合体 Surging Chimera",
+    "moves": [],
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Has every effect of The Final Chimera and the Surge Core in a single accessory slot\nThe Autonomous Leviathan executes purged targets at 20% life instead of 15%"
+  },
+  {
+    "id": "item-swampdile-acid-log",
+    "title": "Dorothy's Notes · Waterline",
+    "category": "Equipment and items",
+    "description": "Use to read",
+    "aliases": "桃乐丝的记录 · 池水 Dorothy's Notes · Waterline",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-swampdile-core-sample",
+    "title": "Swampdile Specimen",
+    "category": "Equipment and items",
+    "description": "A specimen recovered from the Mishmashed Swampdile",
+    "aliases": "融合巨鳄样本 Swampdile Specimen",
+    "moves": [],
+    "body": "In-game tooltip A specimen recovered from the Mishmashed Swampdile"
+  },
+  {
+    "id": "item-swampdile-medal",
+    "title": "Mishmashed Swampdile Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of the Mishmashed Swampdile",
+    "aliases": "融合巨鳄奖章 Mishmashed Swampdile Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of the Mishmashed Swampdile\nHang on a background wall to display"
+  },
+  {
+    "id": "item-swampdile-organ-log",
+    "title": "Dorothy's Notes · Forceps",
+    "category": "Equipment and items",
+    "description": "Use to read",
+    "aliases": "桃乐丝的记录 · 放钳处 Dorothy's Notes · Forceps",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-swampdile-revenge",
+    "title": "Revenge",
+    "category": "Equipment and items",
+    "description": "While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill",
+    "aliases": "复仇 Revenge",
+    "moves": [],
+    "body": "In-game tooltip While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill\nStores the 5 latest kills. Each new kill replaces the oldest record\nRecords reset when you leave the world"
+  },
+  {
+    "id": "item-swampdile-sample",
+    "title": "Fused Tissue Sample",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "融合组织样本 Fused Tissue Sample",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-swampdile-tear",
+    "title": "Swampdile's Tear",
+    "category": "Equipment and items",
+    "description": "Builds up power while near an active boss",
+    "aliases": "巨鳄之泪 Swampdile's Tear",
+    "moves": [],
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Builds up power while near an active boss\nAfter 30 seconds, newly fired damaging projectiles are 50% larger\nUp to 20% increased damage, 20 defense, and 10% damage reduction\nLasts 10 seconds after combat before gradually fading"
+  },
+  {
+    "id": "item-swampdile-treasure-bag",
+    "title": "Treasure Bag (The Mishmashed Swampdile)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "融合巨鳄宝藏袋 Treasure Bag (The Mishmashed Swampdile)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Envoy #5 · Mishmashed Swampdile in Expert or Master. In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-swampdile-trophy",
+    "title": "Mishmashed Swampdile Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "融合巨鳄奖杯 Mishmashed Swampdile Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-taiko-decor",
+    "title": "Votive Taiko Drum",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "奉纳太鼓 Votive Taiko Drum",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-tar-digger-medal",
+    "title": "Tar Digger Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of Experiment No. 07",
+    "aliases": "焦油挖掘机奖章 Tar Digger Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of Experiment No. 07\nHang on a background wall to display"
+  },
+  {
+    "id": "item-tar-digger-trophy",
+    "title": "Tar Digger Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "焦油挖掘机奖杯 Tar Digger Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-telomamu-spine",
+    "title": "Spine of Teloma'mu",
+    "category": "Equipment and items",
+    "description": "Melee / ranged / magic weapon",
+    "aliases": "忒洛玛穆之脊 Spine of Teloma'mu",
+    "moves": [],
+    "body": "Obtaining Craft from materials dropped by Envoy #5 · Mishmashed Swampdile and The Amalgamation of Abomination, together with Souls of Night, Black Mist Essence and Revenge. In-game tooltip Melee / ranged / magic weapon\nThe spine grows from your back while held. Hold attack to charge; only its light rises\nA three-stage hunt: Nail, Bind, Execute\nNail: the spike flies out on a steel cable and nails the target. The cable stays\nBind: the tail rides the cable, coils the target, tightens and slams it down\nExecute: the vertebrae fire down the cable into the nail and burst\nA missed Nail breaks the chain\nThis piece of the Mishmashed Swampdile's body radiates boundless hatred and a bone-deep chill"
+  },
+  {
+    "id": "item-temple-cannon-collar",
+    "title": "Temple Breach Wedge",
+    "category": "Equipment and items",
+    "description": "Handheld cannonballs ricochet once off a wall and pierce one extra enemy",
+    "aliases": "神庙破壁楔 Temple Breach Wedge",
+    "moves": [],
+    "body": "In-game tooltip Handheld cannonballs ricochet once off a wall and pierce one extra enemy\n14% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+  },
+  {
+    "id": "item-the-final-chimera",
+    "title": "The Final Chimera",
+    "category": "Equipment and items",
+    "description": "Inherits Chimeric Ascendant and grants +24% damage at full charge",
+    "aliases": "终焉嵌合体 The Final Chimera",
+    "moves": [],
+    "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip Inherits Chimeric Ascendant and grants +24% damage at full charge\nEach unique boss defeated in this world grants +0.8% damage, up to +8%\nAt full charge, unleashes a random part rampage every 12 seconds during a boss fight"
+  },
+  {
+    "id": "item-thundering-engine",
+    "title": "Thundering Engine",
+    "category": "Equipment and items",
+    "description": "25% increased movement speed",
+    "aliases": "轰鸣者 Thundering Engine",
+    "moves": [],
+    "body": "In-game tooltip 25% increased movement speed\nMoving purely horizontally or vertically builds speed along that axis\nAfter 0.75 seconds, movement along that axis is up to 100% faster\nEach bonus fades when you stop moving along its axis"
+  },
+  {
+    "id": "item-tiandan-guardian",
+    "title": "Heavenborn Guardian",
+    "category": "Equipment and items",
+    "description": "Grants all the effects of the Ankh Shield",
+    "aliases": "天诞之守护 Heavenborn Guardian",
+    "moves": [],
+    "body": "In-game tooltip Grants all the effects of the Ankh Shield\nNegates the next direct non-PvP hit every 12 seconds, even a lethal one\nRestores half the damage from each of the next three hits over 3 seconds"
+  },
+  {
+    "id": "item-tiandan-medal",
+    "title": "Tiandan Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of the shadow of Tiandan",
+    "aliases": "天诞神明之影奖章 Tiandan Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of the shadow of Tiandan\nHang on a background wall to display"
+  },
+  {
+    "id": "item-tiandan-treasure-bag",
+    "title": "Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "宝藏袋（天诞神明之影） Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Envoy #4 · Heavenborn, Shadow of the Deity in Expert or Master. In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-tiandan-trophy",
+    "title": "Tiandan Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "天诞神明之影奖杯 Tiandan Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-tide-cannon-collar",
+    "title": "Tidecut Fin",
+    "category": "Equipment and items",
+    "description": "Handheld cannonballs accelerate forward on their first shallow water skip",
+    "aliases": "潮切导鳍 Tidecut Fin",
+    "moves": [],
+    "body": "In-game tooltip Handheld cannonballs accelerate forward on their first shallow water skip\n8% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage\nEquipping multiple cannon attachments uses the highest base damage bonus"
+  },
+  {
+    "id": "item-token-of-grief",
+    "title": "Token of Grief",
+    "category": "Equipment and items",
+    "description": "A letter that was never sent, sealed with a rose",
+    "aliases": "悲恸信物 Token of Grief",
+    "moves": [],
+    "body": "Difficulty and drops Drops directly from Summer, the Eulogizer in Classic, and is guaranteed inside the Treasure Bag (Summer, the Eulogizer) in Expert or Master. Available in every difficulty. In-game tooltip A letter that was never sent, sealed with a rose\nLight at your position, including Shine and nearby lights, sets your Brightness (0–300)\nEmits a faint light that grows on hit and begins fading back after 3 seconds without a hit\n+0.68% damage per 10 Brightness (+20.4% at 300)\nAt 300 Brightness: +9.6% extra damage, and hits call down a Magic Light Storm\nEach storm deals 50% of the hit's source damage and ignores defense, up to 8 storms per second"
+  },
+  {
+    "id": "item-tormented",
+    "title": "The Tormented",
+    "category": "Equipment and items",
+    "description": "Inherits the abilities of the Roarer and Wailer",
+    "aliases": "受刑者 The Tormented",
+    "moves": [],
+    "body": "In-game tooltip Inherits the abilities of the Roarer and Wailer\nGrants immunity to hot blocks and lava\nWhile standing still, you cannot use weapons and take 1 fire damage every 3 seconds\nThis self-inflicted burn does not trigger the Roarer"
+  },
+  {
+    "id": "item-trifold-ballistic-hinge",
+    "title": "Trifold Ballistic Hinge",
+    "category": "Equipment and items",
+    "description": "Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it",
+    "aliases": "三轮折向枢 Trifold Ballistic Hinge",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Mechdusa) in Expert or Master. In-game tooltip Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it\nYour straight arrows and bullets turn once when they cross its ring. An armed hinge lasts 12 seconds"
+  },
+  {
+    "id": "item-trinity-protocol",
+    "title": "Trinity Protocol",
+    "category": "Equipment and items",
+    "description": "Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal",
+    "aliases": "三位一体协议 Trinity Protocol",
+    "moves": [],
+    "body": "In-game tooltip Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal\nEach activation advances the shared coordination count and speeds up the other systems"
+  },
+  {
+    "id": "item-triune-spellarm",
+    "title": "Threefold Spellarm",
+    "category": "Equipment and items",
+    "description": "Left click chains three attacks. A skill takes the place of one attack.",
+    "aliases": "三相法腕 Threefold Spellarm",
+    "moves": [],
+    "body": "Current status New drops or use are disabled for this content."
+  },
+  {
+    "id": "item-turret-barrel-part",
+    "title": "Turret Barrel Part",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "炮管零件 Turret Barrel Part",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-twin-blade-rack",
+    "title": "Twin-Blade Calibration Rack",
+    "category": "Equipment and items",
+    "description": "Works as an anvil. Right-click the rack to tap both blades and hear them ring",
+    "aliases": "双刃校准架 Twin-Blade Calibration Rack",
+    "moves": [],
+    "body": "In-game tooltip Works as an anvil. Right-click the rack to tap both blades and hear them ring"
+  },
+  {
+    "id": "item-twin-control-terminal",
+    "title": "Twin Control Terminal",
+    "category": "Equipment and items",
+    "description": "Summons Lens-A and Lens-D in one pet slot",
+    "aliases": "双子控制终端 Twin Control Terminal",
+    "moves": [],
+    "body": "In-game tooltip Summons Lens-A and Lens-D in one pet slot\nThe twins attack enemies you engage and inherit the damage class of your held weapon\n“Control targets updated. Lens-A, Lens-D, follow.”"
+  },
+  {
+    "id": "item-twin-lens-bench",
+    "title": "Twin-Lens Calibration Bench",
+    "category": "Equipment and items",
+    "description": "Both lenses sweep on their own and light the room. Right-click the bench for a cross-scan",
+    "aliases": "双镜校验台 Twin-Lens Calibration Bench",
+    "moves": [],
+    "body": "In-game tooltip Both lenses sweep on their own and light the room. Right-click the bench for a cross-scan"
+  },
+  {
+    "id": "item-twin-lens-gimbal",
+    "title": "Twin-Lens Gimbal",
+    "category": "Equipment and items",
+    "description": "7% increased attack speed and +5% critical strike chance",
+    "aliases": "双镜云台 Twin-Lens Gimbal",
+    "moves": [],
+    "body": "Obtaining Obtain it by defeating Sample 18 · The Twins. In-game tooltip 7% increased attack speed and +5% critical strike chance"
+  },
+  {
+    "id": "item-twin-lens-medal",
+    "title": "Twin Lens Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates the defeat of Sample No. 18, Lens-A and Lens-D",
+    "aliases": "双子魔眼奖章 Twin Lens Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates the defeat of Sample No. 18, Lens-A and Lens-D\nHang on a background wall to display"
+  },
+  {
+    "id": "item-twin-lens-rangefinder",
+    "title": "Dorothy's Twin-Lens Rangefinder",
+    "category": "Equipment and items",
+    "description": "Left-click two tiles to measure the horizontal, vertical and straight-line distances",
+    "aliases": "桃乐丝的双镜测距仪 Dorothy's Twin-Lens Rangefinder",
+    "moves": [],
+    "body": "In-game tooltip Left-click two tiles to measure the horizontal, vertical and straight-line distances\nA green light marks the first tile. Right-click to cancel the measurement"
+  },
+  {
+    "id": "item-twin-lens-synchronizer",
+    "title": "Twin-Lens Synchronizer",
+    "category": "Equipment and items",
+    "description": "10% increased attack speed and +8% critical strike chance",
+    "aliases": "双镜同调仪 Twin-Lens Synchronizer",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Twin Lens) in Expert or Master. In-game tooltip 10% increased attack speed and +8% critical strike chance\nAlternate combat classes against the same enemy to call in crossfire from Lens-A and Lens-D\nEach beam deals 40% of the triggering hit's damage"
+  },
+  {
+    "id": "item-twin-lens-trophy",
+    "title": "Twin Lens Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "双子魔眼奖杯 Twin Lens Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-twin-lens-victory-bag",
+    "title": "Treasure Bag (Twin Lens)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "双子魔眼 18 号宝藏袋 Treasure Bag (Twin Lens)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Sample 18 · The Twins in Expert or Master."
+  },
+  {
+    "id": "item-twin-ward-mask",
+    "title": "Twin Ward Mask",
+    "category": "Equipment and items",
+    "description": "Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible.",
+    "aliases": "双宿守灵面具 Twin Ward Mask",
+    "moves": [],
+    "body": "Obtaining After all three mechanical bosses, use 12 Hallowed Bars and 5 each of Souls of Might, Sight and Fright at a Mythril or Orichalcum Anvil. In-game tooltip Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible."
+  },
+  {
+    "id": "item-undead-drill-book",
+    "title": "Manual of the Dead",
+    "category": "Equipment and items",
+    "description": "Left click to place a grimoire that claims all sentry slots",
+    "aliases": "亡军操演书 Manual of the Dead",
+    "moves": [],
+    "body": "Obtaining Guaranteed from Treasure Bag (Dark Mage) in Expert or Master. In-game tooltip Left click to place a grimoire that claims all sentry slots\nHold right click and move to record up to 4 seconds, then release to send a knight along your route\nCharges repeat every 2.5 seconds or after the knight finishes a longer route\nPlacing another sentry dismisses the grimoire\nYour maximum sentry slots strengthen the charge. The knight changes at two and three slots"
+  },
+  {
+    "id": "item-universal-lure-emitter",
+    "title": "Universal Lure Pulse Emitter",
+    "category": "Equipment and items",
+    "description": "Right-click to switch target: Lifeform #18 / Lifeform #91 / Creation #99",
+    "aliases": "万能诱饵脉冲发射器 Universal Lure Pulse Emitter",
+    "moves": [],
+    "body": "In-game tooltip Right-click to switch target: Lifeform #18 / Lifeform #91 / Creation #99\nLeft-click at night to send a lure pulse and summon the selected target\nNot consumable"
+  },
+  {
+    "id": "item-unreturning-silk",
+    "title": "Unreturning Silk",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "无归祭绸 Unreturning Silk",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-vanilla-twins-medal",
+    "title": "The Twins Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating The Twins",
+    "aliases": "原版双子魔眼奖章 The Twins Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating The Twins\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-voice-envoy-summon",
+    "title": "Echo Fuse",
+    "category": "Equipment and items",
+    "description": "Ring it to summon Envoy #1, the Shape of Voices",
+    "aliases": "回声引信 Echo Fuse",
+    "moves": [],
+    "body": "Obtaining At an anvil: 3 Amethysts and 1 Fallen Star. It can be used again. In-game tooltip Ring it to summon Envoy #1, the Shape of Voices"
+  },
+  {
+    "id": "item-voice-treasure-bag",
+    "title": "Treasure Bag (Shape of Voices)",
+    "category": "Equipment and items",
+    "description": "<right> to open",
+    "aliases": "声之形宝藏袋 Treasure Bag (Shape of Voices)",
+    "moves": [],
+    "body": "In-game tooltip <right> to open"
+  },
+  {
+    "id": "item-vortex-ballistics-terminal",
+    "title": "Vortex Ballistics Terminal",
+    "category": "Equipment and items",
+    "description": "Retains Omni-Ballistic Core's effects and raises bullet and arrow armor penetration to 16",
+    "aliases": "星旋弹道终端 Vortex Ballistics Terminal",
+    "moves": [],
+    "body": "In-game tooltip Retains Omni-Ballistic Core's effects and raises bullet and arrow armor penetration to 16\nEvery eighth ranged shot using ammo fires a homing Vortex round"
+  },
+  {
+    "id": "item-vortex-flame-regulator",
+    "title": "Vortex Flame Regulator",
+    "category": "Equipment and items",
+    "description": "8% increased ranged damage",
+    "aliases": "星旋稳焰阀 Vortex Flame Regulator",
+    "moves": [],
+    "body": "Obtaining After defeating all four Celestial Pillars in the world, use Cinder Pressure Valve, 6 Hallowed Bars, and 12 Vortex Fragments at an Ancient Manipulator. In-game tooltip 8% increased ranged damage\nContinuous flame streams reach 30% farther"
+  },
+  {
+    "id": "item-vortex-flux-core",
+    "title": "Vortex Flux Core",
+    "category": "Equipment and items",
+    "description": "Refines into 3 Vortex Fragments at the Ancient Manipulator",
+    "aliases": "星旋流核 Vortex Flux Core",
+    "moves": [],
+    "body": "In-game tooltip Refines into 3 Vortex Fragments at the Ancient Manipulator"
+  },
+  {
+    "id": "item-vortex-inductor",
+    "title": "Vortex Call",
+    "category": "Equipment and items",
+    "description": "Become invisible for 3 seconds every 12 seconds",
+    "aliases": "星旋之呼唤 Vortex Call",
+    "moves": [],
+    "body": "Obtaining Open the Treasure Bag (Vortex Pillar) in Expert or Master. In-game tooltip Become invisible for 3 seconds every 12 seconds\nRanged damage is increased by 10% while invisible\nNegate the first damage you take while invisible, ending this invisibility\nWorks in Expert and Master worlds"
+  },
+  {
+    "id": "item-vortex-pillar-medal",
+    "title": "Vortex Pillar Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Vortex Pillar",
+    "aliases": "星旋柱奖章 Vortex Pillar Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Vortex Pillar\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-vortex-pillar-trophy",
+    "title": "Vortex Pillar Trophy",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星旋柱奖杯 Vortex Pillar Trophy",
+    "moves": [],
+    "body": ""
+  },
+  {
+    "id": "item-vortex-pillar-victory-bag",
+    "title": "Treasure Bag (Vortex Pillar)",
+    "category": "Equipment and items",
+    "description": "",
+    "aliases": "星旋柱宝藏袋 Treasure Bag (Vortex Pillar)",
+    "moves": [],
+    "body": "Obtaining Awarded for defeating Vortex Pillar in Expert or Master."
+  },
+  {
+    "id": "item-votive-bell",
+    "title": "Votive Bell",
+    "category": "Equipment and items",
+    "description": "14 defense and 4 life regeneration per second",
+    "aliases": "祈愿铃 Votive Bell",
+    "moves": [],
+    "body": "In-game tooltip 14 defense and 4 life regeneration per second\nHalves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds\n12-second chime cooldown"
+  },
+  {
+    "id": "item-votive-silk",
+    "title": "Heavenborn Silk",
+    "category": "Equipment and items",
+    "description": "Gold thread catches the light along the crimson hem",
+    "aliases": "天诞神绢 Heavenborn Silk",
+    "moves": [],
+    "body": "In-game tooltip Gold thread catches the light along the crimson hem"
+  },
+  {
+    "id": "item-wailer",
+    "title": "Wailer",
+    "category": "Equipment and items",
+    "description": "Taking damage grants protection for one hit",
+    "aliases": "哀嚎者 Wailer",
+    "moves": [],
+    "body": "In-game tooltip Taking damage grants protection for one hit\nYour next hit deals only 1 damage to you and consumes the protection\nProtection cannot recharge for 8 seconds after being spent"
+  },
+  {
+    "id": "item-wall-of-flesh-medal",
+    "title": "Wall of Flesh Medal",
+    "category": "Equipment and items",
+    "description": "Commemorates defeating Wall of Flesh",
+    "aliases": "血肉墙奖章 Wall of Flesh Medal",
+    "moves": [],
+    "body": "In-game tooltip Commemorates defeating Wall of Flesh\nCan be hung on a background wall for display"
+  },
+  {
+    "id": "item-watchful-tripod",
+    "title": "Watchful Tripod",
+    "category": "Equipment and items",
+    "description": "Increases your sentry capacity by 1.",
+    "aliases": "醒目炮架 Watchful Tripod",
+    "moves": [],
+    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1"
+  },
+  {
+    "id": "item-water-pavilion-decor",
+    "title": "Temizuya Purification Pavilion",
+    "category": "Equipment and items",
+    "description": "A removable scenic decoration; does not block movement",
+    "aliases": "手水舍 Temizuya Purification Pavilion",
+    "moves": [],
+    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+  },
+  {
+    "id": "item-wayward-starlock",
+    "title": "Wayward Starlock",
+    "category": "Equipment and items",
+    "description": "Counts as melee and ranged for dual-class accessory effects",
+    "aliases": "失准的巡星铳 Wayward Starlock",
+    "moves": [],
+    "body": "In-game tooltip Counts as melee and ranged for dual-class accessory effects\nLeft click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial\nRight click to fire a small burning meteorite without consuming ammo, even during a slash\nAfter three shots, a violet warning signals a stronger shot that steers itself\nThe wayward shot turns toward a nearby enemy or veers to one side\nThe dial resets after four seconds without firing"
+  },
+  {
+    "id": "item-windseeker-staff",
+    "title": "Windseeker Staff",
+    "category": "Equipment and items",
+    "description": "Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark.",
+    "aliases": "逐风灵杖 Windseeker Staff",
+    "moves": [],
+    "body": "Obtaining In Hardmode, at a Mythril or Orichalcum Anvil: 10 Souls of Light, 6 Souls of Flight, and 12 Crystal Shards. In-game tooltip Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark."
+  },
+  {
+    "id": "item-wishbell-cord",
+    "title": "Wishbell Cord",
+    "category": "Equipment and items",
+    "description": "5 summon tag damage",
+    "aliases": "结愿铃绳 Wishbell Cord",
+    "moves": [],
+    "body": "Obtaining In Hardmode, use 3 Old Wish Cord, 2 cracked bell fragments, 8 condensed souls and 6 Souls of Light at a Mythril or Orichalcum Anvil. In-game tooltip 5 summon tag damage\nYour summons will focus targets you strike"
+  },
+  {
+    "id": "item-wish-plaque",
+    "title": "Wish Plaque",
+    "category": "Equipment and items",
+    "description": "After 10 hits, reduces the next incoming damage by 20%",
+    "aliases": "结愿绘马 Wish Plaque",
+    "moves": [],
+    "body": "In-game tooltip After 10 hits, reduces the next incoming damage by 20%\nHits build charge at most once every third of a second\n15 second cooldown after activation; unequipping clears charge"
+  },
+  {
+    "id": "item-wisp-bottle",
+    "title": "Wisp Bottle",
+    "category": "Equipment and items",
+    "description": "Increases movement speed by 5%",
+    "aliases": "游魂瓶 Wisp Bottle",
+    "moves": [],
+    "body": "In-game tooltip Increases movement speed by 5%\nLeaves tiny wisps while moving"
+  },
+  {
+    "id": "item-wolf-head-maul",
+    "title": "Wolf Head Maul",
+    "category": "Equipment and items",
+    "description": "Counts as both a melee and ranged weapon",
+    "aliases": "狼头锤 Wolf Head Maul",
+    "moves": [],
+    "body": "In-game tooltip Counts as both a melee and ranged weapon\nLeft click  Slam the ground for 3× damage and send out two waves for 2× damage\nRight click  Hold to charge, then release to throw the chained head. It can force bosses back\nAttacks shatter tombstones"
+  },
+  {
+    "id": "item-world-eaters-iris",
+    "title": "World-Eater's Iris",
+    "category": "Equipment and items",
+    "description": "Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses",
+    "aliases": "噬界之瞳 World-Eater's Iris",
+    "moves": [],
+    "body": "In-game tooltip Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses\nThe eye assimilates 50% faster and restores 15% maximum life when fully assimilated\nWithin 3 tiles of solid terrain or an enemy, gain 8% damage and another 8% melee damage"
+  },
+  {
+    "id": "item-xi-craxis-electric-module",
+    "title": "Xi Craxis's Electric Module",
+    "category": "Equipment and items",
+    "description": "Opens a dedicated weapon slot in your inventory while equipped",
+    "aliases": "熙克莱曦斯的电元模块 Xi Craxis's Electric Module",
+    "moves": [],
+    "body": "In-game tooltip Opens a dedicated weapon slot in your inventory while equipped\nThe stored weapon follows you and attacks automatically using its own moves and projectiles\nGains additional summon damage bonuses\nAccepts weapons without a summon damage class"
+  },
+  {
+    "id": "item-xi-craxis-immortal-skeleton",
+    "title": "Xi’Craxis’s Immortal Skeleton",
+    "category": "Equipment and items",
+    "description": "Gain the matching bonus for every class of the held weapon",
+    "aliases": "熙克莱曦斯的不朽之躯 Xi’Craxis’s Immortal Skeleton",
+    "moves": [],
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +8% attack speed   Ranged: +10% bullet damage\nMagic: +8% critical strike chance   Summon: +8 armor penetration"
+  },
+  {
+    "id": "item-xi-craxis-masterwork",
+    "title": "Xi'Craxis's Masterwork",
+    "category": "Equipment and items",
+    "description": "Hold left click to attack. The tool changes after every third stroke",
+    "aliases": "熙克莱曦斯的万象锤 Xi'Craxis's Masterwork",
+    "moves": [],
+    "body": "In-game tooltip Hold left click to attack. The tool changes after every third stroke\nForging Hammer: whirl → uppercut a billet → spinning slam forges it into a star\nRivet Bow: nail volley → chain rivet links the nails → molten rivet detonates the chain\nEngraver: incise → engrave the seal ring → the seal falls\nClockwork Case: release swallows → swallow vortex → they merge into a forge phoenix\nHold right click to swing the hammer into a great cyclone that keeps growing. It strikes 3 times a second and every enemy hit bursts into sparks that hurt nearby enemies\nEvery move deals omni damage"
+  },
+  {
+    "id": "item-xi-craxis-old-god-eye",
+    "title": "Xi’Craxis’s Old God Eye",
+    "category": "Equipment and items",
+    "description": "Gain the matching bonus for every class of the held weapon",
+    "aliases": "熙克莱曦斯的古神之目 Xi’Craxis’s Old God Eye",
+    "moves": [],
+    "body": "In-game tooltip Gain the matching bonus for every class of the held weapon\nMelee: +10% mana regeneration   Ranged: 10% chance to conserve bullets\nMagic: −10% mana cost   Summon: +1 minion slot"
+  },
+  {
+    "id": "equipment-effects",
+    "title": "Equipment effects",
+    "category": "Guides",
+    "description": "",
+    "aliases": "装备效果速查 新增装备 版本 道具效果 配装",
+    "moves": [],
+    "body": "Early accessories See Stariron Badge, Iron Edgeguard, Spirit Lash Clasp, Starwell Ring and Flame Regulator. Mechanical rewards See Array Protocol, Trinity Protocol, Guardian Servo and Arsenal Capacitor. Special controls See Backread Scripture, Martian Gravity Spool, Director Keycard and Living Root Harness. Pillars and Heavenborn See Solar Bloom, Vortex Call, Nebula Plague, Stardust Concord and Radiant Shield of Four Seasons. Flamers and Surge See Remnant Gel, Surge Energy Generation Sequence, Surge Bullet, Surge Arrow and Surge Stake."
+  },
+  {
+    "id": "accessory-catalog",
+    "title": "Accessories by type",
+    "category": "Guides",
+    "description": "All 160 mod accessories, grouped by class and purpose.",
+    "aliases": "饰品分类 accessory class melee true melee ranged magic summon",
+    "moves": [],
+    "body": "How to read it Pick your class first; class-neutral bonuses are under All damage, survival under Defense, and travel under Movement. Within each group, accessories are sorted by the earliest stage you can get them. Each accessory sits in its main group; other uses are listed as tags. True melee only counts blade swings, close hits or the native melee attack itself, not projectiles. Items tagged Expert drop or work only in Expert or Master worlds. Effects are summarized from the in-game tooltip. Melee · General (3) —  Damage, speed and penetration for every melee weapon.  Iron Edgeguard Early game 3% increased melee damage; 8% increased melee attack speed; 4 melee armor penetration — Bone Edgeguard Pre-Hardmode bosses 5% increased melee damage; 12% increased melee attack speed; 7 melee armor penetration — Solar Edgeguard Pillars and Tiandan 8% increased melee damage; 16% increased melee attack speed; 13 melee armor penetration — Melee · True melee (14) —  Only blade swings, close hits or the native melee attack itself count; projectiles do not.  Apprentice’s Wooden Guard Early game +4% melee weapon blade damage — Wayfarer’s Guard Early game +7% melee weapon blade damage — Northern Courage Early game Hit two different enemies with one attack in a native melee form to deal 20% extra damage to those enemies; Your next native melee attack deals 25% more damage; does not stack and is consumed even on a miss; Unequippi… — Dungeon Bone-Riveted Guard Pre-Hardmode bosses +10% melee weapon blade damage — Waxthorn Guard Pre-Hardmode bosses +15% melee weapon blade damage — Honeycell Guard Pre-Hardmode bosses +11% melee weapon blade damage; Blade hits grant 4 defense for 3 seconds Defense Split Calyx Guard Post-Plantera +21% melee weapon blade damage — Crocsteel Lamellar Guard Post-Plantera +15% melee weapon blade damage; Blade hits grant 7 defense for 3 seconds Defense Eclipse Riposte Guard Post-Plantera +19% melee weapon blade damage; Blade hits grant 10 defense for 3 seconds; Taking enemy damage while guarded empowers the next blade hit within 3 seconds with 35% additional damage; 5-second cooldown Defense Oath of Deep Winter Post-Plantera A native melee attack that hits at least two enemies deals 20% bonus damage to them and empowers your next native melee attack by 25%; Grants 8 defense and 10% movement speed in Snow biomes or at the surface during Fr… Defense, Movement Heartbreak Post-Plantera 20% more damage from direct melee attacks, ammo other than bullets and arrows, damaging ailments, sentries, and whips; Each hit you take adds 10 damage to the next one, up to 50 extra damage; Unequipping this accessor… Expert, Whips, Sentries, DoT Sunscored Guard Pillars and Tiandan +28% melee weapon blade damage; Three qualifying blade hits against one enemy make the following hit deal 60% additional blade damage; Qualifying hits must be at least 0.2 seconds apart; marks fade after 4 seconds — Solar Bloom Pillars and Tiandan Every 10 seconds a nonlethal solar flare hurts you and erupts around you; Native melee swings heal you for 10% of the damage they deal; Total healing is limited to the damage dealt by the current flare Expert, Lifesteal Heart of Permafrost Post-Moon Lord A native melee attack that hits at least two enemies deals 20% bonus damage to them and empowers your next native melee attack by 25%; Grants 8 defense and 10% movement speed; hits have a 15% chance to freeze non-boss… Defense, Movement Melee · True-melee guard (5) —  Blade hits grant damage reduction.  Padded Rib Clasp Early game After a blade hit, reduce the next instance of enemy damage within 3 seconds by 15%; 14-second cooldown — Wayfarer’s Rib Clasp Early game After a blade hit, reduce the next instance of enemy damage within 3 seconds by 22%; 13-second cooldown — Bone-Riveted Rib Clasp Pre-Hardmode bosses After a blade hit, reduce the next instance of enemy damage within 3 seconds by 30%; 12-second cooldown — Hell-Riveted Rib Clasp Early Hardmode After a blade hit, reduce the next instance of enemy damage within 3 seconds by 38%; 10-second cooldown — Greenheart Calyx Clasp Post-Plantera After a blade hit, reduce the next instance of enemy damage within 3 seconds by 48%; 8-second cooldown — Melee · Close range (3) —  Bonus damage near terrain or enemies, with extra melee damage.  Gel of True Sight Early Hardmode Within 3 tiles of solid terrain or an enemy, +20% damage; Melee weapons gain a further +20% damage; It sees where the walls are thin. All damage World-Eater's Iris Post-Plantera Stand within 4 tiles of your devouring eye to activate the Gel of True Sight's damage bonuses; The eye assimilates 50% faster and restores 15% maximum life when fully assimilated; Within 3 tiles of solid terrain or an… All damage Omnivore Core Post-Moon Lord When recalled, the devouring eye turns absorbed projectiles into bolts that home in on the nearest enemy; The eye assimilates 50% faster and restores 20% maximum life when fully assimilated; The terrain / enemy damage… All damage Melee · Projectile swap (1) —  Replaces what melee weapons shoot.  Miko's Duster Early Hardmode Replaces shots from native melee forms with a cloud of cherry-blossom petals; The cloud deals 27.5% of weapon damage, and the bloom deals 75% of the cloud's damage; The cloud blossoms at the far end. Each phase can hi… — Ranged · General (2) Reclaimer Capacitor Post-Mechs +8% ranged attack speed while moving horizontally at 4 pixels per tick or faster — Vortex Call Pillars and Tiandan Become invisible for 3 seconds every 12 seconds; Ranged damage is increased by 10% while invisible; Negate the first damage you take while invisible, ending this invisibility Expert, Defense Ranged · Bullets and arrows (6) —  Only bullets from guns and arrows from bows.  Iron Scattershot Tip Early game Increases ranged damage by 3%; Bullets fired by guns can pierce one additional enemy; Each different enemy pierced increases that bullet's subsequent hit damage by 10%, up to 2 stacks — Bursting Arrowhead Early game Increases ranged damage by 3%; Arrows fired by bows can pierce one additional enemy; Each different enemy pierced increases that arrow's subsequent hit damage by 10%, up to 2 stacks — Armorbreaker Core Early Hardmode 6% increased ranged damage; Bullets from guns and arrows from bows pierce 1 more enemy, gaining 10% damage per enemy pierced (up to 2 stacks); Bullets and arrows gain 10 armor penetration — Omni-Ballistic Core Post-Mechs 6% increased ranged damage; Bullets from guns and arrows from bows pierce 1 more enemy, gaining 10% damage per enemy pierced (up to 2 stacks); Bullets and arrows gain 10 armor penetration — Trifold Ballistic Hinge Post-Mechs Place a hinge in open space, aim a second time to set the exit direction, then press again to remove it; Your straight arrows and bullets turn once when they cross its ring. An armed hinge lasts 12 seconds Expert Vortex Ballistics Terminal Post-Moon Lord 6% increased ranged damage; bullets and arrows gain 16 armor penetration; Bullets from guns and arrows from bows pierce 1 more enemy, gaining 10% damage per enemy pierced (up to 2 stacks); 20% chance to conserve ammo — Ranged · Flamethrowers (3) —  Longer continuous flames.  Flame Regulator Early game 3% increased ranged damage; Continuous flame streams reach 15% farther — Cinder Pressure Valve Pre-Hardmode bosses 5% increased ranged damage; Continuous flame streams reach 22% farther — Vortex Flame Regulator Pillars and Tiandan 8% increased ranged damage; Continuous flame streams reach 30% farther — Ranged · Hand cannons (5) —  Cannonball ricochets. Only the highest base bonus applies when stacked.  Field Recoil Spring Early game Handheld cannonballs can bounce once off ground at a shallow angle; 6% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage; Equipping multiple cannon attachments uses the hig… — Tidecut Fin Early game Handheld cannonballs accelerate forward on their first shallow water skip; 8% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage; Equipping multiple cannon attachments uses … — Slag Crucible Pre-Hardmode bosses Handheld cannonballs rebound once from a steep ground impact and leave a burning pool; 10% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage; Equipping multiple cannon atta… — Temple Breach Wedge Post-Plantera Handheld cannonballs ricochet once off a wall and pierce one extra enemy; 14% increased handheld cannon damage. Only the first bounce adds 20% of the shot's starting damage; Equipping multiple cannon attachments uses … — Moonseeker Gyroscope Post-Moon Lord Handheld cannonballs can rebound once from terrain or a shallow water skim toward the nearest visible enemy in their rebound direction; Pierces two extra enemies; 18% increased handheld cannon damage. Only the first b… — Ranged · Projectile swap (1) Miko's Sacred Talisman Early Hardmode Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage; Each shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave;… — Magic · Mana and crits (5) Starwell Ring Early game 3% increased magic damage; 5% increased magic critical strike chance; Magic weapons use 12% less mana — Oculus Starwell Ring Pre-Hardmode bosses 5% increased magic damage; 7% increased magic critical strike chance; Magic weapons use 15% less mana — Soulflame Sachet Pre-Hardmode bosses Increases maximum mana by 20; Increases magic damage by 6%; Below 60% mana, damaging an enemy with magic restores 4 mana, at most once every 0.5 seconds Mana Miko's Heart Early Hardmode A rose-pink heartstone bound with a miko's hair ribbon and hung with little gold bells; Gain a spiritual surge every 8 seconds, each granting 12% magic damage; Surges grant damage only while you hold a pure magic weap… — Nebula Starwell Ring Pillars and Tiandan 8% increased magic damage; 10% increased magic critical strike chance; Magic weapons use 20% less mana — Magic · Damage over time (7) —  Built around damage-over-time and corrosion marks.  Xi Craxis's Temperance Early game Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Dorothy's Grace Early Hardmode Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Guardian's Loyalty Post-Mechs Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Amalgam's Forbearance Post-Plantera Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Heavenborn's Mercy Pillars and Tiandan Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Gori‘xitara's Divinity Pillars and Tiandan Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague — Nebula Plague Pillars and Tiandan Your damage over time is dealt instantly when applied. Every application stacks; Magic hits inflict Nebula Wither for 5 seconds, increasing damage over time taken by 25%; Works in Expert and Master worlds Expert, DoT Summon · Minions (4) Cherry Spirit Knot Pre-Hardmode bosses Increases your maximum number of minions by 1 — Sealed Mist Charm Pre-Hardmode bosses +4% melee damage and +4% summon damage. Increases your max number of minions by 1. Melee Miko's Hairpin Early Hardmode Grants 2 extra minion slots and 2 extra sentry slots while holding a summon weapon, excluding whips; Summons using the extra slots vanish immediately when you stop holding a summon weapon or unequip the hairpin Sentries Stardust Concord Pillars and Tiandan Every pair of identical minions or identical sentries summons a blue stardust copy; Copies take no slots, seek enemies and attack on their own for 15% of the original's damage; Works in Expert and Master worlds Expert Summon · Sentries (10) Watchpost Tripod Early game +1 sentry slot; 5% increased sentry damage — Watchful Tripod Pre-Hardmode bosses +1 sentry slot; 8% increased sentry damage — Cerebral Relay Pre-Hardmode bosses +2 sentry slots; 12% increased sentry damage; Sentry damage bonus rises to 22% against targets at half life or less — Chitin Relay Pre-Hardmode bosses +2 sentry slots; 12% increased sentry damage; Sentry attacks gain 6 armor penetration — Amalgam Mind Relay Early Hardmode +2 sentry slots; 16% increased sentry damage; Sentry damage bonus rises to 31% against targets at half life or less — Amalgam Carapace Relay Early Hardmode +2 sentry slots; 16% increased sentry damage; Sentry attacks gain 10 armor penetration — Living Root Harness Post-Plantera Aim at your sentry and press the hotkey to select it, then aim at the destination and press again; A blue outline shows which sentry the hotkey will select; Point at the floor to deploy the copy just above it Expert Nebula Synapse Pillars and Tiandan +3 sentry slots; 22% increased sentry damage; Sentry damage bonus rises to 42% against targets at half life or less — Stardust Bastion Pillars and Tiandan +3 sentry slots; 22% increased sentry damage; Sentry attacks gain 14 armor penetration — Stardust in a Sphere Pillars and Tiandan +1 sentry slot; 16% increased sentry damage; When the occupied slot count is odd, gain 7% personal weapon damage per occupied slot All damage, Defense Summon · Whips (3) Spirit Lash Clasp Early game 3% increased whip damage; 18% increased whip reach; 9% increased whip attack speed — Amber Lash Clasp Pre-Hardmode bosses 5% increased whip damage; 24% increased whip reach; 12% increased whip attack speed — Stardust Lash Clasp Pillars and Tiandan 8% increased whip damage; 32% increased whip reach; 16% increased whip attack speed — Multi-class · Two classes (7) —  Two classes share each other’s damage bonuses.  Dr. Dorothy's Abhorrent Bowblade Early Hardmode Melee and ranged weapons benefit from both melee and ranged damage bonuses; 10% increased melee and ranged weapon damage; 8% increased critical strike chance — Dr. Dorothy's Eclipse Resonator Early Hardmode Melee and magic weapons benefit from both melee and magic damage bonuses; 10% increased melee and magic damage; Every 3 melee or magic hits release a lunar shockwave at the enemy — Dr. Dorothy's Blue Fluorescent Lure Reagent Early Hardmode Summon and magic weapons benefit from both summon and magic damage bonuses; 10% increased summon and magic damage; After spending mana, this accessory grants 15% damage instead for 5 seconds — Dr. Dorothy's Starwoven Brood Early Hardmode Ranged and summon weapons benefit from both ranged and summon damage bonuses; 10% increased ranged and summon damage; Ranged hits leave a starwoven mark for 4 seconds — Dr. Dorothy's Spiritseed Communicator Early Hardmode Melee and summon weapons benefit from both melee and summon damage bonuses; 10% increased melee and summon damage; Melee or summon hits release a homing soul beside you — Director’s Insignia Post-Mechs +5% melee damage and +5% ranged damage. +4 defense. — Foxfire Knot Post-Plantera +5% magic damage and +5% summon damage. Reduces mana cost by 8%. — Multi-class · Three classes (4) Black Hole Generator Pre-Hardmode bosses 6% increased ranged, magic, and summon damage; Periodically creates a black hole at the nearest enemy; Pulls in nearby non-boss enemies and bends friendly and hostile projectiles — Sigil of War Post-Mechs Melee weapons also benefit from ranged and magic bonuses; ranged and magic weapons also benefit from melee bonuses; Melee weapons deal 20% more damage, ranged and magic weapons 10% more; 8% increased critical strike c… — Sigil of Stars Post-Mechs Summon weapons also benefit from ranged and magic bonuses; ranged and magic weapons also benefit from summon bonuses; Summon weapons deal 20% more damage, ranged and magic weapons 10% more; using mana adds 5% to magic… — Sigil of Spirits Post-Mechs Melee and summon weapons benefit from both melee and summon bonuses and deal 10% more damage; Gain 1 spirit every 8 seconds (up to 3, each fading over 6 seconds); while holding a magic weapon, each grants up to 12% ma… — Multi-class · All four classes (3) Sigil of the Four Symbols Post-Plantera 6.4% increased melee, ranged, magic, and summon damage; 3.2 percentage points of critical strike chance — Grand Sigil of All Laws Post-Moon Lord 8% increased melee, ranged, magic, and summon damage; Switching weapon classes grants the new class 10% more damage for 4 seconds — Xi Craxis's Electric Module Post-Moon Lord Opens a dedicated weapon slot in your inventory while equipped; The stored weapon follows you and attacks automatically using its own moves and projectiles; Gains additional summon damage bonuses Summon Multi-class · Class switching (Dorothy protocols) (6) —  Triggers when you alternate classes on hit.  Twin-Lens Synchronizer Post-Mechs 10% increased attack speed and +8% critical strike chance; Alternate combat classes against the same enemy to call in crossfire from Lens-A and Lens-D; Each beam deals 40% of the triggering hit's damage Expert Array Protocol Post-Mechs Land three hits in alternating damage classes to activate the array; Two classes launch three thruster charges. Three classes fire the array cannon — Heterogeneous Arsenal Post-Mechs Hits with a multiform weapon can deploy an armament from an unused class; The armament uses that class’s bonuses and your held weapon’s base damage — Trinity Protocol Post-Mechs Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal; When one effect activates, the shared counter goes up and the other two charge faster — Overreach Protocol Post-Plantera Twin-lens crossfire, array maneuvers and auxiliary weapons share a counter. It rises whenever any of them activates; Arrays and weapons can operate together. Each crossfire beam deals 60% of the hit that triggered it — Opus Zero Post-Moon Lord Arrays, auxiliary weapons and lenses share coordination. Both lenses and all deployed weapons fire with the array cannon — All damage · Flat (12) Stariron Badge Early game 5% increased damage — Ominous Crown Pre-Hardmode bosses +6.4% damage; Set black mist; the eye on its brow has not closed yet; Cannot be equipped together with Primordial Evil or Requiem of Silence Defense Bondkeeper Omamori Pre-Hardmode bosses 4.8% increased damage; After taking damage, gain Bondkeeper Ward for 3 seconds; The ward reduces incoming damage by 10% and restores 2 life per second Defense Cracked Echo Lens Pre-Hardmode bosses +8 armor penetration and +8% critical strike chance — Gaze of the Weak Early Hardmode +10% damage and +10 armor penetration Expert Arsenal Capacitor Post-Mechs +12% damage and attack speed — Dragon Codex Post-Mechs +0.4% to all damage per active buff or debuff; Opens to a random page when equipped. Turns to a new page every 30 seconds Expert Twin-Lens Gimbal Post-Mechs 7% increased attack speed and +5% critical strike chance — Hundred-Soul Lantern Post-Plantera 6.4% increased damage; Increases armor penetration by 4 — Memorial Petal Brooch Post-Plantera +6% damage and increased life regeneration — Night Parade Bell Post-Plantera +12% damage and +18% movement speed Movement Surge Core Post-Moon Lord 15% increased damage and 12% increased attack speed; Dealing damage marks an enemy for Purge; When the target falls to 15% life or less, the Autonomous Leviathan executes it from above Expert All damage · Conditional and stacking (7) Letter from the Eclipse Post-Mechs Stores up to 400 brightness and grants +0.48% damage per 10 points; Brightness does not fade during an eclipse; At full brightness, grants another +6.4% damage and calls a magic storm on hit — Royal Etiquette Post-Mechs Take 90% less damage from each enemy's first hit; +50% damage to that enemy for the next 3 seconds — Token of Grief Post-Plantera A letter that was never sent, sealed with a rose; Light at your position, including Shine and nearby lights, sets your Brightness (0–300); Emits a faint light that grows on hit and begins fading back after 3 seconds w… — Fourfold Prayer Knot Pillars and Tiandan 14% increased damage and 32% increased movement speed; Damaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying hit; Lighting all four grants 16% additional damag… Expert, Movement Four-Spirit Procession Knot Pillars and Tiandan 9.6% increased damage, 25% increased movement speed, higher jumps and 8 more tiles of safe fall distance; Damaging enemies lights one prayer every 0.3 seconds at most. Prayers fade after 3 seconds without a qualifying… Movement Elegy of Endless Day Post-Moon Lord Stores up to 400 brightness for +0.48% damage per 10 points; keeps at least 150 in combat and never fades during an eclipse; At full brightness, grants another +6.4% damage and calls a magic storm on hit that jumps to… — Contrail Gyroscope Post-Moon Lord Adds 0.75 seconds of wing flight time while unmounted; Increases damage by 10% while rising or falling with wings and no mount Movement All damage · Kill inheritance and boss charge (5) —  Swampdile and chimera line.  Revenge Post-Plantera While equipped, inherit 6% of the base damage and 5% of the defense and knockback resistance of non-boss enemies you kill; Stores the 5 latest kills. Each new kill replaces the oldest record; Records reset when you le… Expert Swampdile's Tear Post-Plantera Builds up power while near an active boss; After 30 seconds, newly fired damaging projectiles are 50% larger; Up to 20% increased damage, 20 defense, and 10% damage reduction Defense Chimeric Ascendant Post-Plantera Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss); Builds up power over 20 seconds near an active boss, gaining up to +20% damage, +20 defe… Defense The Final Chimera Post-Moon Lord Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss); Builds up power over 20 seconds near an active boss, gaining up to +24% damage, +20 defe… Defense Surging Chimera Post-Moon Lord 15% increased damage and 12% increased attack speed; Inherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss); Builds up power over 20 seconds nea… Defense All damage · Follow-up hits (1) Rift-Scale Return Mirror Post-Mechs Enemy hits leave a rift where you were struck for 2.5 seconds; Hit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift; The echo strikes after 0.2 seconds with base damage equal to 50… — Defense · Defense and reduction (6) Molten Shell Carapace Pre-Hardmode bosses +5 defense; 15% less damage from hits behind you — Burrower Clasp Pre-Hardmode bosses 8% increased movement speed and 2 defense Movement Wish Plaque Early Hardmode After 10 hits, reduces the next incoming damage by 20%; Hits build charge at most once every third of a second; 15 second cooldown after activation; unequipping clears charge — Guardian Servo Post-Mechs +14 defense and +7% damage reduction — Votive Bell Pillars and Tiandan 14 defense and 4 life regeneration per second; Halves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds; 12-second chime cooldown — Covenant Kagura Bell Pillars and Tiandan 18 defense, 6 life regeneration per second, and 4.8% increased damage; Reduces your next non-PvP hit of at least 40 damage by 60%, then grants 20 extra life regeneration per second for 4 seconds; 10-second chime coold… All damage Defense · Lifesavers and shields (8) Wailer Pre-Hardmode bosses Taking damage grants protection for one hit; Your next hit deals only 1 damage to you and consumes the protection; Protection cannot recharge for 8 seconds after being spent — The Afflicted Pre-Hardmode bosses Grants immunity to Darkness; Taking damage grants protection that reduces the next hit to 1 damage; it cannot recharge for 8 seconds after being spent; Adds 15% personal light, doubled to 30% while protection is charged — One with many lives Post-Plantera Prevent death and restore full life when you would die; Can trigger once per life; Healing potions restore 50% more life and apply half the Potion Sickness duration — Self Post-Plantera +3% damage; Creates a projection nearby that reappears at a new location every 5 seconds; Usually 10–15 tiles away, closer in confined spaces; only one projection exists Expert, All damage Second Self Post-Plantera +3% damage; Creates a projection nearby that reappears at a new location every 5 seconds; The projection cannot be hit and takes 10% of every hit you take (after defense and damage reduction) All damage Heavenborn Guardian Pillars and Tiandan Grants immunity to knockback, hot blocks and most debuffs; Negates the next direct non-PvP hit every 12 seconds, even a lethal one; Restores half the damage from each of the next three hits over 3 seconds — Prayer of the Eight Million Post-Moon Lord 18 defense, 6 life regeneration per second, 14.4% increased damage and 25% increased movement speed; Immunity to knockback, hot blocks and most debuffs; higher jumps and 8 more tiles of safe fall distance; Negates one… All damage, Movement Indomitable Ark, Gori‘xitara's Design Post-Moon Lord Enter a boss fight to gain immunity to damage, knockback and disabling effects for 18 seconds; When protection ends, gain 1 shield point per 1,000 damage dealt during that time; While equipped, a hit that breaks any s… Expert Defense · Mist form (Shape of Voices line) (6) Roarer Pre-Hardmode bosses When hit, become black mist for up to 5 s: you cannot be hurt, and a huge ring of black mist roars out, damaging nearby enemies; Attack while in the mist to take form early; 75 s cooldown — Great Roar Pre-Hardmode bosses Grants immunity to Silence; Taking damage releases a roar and turns you into black mist for up to 5 seconds (75-second cooldown); In black mist, fly through terrain, take 75% less damage, ignore contact damage, and le… — The Tormented Pre-Hardmode bosses Taking damage releases a roar and turns you into black mist for up to 5 seconds (75-second cooldown); In black mist, fly through terrain, take 75% less damage, ignore contact damage, and left-click to dash and roar; T… — Chorus of Ten Thousand Woes Early Hardmode Taking damage releases a roar and turns you into black mist for up to 5 seconds (75-second cooldown); In black mist, fly through terrain, take 75% less damage, ignore contact damage, and left-click to dash and roar; G… — Primordial Evil Post-Mechs 6.4% increased damage; immunity to Silence, Darkness, hot blocks and lava; Your roar is 20% larger and frightens enemies including bosses for 2 seconds; Taking damage grants protection that reduces the next hit to 1 d… All damage Requiem of Silence Post-Moon Lord 6.4% increased damage; immunity to Silence, Darkness, hot blocks and lava; Your roar is 20% larger and frightens enemies including bosses for 2 seconds; Taking damage grants two charges of protection, each reducing on… All damage Defense · Projectile control (5) The Silencer Pre-Hardmode bosses Envelops you in an 8-tile field of silence; Slows allied and hostile projectiles by 75% within the field; Taking damage disables the field for 66 seconds — Hushforge Early Hardmode Creates an 8-tile silence field that slows all projectiles inside by 75%; it closes for 66 seconds after you take damage; +15% movement speed; moving purely horizontally or vertically builds up to +100% speed in that … Movement Null-Noise Reactor Post-Plantera Creates a 10-tile silence field that slows all projectiles inside by 75%; +15% movement speed; moving purely horizontally or vertically builds up to +100% speed in that direction; Ramming an enemy at full horizontal c… Movement Queen's Star Post-Plantera Unrolls a walkable ice carpet up to 36 tiles in the direction you face; At full extension, a gust bursts from its head and sweeps up and away past its tail; shots it catches freeze, fall and shatter, including friendl… Expert Blacktide Drive Core Post-Moon Lord Creates a 12-tile silence field that slows all projectiles inside by 80%; taking damage halves its radius for 66 seconds; +15% movement speed; moving purely horizontally or vertically builds speed, up to +150% horizon… Movement Defense · Environment (2) Kiln Ward Pre-Hardmode bosses Immunity to burning blocks and the On Fire debuff; Grants 2 seconds of lava protection — Ashstep Seal Pre-Hardmode bosses 8% increased movement speed in the Underworld; Immune to On Fire! — Movement · Speed (2) Thundering Engine Pre-Hardmode bosses 15% increased movement speed; Moving purely horizontally or vertically builds speed along that axis; After 0.75 seconds, movement along that axis is up to 100% faster Expert Wisp Bottle Pre-Hardmode bosses Increases movement speed by 5%; Leaves tiny wisps while moving — Movement · Jumps and flight (3) Cherrywind Knot Pre-Hardmode bosses Increases jump height; Increases safe falling distance by 8 tiles; 6% increased movement speed All damage Ogre Stomp Boots Post-Mechs Jump higher and jump twice more in midair; Passive: Land to send out a shockwave that grows stronger and wider with the fall; Each different double-jump accessory boosts every Ogre jump, even those that grant the same… Expert Tidemoon Dragonwings Post-Plantera Fly for up to 3 seconds and fall slowly — Movement · Movement skills (5) Fogbound Carapace Pre-Hardmode bosses 8 defense and immunity to knockback; Double tap any direction to charge up to 60 tiles; Take 90% less damage during the charge Expert, Defense Director Keycard Post-Mechs Open two linked blue-black portals on solid surfaces; Enter either portal to exit from the other; No placement distance limit. Portals close when unequipped or on death — Martian Gravity Spool Post-Plantera Hold Down while falling to brake and store downward momentum; Release Down to keep your charge, then double-tap one direction to launch against gravity; Recharges on solid ground. Disabled on mounts, hooks, ropes and … Expert Backread Scripture Pillars and Tiandan Walk backwards along the route you just took, including around corners. New obstructions stop the retreat. 12 second cooldown. Expert Vector Return Wings Post-Moon Lord Steer against fast horizontal movement to burst back in midair; Launch speed: 30–38 px/tick. Thrust lasts 0.2 seconds; On the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails — Utility · Exploration and misc (6) QuestFishFilter Early game See the item page. — Survey Lamp Pre-Hardmode bosses Lights up to 12 tiles ahead of you while equipped; +\t\t\t\t\tWorks underwater; solids block the beam — Abyssal Cartograph Pre-Hardmode bosses Reports nearby enemies and the most valuable nearby ore; While equipped, lights up to 16 tiles ahead, underwater and up to the first wall — Golden Seawater Filter Post-Mechs Drinking Bottled Water restores 25 life and returns an empty Bottle; Filtered water does not inflict Potion Sickness; Each Waterlogged stack multiplies running speed by 86%, with no stack limit — Harvest Understudy Mask Post-Plantera During the Pumpkin Moon the whole troupe takes you for its understudy:; Scarecrows, Splinterlings, Hellhounds, Poltergeists, the Headless Horseman and Mourning Wood will not harm you; The Pumpking is not fooled - once… Expert Skyborne Universal Module Post-Moon Lord Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned Expert"
+  },
+  {
+    "id": "weapon-catalog",
+    "title": "Weapons, ammo and armor by type",
+    "category": "Guides",
+    "description": "71 weapons, 20 ammo types and armor, grouped by class and attack style.",
+    "aliases": "武器、弹药与盔甲分类 weapon ammo armor multi-class",
+    "moves": [],
+    "body": "How to read it Each group is sorted by the earliest stage you can get the item. Single-class weapons are split by attack style. Weapons that count as two or more classes are under Multi-class; tags show which class bonuses they use (multiplied). Melee · Swing (4) Echo Foldblade Pre-Hardmode bosses Each swing leaves a stationary echo that cuts again after 0.3 seconds; The echo deals 65% weapon damage Melee Slag Furrow Pre-Hardmode bosses Swings fling a slag cinder forward Melee Riftclaw Blade Pre-Hardmode bosses Hewn from the claws of a corrupted cave beast Melee Skywyrm Expanding Blade Post-Mechs Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground; Hits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground Melee Melee · Thrust (2) Gravel Shortsword Early game Stab twice with a long thrust, then hurl the sword flat and straight; A thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground; Right click to immediately recall the … Melee Dungeon Breaker Pre-Hardmode bosses 8 armor penetration; One unbroken chain: dash in with a thrust, carve a wide crescent sweep and launch the foe skyward,; leap after it for three aerial slashes, then plunge into a ground-shaking impact Melee Melee · Throw (1) Riftskate Barb Post-Moon Lord Throws a piercing barb that rakes enemies with its tether on the way back Melee Ranged · Flamethrowers (3) —  Longer continuous flames.  Gel Torch Early game Hold to spray flames; uses gel; Its pilot flame lights the area; Enemies it burns to death have a 25% chance to return 1-2 gel Ranged Hellfire Torch Pre-Hardmode bosses Hold to spray flames; uses gel; The flame drips molten slag that pools into sticky fire for 2 seconds Ranged Pressurised Flamethrower Early Hardmode Hold to spray flames and build pressure; uses gel; Right click to vent it as a fan-shaped wall of fire that pushes enemies away; More pressure means a longer, stronger wall Ranged Ranged · Cannons (3) —  Cannonball ricochets. Only the highest base bonus applies when stacked.  Ironbound Hand Cannon Early game Fires a low-arc shell that bursts on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box; Standard cannonballs can be crafted at an anvil from stone and iron or lead Ranged Hellstone Mortar Pre-Hardmode bosses Lobs shells over obstacles with a wider blast on impact; Shells drip molten slag in flight that briefly pools and burns on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box Ranged Cloudburst Mortar Post-Moon Lord Launches a shell that splits into 5 explosive fragments on impact or after a short flight; Consumes no ammo Ranged Ranged · Guns (4) Camera No. D Early game Fires a paw rocket at every visible enemy in the photo within 40 tiles; Each enemy can hold up to 4 locks. Each photo fires one replay rocket per prior lock; Hold left-click to take up to 5 photos. Taking 2 or more an… Expert, Ranged Refraction Calibrator Pre-Hardmode bosses Converts bullets into rounds that ricochet once off solid terrain; Ricocheted rounds deal 35% more damage Ranged Sudden FlameBurst Pre-Hardmode bosses Left-click to fire a stalactite spike; Right-click to spray gel and coat enemies in slime, even while firing spikes; Spikes detonate on slimed enemies, dealing area damage Ranged Prism Railcaster Post-Moon Lord Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit; Consumes no ammo Ranged Ranged · Bows (3) Kiln Repeater Pre-Hardmode bosses Fires arrows from a cooled furnace frame Ranged Riftback Bow Pre-Hardmode bosses A sturdy bow strung between rock scutes Ranged Skywyrm Echo Bow Post-Mechs Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself; The Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst; A quick shot also fires … Ranged Ranged · Thrown (3) Surge Bottle Post-Mechs Throw to shatter on terrain or enemies. A lightning column rises half a second later Ranged Endless Surge Bottle Post-Mechs A reusable Surge Bottle that releases a lightning column half a second after shattering Ranged Bottled Acid Post-Plantera Shatters when thrown, dealing a single burst of damage without leaving a pool. Ranged Magic weapons (10) Soul Guide Lantern Early game Releases soul flames that gently seek nearby enemies Magic Echo Bell Early game Releases a short-range sound wave that pierces up to 3 enemies Magic Moonweb Shuttle Pre-Hardmode bosses Pin silk to a wall to draw a damaging thread from the casting point; Threads last 1.2 seconds. Up to two shuttles or threads at once Magic Fogshard Staff Pre-Hardmode bosses Fires a shard that pierces up to two enemies Magic Soul Ferry Lantern Early Hardmode Releases three seeking flames after a brief pause; Up to two waiting soul lanterns at once Magic Folding Fan Early Hardmode Left-click unfolds a cherry-blossom screen and throws fan ribs that stick in enemies; right-click folds the fan, yanking the ribs back and lifting enemies with 3+ ribs in a petal whirlwind Magic Kagura Bell Early Hardmode Left-click to fling three small bells; costs 8 mana; Bells hang on enemies as Echoes, up to 3 stacks, fading after 4 seconds; Right-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels Magic Mana-Addled Dragon Queen · Wassenaga Post-Plantera Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both; Bolts ignore immunity frames but each deals at most 3 hits; Mana Addiction: a bolt hit drinks one mana potion fro… Magic True Qiankun Post-Moon Lord Hold left click for Heaven's Radiance, a piercing white-gold beam; Hold right click for Earth's Abyss, twin spirals of violet energy; At full charge, switch attack buttons to unleash Heaven and Earth United Magic Tide Eye Scepter Post-Moon Lord Casts an eye that homes after a short delay and inflicts Shadowflame; On hit, the eyes around the impact fire piercing lances from three sides Magic Summon · Minions (6) Cherrybinding Branch Early game Summons a cherry spirit that raises thorns beneath enemies Summon Echo Chime Pre-Hardmode bosses Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more. Summon Windseeker Staff Early Hardmode Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark. Summon Twin Ward Mask Post-Mechs Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible. Summon Returning Vow Lantern Post-Plantera Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread; The blade turns back soon after striking and can hit again on the way back Summon Moonwatch Lantern Post-Moon Lord Summons a moonwatch spirit that flies in close to its target; It fires a crescent, a half moon and a full moon bolt, each stronger than the last Summon Summon · Sentries (1) Manual of the Dead Pillars and Tiandan Left click to place a grimoire that claims all sentry slots; Hold right click and move to record up to 4 seconds, then release to send a knight along your route; Charges repeat every 2.5 seconds or after the knight fi… Expert, Summon Summon · Whips (1) Wishbell Cord Early Hardmode 5 summon tag damage; Your summons will focus targets you strike Summon Multi-class · Melee + Ranged (8) —  Uses both class bonuses, multiplied.  Rainbow Catblade Mini Early game Swings a tiny blade and launches a bouncing rainbow kitten; Right-click to hiss and drive enemies away Melee, Ranged CarapaceCleaver Early game See the item page. Melee, Ranged Wolf Head Maul Pre-Hardmode bosses Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Wayward Starlock Early Hardmode Counts as melee and ranged for dual-class accessory effects; Left click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial; Right click to fire a small burning … Melee, Ranged FrostwoolMaul Early Hardmode See the item page. Melee, Ranged ReboundLauncher Early Hardmode See the item page. Melee, Ranged Containment Scattergun Post-Mechs Fires three hard-light pulses in a spread, no ammo needed; Three pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit; When the pod breaks, the burst uses twice the strongest stored … Melee, Ranged Great Chasm Maul Post-Plantera Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Multi-class · Melee + Magic (3) Wickbrand Early game See the item page. Melee, Magic HourglassSaber Early Hardmode See the item page. Melee, Magic Moon Bloom Post-Moon Lord Counts as both a melee and a magic weapon; Left click  Finish a four-stage combo to gain an imprint Melee, Magic Multi-class · Melee + Summon (2) Flowing Gauntlet Pre-Hardmode bosses Counts as both a melee and a summon weapon; Left click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen; Right click  Spend a boss's full Black Mist for an 8x sonic blast, even… Melee, Summon Fogthread Sickle Pre-Hardmode bosses A flowing four-step combo: down cut, rising cut, spin, sweep; All four swings have triple the blade reach and hit width; The final sweep reaps up to 3 souls that fight for 4 seconds Melee, Summon Multi-class · Ranged + Magic (8) SurveyRepeater Early game See the item page. Ranged, Magic Nitrofire Pre-Hardmode bosses Counts as both a magic and a ranged weapon; Hold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors; Hold right click  Spend mana for stronger flames and better meteor odds, eve… Ranged, Magic GlassEchoStaff Early Hardmode See the item page. Ranged, Magic RainfinScepter Early Hardmode See the item page. Ranged, Magic Dragon's Breath · Sinking Sundial Post-Plantera Counts as both a magic and a ranged weapon; Hold left click to spray sunset flames; uses gel; After 2 seconds the flame coils up into an S and a dragon's head grows from its tip Ranged, Magic Raging Dragon King · Wassezzak Post-Plantera Counts as both a ranged and a magic weapon; uses gel; A dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it; When full, dragon wings unfold (+25% magic / ranged damage, +60% movement, wing… Ranged, Magic True Dracula Terminator Post-Plantera Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded; Each loaded stake boosts the whole volley by 5%. Loading also increases flight speed; Only the first load spends your curre… Expert, Ranged, Magic Threefold Spellarm Post-Moon Lord Left click chains three attacks. A skill takes the place of one attack.; Hold left click to keep Hollowfrost spinning.; Press and hold left click during the lightning flurry to charge the remaining thrusts into one. Ranged, Magic Multi-class · Ranged + Summon (1) Screech Cannon Post-Mechs See the item page. Ranged, Summon Multi-class · Magic + Summon (6) SporecapStaff Early game See the item page. Magic, Summon Infernal Alchemy Furnace Pre-Hardmode bosses Casts fire seeds that can strike enemies or fuel your own furnace; Right click to place your only furnace, using one sentry slot; Three seeds ignite the furnace for 15 seconds, firing one explosive pill per second at … Magic, Summon Maiden's Egg Cannon Early Hardmode Counts as both a summon and a magic weapon; Left click  Spend all mana on a sentry with a landing blast and auto-fire; More mana loads stronger shells Magic, Summon EchowingChime Early Hardmode See the item page. Magic, Summon Foxfire Bell Post-Plantera Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five; Aim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.; … Magic, Summon Defilement Post-Plantera Counts as both a magic and a summon weapon; Keeps calling down the boulder that crushed Koi onto your cursor; it shatters into shards where it lands; After 4 seconds of casting without a break you weep blood: Magic, Summon Multi-class · Three-class weapons (1) Spine of Teloma'mu Post-Plantera Melee / ranged / magic weapon; The spine grows from your back while held. Hold attack to charge; only its light rises; A three-stage hunt: Nail, Bind, Execute Melee, Ranged, Magic Multi-class · Four-class weapons (1) Xi'Craxis's Masterwork Post-Mechs Hold left click to attack. The tool changes after every third stroke; Forging Hammer: whirl → uppercut a billet → spinning slam forges it into a star; Rivet Bow: nail volley → chain rivet links the nails → molten rive… Melee, Ranged, Magic, Summon Ammo · Cannonballs (7) Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.25× damage in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Sakura Cannonball Box Post-Mechs Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; A direct hit releases 10 petals, each dealing 4% of the impa… — Surge Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.5× damage with a 128-pixel blast in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Surge Sakura Cannonball Box Post-Mechs Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks ene… — Endless Standard Cannonball Box Post-Mechs Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus — Surge Cannonball Post-Mechs Loaded Screeching Cannon shots deal 1.5x damage with a 128-pixel blast — Endless Surge Standard Cannonball Box Post-Mechs Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks enemies ba… — Ammo · Surge ammo (6) Surge Bullet Post-Mechs Every 6th hit on the same enemy discharges for an extra 60% of that hit's damage — Endless Surge Bullet Pouch Post-Mechs Supplies unlimited Surge Bullets with the same sixth-hit discharge — Surge Arrow Post-Mechs Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage — Endless Surge Quiver Post-Mechs Supplies unlimited Surge Arrows with the same long-range discharge — Surge Stake Post-Mechs Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy — Endless Surge Stake Bag Post-Mechs Supplies unlimited piercing Surge Stakes with delayed detonations — Ammo · Gel (7) Remnant Gel Early Hardmode Flamethrower ammo, also a crafting material; 15% shorter hit interval, +25% range; Each hit deals another 10% as true damage (ignores defense) — Endless Gel Pump Early Hardmode Provides an endless supply of gel ammo; Flamethrowers: 10% shorter hit interval, +15% range; +15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies — Endless Remnant Gel Early Hardmode Provides endless Remnant Gel ammo; Flamethrowers: 15% shorter hit interval, +25% range; +10% of each hit as true damage; hits stack Remnant Cling, slowing non-boss enemies by 5% per stack (up to 5) — Surge Gel Post-Mechs Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25% — Endless Surge Gel Pump Post-Mechs Supplies unlimited Surge Gel with the same flame pressure wave — Surge Remnant Gel Post-Mechs Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles — Endless Surge Remnant Gel Pump Post-Mechs Supplies unlimited Surge Remnant Gel with the same scorching arcs — Armor (7) Veiled Festival Mask Early Hardmode A sigh escapes from behind the mask Head Xi’Craxis’s Old God Eye Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% mana regeneration   Ranged: 10% chance to conserve bullets; Magic: −10% mana cost   Summon: +1 minion slot Head Xi’Craxis’s Immortal Skeleton Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +8% attack speed   Ranged: +10% bullet damage; Magic: +8% critical strike chance   Summon: +8 armor penetration Body Xi’Craxis’s Storm Greaves Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% horizontal speed   Ranged: +10% jump and fall speed; Magic: +10% wing speed and flight time   Summon: +10% gravity Legs Fourfold Rite Ribbon Post-Plantera 4.8% increased damage Head Fourfold Rite Kosode Post-Plantera Increases armor penetration by 4 Body Fourfold Rite Hakama Post-Plantera 12% increased movement speed Legs Mounts (1) The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo Post-Plantera Equip in the minecart slot. Both forms carry the full arsenal.; Hold left click to fire the chain gun and right click to fire the cannon.; Exhaust ignites enemies while driving. Reindeer rockets seek enemies automatic… —"
+  }
+];
