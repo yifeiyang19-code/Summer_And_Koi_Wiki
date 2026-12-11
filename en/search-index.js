@@ -26,7 +26,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hold up the camera on the Surface to summon the Envoy #6 · The Mysterious Watcher.",
     "aliases": "观察者的相机 Watcher's Camera",
     "moves": [],
-    "body": "Type Boss summon Consumable No Recipes 5 Iron or Lead Bars By hand 1"
+    "body": "Type Boss summon Consumable No Recipes 5 Iron or Lead Bars By hand 1 Stats Type Other Rarity White"
   },
   {
     "id": "item-watcher-treasure-bag",
@@ -35,7 +35,7 @@ globalThis.wikiSearchIndex = [
     "description": "Each eligible player gets a bag after defeating the Envoy #6 · The Mysterious Watcher in Expert or Master.",
     "aliases": "神秘观察者宝藏袋 Mysterious Watcher Treasure Bag",
     "moves": [],
-    "body": "Type Treasure bag Bag contents Rainbow Catblade Mini 1 100% Unruly Cowlick 3–5 100% Fallen Star 1–2 100% Gel 10–16 100% Camera No. D 1 100% Mysterious Watcher Medal 1 100%"
+    "body": "Type Treasure bag Bag contents Rainbow Catblade Mini 1 100% Unruly Cowlick 3–5 100% Fallen Star 1–2 100% Gel 10–16 100% Camera No. D 1 100% Mysterious Watcher Medal 1 100% Stats Type Other Rarity Expert (rainbow) Obtained from The Mysterious Watcher Drop or reward"
   },
   {
     "id": "item-rainbow-cat-mini",
@@ -62,7 +62,7 @@ globalThis.wikiSearchIndex = [
     "description": "Crafting material for a Cloud in a Bottle or a Lunar Hook.",
     "aliases": "无羁呆毛 Unruly Cowlick",
     "moves": [],
-    "body": "Obtaining Obtain 3–5 from the Envoy #6 · The Mysterious Watcher or the Mysterious Watcher Treasure Bag. Type Crafting material"
+    "body": "Obtaining Obtain 3–5 from the Envoy #6 · The Mysterious Watcher or the Mysterious Watcher Treasure Bag. Type Crafting material Stats Type Other Rarity Blue Value Sells for 2 sc Obtained from Mysterious Watcher Treasure Bag Treasure bag"
   },
   {
     "id": "item-watcher-medal",
@@ -71,7 +71,7 @@ globalThis.wikiSearchIndex = [
     "description": "Can be displayed on a background wall.",
     "aliases": "神秘观察者奖章 Mysterious Watcher Medal",
     "moves": [],
-    "body": "Obtaining Guaranteed from the Mysterious Watcher Treasure Bag."
+    "body": "Obtaining Guaranteed from the Mysterious Watcher Treasure Bag. Stats Type Other Rarity Orange Obtained from The Mysterious Watcher Drop or reward Mysterious Watcher Treasure Bag Treasure bag"
   },
   {
     "id": "item-watcher-trophy",
@@ -80,7 +80,7 @@ globalThis.wikiSearchIndex = [
     "description": "A gilded figure of the Mysterious Watcher that can be placed on the ground.",
     "aliases": "神秘观察者金像奖杯 Mysterious Watcher Trophy",
     "moves": [],
-    "body": "Obtaining Drops directly from the Envoy #6 · The Mysterious Watcher in Master Mode."
+    "body": "Obtaining Drops directly from the Envoy #6 · The Mysterious Watcher in Master Mode. Stats Type Other Rarity Blue"
   },
   {
     "id": "multi-class-damage",
@@ -1605,7 +1605,7 @@ globalThis.wikiSearchIndex = [
     "description": "Pour to create an acid pool. Use an empty bucket to gather acid.",
     "aliases": "实验室酸液桶 Bucket of Laboratory Acid",
     "moves": [],
-    "body": "In-game tooltip Pour to create an acid pool. Use an empty bucket to gather acid."
+    "body": "In-game tooltip Pour to create an acid pool. Use an empty bucket to gather acid. Stats Type Other Obtained from Lab Pump Batch Drop or reward"
   },
   {
     "id": "item-acid-eel-gill-membrane",
@@ -1614,7 +1614,7 @@ globalThis.wikiSearchIndex = [
     "description": "Its layered folds retain the yellow-green tint of the acid vat.",
     "aliases": "酸鳗鳃膜 Acid Eel Gill Membrane",
     "moves": [],
-    "body": "In-game tooltip Its layered folds retain the yellow-green tint of the acid vat."
+    "body": "In-game tooltip Its layered folds retain the yellow-green tint of the acid vat. Stats Type Other Rarity Light Red Value Sells for 3 sc Obtained from Acid Vat Eel Drop or reward Used to craft Acid Resistance Potion —"
   },
   {
     "id": "item-acid-resistance-potion",
@@ -1623,7 +1623,7 @@ globalThis.wikiSearchIndex = [
     "description": "Halves corrosion buildup and ongoing damage from acid water.",
     "aliases": "耐酸药剂 Acid Resistance Potion",
     "moves": [],
-    "body": "In-game tooltip Halves corrosion buildup and ongoing damage from acid water."
+    "body": "In-game tooltip Halves corrosion buildup and ongoing damage from acid water. Stats Type Other Rarity Blue Value Sells for 5 sc Recipes Bottled Water ×1, Acid Eel Gill Membrane ×1 Bottles —"
   },
   {
     "id": "item-afflicted",
@@ -1650,7 +1650,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of the Amalgamation of Abomination",
     "aliases": "余孽聚合体奖章 Amalgamation of Abomination Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of the Amalgamation of Abomination\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of the Amalgamation of Abomination\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag"
   },
   {
     "id": "item-amalgam-mind-relay",
@@ -1668,7 +1668,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons Envoy #3, The Amalgamation of Abomination",
     "aliases": "融合之种子 Amalgam Seed",
     "moves": [],
-    "body": "Obtaining At a Mythril or Orichalcum Anvil: 25 Gel, 2 Hellstone Bars, 3 Souls of Night, 3 Iron or Lead Bars, 10 Glowing Mushrooms, 3 Souls of Flight, and 10 Bones. Reusable in Hardmode. In-game tooltip Summons Envoy #3, The Amalgamation of Abomination\nNot consumed"
+    "body": "Obtaining At a Mythril or Orichalcum Anvil: 25 Gel, 2 Hellstone Bars, 3 Souls of Night, 3 Iron or Lead Bars, 10 Glowing Mushrooms, 3 Souls of Flight, and 10 Bones. Reusable in Hardmode. In-game tooltip Summons Envoy #3, The Amalgamation of Abomination\nNot consumed Stats Type Other Rarity Light Purple Value Sells for 5 gc Recipes Gel ×25, Hellstone Bar ×2, Soulof Night ×3, Glowing Mushroom ×10, Soulof Flight ×3, Bone ×10, Iron Bar ×3 Mythril Anvil —"
   },
   {
     "id": "item-amalgam-treasure-bag",
@@ -1677,7 +1677,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "余孽聚合体宝藏袋 Treasure Bag (The Amalgamation of Abomination)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating The Amalgamation of Abomination in Expert or Master. In-game tooltip <right> to open"
+    "body": "Obtaining Awarded for defeating The Amalgamation of Abomination in Expert or Master. In-game tooltip <right> to open Stats Type Other Rarity Pink"
   },
   {
     "id": "item-amalgam-trophy",
@@ -1686,7 +1686,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "余孽聚合体奖杯 Amalgamation of Abomination Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-amber-lash-clasp",
@@ -1713,7 +1713,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to drop the ram and strike a glowing maker’s mark.",
     "aliases": "刻印冲床 Maker’s Stamp Press",
     "moves": [],
-    "body": "In-game tooltip Right-click to drop the ram and strike a glowing maker’s mark."
+    "body": "In-game tooltip Right-click to drop the ram and strike a glowing maker’s mark. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-bell-workshop-item",
@@ -1722,7 +1722,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to sound the three bells in succession.",
     "aliases": "听钢共鸣架 Three-Bell Sounding Rack",
     "moves": [],
-    "body": "In-game tooltip Right-click to sound the three bells in succession."
+    "body": "In-game tooltip Right-click to sound the three bells in succession. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-containment-lab-item",
@@ -1731,7 +1731,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to close the shutter and bolt the observation window.",
     "aliases": "隔离锁门机 Isolation Shutter",
     "moves": [],
-    "body": "In-game tooltip Right-click to close the shutter and bolt the observation window."
+    "body": "In-game tooltip Right-click to close the shutter and bolt the observation window. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-edge-workshop-item",
@@ -1740,7 +1740,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to run the gauge along the blade samples. Watch for sparks at each edge.",
     "aliases": "刃样比对仪 Blade Profile Comparator",
     "moves": [],
-    "body": "In-game tooltip Right-click to run the gauge along the blade samples. Watch for sparks at each edge."
+    "body": "In-game tooltip Right-click to run the gauge along the blade samples. Watch for sparks at each edge. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-field-lab-item",
@@ -1749,7 +1749,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to run the recorder. Follow the float and the line on the chart drum.",
     "aliases": "水位记录仪 Water-Level Recorder",
     "moves": [],
-    "body": "In-game tooltip Right-click to run the recorder. Follow the float and the line on the chart drum."
+    "body": "In-game tooltip Right-click to run the recorder. Follow the float and the line on the chart drum. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-fusion-item",
@@ -1758,7 +1758,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to connect the vessels and watch their pulses meet in the middle.",
     "aliases": "双槽融合釜 Twin-Vessel Reactor",
     "moves": [],
-    "body": "In-game tooltip Right-click to connect the vessels and watch their pulses meet in the middle."
+    "body": "In-game tooltip Right-click to connect the vessels and watch their pulses meet in the middle. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-optics-lab-item",
@@ -1767,7 +1767,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to turn the prism and split one beam into three.",
     "aliases": "分光转镜仪 Rotating Prism Bench",
     "moves": [],
-    "body": "In-game tooltip Right-click to turn the prism and split one beam into three."
+    "body": "In-game tooltip Right-click to turn the prism and split one beam into three. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-quench-workshop-item",
@@ -1776,7 +1776,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to lower the hot ring and send ripples across the trough.",
     "aliases": "淬火吊环机 Quenching Hoist",
     "moves": [],
-    "body": "In-game tooltip Right-click to lower the hot ring and send ripples across the trough."
+    "body": "In-game tooltip Right-click to lower the hot ring and send ripples across the trough. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-relay-lab-item",
@@ -1785,7 +1785,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to send a pulse through all three banks of relay contacts.",
     "aliases": "脉冲继电盘 Pulse Relay Panel",
     "moves": [],
-    "body": "In-game tooltip Right-click to send a pulse through all three banks of relay contacts."
+    "body": "In-game tooltip Right-click to send a pulse through all three banks of relay contacts. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-research-item",
@@ -1794,7 +1794,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to bring the red and green lenses onto a single point.",
     "aliases": "双镜追焦仪 Twin-Lens Focuser",
     "moves": [],
-    "body": "In-game tooltip Right-click to bring the red and green lenses onto a single point."
+    "body": "In-game tooltip Right-click to bring the red and green lenses onto a single point. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-spring-workshop-item",
@@ -1803,7 +1803,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to wind the blued spring tight and watch it spring back.",
     "aliases": "游丝绕线机 Hairspring Winder",
     "moves": [],
-    "body": "In-game tooltip Right-click to wind the blued spring tight and watch it spring back."
+    "body": "In-game tooltip Right-click to wind the blued spring tight and watch it spring back. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-archive-apparatus-tracking-lab-item",
@@ -1812,7 +1812,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to send the target racing down the track and back.",
     "aliases": "往复靶车 Reversing Target Trolley",
     "moves": [],
-    "body": "In-game tooltip Right-click to send the target racing down the track and back."
+    "body": "In-game tooltip Right-click to send the target racing down the track and back. Stats Type Other Value Sells for 5 sc"
   },
   {
     "id": "item-armorbreaker-core",
@@ -1848,7 +1848,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of Creation No. 99",
     "aliases": "桃乐丝的机械武器库奖章 Dorothy’s Mechanical Arsenal Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of Creation No. 99\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of Creation No. 99\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Lifeform No. 99 Drop or reward"
   },
   {
     "id": "item-arsenal-trophy",
@@ -1857,7 +1857,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "桃乐丝的机械武器库奖杯 Dorothy’s Mechanical Arsenal Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-arsenal-victory-bag",
@@ -1866,7 +1866,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "桃乐丝的机械武器库宝藏袋 Treasure Bag (Dorothy’s Mechanical Arsenal)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Creation No. 99 · Dorothy’s Arsenal in Expert or Master."
+    "body": "Obtaining Awarded for defeating Creation No. 99 · Dorothy’s Arsenal in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-artisan-archive-chest",
@@ -1875,7 +1875,7 @@ globalThis.wikiSearchIndex = [
     "description": "A single gold notch marks the clasp",
     "aliases": "工匠的刻印匣 Artisan's Marked Coffer",
     "moves": [],
-    "body": "In-game tooltip A single gold notch marks the clasp"
+    "body": "In-game tooltip A single gold notch marks the clasp Stats Type Other Value Sells for 1 sc"
   },
   {
     "id": "item-artisan-survey-compass",
@@ -1884,7 +1884,7 @@ globalThis.wikiSearchIndex = [
     "description": "Teleports you to a random underground survey workshop of Xi’Craxis’s",
     "aliases": "熙克莱曦斯的寻站罗盘 Xi’Craxis’s Survey Compass",
     "moves": [],
-    "body": "In-game tooltip Teleports you to a random underground survey workshop of Xi’Craxis’s"
+    "body": "In-game tooltip Teleports you to a random underground survey workshop of Xi’Craxis’s Stats Type Other Rarity Blue Value Sells for 15 sc Recipes Chain ×2, Fallen Star ×1, Iron Bar ×5 Anvils —"
   },
   {
     "id": "item-backread-scripture",
@@ -1902,7 +1902,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "神乐铃与铃绳 Shrine Bell and Bellpull",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-betsy-medal",
@@ -1911,7 +1911,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Betsy",
     "aliases": "双足翼龙奖章 Betsy Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Betsy\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Betsy\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-black-mist-essence",
@@ -1920,7 +1920,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "黑雾精华 Black Mist Essence",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Orange Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag Treasure Bag (The Tar Digger) Treasure bag The Tar Digger Drop or reward Treasure Bag (Shape of Voices) Treasure bag Used to craft Hushforge Early Hardmode Null-Noise Reactor Post-Plantera Blacktide Drive Core Post-Moon Lord Requiem of Silence Post-Moon Lord Screech Cannon Post-Mechs Maiden's Egg Cannon Early Hardmode Spine of Teloma'mu Post-Plantera Moon Bloom Post-Moon Lord Flowing Gauntlet Pre-Hardmode bosses Nitrofire Pre-Hardmode bosses Sudden FlameBurst Pre-Hardmode bosses Wayward Starlock Early Hardmode"
   },
   {
     "id": "item-blacktide-drive-core",
@@ -1956,7 +1956,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Brain of Cthulhu",
     "aliases": "克苏鲁之脑奖章 Brain of Cthulhu Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Brain of Cthulhu\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Brain of Cthulhu\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-briar-hilt",
@@ -1974,7 +1974,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "裂面 Broken Mask",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Veiled Festival Mask Early Hardmode"
   },
   {
     "id": "item-broken-restraint",
@@ -1983,7 +1983,7 @@ globalThis.wikiSearchIndex = [
     "description": "Still riveted. A little black mist lingers in the break",
     "aliases": "断裂的约束环 Broken Restraint",
     "moves": [],
-    "body": "In-game tooltip Still riveted. A little black mist lingers in the break"
+    "body": "In-game tooltip Still riveted. A little black mist lingers in the break Stats Type Other Rarity Blue Value Sells for 6 sc Obtained from Treasure Bag (The Tar Digger) Treasure bag The Tar Digger Drop or reward Used to craft Hushforge Early Hardmode Null-Noise Reactor Post-Plantera Maiden's Egg Cannon Early Hardmode Flowing Gauntlet Pre-Hardmode bosses Nitrofire Pre-Hardmode bosses Wayward Starlock Early Hardmode"
   },
   {
     "id": "item-bunker-hardlight-core",
@@ -1992,7 +1992,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "硬光核心 Hardlight Core",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 1 sc"
   },
   {
     "id": "item-bunker-monitor-item",
@@ -2001,7 +2001,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click the screen, then choose an area to monitor live on the world map",
     "aliases": "中控监视器 Surveillance Monitor",
     "moves": [],
-    "body": "In-game tooltip Left-click the screen, then choose an area to monitor live on the world map"
+    "body": "In-game tooltip Left-click the screen, then choose an area to monitor live on the world map Stats Type Other"
   },
   {
     "id": "item-bunker-vault",
@@ -2010,7 +2010,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click the upper or lower half to open its 40-slot drawer",
     "aliases": "地堡双层保险箱 Bunker Strongbox",
     "moves": [],
-    "body": "In-game tooltip Right-click the upper or lower half to open its 40-slot drawer"
+    "body": "In-game tooltip Right-click the upper or lower half to open its 40-slot drawer Stats Type Other Value Sells for 1 sc"
   },
   {
     "id": "item-bursting-arrowhead",
@@ -2046,7 +2046,7 @@ globalThis.wikiSearchIndex = [
     "description": "A little blossom rests beneath its facets. Used to craft the Folding Fan",
     "aliases": "樱花宝石 Cherry Blossom Gem",
     "moves": [],
-    "body": "In-game tooltip A little blossom rests beneath its facets. Used to craft the Folding Fan"
+    "body": "In-game tooltip A little blossom rests beneath its facets. Used to craft the Folding Fan Stats Type Other Rarity Blue Value Buy 15 sc Obtained from Bellkeeper Shop or NPC Used to craft Sakura Cannonball Post-Mechs Folding Fan Early Hardmode"
   },
   {
     "id": "item-cherrywind-knot",
@@ -2100,7 +2100,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes",
     "aliases": "净瓶酒 Clear-Vessel Wine",
     "moves": [],
-    "body": "In-game tooltip Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes"
+    "body": "In-game tooltip Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes Stats Type Other Rarity Blue Value Buy 12 sc Obtained from Bellkeeper Shop or NPC"
   },
   {
     "id": "item-commanders-tally",
@@ -2118,7 +2118,7 @@ globalThis.wikiSearchIndex = [
     "description": "Many lingering wishes gathered into one",
     "aliases": "凝魂 Condensed Soul",
     "moves": [],
-    "body": "In-game tooltip Many lingering wishes gathered into one\nCan be broken into 3 Scattered Souls"
+    "body": "In-game tooltip Many lingering wishes gathered into one\nCan be broken into 3 Scattered Souls Stats Type Other Rarity Pink Value Sells for 2 sc Obtained from Shrine spirits Drop or reward Used to craft Returning Vow Lantern Post-Plantera Hundred-Soul Lantern Post-Plantera Wish Plaque Early Hardmode Veiled Festival Mask Early Hardmode Soul Ferry Lantern Early Hardmode Wishbell Cord Early Hardmode"
   },
   {
     "id": "item-containment-director-medal",
@@ -2127,7 +2127,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Containment Director",
     "aliases": "收容主管奖章 Containment Director Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Containment Director\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Containment Director\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-containment-director-trophy",
@@ -2136,7 +2136,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "收容主管奖杯 Containment Director Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-containment-director-victory-bag",
@@ -2145,7 +2145,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "收容主管宝藏袋 Treasure Bag (Containment Director)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Containment Director in Expert or Master."
+    "body": "Obtaining Awarded for defeating Containment Director in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-containment-scattergun",
@@ -2163,7 +2163,7 @@ globalThis.wikiSearchIndex = [
     "description": "Request a containment pod after defeating any mechanical boss in Hardmode. Reusable. Containment rewards include Souls of Sight after the Twins have been defeated.",
     "aliases": "收容信标 Containment Beacon",
     "moves": [],
-    "body": "Obtaining At an anvil: 5 Wire and 1 Hallowed Bar. In-game tooltip Request a containment pod after defeating any mechanical boss in Hardmode. Reusable. Containment rewards include Souls of Sight after the Twins have been defeated."
+    "body": "Obtaining At an anvil: 5 Wire and 1 Hallowed Bar. In-game tooltip Request a containment pod after defeating any mechanical boss in Hardmode. Reusable. Containment rewards include Souls of Sight after the Twins have been defeated. Stats Type Other Use time 30 ticks Rarity Blue Recipes Wire ×5, Hallowed Bar ×1 Anvils —"
   },
   {
     "id": "item-covenant-bell",
@@ -2181,7 +2181,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "裂纹铃片 Cracked Bell Shard",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Echo Chime Pre-Hardmode bosses Echo Bell Early game Wishbell Cord Early Hardmode"
   },
   {
     "id": "item-cracked-echo-lens",
@@ -2208,7 +2208,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Dark Mage",
     "aliases": "黑暗魔法师奖章 Dark Mage Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Dark Mage\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Dark Mage\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-dark-mage-victory-bag",
@@ -2217,7 +2217,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "黑暗魔法师宝藏袋 Treasure Bag (Dark Mage)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Dark Mage in Expert or Master."
+    "body": "Obtaining Awarded for defeating Dark Mage in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-deerclops-medal",
@@ -2226,7 +2226,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Deerclops",
     "aliases": "独眼巨鹿奖章 Deerclops Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Deerclops\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Deerclops\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-defilement",
@@ -2244,7 +2244,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating The Destroyer",
     "aliases": "毁灭者奖章 The Destroyer Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating The Destroyer\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating The Destroyer\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-digger-bag",
@@ -2253,7 +2253,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "宝藏袋（焦油挖掘机） Treasure Bag (The Tar Digger)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Experiment No. 07 · Tar Digger in Expert or Master. In-game tooltip <right> to open"
+    "body": "Obtaining Awarded for defeating Experiment No. 07 · Tar Digger in Expert or Master. In-game tooltip <right> to open Stats Type Other Rarity Blue Obtained from The Tar Digger Drop or reward"
   },
   {
     "id": "item-digger-summon",
@@ -2262,7 +2262,7 @@ globalThis.wikiSearchIndex = [
     "description": "An amber lure core suspended in tar inside a battered steel canister",
     "aliases": "07号诱饵 Bait No. 07",
     "moves": [],
-    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 20 Stone Blocks, 3 Chains. Use within 30 tiles vertically of the local surface. In-game tooltip An amber lure core suspended in tar inside a battered steel canister\nCan be reused to summon the Tar Digger"
+    "body": "Obtaining At an Iron or Lead Anvil: 6 Iron or Lead Bars, 20 Stone Blocks, 3 Chains. Use within 30 tiles vertically of the local surface. In-game tooltip An amber lure core suspended in tar inside a battered steel canister\nCan be reused to summon the Tar Digger Stats Type Other Rarity Blue Value Sells for 20 sc Recipes Stone Block ×20, Chain ×3, Iron Bar ×6 Anvils —"
   },
   {
     "id": "item-director-insignia",
@@ -2298,7 +2298,7 @@ globalThis.wikiSearchIndex = [
     "description": "Teleports you to a random underground lab of Dorothy’s, including the Fusion Laboratory",
     "aliases": "桃乐丝的折径双镜 Dorothy’s Transit Lens",
     "moves": [],
-    "body": "In-game tooltip Teleports you to a random underground lab of Dorothy’s, including the Fusion Laboratory"
+    "body": "In-game tooltip Teleports you to a random underground lab of Dorothy’s, including the Fusion Laboratory Stats Type Other Rarity Blue Value Sells for 15 sc Recipes Glass ×4, Ruby ×1, Emerald ×1, Iron Bar ×5 Anvils —"
   },
   {
     "id": "item-dracula-terminator",
@@ -2325,7 +2325,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Duke Fishron",
     "aliases": "猪龙鱼公爵奖章 Duke Fishron Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Duke Fishron\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Duke Fishron\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-dungeon-bone-hilt",
@@ -2361,7 +2361,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Eater of Worlds",
     "aliases": "世界吞噬怪奖章 Eater of Worlds Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Eater of Worlds\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Eater of Worlds\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-echo-bell",
@@ -2388,7 +2388,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "回声钟乳石 Echo Stalactite",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Orange Obtained from Treasure Bag (Shape of Voices) Treasure bag Used to craft Requiem of Silence Post-Moon Lord Sudden FlameBurst Pre-Hardmode bosses"
   },
   {
     "id": "item-eclipse-dynamo-item",
@@ -2397,7 +2397,7 @@ globalThis.wikiSearchIndex = [
     "description": "Slow-turning brass flywheel. Right-click on the bunker first floor to switch its defenses on or off.",
     "aliases": "日蚀飞轮机 Eclipse Dynamo",
     "moves": [],
-    "body": "In-game tooltip Slow-turning brass flywheel. Right-click on the bunker first floor to switch its defenses on or off."
+    "body": "In-game tooltip Slow-turning brass flywheel. Right-click on the bunker first floor to switch its defenses on or off. Stats Type Other"
   },
   {
     "id": "item-eclipse-hilt",
@@ -2424,7 +2424,7 @@ globalThis.wikiSearchIndex = [
     "description": "Mount on a background wall for warm light",
     "aliases": "日轮壁灯 Sun Seal Sconce",
     "moves": [],
-    "body": "In-game tooltip Mount on a background wall for warm light"
+    "body": "In-game tooltip Mount on a background wall for warm light Stats Type Other"
   },
   {
     "id": "item-eclipse-standard-item",
@@ -2433,7 +2433,7 @@ globalThis.wikiSearchIndex = [
     "description": "Mount on a background wall",
     "aliases": "日蚀垂旗 Eclipse Standard",
     "moves": [],
-    "body": "In-game tooltip Mount on a background wall"
+    "body": "In-game tooltip Mount on a background wall Stats Type Other"
   },
   {
     "id": "item-elegy-of-endless-day",
@@ -2451,7 +2451,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "绘马架 Ema Votive Rack",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-empress-of-light-medal",
@@ -2460,7 +2460,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Empress of Light",
     "aliases": "光之女皇奖章 Empress of Light Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Empress of Light\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Empress of Light\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-endless-cannonball-box",
@@ -2505,7 +2505,7 @@ globalThis.wikiSearchIndex = [
     "description": "An endless supply of stake ammo",
     "aliases": "无限尖桩储物袋 Endless Stake Bag",
     "moves": [],
-    "body": "In-game tooltip An endless supply of stake ammo\nStakes fired with this ammo deal 20% more damage, have 20% more knockback, and pierce one additional enemy"
+    "body": "In-game tooltip An endless supply of stake ammo\nStakes fired with this ammo deal 20% more damage, have 20% more knockback, and pierce one additional enemy Stats Type Other Rarity Yellow Value Sells for 2 gc Recipes Stake ×3996 Crystal Ball —"
   },
   {
     "id": "item-endless-surge-arrow",
@@ -2559,7 +2559,7 @@ globalThis.wikiSearchIndex = [
     "description": "Restores 120 life and 40 after the first nonfatal hit within six seconds. Applies Potion Sickness",
     "aliases": "无限狂涌药水 Endless Surge Healing Potion",
     "moves": [],
-    "body": "In-game tooltip Restores 120 life and 40 after the first nonfatal hit within six seconds. Applies Potion Sickness"
+    "body": "In-game tooltip Restores 120 life and 40 after the first nonfatal hit within six seconds. Applies Potion Sickness Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-mana-potion",
@@ -2568,7 +2568,7 @@ globalThis.wikiSearchIndex = [
     "description": "Restores 160 mana and 40 when casting leaves you below 40 within eight seconds. Applies Mana Sickness",
     "aliases": "无限狂涌魔力药水 Endless Surge Mana Potion",
     "moves": [],
-    "body": "In-game tooltip Restores 160 mana and 40 when casting leaves you below 40 within eight seconds. Applies Mana Sickness"
+    "body": "In-game tooltip Restores 160 mana and 40 when casting leaves you below 40 within eight seconds. Applies Mana Sickness Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-endless-surge-remnant-gel",
@@ -2613,7 +2613,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "不熄灯芯 Eternal Wick",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Spiritfire Lantern — Soul Guide Lantern Early game Soulflame Sachet Pre-Hardmode bosses"
   },
   {
     "id": "item-everscream-medal",
@@ -2622,7 +2622,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Everscream",
     "aliases": "常绿尖叫怪奖章 Everscream Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Everscream\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Everscream\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-everscream-victory-bag",
@@ -2631,7 +2631,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "常绿尖叫怪宝藏袋 Treasure Bag (Everscream)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Everscream in Expert or Master."
+    "body": "Obtaining Awarded for defeating Everscream in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-eye-of-cthulhu-medal",
@@ -2640,7 +2640,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Eye of Cthulhu",
     "aliases": "克苏鲁之眼奖章 Eye of Cthulhu Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Eye of Cthulhu\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Eye of Cthulhu\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-flame-regulator",
@@ -2667,7 +2667,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Flying Dutchman",
     "aliases": "荷兰飞盗船奖章 Flying Dutchman Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Flying Dutchman\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Flying Dutchman\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-flying-dutchman-victory-bag",
@@ -2676,7 +2676,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "荷兰飞盗船宝藏袋 Treasure Bag (Flying Dutchman)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Flying Dutchman in Expert or Master."
+    "body": "Obtaining Awarded for defeating Flying Dutchman in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-fog-mother-medal",
@@ -2685,7 +2685,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Mother of Fog",
     "aliases": "雾之母奖章 Mother of Fog Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Mother of Fog\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Mother of Fog\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-fog-mother-trophy",
@@ -2694,7 +2694,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "雾之母奖杯 Mother of Fog Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-fog-mother-veil",
@@ -2712,7 +2712,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "雾之母宝藏袋 Treasure Bag (Mother of Fog)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Fog Mother in Expert or Master."
+    "body": "Obtaining Awarded for defeating Fog Mother in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-fog-relay",
@@ -2721,7 +2721,7 @@ globalThis.wikiSearchIndex = [
     "description": "Use on solid ground within 6 tiles. Warms up for 1 second, then suppresses fog buffs and possession within 16 tiles for 12 seconds. Recharges in 45 seconds.",
     "aliases": "止雾中继器 Fog Suppression Relay",
     "moves": [],
-    "body": "In-game tooltip Use on solid ground within 6 tiles. Warms up for 1 second, then suppresses fog buffs and possession within 16 tiles for 12 seconds. Recharges in 45 seconds."
+    "body": "In-game tooltip Use on solid ground within 6 tiles. Warms up for 1 second, then suppresses fog buffs and possession within 16 tiles for 12 seconds. Recharges in 45 seconds. Stats Type Other Rarity Pink"
   },
   {
     "id": "item-fog-signal",
@@ -2730,7 +2730,7 @@ globalThis.wikiSearchIndex = [
     "description": "Call the Black Fog Tide early at night before Hardmode, after defeating the Shape of Voices or Tar Digger. Reusable.",
     "aliases": "雾源引火 Fog Wick",
     "moves": [],
-    "body": "Obtaining At a Work Bench: 3 Torches and 1 Fallen Star. In-game tooltip Call the Black Fog Tide early at night before Hardmode, after defeating the Shape of Voices or Tar Digger. Reusable."
+    "body": "Obtaining At a Work Bench: 3 Torches and 1 Fallen Star. In-game tooltip Call the Black Fog Tide early at night before Hardmode, after defeating the Shape of Voices or Tar Digger. Reusable. Stats Type Other Use time 30 ticks Rarity Blue Recipes Torch ×3, Fallen Star ×1 Work Benches —"
   },
   {
     "id": "item-fogthread-sickle",
@@ -2784,7 +2784,7 @@ globalThis.wikiSearchIndex = [
     "description": "+12 defense while held",
     "aliases": "耀丽四时盾 Radiant Shield of Four Seasons",
     "moves": [],
-    "body": "Obtaining Open the Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity). In-game tooltip +12 defense while held\nHold left click to block. Absorbs up to 1,000 damage after defense and damage reduction. Excess damage reaches you.\nFully blocking a hit sends a wave forward that damages and knocks back enemies and intercepts hostile shots.\nRestores 60 shield per second, or 30 while a boss is active."
+    "body": "Obtaining Open the Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity). In-game tooltip +12 defense while held\nHold left click to block. Absorbs up to 1,000 damage after defense and damage reduction. Excess damage reaches you.\nFully blocking a hit sends a wave forward that damages and knocks back enemies and intercepts hostile shots.\nRestores 60 shield per second, or 30 while a boss is active. Stats Type Other Rarity Red Value Sells for 12 gc Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag Recipes Heavenborn Silk ×10, Fragment Solar ×12, Fragment Stardust ×12 Lunar Crafting Station —"
   },
   {
     "id": "item-foxfire-bell",
@@ -2802,7 +2802,7 @@ globalThis.wikiSearchIndex = [
     "description": "Copper straps press the lid against a thick gasket",
     "aliases": "融合实验室的密封样本箱 Sealed Specimen Chest",
     "moves": [],
-    "body": "In-game tooltip Copper straps press the lid against a thick gasket"
+    "body": "In-game tooltip Copper straps press the lid against a thick gasket Stats Type Other Value Sells for 1 sc"
   },
   {
     "id": "item-gaze-of-the-weak",
@@ -2838,7 +2838,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Golem",
     "aliases": "石巨人奖章 Golem Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Golem\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Golem\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-grand-sigil-of-all-laws",
@@ -2892,7 +2892,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "狛犬石像 Komainu Guardian",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-guardian-medal",
@@ -2901,7 +2901,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of Lifeform No. 91",
     "aliases": "桃乐丝的守护者奖章 Dorothy’s Guardian Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of Lifeform No. 91\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of Lifeform No. 91\nHang on a background wall to display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-guardian-servo",
@@ -2919,7 +2919,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "桃乐丝的守护者奖杯 Dorothy’s Guardian Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-guardian-victory-bag",
@@ -2928,7 +2928,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "桃乐丝的守护者宝藏袋 Treasure Bag (Dorothy’s Guardian)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Lifeform No. 91 · Dorothy’s Guardian in Expert or Master."
+    "body": "Obtaining Awarded for defeating Lifeform No. 91 · Dorothy’s Guardian in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-harvest-understudy-mask",
@@ -3009,7 +3009,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "全息透镜片 Holo Lens Shard",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 1 sc"
   },
   {
     "id": "item-honeycell-hilt",
@@ -3036,7 +3036,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click to load yourself and open the world map",
     "aliases": "人间大炮 Human Cannon",
     "moves": [],
-    "body": "Obtaining Guaranteed from Treasure Bag (Flying Dutchman) in Expert or Master. Use Hold the cannon, open the fullscreen map, and choose a landing point in the same world. In-game tooltip Left-click to load yourself and open the world map\nRight-click to aim, scroll to zoom, then left-click to fire"
+    "body": "Obtaining Guaranteed from Treasure Bag (Flying Dutchman) in Expert or Master. Use Hold the cannon, open the fullscreen map, and choose a landing point in the same world. In-game tooltip Left-click to load yourself and open the world map\nRight-click to aim, scroll to zoom, then left-click to fire Stats Type Other Rarity Expert (rainbow) Value Sells for 4 gc Obtained from Treasure Bag (Flying Dutchman) Treasure bag"
   },
   {
     "id": "item-hundred-soul-lantern",
@@ -3063,7 +3063,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Ice Queen",
     "aliases": "冰雪女王奖章 Ice Queen Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Ice Queen\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Ice Queen\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-ice-queen-victory-bag",
@@ -3072,7 +3072,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "冰雪女王宝藏袋 Treasure Bag (Ice Queen)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Ice Queen in Expert or Master."
+    "body": "Obtaining Awarded for defeating Ice Queen in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-imperial-command-seat-item",
@@ -3081,7 +3081,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to sit",
     "aliases": "末代指挥座 Last Sovereign’s Chair",
     "moves": [],
-    "body": "In-game tooltip Right-click to sit"
+    "body": "In-game tooltip Right-click to sit Stats Type Other"
   },
   {
     "id": "item-imperial-seal-press-item",
@@ -3090,7 +3090,7 @@ globalThis.wikiSearchIndex = [
     "description": "Works as a Heavy Work Bench",
     "aliases": "御印压机 Imperial Seal Press",
     "moves": [],
-    "body": "In-game tooltip Works as a Heavy Work Bench"
+    "body": "In-game tooltip Works as a Heavy Work Bench Stats Type Other"
   },
   {
     "id": "item-indomitable-ark",
@@ -3144,7 +3144,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating King Slime",
     "aliases": "史莱姆王奖章 King Slime Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating King Slime\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating King Slime\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-lab-access-key",
@@ -3153,7 +3153,7 @@ globalThis.wikiSearchIndex = [
     "description": "Before victory, use outside the laboratory to open a passage. Use twice in the main hall to challenge. After victory, use twice in the field to challenge or right-click for passage.",
     "aliases": "实验室通行钥匙 Laboratory Access Key",
     "moves": [],
-    "body": "Obtaining Found in a chest in the Fusion Laboratory preparation room. Use it inside the lab to request the fight. In-game tooltip Before victory, use outside the laboratory to open a passage. Use twice in the main hall to challenge. After victory, use twice in the field to challenge or right-click for passage."
+    "body": "Obtaining Found in a chest in the Fusion Laboratory preparation room. Use it inside the lab to request the fight. In-game tooltip Before victory, use outside the laboratory to open a passage. Use twice in the main hall to challenge. After victory, use twice in the field to challenge or right-click for passage. Stats Type Other"
   },
   {
     "id": "item-lab-drone-optical-core",
@@ -3162,7 +3162,7 @@ globalThis.wikiSearchIndex = [
     "description": "A faceted lens core salvaged from a laboratory survey drone.",
     "aliases": "巡检机光芯 Survey Drone Optical Core",
     "moves": [],
-    "body": "In-game tooltip A faceted lens core salvaged from a laboratory survey drone."
+    "body": "In-game tooltip A faceted lens core salvaged from a laboratory survey drone. Stats Type Other Rarity Light Red Value Sells for 5 sc Obtained from Laboratory Survey Drone Drop or reward Used to craft Survey Lamp Pre-Hardmode bosses"
   },
   {
     "id": "item-lab-pump-item",
@@ -3171,7 +3171,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to load empty buckets and collect acid buckets after defeating the Mishmashed Swampdile.",
     "aliases": "实验室酸液泵 Laboratory Acid Pump",
     "moves": [],
-    "body": "In-game tooltip Right-click to load empty buckets and collect acid buckets after defeating the Mishmashed Swampdile."
+    "body": "In-game tooltip Right-click to load empty buckets and collect acid buckets after defeating the Mishmashed Swampdile. Stats Type Other Rarity Orange"
   },
   {
     "id": "item-lab-survey-lamp",
@@ -3198,7 +3198,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of the Sky Leviathan",
     "aliases": "空天利维坦奖章 Sky Leviathan Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of the Sky Leviathan\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of the Sky Leviathan\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from The Autonomous Leviathan Drop or reward Treasure Bag (Autonomous Leviathan) Treasure bag"
   },
   {
     "id": "item-leviathan-signal",
@@ -3207,7 +3207,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons Dorothy's Final Creation: The Autonomous Leviathan",
     "aliases": "利维坦指令信标 Leviathan Command Signal",
     "moves": [],
-    "body": "Obtaining Current test recipe at an Ancient Manipulator: 8 Luminite Bars and 5 each of Souls of Might, Sight and Fright. Use within 30 tiles of the local surface. In-game tooltip Summons Dorothy's Final Creation: The Autonomous Leviathan\nTest item: the real summon condition is not decided yet"
+    "body": "Obtaining Current test recipe at an Ancient Manipulator: 8 Luminite Bars and 5 each of Souls of Might, Sight and Fright. Use within 30 tiles of the local surface. In-game tooltip Summons Dorothy's Final Creation: The Autonomous Leviathan\nTest item: the real summon condition is not decided yet Stats Type Other Rarity Red Value Sells for 10 gc Recipes Lunar Bar ×8, Soulof Might ×5, Soulof Sight ×5, Soulof Fright ×5 Lunar Crafting Station —"
   },
   {
     "id": "item-leviathan-treasure-bag",
@@ -3216,7 +3216,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "宝藏袋（空天利维坦） Treasure Bag (Autonomous Leviathan)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Autonomous Creation · Sky Leviathan in Expert or Master. In-game tooltip <right> to open"
+    "body": "Obtaining Awarded for defeating Autonomous Creation · Sky Leviathan in Expert or Master. In-game tooltip <right> to open Stats Type Other Rarity Expert (rainbow) Obtained from The Autonomous Leviathan Drop or reward"
   },
   {
     "id": "item-leviathan-trophy",
@@ -3225,7 +3225,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "空天利维坦奖杯 Sky Leviathan Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-living-root-harness",
@@ -3252,7 +3252,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Lunatic Cultist",
     "aliases": "拜月教邪教徒奖章 Lunatic Cultist Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Lunatic Cultist\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Lunatic Cultist\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-lunatic-cultist-victory-bag",
@@ -3261,7 +3261,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "拜月教邪教徒宝藏袋 Treasure Bag (Lunatic Cultist)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Lunatic Cultist in Expert or Master."
+    "body": "Obtaining Awarded for defeating Lunatic Cultist in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-maiden-egg-cannon",
@@ -3306,7 +3306,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Martian Saucer",
     "aliases": "火星飞碟奖章 Martian Saucer Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Martian Saucer\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Martian Saucer\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-martian-saucer-victory-bag",
@@ -3315,7 +3315,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "火星飞碟宝藏袋 Treasure Bag (Martian Saucer)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Martian Saucer in Expert or Master."
+    "body": "Obtaining Awarded for defeating Martian Saucer in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-mask-veil",
@@ -3333,7 +3333,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Mechdusa",
     "aliases": "机械美杜莎奖章 Mechdusa Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Mechdusa\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Mechdusa\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-mechdusa-trophy",
@@ -3342,7 +3342,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "机械美杜莎奖杯 Mechdusa Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-mechdusa-victory-bag",
@@ -3351,7 +3351,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "机械美杜莎宝藏袋 Treasure Bag (Mechdusa)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Mechdusa in Expert or Master."
+    "body": "Obtaining Awarded for defeating Mechdusa in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-miko-duster",
@@ -3423,7 +3423,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Moon Lord",
     "aliases": "月亮领主奖章 Moon Lord Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Moon Lord\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Moon Lord\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-moonwatch-lantern",
@@ -3441,7 +3441,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Mourning Wood",
     "aliases": "哀木奖章 Mourning Wood Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Mourning Wood\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Mourning Wood\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-mourning-wood-victory-bag",
@@ -3450,7 +3450,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "哀木宝藏袋 Treasure Bag (Mourning Wood)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Mourning Wood in Expert or Master."
+    "body": "Obtaining Awarded for defeating Mourning Wood in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-mudwall-spurs",
@@ -3468,7 +3468,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Nebula Pillar",
     "aliases": "星云柱奖章 Nebula Pillar Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Nebula Pillar\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Nebula Pillar\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-nebula-pillar-trophy",
@@ -3477,7 +3477,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星云柱奖杯 Nebula Pillar Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-nebula-pillar-victory-bag",
@@ -3486,7 +3486,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星云柱宝藏袋 Treasure Bag (Nebula Pillar)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Nebula Pillar in Expert or Master."
+    "body": "Obtaining Awarded for defeating Nebula Pillar in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-nebula-prism",
@@ -3495,7 +3495,7 @@ globalThis.wikiSearchIndex = [
     "description": "Evolves the Amalgam Mind Relay",
     "aliases": "星云棱晶 Nebula Prism",
     "moves": [],
-    "body": "In-game tooltip Evolves the Amalgam Mind Relay\nCan also be refined into 3 Nebula Fragments"
+    "body": "In-game tooltip Evolves the Amalgam Mind Relay\nCan also be refined into 3 Nebula Fragments Stats Type Other Rarity Red Value Sells for 50 sc Obtained from Celestial Pillar Loot Drop or reward"
   },
   {
     "id": "item-nebula-reservoir",
@@ -3585,7 +3585,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Ogre",
     "aliases": "食人魔奖章 Ogre Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Ogre\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Ogre\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-ogre-victory-bag",
@@ -3594,7 +3594,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "食人魔宝藏袋 Treasure Bag (Ogre)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Ogre in Expert or Master."
+    "body": "Obtaining Awarded for defeating Ogre in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-old-wish-cord",
@@ -3603,7 +3603,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "旧愿绳 Old Wish Cord",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Returning Vow Lantern Post-Plantera Wish Plaque Early Hardmode Wishbell Cord Early Hardmode"
   },
   {
     "id": "item-ominous-crown",
@@ -3648,7 +3648,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "异相残片 Otherphase Fragment",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Pink Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag Used to craft World-Eater's Iris Post-Plantera Dragon's Breath · Sinking Sundial Post-Plantera Remnant Gel Early Hardmode Endless Remnant Gel Early Hardmode Spine of Teloma'mu Post-Plantera Moon Bloom Post-Moon Lord"
   },
   {
     "id": "item-overreach-protocol",
@@ -3684,7 +3684,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Chief of the Night Parade",
     "aliases": "百鬼之首奖章 Chief of the Night Parade Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Chief of the Night Parade\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Chief of the Night Parade\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-parade-chief-trophy",
@@ -3693,7 +3693,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "百鬼之首奖杯 Chief of the Night Parade Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-parade-chief-victory-bag",
@@ -3702,7 +3702,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "百鬼之首宝藏袋 Treasure Bag (Chief of the Night Parade)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Parade Chief in Expert or Master."
+    "body": "Obtaining Awarded for defeating Parade Chief in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-parade-signal",
@@ -3711,7 +3711,7 @@ globalThis.wikiSearchIndex = [
     "description": "Call the Night Parade on any Hardmode night, in the first half of the night. Reusable, once per night.",
     "aliases": "神轿路烛 Procession Candle",
     "moves": [],
-    "body": "Obtaining At a loom: 3 Silk and 1 Fallen Star. In-game tooltip Call the Night Parade on any Hardmode night, in the first half of the night. Reusable, once per night."
+    "body": "Obtaining At a loom: 3 Silk and 1 Fallen Star. In-game tooltip Call the Night Parade on any Hardmode night, in the first half of the night. Reusable, once per night. Stats Type Other Use time 30 ticks Rarity Blue Recipes Silk ×3, Fallen Star ×1 Loom —"
   },
   {
     "id": "item-plantera-medal",
@@ -3720,7 +3720,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Plantera",
     "aliases": "世纪之花奖章 Plantera Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Plantera\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Plantera\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-prayer-of-the-eight-million",
@@ -3765,7 +3765,7 @@ globalThis.wikiSearchIndex = [
     "description": "The flywheel starts turning when placed. Right-click to vent steam or wire a switch to start and stop it",
     "aliases": "双槽脉冲泵 Twin-Chamber Pulse Pump",
     "moves": [],
-    "body": "In-game tooltip The flywheel starts turning when placed. Right-click to vent steam or wire a switch to start and stop it"
+    "body": "In-game tooltip The flywheel starts turning when placed. Right-click to vent steam or wire a switch to start and stop it Stats Type Other Value Sells for 2 sc"
   },
   {
     "id": "item-pumpking-medal",
@@ -3774,7 +3774,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Pumpking",
     "aliases": "南瓜王奖章 Pumpking Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Pumpking\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Pumpking\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-pumpking-victory-bag",
@@ -3783,7 +3783,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "南瓜王宝藏袋 Treasure Bag (Pumpking)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Pumpking in Expert or Master."
+    "body": "Obtaining Awarded for defeating Pumpking in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-queen-bee-medal",
@@ -3792,7 +3792,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Queen Bee",
     "aliases": "蜂王奖章 Queen Bee Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Queen Bee\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Queen Bee\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-queen-slime-medal",
@@ -3801,7 +3801,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Queen Slime",
     "aliases": "史莱姆皇后奖章 Queen Slime Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Queen Slime\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Queen Slime\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-raging-dragon-king",
@@ -3819,7 +3819,7 @@ globalThis.wikiSearchIndex = [
     "description": "Hang on a background wall. Rings and flashes when hit by a shot.",
     "aliases": "壁挂射击靶 Wall-Mounted Range Target",
     "moves": [],
-    "body": "In-game tooltip Hang on a background wall. Rings and flashes when hit by a shot."
+    "body": "In-game tooltip Hang on a background wall. Rings and flashes when hit by a shot. Stats Type Other Recipes Wire ×2, Iron Bar ×4 Work Benches —"
   },
   {
     "id": "item-rapid-bones",
@@ -3855,7 +3855,7 @@ globalThis.wikiSearchIndex = [
     "description": "A red lens and a green one are set into the two clasps",
     "aliases": "桃乐丝的双镜档案箱 Dorothy's Twin-Lens Archive Case",
     "moves": [],
-    "body": "In-game tooltip A red lens and a green one are set into the two clasps"
+    "body": "In-game tooltip A red lens and a green one are set into the two clasps Stats Type Other Value Sells for 1 sc"
   },
   {
     "id": "item-returning-vow-lantern",
@@ -3882,7 +3882,7 @@ globalThis.wikiSearchIndex = [
     "description": "White stone with a glowing pink flower sigil",
     "aliases": "祭祀符印 Ritual Sigil",
     "moves": [],
-    "body": "In-game tooltip White stone with a glowing pink flower sigil"
+    "body": "In-game tooltip White stone with a glowing pink flower sigil Stats Type Other"
   },
   {
     "id": "item-roadworn-hilt",
@@ -3918,7 +3918,7 @@ globalThis.wikiSearchIndex = [
     "description": "Supports bottles, books and other tabletop objects",
     "aliases": "神社供桌 Shrine Offering Table",
     "moves": [],
-    "body": "In-game tooltip Supports bottles, books and other tabletop objects"
+    "body": "In-game tooltip Supports bottles, books and other tabletop objects Stats Type Other"
   },
   {
     "id": "item-sakura-cannonball",
@@ -3936,7 +3936,7 @@ globalThis.wikiSearchIndex = [
     "description": "Petal fragments collected by the Bellkeeper for crafting Sakura Cannonballs",
     "aliases": "樱花碎 Sakura Fragment",
     "moves": [],
-    "body": "In-game tooltip Petal fragments collected by the Bellkeeper for crafting Sakura Cannonballs"
+    "body": "In-game tooltip Petal fragments collected by the Bellkeeper for crafting Sakura Cannonballs Stats Type Other Rarity Blue Value Buy 1 sc Obtained from Bellkeeper Shop or NPC Used to craft Sakura Cannonball Post-Mechs"
   },
   {
     "id": "item-santa-mega-tank6767",
@@ -3954,7 +3954,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Santa-NK1",
     "aliases": "圣诞坦克奖章 Santa-NK1 Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Santa-NK1\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Santa-NK1\nCan be hung on a background wall for display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-santa-nk1-victory-bag",
@@ -3963,7 +3963,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "圣诞坦克宝藏袋 Treasure Bag (Santa-NK1)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Santa-NK1 in Expert or Master."
+    "body": "Obtaining Awarded for defeating Santa-NK1 in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-scattered-soul",
@@ -3972,7 +3972,7 @@ globalThis.wikiSearchIndex = [
     "description": "A faint light still searching for home",
     "aliases": "散魂 Scattered Soul",
     "moves": [],
-    "body": "In-game tooltip A faint light still searching for home"
+    "body": "In-game tooltip A faint light still searching for home Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Cherrywind Knot Pre-Hardmode bosses Soul Glow Jar — Spiritfire Lantern — Wisp Bottle Pre-Hardmode bosses Soul Guide Lantern Early game Echo Bell Early game Cherrybinding Branch Early game Soulflame Sachet Pre-Hardmode bosses Cherry Spirit Knot Pre-Hardmode bosses"
   },
   {
     "id": "item-scrap-circuit",
@@ -3981,7 +3981,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "废弃电路板 Scrap Circuit",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 1 sc"
   },
   {
     "id": "item-screech-cannon",
@@ -4017,7 +4017,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "节段装甲片 Segment Plating",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 1 sc"
   },
   {
     "id": "item-self",
@@ -4044,7 +4044,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of the Shape of Voices",
     "aliases": "声之形奖章 Shape of Voices Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of the Shape of Voices\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of the Shape of Voices\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (Shape of Voices) Treasure bag"
   },
   {
     "id": "item-shape-of-voices-trophy",
@@ -4053,7 +4053,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "声之形奖杯 Shape of Voices Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-shimenawa-decor",
@@ -4062,7 +4062,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "注连绳与纸垂 Shimenawa and Shide",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-shrine-art-wall-item",
@@ -4071,7 +4071,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社绘饰墙 Shrine Art Wall Item",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other"
   },
   {
     "id": "item-shrine-bamboo-large",
@@ -4080,7 +4080,7 @@ globalThis.wikiSearchIndex = [
     "description": "A tall stand of shrine bamboo that sways in the wind. You can walk through it",
     "aliases": "高竹丛 Tall Bamboo Clump",
     "moves": [],
-    "body": "In-game tooltip A tall stand of shrine bamboo that sways in the wind. You can walk through it"
+    "body": "In-game tooltip A tall stand of shrine bamboo that sways in the wind. You can walk through it Stats Type Other Value Sells for 20 sc"
   },
   {
     "id": "item-shrine-bamboo-medium",
@@ -4089,7 +4089,7 @@ globalThis.wikiSearchIndex = [
     "description": "A stand of shrine bamboo that sways in the wind. You can walk through it",
     "aliases": "竹丛 Bamboo Clump",
     "moves": [],
-    "body": "In-game tooltip A stand of shrine bamboo that sways in the wind. You can walk through it"
+    "body": "In-game tooltip A stand of shrine bamboo that sways in the wind. You can walk through it Stats Type Other Value Sells for 20 sc"
   },
   {
     "id": "item-shrine-bamboo-small",
@@ -4098,7 +4098,7 @@ globalThis.wikiSearchIndex = [
     "description": "A small stand of shrine bamboo that sways in the wind. You can walk through it",
     "aliases": "小竹丛 Small Bamboo Clump",
     "moves": [],
-    "body": "In-game tooltip A small stand of shrine bamboo that sways in the wind. You can walk through it"
+    "body": "In-game tooltip A small stand of shrine bamboo that sways in the wind. You can walk through it Stats Type Other Value Sells for 20 sc"
   },
   {
     "id": "item-shrine-bell",
@@ -4107,7 +4107,7 @@ globalThis.wikiSearchIndex = [
     "description": "A bronze temple bell. Hang it under a beam and right-click to ring it",
     "aliases": "神社铜钟 Great Shrine Bell",
     "moves": [],
-    "body": "In-game tooltip A bronze temple bell. Hang it under a beam and right-click to ring it"
+    "body": "In-game tooltip A bronze temple bell. Hang it under a beam and right-click to ring it Stats Type Other Value Sells for 1 gc"
   },
   {
     "id": "item-shrine-folding-fan",
@@ -4125,7 +4125,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社鎏金饰砖 Shrine Gilded Trim",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Shrine Pale Brick ×10, Gold Bar ×1 Work Benches —"
   },
   {
     "id": "item-shrine-lantern",
@@ -4134,7 +4134,7 @@ globalThis.wikiSearchIndex = [
     "description": "A kasuga stone lantern with a warm, flickering light",
     "aliases": "神社石灯笼 Stone Shrine Lantern",
     "moves": [],
-    "body": "In-game tooltip A kasuga stone lantern with a warm, flickering light"
+    "body": "In-game tooltip A kasuga stone lantern with a warm, flickering light Stats Type Other Value Sells for 50 sc"
   },
   {
     "id": "item-shrine-lantern-item",
@@ -4143,7 +4143,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社灯砖 Shrine Lantern Block",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Shrine Vermilion Timber ×4, Torch ×4 Work Benches —"
   },
   {
     "id": "item-shrine-lattice-wall-item",
@@ -4152,7 +4152,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社格栅墙 Shrine Lattice Wall Item",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Recipes Shrine Vermilion Timber ×1 Work Benches —"
   },
   {
     "id": "item-shrine-living-wood-item",
@@ -4161,7 +4161,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社灵木 Shrine Living Wood Item",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Recipes Wood ×10, Pink Gel ×1 Work Benches —"
   },
   {
     "id": "item-shrine-moss-wall-item",
@@ -4170,7 +4170,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社苔石墙 Shrine Moss Wall Item",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Recipes Shrine Pale Brick ×1, Grass Seeds ×1 Work Benches —"
   },
   {
     "id": "item-shrine-offertory-box-item",
@@ -4179,7 +4179,7 @@ globalThis.wikiSearchIndex = [
     "description": "A spacious wooden offering box",
     "aliases": "赛钱箱 Shrine Offertory Box",
     "moves": [],
-    "body": "In-game tooltip A spacious wooden offering box\nStores items like an ordinary chest"
+    "body": "In-game tooltip A spacious wooden offering box\nStores items like an ordinary chest Stats Type Other Value Buy 10 sc Recipes Wood ×12, Iron Bar ×2 Work Benches —"
   },
   {
     "id": "item-shrine-petal-item",
@@ -4188,7 +4188,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社樱簇 Shrine Cherry Blossom",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Wood ×5, Pink Gel ×1 Work Benches —"
   },
   {
     "id": "item-shrine-plaster-wall-item",
@@ -4197,7 +4197,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社灰泥墙 Shrine Plaster Wall Item",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Recipes Silk ×1 Work Benches —"
   },
   {
     "id": "item-shrine-roof-item",
@@ -4206,7 +4206,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社琉璃瓦 Shrine Glazed Roof Tile",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Clay Block ×10, Fallen Star ×1 Furnaces —"
   },
   {
     "id": "item-shrine-rune-item",
@@ -4215,7 +4215,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社嵌纹砖 Shrine Inlaid Brick",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Shrine Pale Brick ×10, Fallen Star ×1 Work Benches —"
   },
   {
     "id": "item-shrine-sanctuary-wall-item",
@@ -4224,7 +4224,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "神社祭坛壁 Shrine Sanctuary Wall",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other"
   },
   {
     "id": "item-shrine-stone-item",
@@ -4233,7 +4233,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社白石砖 Shrine Pale Brick",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Stone Block ×10, Fallen Star ×1 Work Benches — Used to craft Shrine Gilded Trim — Shrine Inlaid Brick — Shrine Masonry Wall — Shrine Moss Wall Item —"
   },
   {
     "id": "item-shrine-stone-wall-item",
@@ -4242,7 +4242,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社石砌墙 Shrine Masonry Wall",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Shrine Pale Brick ×1 Work Benches —"
   },
   {
     "id": "item-shrine-wood-item",
@@ -4251,7 +4251,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社朱漆木 Shrine Vermilion Timber",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Wood ×10, Pink Gel ×1 Work Benches — Used to craft Shrine Lantern Block — Shrine Timber Wall — Shrine Lattice Wall Item —"
   },
   {
     "id": "item-shrine-wood-wall-item",
@@ -4260,7 +4260,7 @@ globalThis.wikiSearchIndex = [
     "description": "Building material of the yumesuzu jinja",
     "aliases": "神社朱木墙 Shrine Timber Wall",
     "moves": [],
-    "body": "In-game tooltip Building material of the yumesuzu jinja"
+    "body": "In-game tooltip Building material of the yumesuzu jinja Stats Type Other Recipes Shrine Vermilion Timber ×1 Work Benches —"
   },
   {
     "id": "item-sigil-of-four-symbols",
@@ -4314,7 +4314,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Skeletron",
     "aliases": "骷髅王奖章 Skeletron Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Skeletron\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Skeletron\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-skeletron-prime-medal",
@@ -4323,7 +4323,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Skeletron Prime",
     "aliases": "机械骷髅王奖章 Skeletron Prime Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Skeletron Prime\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Skeletron Prime\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-skybound-feather",
@@ -4332,7 +4332,7 @@ globalThis.wikiSearchIndex = [
     "description": "Permanently unlocks a movement accessory slot for this character",
     "aliases": "翔空羽 Skybound Feather",
     "moves": [],
-    "body": "In-game tooltip Permanently unlocks a movement accessory slot for this character"
+    "body": "In-game tooltip Permanently unlocks a movement accessory slot for this character Stats Type Other Rarity Blue Value Sells for 1 gc Recipes Tidemoon Scale ×6, Fallen Star ×1 Work Benches —"
   },
   {
     "id": "item-solar-aegis",
@@ -4359,7 +4359,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Solar Pillar",
     "aliases": "日耀柱奖章 Solar Pillar Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Solar Pillar\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Solar Pillar\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-solar-pillar-trophy",
@@ -4368,7 +4368,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "日耀柱奖杯 Solar Pillar Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-solar-pillar-victory-bag",
@@ -4377,7 +4377,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "日耀柱宝藏袋 Treasure Bag (Solar Pillar)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Solar Pillar in Expert or Master."
+    "body": "Obtaining Awarded for defeating Solar Pillar in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-solar-sunsteel",
@@ -4386,7 +4386,7 @@ globalThis.wikiSearchIndex = [
     "description": "Refines into 3 Solar Fragments at the Ancient Manipulator",
     "aliases": "日耀熔钢 Sunsteel Shard",
     "moves": [],
-    "body": "In-game tooltip Refines into 3 Solar Fragments at the Ancient Manipulator"
+    "body": "In-game tooltip Refines into 3 Solar Fragments at the Ancient Manipulator Stats Type Other Rarity Red Value Sells for 50 sc Obtained from Celestial Pillar Loot Drop or reward"
   },
   {
     "id": "item-soul-ferry-lantern",
@@ -4404,7 +4404,7 @@ globalThis.wikiSearchIndex = [
     "description": "Can be placed",
     "aliases": "灵火灯 Spiritfire Lantern",
     "moves": [],
-    "body": "In-game tooltip Can be placed\nA lantern that needs no oil"
+    "body": "In-game tooltip Can be placed\nA lantern that needs no oil Stats Type Other Value Sells for 2 sc Recipes Scattered Soul ×4, Eternal Wick ×1, Stone Block ×10 Work Benches —"
   },
   {
     "id": "item-soul-glow-jar",
@@ -4413,7 +4413,7 @@ globalThis.wikiSearchIndex = [
     "description": "Can be placed",
     "aliases": "魂光瓶 Soul Glow Jar",
     "moves": [],
-    "body": "In-game tooltip Can be placed\nA bottled soul lights the surrounding area"
+    "body": "In-game tooltip Can be placed\nA bottled soul lights the surrounding area Stats Type Other Value Sells for 1 sc Recipes Scattered Soul ×3, Bottle ×1 Work Benches —"
   },
   {
     "id": "item-soul-guide-lantern",
@@ -4431,7 +4431,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "幽樱瓣 Spectral Cherry Petal",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Sakura Cannonball Post-Mechs Cherrywind Knot Pre-Hardmode bosses Cherrybinding Branch Early game Cherry Spirit Knot Pre-Hardmode bosses"
   },
   {
     "id": "item-spirit-lash-clasp",
@@ -4476,7 +4476,7 @@ globalThis.wikiSearchIndex = [
     "description": "Evolves the Amalgam Carapace Relay",
     "aliases": "星尘星核 Stardust Nucleus",
     "moves": [],
-    "body": "In-game tooltip Evolves the Amalgam Carapace Relay\nCan also be refined into 3 Stardust Fragments"
+    "body": "In-game tooltip Evolves the Amalgam Carapace Relay\nCan also be refined into 3 Stardust Fragments Stats Type Other Rarity Red Value Sells for 50 sc"
   },
   {
     "id": "item-stardust-pillar-medal",
@@ -4485,7 +4485,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Stardust Pillar",
     "aliases": "星尘柱奖章 Stardust Pillar Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Stardust Pillar\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Stardust Pillar\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-stardust-pillar-trophy",
@@ -4494,7 +4494,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星尘柱奖杯 Stardust Pillar Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-stardust-pillar-victory-bag",
@@ -4503,7 +4503,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星尘柱宝藏袋 Treasure Bag (Stardust Pillar)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Stardust Pillar in Expert or Master."
+    "body": "Obtaining Awarded for defeating Stardust Pillar in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-stardust-sentry-relic",
@@ -4548,7 +4548,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "石灯笼 Stone Toro Lantern",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-sudden-dirt-burst",
@@ -4566,7 +4566,7 @@ globalThis.wikiSearchIndex = [
     "description": "A bouquet of white and pink carnations, cradled in both hands",
     "aliases": "悼亡花束 Eulogy Bouquet",
     "moves": [],
-    "body": "Crafting and use At a Crystal Ball: 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks and 5 Souls of Light. Reusable; opens Summer, the Eulogizer’s Mirror Hall encounter when no Summer encounter is active. In-game tooltip A bouquet of white and pink carnations, cradled in both hands\nSummons Envoy #2, Summer, the Eulogizer Recipes 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks, 5 Souls of Light Crystal Ball 1"
+    "body": "Crafting and use At a Crystal Ball: 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks and 5 Souls of Light. Reusable; opens Summer, the Eulogizer’s Mirror Hall encounter when no Summer encounter is active. In-game tooltip A bouquet of white and pink carnations, cradled in both hands\nSummons Envoy #2, Summer, the Eulogizer Recipes 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks, 5 Souls of Light Crystal Ball 1 Stats Type Other Rarity Pink Value Sells for 50 sc"
   },
   {
     "id": "item-summer-medal",
@@ -4575,7 +4575,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of Summer, the Eulogizer",
     "aliases": "夏的奖章 Summer’s Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of Summer, the Eulogizer\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of Summer, the Eulogizer\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag"
   },
   {
     "id": "item-summer-memorial-petal",
@@ -4584,7 +4584,7 @@ globalThis.wikiSearchIndex = [
     "description": "A crafting material left by the Eulogizer",
     "aliases": "悼念花瓣 Memorial Petal",
     "moves": [],
-    "body": "In-game tooltip A crafting material left by the Eulogizer"
+    "body": "In-game tooltip A crafting material left by the Eulogizer Stats Type Other Rarity Light Red Value Sells for 15 sc Obtained from Treasure Bag (Summer, the Eulogizer) Treasure bag Used to craft Letter from the Eclipse Post-Mechs"
   },
   {
     "id": "item-summer-petal-brooch",
@@ -4602,7 +4602,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "夏·悼亡者宝藏袋 Treasure Bag (Summer, the Eulogizer)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Summer, the Eulogizer in Expert or Master. Current rewards Summer’s Mirror Hall encounter is enabled. After the death sequence, each eligible participant receives one bag in Expert or Master. Every bag contains one Heartbreak and one Token of Grief. In-game tooltip <right> to open Bag contents Heartbreak 1 100% Token of Grief 1 100% Memorial Petal Brooch 1 100% Self 1 100% Memorial Petal 10–14 100% Summer’s Medal 1 100%"
+    "body": "Obtaining Awarded for defeating Summer, the Eulogizer in Expert or Master. Current rewards Summer’s Mirror Hall encounter is enabled. After the death sequence, each eligible participant receives one bag in Expert or Master. Every bag contains one Heartbreak and one Token of Grief. In-game tooltip <right> to open Bag contents Heartbreak 1 100% Token of Grief 1 100% Memorial Petal Brooch 1 100% Self 1 100% Memorial Petal 10–14 100% Summer’s Medal 1 100% Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-summer-trophy",
@@ -4611,7 +4611,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "夏的奖杯 Summer’s Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-sun-moon-dial",
@@ -4620,7 +4620,7 @@ globalThis.wikiSearchIndex = [
     "description": "Use during the day to bring on nightfall",
     "aliases": "日月轮 Sun-Moon Dial",
     "moves": [],
-    "body": "In-game tooltip Use during the day to bring on nightfall\nUse at night to bring on sunrise\nCannot be used during boss fights or invasions\nNot consumable"
+    "body": "In-game tooltip Use during the day to bring on nightfall\nUse at night to bring on sunrise\nCannot be used during boss fights or invasions\nNot consumable Stats Type Other Rarity Light Red Value Sells for 3 gc Recipes bar ×8, Fallen Star ×5, Sunflower ×1 Anvils —"
   },
   {
     "id": "item-sunscored-hilt",
@@ -4638,7 +4638,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click for a 25% chance to save ammo and 20% extra damage on the first hit of every ninth shot",
     "aliases": "狂涌弹药箱 Surge Ammo Box",
     "moves": [],
-    "body": "In-game tooltip Right-click for a 25% chance to save ammo and 20% extra damage on the first hit of every ninth shot"
+    "body": "In-game tooltip Right-click for a 25% chance to save ammo and 20% extra damage on the first hit of every ninth shot Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-arrow",
@@ -4656,7 +4656,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click for one extra minion. The first minion hit on a whip-marked target adds 35% damage, with a two-second cooldown",
     "aliases": "狂涌施法桌 Surge Bewitching Table",
     "moves": [],
-    "body": "In-game tooltip Right-click for one extra minion. The first minion hit on a whip-marked target adds 35% damage, with a two-second cooldown"
+    "body": "In-game tooltip Right-click for one extra minion. The first minion hit on a whip-marked target adds 35% damage, with a two-second cooldown Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-bottle",
@@ -4701,7 +4701,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click for Clairvoyance. Spend 120 mana to reduce the next three paid casts by 25%",
     "aliases": "狂涌水晶球 Surge Crystal Ball",
     "moves": [],
-    "body": "In-game tooltip Right-click for Clairvoyance. Spend 120 mana to reduce the next three paid casts by 25%"
+    "body": "In-game tooltip Right-click for Clairvoyance. Spend 120 mana to reduce the next three paid casts by 25% Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-feast",
@@ -4710,7 +4710,7 @@ globalThis.wikiSearchIndex = [
     "description": "Grants Exquisitely Stuffed for 20 minutes. Move for two seconds to add 12% damage to the next active hit, at most once every six seconds",
     "aliases": "狂涌大餐 Surge Feast",
     "moves": [],
-    "body": "In-game tooltip Grants Exquisitely Stuffed for 20 minutes. Move for two seconds to add 12% damage to the next active hit, at most once every six seconds"
+    "body": "In-game tooltip Grants Exquisitely Stuffed for 20 minutes. Move for two seconds to add 12% damage to the next active hit, at most once every six seconds Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-gel",
@@ -4728,7 +4728,7 @@ globalThis.wikiSearchIndex = [
     "description": "Generates 1 Surge Particle every 5 seconds while the world is running. Stores up to 120 particles. Right-click to collect them.",
     "aliases": "狂涌能量生成序列 Surge Energy Generation Sequence",
     "moves": [],
-    "body": "In-game tooltip Generates 1 Surge Particle every 5 seconds while the world is running. Stores up to 120 particles. Right-click to collect them."
+    "body": "In-game tooltip Generates 1 Surge Particle every 5 seconds while the world is running. Stores up to 120 particles. Right-click to collect them. Stats Type Other Rarity Pink Value Buy 20 gc Obtained from Dr. Dorothy Shop or NPC"
   },
   {
     "id": "item-surge-healing-potion",
@@ -4737,7 +4737,7 @@ globalThis.wikiSearchIndex = [
     "description": "Restores 120 life immediately and 40 after the first nonfatal hit within six seconds",
     "aliases": "狂涌药水 Surge Healing Potion",
     "moves": [],
-    "body": "In-game tooltip Restores 120 life immediately and 40 after the first nonfatal hit within six seconds"
+    "body": "In-game tooltip Restores 120 life immediately and 40 after the first nonfatal hit within six seconds Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-mana-potion",
@@ -4746,7 +4746,7 @@ globalThis.wikiSearchIndex = [
     "description": "Restores 160 mana immediately and 40 the first time casting leaves you below 40 mana within eight seconds",
     "aliases": "狂涌魔力药水 Surge Mana Potion",
     "moves": [],
-    "body": "In-game tooltip Restores 160 mana immediately and 40 the first time casting leaves you below 40 mana within eight seconds"
+    "body": "In-game tooltip Restores 160 mana immediately and 40 the first time casting leaves you below 40 mana within eight seconds Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-particle",
@@ -4755,7 +4755,7 @@ globalThis.wikiSearchIndex = [
     "description": "A condensed pulse of surge energy.",
     "aliases": "狂涌粒子 Surge Particle",
     "moves": [],
-    "body": "In-game tooltip A condensed pulse of surge energy."
+    "body": "In-game tooltip A condensed pulse of surge energy. Stats Type Other Rarity Pink Obtained from Surge Generator Storage Drop or reward"
   },
   {
     "id": "item-surge-remnant-gel",
@@ -4782,7 +4782,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click for 16 melee armor penetration. A second hit on the same target within three seconds adds 12 more",
     "aliases": "狂涌磨刀台 Surge Sharpening Station",
     "moves": [],
-    "body": "In-game tooltip Right-click for 16 melee armor penetration. A second hit on the same target within three seconds adds 12 more"
+    "body": "In-game tooltip Right-click for 16 melee armor penetration. A second hit on the same target within three seconds adds 12 more Stats Type Other Rarity Light Purple"
   },
   {
     "id": "item-surge-stake",
@@ -4818,7 +4818,7 @@ globalThis.wikiSearchIndex = [
     "description": "A specimen recovered from the Mishmashed Swampdile",
     "aliases": "融合巨鳄样本 Swampdile Specimen",
     "moves": [],
-    "body": "In-game tooltip A specimen recovered from the Mishmashed Swampdile"
+    "body": "In-game tooltip A specimen recovered from the Mishmashed Swampdile Stats Type Other Rarity Yellow Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag Used to craft Chimeric Ascendant Post-Plantera Spine of Teloma'mu Post-Plantera"
   },
   {
     "id": "item-swampdile-medal",
@@ -4827,7 +4827,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of the Mishmashed Swampdile",
     "aliases": "融合巨鳄奖章 Mishmashed Swampdile Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of the Mishmashed Swampdile\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of the Mishmashed Swampdile\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag"
   },
   {
     "id": "item-swampdile-organ-log",
@@ -4854,7 +4854,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "融合组织样本 Fused Tissue Sample",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Yellow Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag Used to craft Chimeric Ascendant Post-Plantera Spine of Teloma'mu Post-Plantera"
   },
   {
     "id": "item-swampdile-tear",
@@ -4872,7 +4872,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "融合巨鳄宝藏袋 Treasure Bag (The Mishmashed Swampdile)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Envoy #5 · Mishmashed Swampdile in Expert or Master. In-game tooltip <right> to open"
+    "body": "Obtaining Awarded for defeating Envoy #5 · Mishmashed Swampdile in Expert or Master. In-game tooltip <right> to open Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-swampdile-trophy",
@@ -4881,7 +4881,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "融合巨鳄奖杯 Mishmashed Swampdile Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-taiko-decor",
@@ -4890,7 +4890,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "奉纳太鼓 Votive Taiko Drum",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-tar-digger-medal",
@@ -4899,7 +4899,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of Experiment No. 07",
     "aliases": "焦油挖掘机奖章 Tar Digger Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of Experiment No. 07\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of Experiment No. 07\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (The Tar Digger) Treasure bag The Tar Digger Drop or reward"
   },
   {
     "id": "item-tar-digger-trophy",
@@ -4908,7 +4908,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "焦油挖掘机奖杯 Tar Digger Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-telomamu-spine",
@@ -4962,7 +4962,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of the shadow of Tiandan",
     "aliases": "天诞神明之影奖章 Tiandan Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of the shadow of Tiandan\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of the shadow of Tiandan\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag"
   },
   {
     "id": "item-tiandan-treasure-bag",
@@ -4971,7 +4971,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "宝藏袋（天诞神明之影） Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Envoy #4 · Heavenborn, Shadow of the Deity in Expert or Master. In-game tooltip <right> to open"
+    "body": "Obtaining Awarded for defeating Envoy #4 · Heavenborn, Shadow of the Deity in Expert or Master. In-game tooltip <right> to open Stats Type Other Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward"
   },
   {
     "id": "item-tiandan-trophy",
@@ -4980,7 +4980,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "天诞神明之影奖杯 Tiandan Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-tide-cannon-collar",
@@ -5043,7 +5043,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "炮管零件 Turret Barrel Part",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 1 sc"
   },
   {
     "id": "item-twin-blade-rack",
@@ -5052,7 +5052,7 @@ globalThis.wikiSearchIndex = [
     "description": "Works as an anvil. Right-click the rack to tap both blades and hear them ring",
     "aliases": "双刃校准架 Twin-Blade Calibration Rack",
     "moves": [],
-    "body": "In-game tooltip Works as an anvil. Right-click the rack to tap both blades and hear them ring"
+    "body": "In-game tooltip Works as an anvil. Right-click the rack to tap both blades and hear them ring Stats Type Other Value Sells for 2 sc"
   },
   {
     "id": "item-twin-control-terminal",
@@ -5061,7 +5061,7 @@ globalThis.wikiSearchIndex = [
     "description": "Summons Lens-A and Lens-D in one pet slot",
     "aliases": "双子控制终端 Twin Control Terminal",
     "moves": [],
-    "body": "In-game tooltip Summons Lens-A and Lens-D in one pet slot\nThe twins attack enemies you engage and inherit the damage class of your held weapon\n“Control targets updated. Lens-A, Lens-D, follow.”"
+    "body": "In-game tooltip Summons Lens-A and Lens-D in one pet slot\nThe twins attack enemies you engage and inherit the damage class of your held weapon\n“Control targets updated. Lens-A, Lens-D, follow.” Stats Type Other Rarity Pink Value Sells for 3 gc"
   },
   {
     "id": "item-twin-lens-bench",
@@ -5070,7 +5070,7 @@ globalThis.wikiSearchIndex = [
     "description": "Both lenses sweep on their own and light the room. Right-click the bench for a cross-scan",
     "aliases": "双镜校验台 Twin-Lens Calibration Bench",
     "moves": [],
-    "body": "In-game tooltip Both lenses sweep on their own and light the room. Right-click the bench for a cross-scan"
+    "body": "In-game tooltip Both lenses sweep on their own and light the room. Right-click the bench for a cross-scan Stats Type Other Value Sells for 2 sc"
   },
   {
     "id": "item-twin-lens-gimbal",
@@ -5088,7 +5088,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates the defeat of Sample No. 18, Lens-A and Lens-D",
     "aliases": "双子魔眼奖章 Twin Lens Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates the defeat of Sample No. 18, Lens-A and Lens-D\nHang on a background wall to display"
+    "body": "In-game tooltip Commemorates the defeat of Sample No. 18, Lens-A and Lens-D\nHang on a background wall to display Stats Type Other Rarity Orange"
   },
   {
     "id": "item-twin-lens-rangefinder",
@@ -5097,7 +5097,7 @@ globalThis.wikiSearchIndex = [
     "description": "Left-click two tiles to measure the horizontal, vertical and straight-line distances",
     "aliases": "桃乐丝的双镜测距仪 Dorothy's Twin-Lens Rangefinder",
     "moves": [],
-    "body": "In-game tooltip Left-click two tiles to measure the horizontal, vertical and straight-line distances\nA green light marks the first tile. Right-click to cancel the measurement"
+    "body": "In-game tooltip Left-click two tiles to measure the horizontal, vertical and straight-line distances\nA green light marks the first tile. Right-click to cancel the measurement Stats Type Other Rarity Blue Value Sells for 15 sc"
   },
   {
     "id": "item-twin-lens-synchronizer",
@@ -5115,7 +5115,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "双子魔眼奖杯 Twin Lens Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-twin-lens-victory-bag",
@@ -5124,7 +5124,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "双子魔眼 18 号宝藏袋 Treasure Bag (Twin Lens)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Sample 18 · The Twins in Expert or Master."
+    "body": "Obtaining Awarded for defeating Sample 18 · The Twins in Expert or Master. Stats Type Other Rarity Expert (rainbow)"
   },
   {
     "id": "item-twin-ward-mask",
@@ -5151,7 +5151,7 @@ globalThis.wikiSearchIndex = [
     "description": "Right-click to switch target: Lifeform #18 / Lifeform #91 / Creation #99",
     "aliases": "万能诱饵脉冲发射器 Universal Lure Pulse Emitter",
     "moves": [],
-    "body": "In-game tooltip Right-click to switch target: Lifeform #18 / Lifeform #91 / Creation #99\nLeft-click at night to send a lure pulse and summon the selected target\nNot consumable"
+    "body": "In-game tooltip Right-click to switch target: Lifeform #18 / Lifeform #91 / Creation #99\nLeft-click at night to send a lure pulse and summon the selected target\nNot consumable Stats Type Other Rarity Pink Value Sells for 10 gc Obtained from Lure Test Command Drop or reward Recipes Sample 18 Optic Key ×1, Guardian 91 Track Coupler ×1, Arsenal 99 Ignition Core ×1, Hallowed Bar ×10 Mythril Anvil After Plantera"
   },
   {
     "id": "item-unreturning-silk",
@@ -5160,7 +5160,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "无归祭绸 Unreturning Silk",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue Value Sells for 40 cc Obtained from Shrine spirits Drop or reward Used to craft Moonwatch Lantern Post-Moon Lord Hundred-Soul Lantern Post-Plantera Soul Ferry Lantern Early Hardmode"
   },
   {
     "id": "item-vanilla-twins-medal",
@@ -5169,7 +5169,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating The Twins",
     "aliases": "原版双子魔眼奖章 The Twins Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating The Twins\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating The Twins\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-voice-envoy-summon",
@@ -5178,7 +5178,7 @@ globalThis.wikiSearchIndex = [
     "description": "Ring it to summon Envoy #1, the Shape of Voices",
     "aliases": "回声引信 Echo Fuse",
     "moves": [],
-    "body": "Obtaining At an anvil: 3 Amethysts and 1 Fallen Star. It can be used again. In-game tooltip Ring it to summon Envoy #1, the Shape of Voices"
+    "body": "Obtaining At an anvil: 3 Amethysts and 1 Fallen Star. It can be used again. In-game tooltip Ring it to summon Envoy #1, the Shape of Voices Stats Type Other Rarity Blue Recipes Amethyst ×3, Fallen Star ×1 Anvils —"
   },
   {
     "id": "item-voice-treasure-bag",
@@ -5187,7 +5187,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right> to open",
     "aliases": "声之形宝藏袋 Treasure Bag (Shape of Voices)",
     "moves": [],
-    "body": "In-game tooltip <right> to open"
+    "body": "In-game tooltip <right> to open Stats Type Other Rarity Orange Obtained from Shape of Voices drop Drop or reward"
   },
   {
     "id": "item-vortex-ballistics-terminal",
@@ -5214,7 +5214,7 @@ globalThis.wikiSearchIndex = [
     "description": "Refines into 3 Vortex Fragments at the Ancient Manipulator",
     "aliases": "星旋流核 Vortex Flux Core",
     "moves": [],
-    "body": "In-game tooltip Refines into 3 Vortex Fragments at the Ancient Manipulator"
+    "body": "In-game tooltip Refines into 3 Vortex Fragments at the Ancient Manipulator Stats Type Other Rarity Red Value Sells for 50 sc Obtained from Celestial Pillar Loot Drop or reward"
   },
   {
     "id": "item-vortex-inductor",
@@ -5232,7 +5232,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Vortex Pillar",
     "aliases": "星旋柱奖章 Vortex Pillar Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Vortex Pillar\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Vortex Pillar\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-vortex-pillar-trophy",
@@ -5241,7 +5241,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星旋柱奖杯 Vortex Pillar Trophy",
     "moves": [],
-    "body": ""
+    "body": "Stats Type Other Rarity Blue"
   },
   {
     "id": "item-vortex-pillar-victory-bag",
@@ -5250,7 +5250,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "星旋柱宝藏袋 Treasure Bag (Vortex Pillar)",
     "moves": [],
-    "body": "Obtaining Awarded for defeating Vortex Pillar in Expert or Master."
+    "body": "Obtaining Awarded for defeating Vortex Pillar in Expert or Master. Stats Type Other Rarity Expert (rainbow) Obtained from Boss Medal Victory Drop or reward"
   },
   {
     "id": "item-votive-bell",
@@ -5259,7 +5259,7 @@ globalThis.wikiSearchIndex = [
     "description": "14 defense and 4 life regeneration per second",
     "aliases": "祈愿铃 Votive Bell",
     "moves": [],
-    "body": "In-game tooltip 14 defense and 4 life regeneration per second\nHalves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds\n12-second chime cooldown Stats Type Accessory Stage Pillars and Tiandan Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag Used to craft Covenant Kagura Bell Pillars and Tiandan Heavenborn Guardian Pillars and Tiandan"
+    "body": "In-game tooltip 14 defense and 4 life regeneration per second\nHalves your next non-PvP hit of at least 40 damage, then grants 12 extra life regeneration per second for 3 seconds\n12-second chime cooldown Stats Type Accessory Stage Pillars and Tiandan Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag Used to craft Heavenborn Guardian Pillars and Tiandan Covenant Kagura Bell Pillars and Tiandan"
   },
   {
     "id": "item-votive-silk",
@@ -5268,7 +5268,7 @@ globalThis.wikiSearchIndex = [
     "description": "Gold thread catches the light along the crimson hem",
     "aliases": "天诞神绢 Heavenborn Silk",
     "moves": [],
-    "body": "In-game tooltip Gold thread catches the light along the crimson hem"
+    "body": "In-game tooltip Gold thread catches the light along the crimson hem Stats Type Other Rarity Yellow Value Sells for 10 sc Obtained from Envoy #4 · Heavenborn - Shadow of the Deity Drop or reward Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) Treasure bag Used to craft Prayer of the Eight Million Post-Moon Lord True Qiankun Post-Moon Lord Radiant Shield of Four Seasons — Heavenborn Guardian Pillars and Tiandan Covenant Kagura Bell Pillars and Tiandan Four-Spirit Procession Knot Pillars and Tiandan"
   },
   {
     "id": "item-wailer",
@@ -5286,7 +5286,7 @@ globalThis.wikiSearchIndex = [
     "description": "Commemorates defeating Wall of Flesh",
     "aliases": "血肉墙奖章 Wall of Flesh Medal",
     "moves": [],
-    "body": "In-game tooltip Commemorates defeating Wall of Flesh\nCan be hung on a background wall for display"
+    "body": "In-game tooltip Commemorates defeating Wall of Flesh\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
   },
   {
     "id": "item-watchful-tripod",
@@ -5304,7 +5304,7 @@ globalThis.wikiSearchIndex = [
     "description": "A removable scenic decoration; does not block movement",
     "aliases": "手水舍 Temizuya Purification Pavilion",
     "moves": [],
-    "body": "In-game tooltip A removable scenic decoration; does not block movement"
+    "body": "In-game tooltip A removable scenic decoration; does not block movement Stats Type Other"
   },
   {
     "id": "item-wayward-starlock",
@@ -5433,29 +5433,11 @@ globalThis.wikiSearchIndex = [
     "body": "How to read it Each group is sorted by the earliest stage you can get the item. Single-class weapons are split by attack style. Weapons that count as two or more classes are under Multi-class; tags show which class bonuses they use (multiplied). Melee · Swing (4) Echo Foldblade Pre-Hardmode bosses Each swing leaves a stationary echo that cuts again after 0.3 seconds; The echo deals 65% weapon damage Melee Slag Furrow Pre-Hardmode bosses Swings fling a slag cinder forward Melee Riftclaw Blade Pre-Hardmode bosses Hewn from the claws of a corrupted cave beast Melee Skywyrm Expanding Blade Post-Mechs Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground; Hits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground Melee Melee · Thrust (2) Gravel Shortsword Early game Stab twice with a long thrust, then hurl the sword flat and straight; A thrown sword always crits on its outward hit and returns automatically. A miss can lodge it in the ground; Right click to immediately recall the … Melee Dungeon Breaker Pre-Hardmode bosses 8 armor penetration; One unbroken chain: dash in with a thrust, carve a wide crescent sweep and launch the foe skyward,; leap after it for three aerial slashes, then plunge into a ground-shaking impact Melee Melee · Throw (1) Riftskate Barb Post-Moon Lord Throws a piercing barb that rakes enemies with its tether on the way back Melee Ranged · Flamethrowers (3) —  Longer continuous flames.  Gel Torch Early game Hold to spray flames; uses gel; Its pilot flame lights the area; Enemies it burns to death have a 25% chance to return 1-2 gel Ranged Hellfire Torch Pre-Hardmode bosses Hold to spray flames; uses gel; The flame drips molten slag that pools into sticky fire for 2 seconds Ranged Pressurised Flamethrower Early Hardmode Hold to spray flames and build pressure; uses gel; Right click to vent it as a fan-shaped wall of fire that pushes enemies away; More pressure means a longer, stronger wall Ranged Ranged · Cannons (3) —  Cannonball ricochets. Only the highest base bonus applies when stacked.  Ironbound Hand Cannon Early game Fires a low-arc shell that bursts on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box; Standard cannonballs can be crafted at an anvil from stone and iron or lead Ranged Hellstone Mortar Pre-Hardmode bosses Lobs shells over obstacles with a wider blast on impact; Shells drip molten slag in flight that briefly pools and burns on impact; Accepts standard, Sakura and Surge cannonballs or any cannonball box Ranged Cloudburst Mortar Post-Moon Lord Launches a shell that splits into 5 explosive fragments on impact or after a short flight; Consumes no ammo Ranged Ranged · Guns (4) Camera No. D Early game Fires a paw rocket at every visible enemy in the photo within 40 tiles; Each enemy can hold up to 4 locks. Each photo fires one replay rocket per prior lock; Hold left-click to take up to 5 photos. Taking 2 or more an… Expert, Ranged Refraction Calibrator Pre-Hardmode bosses Converts bullets into rounds that ricochet once off solid terrain; Ricocheted rounds deal 35% more damage Ranged Sudden FlameBurst Pre-Hardmode bosses Left-click to fire a stalactite spike; Right-click to spray gel and coat enemies in slime, even while firing spikes; Spikes detonate on slimed enemies, dealing area damage Ranged Prism Railcaster Post-Moon Lord Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit; Consumes no ammo Ranged Ranged · Bows (3) Kiln Repeater Pre-Hardmode bosses Fires arrows from a cooled furnace frame Ranged Riftback Bow Pre-Hardmode bosses A sturdy bow strung between rock scutes Ranged Skywyrm Echo Bow Post-Mechs Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself; The Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst; A quick shot also fires … Ranged Ranged · Thrown (3) Surge Bottle Post-Mechs Throw to shatter on terrain or enemies. A lightning column rises half a second later Ranged Endless Surge Bottle Post-Mechs A reusable Surge Bottle that releases a lightning column half a second after shattering Ranged Bottled Acid Post-Plantera Shatters when thrown, dealing a single burst of damage without leaving a pool. Ranged Magic weapons (10) Soul Guide Lantern Early game Releases soul flames that gently seek nearby enemies Magic Echo Bell Early game Releases a short-range sound wave that pierces up to 3 enemies Magic Moonweb Shuttle Pre-Hardmode bosses Pin silk to a wall to draw a damaging thread from the casting point; Threads last 1.2 seconds. Up to two shuttles or threads at once Magic Fogshard Staff Pre-Hardmode bosses Fires a shard that pierces up to two enemies Magic Soul Ferry Lantern Early Hardmode Releases three seeking flames after a brief pause; Up to two waiting soul lanterns at once Magic Folding Fan Early Hardmode Left-click unfolds a cherry-blossom screen and throws fan ribs that stick in enemies; right-click folds the fan, yanking the ribs back and lifting enemies with 3+ ribs in a petal whirlwind Magic Kagura Bell Early Hardmode Left-click to fling three small bells; costs 8 mana; Bells hang on enemies as Echoes, up to 3 stacks, fading after 4 seconds; Right-click spends 18 mana to release Echoes on up to 5 enemies within 650 pixels Magic Mana-Addled Dragon Queen · Wassenaga Post-Plantera Left click fires red bolts that burn, right click fires blue bolts that freeze; hold both to fire both; Bolts ignore immunity frames but each deals at most 3 hits; Mana Addiction: a bolt hit drinks one mana potion fro… Magic True Qiankun Post-Moon Lord Hold left click for Heaven's Radiance, a piercing white-gold beam; Hold right click for Earth's Abyss, twin spirals of violet energy; At full charge, switch attack buttons to unleash Heaven and Earth United Magic Tide Eye Scepter Post-Moon Lord Casts an eye that homes after a short delay and inflicts Shadowflame; On hit, the eyes around the impact fire piercing lances from three sides Magic Summon · Minions (6) Cherrybinding Branch Early game Summons a cherry spirit that raises thorns beneath enemies Summon Echo Chime Pre-Hardmode bosses Summons an echo spirit that rings out seeking sound waves. Each hit echoes twice more. Summon Windseeker Staff Early Hardmode Summons a wind spirit that fires seeking wind blades from your side. Prioritizes enemies you mark. Summon Twin Ward Mask Post-Mechs Summons a twin ward spirit that fires a violet moon bolt and a golden sun bolt. The weaker sun bolt seeks another nearby enemy if possible. Summon Returning Vow Lantern Post-Plantera Summons a vow keeper that flies in beside its target and throws a spirit blade tied to it by a vow thread; The blade turns back soon after striking and can hit again on the way back Summon Moonwatch Lantern Post-Moon Lord Summons a moonwatch spirit that flies in close to its target; It fires a crescent, a half moon and a full moon bolt, each stronger than the last Summon Summon · Sentries (1) Manual of the Dead Pillars and Tiandan Left click to place a grimoire that claims all sentry slots; Hold right click and move to record up to 4 seconds, then release to send a knight along your route; Charges repeat every 2.5 seconds or after the knight fi… Expert, Summon Summon · Whips (1) Wishbell Cord Early Hardmode 5 summon tag damage; Your summons will focus targets you strike Summon Multi-class · Melee + Ranged (8) —  Uses both class bonuses, multiplied.  Rainbow Catblade Mini Early game Swings a tiny blade and launches a bouncing rainbow kitten; Right-click to hiss and drive enemies away Melee, Ranged Carapace Cleaver Early game Melee / Ranged; A three-stage combo: step slash, rising cut, leap slam; Every hit cracks the shell; the third crack shatters it, hurting nearby enemies Melee, Ranged Wolf Head Maul Pre-Hardmode bosses Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Wayward Starlock Early Hardmode Counts as melee and ranged for dual-class accessory effects; Left click for a quick stab, wrist flick and gun spin combo, extended by a star-light edge. A hit resets the star dial; Right click to fire a small burning … Melee, Ranged Frostwool Maul Early Hardmode Melee / Ranged; Hold to wind frost wool onto the head, release to slam; The slam sends a frost wave along the ground Melee, Ranged Rebound Launcher Early Hardmode Melee / Ranged; Launches a gear that bounces up to three times; Each bounce makes it hotter, faster and 25% stronger, and turns it toward the nearest enemy Melee, Ranged Containment Scattergun Post-Mechs Fires three hard-light pulses in a spread, no ammo needed; Three pulse hits seal the same enemy for 3 seconds. Panels fade after 3 seconds without a hit; When the pod breaks, the burst uses twice the strongest stored … Melee, Ranged Great Chasm Maul Post-Plantera Counts as both a melee and ranged weapon; Left click  Slam the ground for 3× damage and send out two waves for 2× damage; Right click  Hold to charge, then release to throw the chained head. It can force bosses back Melee, Ranged Multi-class · Melee + Magic (3) Wickbrand Early game Melee / Magic; Lights enemies on fire for 3 seconds. Melee, Magic Hourglass Saber Early Hardmode Melee / Magic; Every swing leaves a sand copy of itself that swings again 1 second later for half damage; Briefly slows ordinary enemies Melee, Magic Moon Bloom Post-Moon Lord Counts as both a melee and a magic weapon; Left click  Finish a four-stage combo to gain an imprint Melee, Magic Multi-class · Melee + Summon (2) Flowing Gauntlet Pre-Hardmode bosses Counts as both a melee and a summon weapon; Left click  Three-stage combo. Hits build Black Mist and grant brief damage reduction and life regen; Right click  Spend a boss's full Black Mist for an 8x sonic blast, even… Melee, Summon Fogthread Sickle Pre-Hardmode bosses A flowing four-step combo: down cut, rising cut, spin, sweep; All four swings have triple the blade reach and hit width; The final sweep reaps up to 3 souls that fight for 4 seconds Melee, Summon Multi-class · Ranged + Magic (7) Survey Repeater Early game Ranged / Magic; Fires a three-shot pulse burst. Ranged, Magic Nitrofire Pre-Hardmode bosses Counts as both a magic and a ranged weapon; Hold left click  Spray gel flames. Sustained hits on one enemy raise the odds of homing meteors; Hold right click  Spend mana for stronger flames and better meteor odds, eve… Ranged, Magic Glass Echo Staff Early Hardmode Ranged / Magic; Two glass echoes curve toward the cursor and meet there; Their meeting opens a rose window that bursts into eight panes Ranged, Magic Rainfin Scepter Early Hardmode Ranged / Magic; Three streams merge into a whirlpool ahead of you; A golden koi leaps out of it onto the nearest enemy Ranged, Magic Dragon's Breath · Sinking Sundial Post-Plantera Counts as both a magic and a ranged weapon; Hold left click to spray sunset flames; uses gel; After 2 seconds the flame coils up into an S and a dragon's head grows from its tip Ranged, Magic Raging Dragon King · Wassezzak Post-Plantera Counts as both a ranged and a magic weapon; uses gel; A dragon heart hovers over you; keep the flame on enemies for 2 seconds to fill it; When full, dragon wings unfold (+25% magic / ranged damage, +60% movement, wing… Ranged, Magic True Dracula Terminator Post-Plantera Start empty and load two stakes at a time, up to 20. Release to fire exactly what you loaded; Each loaded stake boosts the whole volley by 5%. Loading also increases flight speed; Only the first load spends your curre… Expert, Ranged, Magic Multi-class · Ranged + Summon (1) Screech Cannon Post-Mechs See the item page. Ranged, Summon Multi-class · Magic + Summon (5) Sporecap Staff Early game Summon / Magic; Plants a short-lived sentry that releases poisonous spore pulses. Magic, Summon Infernal Alchemy Furnace Pre-Hardmode bosses Casts fire seeds that can strike enemies or fuel your own furnace; Right click to place your only furnace, using one sentry slot; Three seeds ignite the furnace for 15 seconds, firing one explosive pill per second at … Magic, Summon Maiden's Egg Cannon Early Hardmode Counts as both a summon and a magic weapon; Left click  Spend all mana on a sentry with a landing blast and auto-fire; More mana loads stronger shells Magic, Summon Echowing Chime Early Hardmode Summon / Magic; Sends a widening sonic ring that marks the enemies it passes through; Ring it again while marks remain: every marked enemy resonates at once Magic, Summon Foxfire Bell Post-Plantera Each ring adds a foxfire to a lantern line behind you: azure, crimson, jade, violet, then gold, up to five; Aim your last ring at a point or an enemy in sight. Gold brackets show which enemy the foxfires can follow.; … Magic, Summon Multi-class · Three-class weapons (1) Spine of Teloma'mu Post-Plantera Melee / ranged / magic weapon; The spine grows from your back while held. Hold attack to charge; only its light rises; A three-stage hunt: Nail, Bind, Execute Melee, Ranged, Magic Multi-class · Four-class weapons (1) Xi'Craxis's Masterwork Post-Mechs Hold left click to attack. The tool changes after every third stroke; Forging Hammer: whirl → uppercut a billet → spinning slam forges it into a star; Rivet Bow: nail volley → chain rivet links the nails → molten rive… Melee, Ranged, Magic, Summon Ammo · Cannonballs (7) Endless Standard Cannonball Box Early game Supplies unlimited standard cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus — Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.25× damage in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Sakura Cannonball Box Post-Mechs Supplies unlimited Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; A direct hit releases 10 petals, each dealing 4% of the impa… — Surge Sakura Cannonball Post-Mechs Fits mounted Cannons and deals 1.5× damage with a 128-pixel blast in the Screech Cannon; A direct hit releases 10 petals, each dealing 4% of the impact damage; Petals from one shot can damage each enemy up to twice — Endless Surge Sakura Cannonball Box Post-Mechs Supplies unlimited Surge Sakura Cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks ene… — Surge Cannonball Post-Mechs Loaded Screeching Cannon shots deal 1.5x damage with a 128-pixel blast — Endless Surge Standard Cannonball Box Post-Mechs Supplies unlimited Surge cannonballs to mounted Cannons and the Screech Cannon; Cannonballs loaded from this box fly 5% faster, with no extra damage bonus; Explosions send out a Surge aftershock that knocks enemies ba… — Ammo · Surge ammo (6) Surge Bullet Post-Mechs Every 6th hit on the same enemy discharges for an extra 60% of that hit's damage — Endless Surge Bullet Pouch Post-Mechs Supplies unlimited Surge Bullets with the same sixth-hit discharge — Surge Arrow Post-Mechs Charges after 20 tiles. On impact, an 8-tile arc hits up to two other enemies for 60% damage — Endless Surge Quiver Post-Mechs Supplies unlimited Surge Arrows with the same long-range discharge — Surge Stake Post-Mechs Pierces two enemies. The first hit detonates after 0.4 seconds for 45% damage, with a 0.6-second cooldown per enemy — Endless Surge Stake Bag Post-Mechs Supplies unlimited piercing Surge Stakes with delayed detonations — Ammo · Gel (7) Endless Gel Pump Early game Provides an endless supply of gel ammo; Flamethrowers: 10% shorter hit interval, +15% range; +15% damage to enemies immune to On Fire!; On Fire! lasts twice as long on other enemies — Remnant Gel Early Hardmode Flamethrower ammo, also a crafting material; 15% shorter hit interval, +25% range; Each hit deals another 10% as true damage (ignores defense) — Endless Remnant Gel Early Hardmode Provides endless Remnant Gel ammo; Flamethrowers: 15% shorter hit interval, +25% range; +10% of each hit as true damage; hits stack Remnant Cling, slowing non-boss enemies by 5% per stack (up to 5) — Surge Gel Post-Mechs Continuous fire sends a pressure wave every 0.75 seconds, briefly increasing flame reach by 25% — Endless Surge Gel Pump Post-Mechs Supplies unlimited Surge Gel with the same flame pressure wave — Surge Remnant Gel Post-Mechs Retains Remnant Gel effects. Scorch an enemy for one second to arc to up to two others within six tiles — Endless Surge Remnant Gel Pump Post-Mechs Supplies unlimited Surge Remnant Gel with the same scorching arcs — Armor (7) Veiled Festival Mask Early Hardmode A sigh escapes from behind the mask Head Xi’Craxis’s Old God Eye Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% mana regeneration   Ranged: 10% chance to conserve bullets; Magic: −10% mana cost   Summon: +1 minion slot Head Xi’Craxis’s Immortal Skeleton Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +8% attack speed   Ranged: +10% bullet damage; Magic: +8% critical strike chance   Summon: +8 armor penetration Body Xi’Craxis’s Storm Greaves Post-Mechs Gain the matching bonus for every class of the held weapon; Melee: +10% horizontal speed   Ranged: +10% jump and fall speed; Magic: +10% wing speed and flight time   Summon: +10% gravity Legs Fourfold Rite Ribbon Post-Plantera 4.8% increased damage Head Fourfold Rite Kosode Post-Plantera Increases armor penetration by 4 Body Fourfold Rite Hakama Post-Plantera 12% increased movement speed Legs Mounts (1) The Amazing Mysterious White-Bearded Grandpa's Wild Tank 6767-bombardilo Post-Plantera Equip in the minecart slot. Both forms carry the full arsenal.; Hold left click to fire the chain gun and right click to fire the cannon.; Exhaust ignites enemies while driving. Reindeer rockets seek enemies automatic… —"
   },
   {
-    "id": "item-reclaimer-capacitor",
-    "title": "Reclaimer Capacitor",
-    "category": "Equipment and items",
-    "description": "+8% ranged attack speed while moving horizontally at 4 pixels per tick or faster",
-    "aliases": "回收触发电容 回收触发电容",
-    "moves": [],
-    "body": "In-game tooltip +8% ranged attack speed while moving horizontally at 4 pixels per tick or faster Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Event enemy drops Drop or reward"
-  },
-  {
-    "id": "item-miko-shinpu",
-    "title": "Miko's Sacred Talisman",
-    "category": "Equipment and items",
-    "description": "Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage; Each shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave;…",
-    "aliases": "巫女神符 巫女神符",
-    "moves": [],
-    "body": "In-game tooltip Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage\nEach shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave\nThe talismans travel up to 120 tiles in the aimed direction\nDamage and target limits vary by weapon type. Later targets take reduced damage\nHold flamethrowers to fire continuously, consuming their normal fuel Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 4 gc"
-  },
-  {
     "id": "item-xi-craxis-temperance",
     "title": "Xi Craxis's Temperance",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "熙克莱曦斯的节制 熙克莱曦斯的节制",
+    "aliases": "熙克莱曦斯的节制 熙克莱曦斯的节制 Xi Craxis's Temperance",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Early game Recipes Fallen Star ×5, Amethyst ×3, Chain ×4 Anvils —"
   },
@@ -5464,7 +5446,7 @@ globalThis.wikiSearchIndex = [
     "title": "Dorothy's Grace",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "桃乐丝的优雅 桃乐丝的优雅",
+    "aliases": "桃乐丝的优雅 桃乐丝的优雅 Dorothy's Grace",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Early Hardmode"
   },
@@ -5473,7 +5455,7 @@ globalThis.wikiSearchIndex = [
     "title": "Guardian's Loyalty",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "守护者的忠诚 守护者的忠诚",
+    "aliases": "守护者的忠诚 守护者的忠诚 Guardian's Loyalty",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Post-Mechs"
   },
@@ -5482,7 +5464,7 @@ globalThis.wikiSearchIndex = [
     "title": "Amalgam's Forbearance",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "聚合体的隐忍 聚合体的隐忍",
+    "aliases": "聚合体的隐忍 聚合体的隐忍 Amalgam's Forbearance",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Post-Plantera"
   },
@@ -5491,7 +5473,7 @@ globalThis.wikiSearchIndex = [
     "title": "Heavenborn's Mercy",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "天诞的慈悲 天诞的慈悲",
+    "aliases": "天诞的慈悲 天诞的慈悲 Heavenborn's Mercy",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Pillars and Tiandan"
   },
@@ -5500,160 +5482,142 @@ globalThis.wikiSearchIndex = [
     "title": "Gori‘xitara's Divinity",
     "category": "Equipment and items",
     "description": "Enemies take 1% more magic damage for each blight on them; Triggers once per enemy per second and settles instantly with Nebula Plague",
-    "aliases": "苟利希塔拉的神性 苟利希塔拉的神性",
+    "aliases": "苟利希塔拉的神性 苟利希塔拉的神性 Gori‘xitara's Divinity",
     "moves": [],
     "body": "In-game tooltip Increases magic damage and damage from status effects you inflict by {3}% each\nMagic hits apply {0} blight effects for {2} seconds, dealing {1} damage per second plus {4}% of the hit over the duration\nEnemies take 1% more magic damage for each blight on them\nTriggers once per enemy per second and settles instantly with Nebula Plague Stats Type Accessory Stage Pillars and Tiandan"
-  },
-  {
-    "id": "item-stardust-in-a-sphere",
-    "title": "Stardust in a Sphere",
-    "category": "Equipment and items",
-    "description": "+1 sentry slot; 16% increased sentry damage; When the occupied slot count is odd, gain 7% personal weapon damage per occupied slot",
-    "aliases": "球中星尘 球中星尘",
-    "moves": [],
-    "body": "In-game tooltip +1 sentry slot\n16% increased sentry damage\nWhen the occupied slot count is odd, gain 7% personal weapon damage per occupied slot\nEven occupied slots grant 4 defense per occupied slot Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
-  },
-  {
-    "id": "item-dragon-codex",
-    "title": "Dragon Codex",
-    "category": "Equipment and items",
-    "description": "+0.4% to all damage per active buff or debuff; Opens to a random page when equipped. Turns to a new page every 30 seconds",
-    "aliases": "龙之宝典 龙之宝典",
-    "moves": [],
-    "body": "In-game tooltip +0.4% to all damage per active buff or debuff\nOpens to a random page when equipped. Turns to a new page every 30 seconds Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 3 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
-  },
-  {
-    "id": "item-royal-etiquette",
-    "title": "Royal Etiquette",
-    "category": "Equipment and items",
-    "description": "Take 90% less damage from each enemy's first hit; +50% damage to that enemy for the next 3 seconds",
-    "aliases": "皇家礼仪 皇家礼仪",
-    "moves": [],
-    "body": "In-game tooltip Take 90% less damage from each enemy's first hit\n+50% damage to that enemy for the next 3 seconds Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
-  },
-  {
-    "id": "item-contrail-gyroscope",
-    "title": "Contrail Gyroscope",
-    "category": "Equipment and items",
-    "description": "Adds 0.75 seconds of wing flight time while unmounted; Increases damage by 10% while rising or falling with wings and no mount",
-    "aliases": "双阵尾迹仪 双阵尾迹仪",
-    "moves": [],
-    "body": "In-game tooltip Adds 0.75 seconds of wing flight time while unmounted\nIncreases damage by 10% while rising or falling with wings and no mount Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 10 gc Obtained from Sky Anomaly boss Drop or reward Recipes Vector Alloy ×12, Mist Nacre ×12 Lunar Crafting Station —"
-  },
-  {
-    "id": "item-rift-scale-mirror",
-    "title": "Rift-Scale Return Mirror",
-    "category": "Equipment and items",
-    "description": "Enemy hits leave a rift where you were struck for 2.5 seconds; Hit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift; The echo strikes after 0.2 seconds with base damage equal to 50…",
-    "aliases": "隙鳞回镜 隙鳞回镜",
-    "moves": [],
-    "body": "In-game tooltip Enemy hits leave a rift where you were struck for 2.5 seconds\nHit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift\nThe echo strikes after 0.2 seconds with base damage equal to 50% of the triggering hit's damage, up to 90\nLeaves one rift every 6 seconds. Minions, sentries and accessory effects cannot trigger the echo Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 3 gc Recipes Riftmarked Dragon Scale ×12, Soulof Night ×6, Obsidian ×4 Mythril Anvil —"
-  },
-  {
-    "id": "item-molten-shell-carapace",
-    "title": "Molten Shell Carapace",
-    "category": "Equipment and items",
-    "description": "+5 defense; 15% less damage from hits behind you",
-    "aliases": "熔壳背甲 熔壳背甲",
-    "moves": [],
-    "body": "In-game tooltip +5 defense\n15% less damage from hits behind you Stats Type Accessory Defense 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Recipes Molten Shell Plate ×12, Warden's Hearth ×1, Banked Ember ×8 Anvils —"
-  },
-  {
-    "id": "item-burrower-clasp",
-    "title": "Burrower Clasp",
-    "category": "Equipment and items",
-    "description": "8% increased movement speed and 2 defense",
-    "aliases": "穴兽爪扣 穴兽爪扣",
-    "moves": [],
-    "body": "In-game tooltip 8% increased movement speed and 2 defense Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 50 sc Obtained from Treasure Bag (Riftback Burrower) Treasure bag Riftback Burrower Drop or reward"
   },
   {
     "id": "item-queen-star",
     "title": "Queen's Star",
     "category": "Equipment and items",
     "description": "Unrolls a walkable ice carpet up to 36 tiles in the direction you face; At full extension, a gust bursts from its head and sweeps up and away past its tail; shots it catches freeze, fall and shatter, including friendl…",
-    "aliases": "女王之星 女王之星",
+    "aliases": "女王之星 女王之星 Queen's Star",
     "moves": [],
     "body": "In-game tooltip Unrolls a walkable ice carpet up to 36 tiles in the direction you face\nAt full extension, a gust bursts from its head and sweeps up and away past its tail; shots it catches freeze, fall and shatter, including friendly shots\nThe carpet lasts 6 seconds after extension, with a 16-second cooldown. Expert and Master only Stats Type Accessory Stage Post-Plantera Expert item Yes Rarity Expert (rainbow) Value Sells for 5 gc Obtained from Treasure Bag (Ice Queen) Treasure bag"
   },
   {
-    "id": "item-kiln-ward",
-    "title": "Kiln Ward",
+    "id": "item-clockwork-prototype",
+    "title": "Clockwork Prototype",
     "category": "Equipment and items",
-    "description": "Immunity to burning blocks and the On Fire debuff; Grants 2 seconds of lava protection",
-    "aliases": "熄炉护符 熄炉护符",
+    "description": "A clockwork prototype made by Dorothy",
+    "aliases": "奇巧原型 奇巧原型 Clockwork Prototype",
     "moves": [],
-    "body": "In-game tooltip Immunity to burning blocks and the On Fire debuff\nGrants 2 seconds of lava protection Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Obsidian ×10 Anvils —"
-  },
-  {
-    "id": "item-ashstep-seal",
-    "title": "Ashstep Seal",
-    "category": "Equipment and items",
-    "description": "8% increased movement speed in the Underworld; Immune to On Fire!",
-    "aliases": "灰步印 灰步印",
-    "moves": [],
-    "body": "In-game tooltip 8% increased movement speed in the Underworld\nImmune to On Fire! Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 80 sc Obtained from Event enemy drops Drop or reward"
-  },
-  {
-    "id": "item-tidemoon-wings",
-    "title": "Tidemoon Dragonwings",
-    "category": "Equipment and items",
-    "description": "Fly for up to 3 seconds and fall slowly",
-    "aliases": "汐月龙翼 汐月龙翼",
-    "moves": [],
-    "body": "In-game tooltip Fly for up to 3 seconds and fall slowly Stats Type Accessory Stage Post-Plantera Rarity Lime Value Sells for 9 gc Recipes Fishron Wings ×1, Tidemoon Scale ×20 Mythril Anvil After Plantera"
-  },
-  {
-    "id": "item-parallel-protocol",
-    "title": "Vector Return Wings",
-    "category": "Equipment and items",
-    "description": "Steer against fast horizontal movement to burst back in midair; Launch speed: 30–38 px/tick. Thrust lasts 0.2 seconds; On the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails",
-    "aliases": "矢量回航翼 矢量回航翼",
-    "moves": [],
-    "body": "In-game tooltip Steer against fast horizontal movement to burst back in midair\nLaunch speed: 30–38 px/tick. Thrust lasts 0.2 seconds\nOn the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails\n1.2 second cooldown Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag The Autonomous Air Wing Drop or reward"
-  },
-  {
-    "id": "item-fogbound-carapace",
-    "title": "Fogbound Carapace",
-    "category": "Equipment and items",
-    "description": "8 defense and immunity to knockback; Double tap any direction to charge up to 60 tiles; Take 90% less damage during the charge",
-    "aliases": "雾缚甲壳 雾缚甲壳",
-    "moves": [],
-    "body": "In-game tooltip 8 defense and immunity to knockback\nDouble tap any direction to charge up to 60 tiles\nTake 90% less damage during the charge\nRebound on enemy contact; 3-second cooldown Stats Type Accessory Stage Pre-Hardmode bosses Expert item Yes Rarity Expert (rainbow) Value Sells for 1 gc Obtained from Treasure Bag (Riftback Burrower) Treasure bag"
-  },
-  {
-    "id": "item-quest-fish-filter",
-    "title": "Golden Pufferfish Filter",
-    "category": "Equipment and items",
-    "description": "Add a quest fish when crafting to get its drinking effect",
-    "aliases": "黄金河豚过滤器 黄金河豚过滤器",
-    "moves": [],
-    "body": "In-game tooltip Add a quest fish when crafting to get its drinking effect Stats Type Accessory Stage Early game Rarity Light Red Value Sells for 4 gc Recipes Golden Seawater Filter ×1, Balloon Pufferfish ×1 Anvils —"
+    "body": "In-game tooltip A clockwork prototype made by Dorothy Stats Type Other Rarity Orange Value Buy 5 gc Obtained from Dr. Dorothy Shop or NPC Used to craft Golden Seawater Filter Post-Mechs Raging Dragon King · Wassezzak Post-Plantera Mana-Addled Dragon Queen · Wassenaga Post-Plantera"
   },
   {
     "id": "item-golden-seawater-filter",
     "title": "Golden Seawater Filter",
     "category": "Equipment and items",
     "description": "Drinking Bottled Water restores 25 life and returns an empty Bottle; Filtered water does not inflict Potion Sickness; Each Waterlogged stack multiplies running speed by 86%, with no stack limit",
-    "aliases": "黄金海水过滤器 黄金海水过滤器",
+    "aliases": "黄金海水过滤器 黄金海水过滤器 Golden Seawater Filter 海水净化器 河豚净化器 净化器 净水器 过滤器 filter",
     "moves": [],
     "body": "In-game tooltip Drinking Bottled Water restores 25 life and returns an empty Bottle\nFiltered water does not inflict Potion Sickness\nEach Waterlogged stack multiplies running speed by 86%, with no stack limit\nOne stack wears off every 7 seconds after you stop drinking\nOutside boss fights, all stacks clear after 5 seconds without drinking or taking damage Stats Type Accessory Stage Post-Mechs Rarity Orange Value Sells for 2 gc Recipes Clockwork Prototype ×1, Coral ×3 Anvils — Used to craft Golden Pufferfish Filter Early game"
   },
   {
-    "id": "item-hunt-universal-module",
-    "title": "Skyborne Universal Module",
+    "id": "item-quest-fish-filter",
+    "title": "Golden Pufferfish Filter",
     "category": "Equipment and items",
-    "description": "Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned",
-    "aliases": "天狩的万用模块 天狩的万用模块",
+    "description": "Add a quest fish when crafting to get its drinking effect",
+    "aliases": "黄金河豚过滤器 黄金河豚过滤器 Golden Pufferfish Filter 海水净化器 河豚净化器 净化器 净水器 过滤器 filter",
     "moves": [],
-    "body": "In-game tooltip Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned Stats Type Accessory Stage Post-Moon Lord Expert item Yes Rarity Expert (rainbow) Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag"
+    "body": "In-game tooltip Add a quest fish when crafting to get its drinking effect Stats Type Accessory Stage Early game Rarity Light Red Value Sells for 4 gc Recipes Golden Seawater Filter ×1, Balloon Pufferfish ×1 Anvils —"
+  },
+  {
+    "id": "item-sample18-optic-key",
+    "title": "Sample 18 Optic Key",
+    "category": "Equipment and items",
+    "description": "Wakes Sample No. 18 at night after any mechanical boss is defeated; Reusable",
+    "aliases": "18号双镜唤醒钥 18号双镜唤醒钥 Sample 18 Optic Key",
+    "moves": [],
+    "body": "In-game tooltip Wakes Sample No. 18 at night after any mechanical boss is defeated\nReusable Stats Type Other Rarity Pink Used to craft Universal Lure Pulse Emitter —"
+  },
+  {
+    "id": "item-guardian91-track-coupler",
+    "title": "Guardian 91 Track Coupler",
+    "category": "Equipment and items",
+    "description": "Calls Guardian No. 91 at night after Plantera is defeated; Reusable",
+    "aliases": "91号巡轨耦合器 91号巡轨耦合器 Guardian 91 Track Coupler",
+    "moves": [],
+    "body": "In-game tooltip Calls Guardian No. 91 at night after Plantera is defeated\nReusable Stats Type Other Rarity Pink Used to craft Universal Lure Pulse Emitter —"
+  },
+  {
+    "id": "item-arsenal99-ignition-core",
+    "title": "Arsenal 99 Ignition Core",
+    "category": "Equipment and items",
+    "description": "Starts Arsenal No. 99 at night after all three mechanical bosses are defeated; Reusable",
+    "aliases": "99号兵装点火芯 99号兵装点火芯 Arsenal 99 Ignition Core",
+    "moves": [],
+    "body": "In-game tooltip Starts Arsenal No. 99 at night after all three mechanical bosses are defeated\nReusable Stats Type Other Rarity Pink Used to craft Universal Lure Pulse Emitter —"
+  },
+  {
+    "id": "item-dragon-princess-medal",
+    "title": "Dragon Princess Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall",
+    "aliases": "巨龙公主奖章 巨龙公主奖章 Dragon Princess Medal",
+    "moves": [],
+    "body": "In-game tooltip Can be displayed on a background wall Stats Type Other Rarity Orange Obtained from Dragon Princess Treasure Bag Treasure bag Envoy #7: The Tidemoon Princess Drop or reward"
+  },
+  {
+    "id": "item-dragon-princess-trophy",
+    "title": "Dragon Princess Trophy",
+    "category": "Equipment and items",
+    "description": "A golden figure of the princess taking flight",
+    "aliases": "巨龙公主奖杯 巨龙公主奖杯 Dragon Princess Trophy",
+    "moves": [],
+    "body": "In-game tooltip A golden figure of the princess taking flight Stats Type Other Rarity Blue"
+  },
+  {
+    "id": "item-dragon-princess-treasure-bag",
+    "title": "Dragon Princess Treasure Bag",
+    "category": "Equipment and items",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "龙女宝藏袋 龙女宝藏袋 Dragon Princess Treasure Bag",
+    "moves": [],
+    "body": "In-game tooltip {$CommonItemTooltip.RightClickToOpen} Stats Type Other Rarity Expert (rainbow) Obtained from Envoy #7: The Tidemoon Princess Drop or reward"
+  },
+  {
+    "id": "item-dragon-codex",
+    "title": "Dragon Codex",
+    "category": "Equipment and items",
+    "description": "+0.4% to all damage per active buff or debuff; Opens to a random page when equipped. Turns to a new page every 30 seconds",
+    "aliases": "龙之宝典 龙之宝典 Dragon Codex",
+    "moves": [],
+    "body": "In-game tooltip +0.4% to all damage per active buff or debuff\nOpens to a random page when equipped. Turns to a new page every 30 seconds Stats Type Accessory Stage Post-Mechs Expert item Yes Rarity Expert (rainbow) Value Sells for 3 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
+  },
+  {
+    "id": "item-riftmarked-dragon-scale",
+    "title": "Riftmarked Dragon Scale",
+    "category": "Equipment and items",
+    "description": "The princess shed this scale when she returned to human form. Violet light shows through the cracks.",
+    "aliases": "隙纹龙鳞 隙纹龙鳞 Riftmarked Dragon Scale",
+    "moves": [],
+    "body": "In-game tooltip The princess shed this scale when she returned to human form. Violet light shows through the cracks. Stats Type Other Rarity Pink Value Sells for 8 sc Obtained from Dragon Princess Treasure Bag Treasure bag Envoy #7: The Tidemoon Princess Drop or reward Used to craft Rift-Scale Return Mirror Post-Mechs"
+  },
+  {
+    "id": "item-rift-scale-mirror",
+    "title": "Rift-Scale Return Mirror",
+    "category": "Equipment and items",
+    "description": "Enemy hits leave a rift where you were struck for 2.5 seconds; Hit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift; The echo strikes after 0.2 seconds with base damage equal to 50…",
+    "aliases": "隙鳞回镜 隙鳞回镜 Rift-Scale Return Mirror",
+    "moves": [],
+    "body": "In-game tooltip Enemy hits leave a rift where you were struck for 2.5 seconds\nHit an enemy 4–30 tiles from the rift with a clear path to it to echo a cut from the rift\nThe echo strikes after 0.2 seconds with base damage equal to 50% of the triggering hit's damage, up to 90\nLeaves one rift every 6 seconds. Minions, sentries and accessory effects cannot trigger the echo Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 3 gc Recipes Riftmarked Dragon Scale ×12, Soulof Night ×6, Obsidian ×4 Mythril Anvil —"
+  },
+  {
+    "id": "item-royal-etiquette",
+    "title": "Royal Etiquette",
+    "category": "Equipment and items",
+    "description": "Take 90% less damage from each enemy's first hit; +50% damage to that enemy for the next 3 seconds",
+    "aliases": "皇家礼仪 皇家礼仪 Royal Etiquette",
+    "moves": [],
+    "body": "In-game tooltip Take 90% less damage from each enemy's first hit\n+50% damage to that enemy for the next 3 seconds Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Dragon Princess Treasure Bag Treasure bag"
   },
   {
     "id": "item-echo-fold-blade",
     "title": "Echo Foldblade",
     "category": "Equipment and items",
     "description": "Each swing leaves a stationary echo that cuts again after 0.3 seconds; The echo deals 65% weapon damage",
-    "aliases": "回声折刃 回声折刃",
+    "aliases": "回声折刃 回声折刃 Echo Foldblade",
     "moves": [],
     "body": "In-game tooltip Each swing leaves a stationary echo that cuts again after 0.3 seconds\nThe echo deals 65% weapon damage Stats Type Weapon Class Melee Base damage 23 Knockback 3.2 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 85 sc Obtained from Event enemy drops Drop or reward"
   },
@@ -5662,7 +5626,7 @@ globalThis.wikiSearchIndex = [
     "title": "Refraction Calibrator",
     "category": "Equipment and items",
     "description": "Converts bullets into rounds that ricochet once off solid terrain; Ricocheted rounds deal 35% more damage",
-    "aliases": "折光校准器 折光校准器",
+    "aliases": "折光校准器 折光校准器 Refraction Calibrator",
     "moves": [],
     "body": "In-game tooltip Converts bullets into rounds that ricochet once off solid terrain\nRicocheted rounds deal 35% more damage Stats Type Weapon Class Ranged Base damage 35 Knockback 2.5 Stage Pre-Hardmode bosses Rarity Pink Value Sells for 3 gc Obtained from Event enemy drops Drop or reward"
   },
@@ -5671,7 +5635,7 @@ globalThis.wikiSearchIndex = [
     "title": "Moonweb Shuttle",
     "category": "Equipment and items",
     "description": "Pin silk to a wall to draw a damaging thread from the casting point; Threads last 1.2 seconds. Up to two shuttles or threads at once",
-    "aliases": "络月丝梭 络月丝梭",
+    "aliases": "络月丝梭 络月丝梭 Moonweb Shuttle",
     "moves": [],
     "body": "In-game tooltip Pin silk to a wall to draw a damaging thread from the casting point\nThreads last 1.2 seconds. Up to two shuttles or threads at once Stats Type Weapon Class Magic Base damage 39 Knockback 1.1 Mana cost 12 Stage Pre-Hardmode bosses Rarity Light Red Value Sells for 2 gc 50 sc Obtained from Event enemy drops Drop or reward"
   },
@@ -5680,43 +5644,268 @@ globalThis.wikiSearchIndex = [
     "title": "Slag Furrow",
     "category": "Equipment and items",
     "description": "Swings fling a slag cinder forward",
-    "aliases": "渣沟 渣沟",
+    "aliases": "渣沟 渣沟 Slag Furrow",
     "moves": [],
     "body": "In-game tooltip Swings fling a slag cinder forward Stats Type Weapon Class Melee Base damage 25 Knockback 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 92 sc Obtained from Event enemy drops Drop or reward"
+  },
+  {
+    "id": "item-reclaimer-capacitor",
+    "title": "Reclaimer Capacitor",
+    "category": "Equipment and items",
+    "description": "+8% ranged attack speed while moving horizontally at 4 pixels per tick or faster",
+    "aliases": "回收触发电容 回收触发电容 Reclaimer Capacitor",
+    "moves": [],
+    "body": "In-game tooltip +8% ranged attack speed while moving horizontally at 4 pixels per tick or faster Stats Type Accessory Stage Post-Mechs Rarity Pink Value Sells for 2 gc Obtained from Event enemy drops Drop or reward"
+  },
+  {
+    "id": "item-ashstep-seal",
+    "title": "Ashstep Seal",
+    "category": "Equipment and items",
+    "description": "8% increased movement speed in the Underworld; Immune to On Fire!",
+    "aliases": "灰步印 灰步印 Ashstep Seal",
+    "moves": [],
+    "body": "In-game tooltip 8% increased movement speed in the Underworld\nImmune to On Fire! Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 80 sc Obtained from Event enemy drops Drop or reward"
+  },
+  {
+    "id": "item-miko-shinpu",
+    "title": "Miko's Sacred Talisman",
+    "category": "Equipment and items",
+    "description": "Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage; Each shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave;…",
+    "aliases": "巫女神符 巫女神符 Miko's Sacred Talisman",
+    "moves": [],
+    "body": "In-game tooltip Replaces shots from natively ranged weapons and ranged weapon forms with a cherry-blossom talisman barrage\nEach shot combines two distinct patterns chosen from a ring, arc, line, double helix, triple helix, and wave\nThe talismans travel up to 120 tiles in the aimed direction\nDamage and target limits vary by weapon type. Later targets take reduced damage\nHold flamethrowers to fire continuously, consuming their normal fuel Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 4 gc"
+  },
+  {
+    "id": "item-soulflame-sachet",
+    "title": "Soulflame Sachet",
+    "category": "Equipment and items",
+    "description": "Increases maximum mana by 20; Increases magic damage by 6%; Below 60% mana, damaging an enemy with magic restores 4 mana, at most once every 0.5 seconds",
+    "aliases": "魂火香囊 魂火香囊 Soulflame Sachet",
+    "moves": [],
+    "body": "In-game tooltip Increases maximum mana by 20\nIncreases magic damage by 6%\nBelow 60% mana, damaging an enemy with magic restores 4 mana, at most once every 0.5 seconds Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 30 sc Obtained from Shrine spirits Drop or reward Recipes Scattered Soul ×12, Eternal Wick ×2, Silk ×3 Loom —"
+  },
+  {
+    "id": "item-cherry-spirit-knot",
+    "title": "Cherry Spirit Knot",
+    "category": "Equipment and items",
+    "description": "Increases your maximum number of minions by 1",
+    "aliases": "樱灵结 樱灵结 Cherry Spirit Knot",
+    "moves": [],
+    "body": "In-game tooltip Increases your maximum number of minions by 1 Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 30 sc Obtained from Shrine spirits Drop or reward Recipes Scattered Soul ×12, Spectral Cherry Petal ×12, Silk ×3 Loom —"
+  },
+  {
+    "id": "item-shrine-gate-charm",
+    "title": "Shrine Gate Charm",
+    "category": "Equipment and items",
+    "description": "Teleports you beside the pressure plate in the shrine arena; Not consumed",
+    "aliases": "归社符 归社符 Shrine Gate Charm",
+    "moves": [],
+    "body": "In-game tooltip Teleports you beside the pressure plate in the shrine arena\nNot consumed Stats Type Other Rarity Blue Value Buy 50 sc Obtained from Bellkeeper Shop or NPC Recipes Wood ×10, Fallen Star ×1 Work Benches —"
   },
   {
     "id": "item-infernal-alchemy-furnace",
     "title": "Infernal Alchemy Furnace",
     "category": "Equipment and items",
     "description": "Casts fire seeds that can strike enemies or fuel your own furnace; Right click to place your only furnace, using one sentry slot; Three seeds ignite the furnace for 15 seconds, firing one explosive pill per second at …",
-    "aliases": "地狱炼丹炉 地狱炼丹炉",
+    "aliases": "地狱炼丹炉 地狱炼丹炉 Infernal Alchemy Furnace",
     "moves": [],
     "body": "In-game tooltip Casts fire seeds that can strike enemies or fuel your own furnace\nRight click to place your only furnace, using one sentry slot\nThree seeds ignite the furnace for 15 seconds, firing one explosive pill per second at reachable enemies\nScales with magic and summon damage Stats Type Weapon Class Magic + Summon Base damage 19 Knockback 1.5 Mana cost 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Obsidian ×8 Anvils After Skeletron Used to craft True Qiankun Post-Moon Lord"
+  },
+  {
+    "id": "item-cold-furnace-bell",
+    "title": "Underworld Engine",
+    "category": "Equipment and items",
+    "description": "Starts the Cold-Kiln Procession in the Underworld after Skeletron; Not consumed",
+    "aliases": "地狱引擎 地狱引擎 Underworld Engine",
+    "moves": [],
+    "body": "In-game tooltip Starts the Cold-Kiln Procession in the Underworld after Skeletron\nNot consumed Stats Type Other Rarity Orange Recipes Obsidian ×15, Bone ×10 Anvils —"
+  },
+  {
+    "id": "item-banked-ember",
+    "title": "Banked Ember",
+    "category": "Equipment and items",
+    "description": "The last warmth of a cold kiln",
+    "aliases": "余烬 余烬 Banked Ember",
+    "moves": [],
+    "body": "In-game tooltip The last warmth of a cold kiln Stats Type Other Rarity Orange Obtained from Procession World Drop or reward Used to craft Infernal Alchemy Furnace Pre-Hardmode bosses Kiln Ward Pre-Hardmode bosses Kiln Repeater Pre-Hardmode bosses Molten Shell Carapace Pre-Hardmode bosses"
+  },
+  {
+    "id": "item-kiln-ward",
+    "title": "Kiln Ward",
+    "category": "Equipment and items",
+    "description": "Immunity to burning blocks and the On Fire debuff; Grants 2 seconds of lava protection",
+    "aliases": "熄炉护符 熄炉护符 Kiln Ward",
+    "moves": [],
+    "body": "In-game tooltip Immunity to burning blocks and the On Fire debuff\nGrants 2 seconds of lava protection Stats Type Accessory Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Obsidian ×10 Anvils —"
   },
   {
     "id": "item-kiln-repeater",
     "title": "Kiln Repeater",
     "category": "Equipment and items",
     "description": "Fires arrows from a cooled furnace frame",
-    "aliases": "熄炉连弩 熄炉连弩",
+    "aliases": "熄炉连弩 熄炉连弩 Kiln Repeater",
     "moves": [],
     "body": "In-game tooltip Fires arrows from a cooled furnace frame Stats Type Weapon Class Ranged Base damage 24 Knockback 2 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 1 gc Recipes Banked Ember ×12, Hellstone Bar ×6 Anvils —"
+  },
+  {
+    "id": "item-ember-plume",
+    "title": "Ember Plume",
+    "category": "Equipment and items",
+    "description": "A scorched feather from an Ember Bat, still faintly warm",
+    "aliases": "熄焰羽 熄焰羽 Ember Plume",
+    "moves": [],
+    "body": "In-game tooltip A scorched feather from an Ember Bat, still faintly warm Stats Type Other Rarity Orange Value Sells for 6 sc Used to craft Kiln Soul Draught —"
+  },
+  {
+    "id": "item-molten-shell-plate",
+    "title": "Molten Shell Plate",
+    "category": "Equipment and items",
+    "description": "A cooled shard of a tortoise's shell",
+    "aliases": "熔壳片 熔壳片 Molten Shell Plate",
+    "moves": [],
+    "body": "In-game tooltip A cooled shard of a tortoise's shell Stats Type Other Rarity Orange Value Sells for 6 sc Used to craft Molten Shell Carapace Pre-Hardmode bosses"
+  },
+  {
+    "id": "item-ash-gel",
+    "title": "Ash Gel",
+    "category": "Equipment and items",
+    "description": "Gel soaked through with kiln ash",
+    "aliases": "灰潮胶 灰潮胶 Ash Gel",
+    "moves": [],
+    "body": "In-game tooltip Gel soaked through with kiln ash Stats Type Other Rarity Orange Value Sells for 6 sc Used to craft Kiln Soul Draught —"
+  },
+  {
+    "id": "item-kiln-soul-shard",
+    "title": "Kiln Soul Shard",
+    "category": "Equipment and items",
+    "description": "What is left of a Kiln Soul's fire",
+    "aliases": "炉魂残片 炉魂残片 Kiln Soul Shard",
+    "moves": [],
+    "body": "In-game tooltip What is left of a Kiln Soul's fire Stats Type Other Rarity Orange Value Sells for 6 sc Used to craft Kiln Soul Draught —"
+  },
+  {
+    "id": "item-warden-hearth",
+    "title": "Warden's Hearth",
+    "category": "Equipment and items",
+    "description": "The little furnace in the Kiln Warden's chest. It hasn't gone out",
+    "aliases": "监炉者炉心 监炉者炉心 Warden's Hearth",
+    "moves": [],
+    "body": "In-game tooltip The little furnace in the Kiln Warden's chest. It hasn't gone out Stats Type Other Rarity Orange Value Sells for 1 gc Used to craft Molten Shell Carapace Pre-Hardmode bosses"
+  },
+  {
+    "id": "item-molten-shell-carapace",
+    "title": "Molten Shell Carapace",
+    "category": "Equipment and items",
+    "description": "+5 defense; 15% less damage from hits behind you",
+    "aliases": "熔壳背甲 熔壳背甲 Molten Shell Carapace",
+    "moves": [],
+    "body": "In-game tooltip +5 defense\n15% less damage from hits behind you Stats Type Accessory Defense 5 Stage Pre-Hardmode bosses Rarity Orange Value Sells for 2 gc Recipes Molten Shell Plate ×12, Warden's Hearth ×1, Banked Ember ×8 Anvils —"
+  },
+  {
+    "id": "item-kiln-soul-draught",
+    "title": "Kiln Soul Draught",
+    "category": "Equipment and items",
+    "description": "Your attacks inflict Hellfire; 8% more damage to burning enemies",
+    "aliases": "炉魂药剂 炉魂药剂 Kiln Soul Draught",
+    "moves": [],
+    "body": "In-game tooltip Your attacks inflict Hellfire\n8% more damage to burning enemies Stats Type Other Rarity Orange Value Sells for 20 sc Recipes Bottled Water ×1, Kiln Soul Shard ×2, Ash Gel ×1, Ember Plume ×1 Bottles —"
+  },
+  {
+    "id": "item-evolved-telomamu-spine",
+    "title": "Feast of Vengeance",
+    "category": "Equipment and items",
+    "description": "Summons Teloma'mu to cling to your back; It automatically charges Nail at the nearest enemy, halving its defense for 5 seconds on hit; Blood drips down its green scales as it roars at last",
+    "aliases": "复仇盛宴 复仇盛宴 Feast of Vengeance",
+    "moves": [],
+    "body": "In-game tooltip Summons Teloma'mu to cling to your back\nIt automatically charges Nail at the nearest enemy, halving its defense for 5 seconds on hit\nBlood drips down its green scales as it roars at last Stats Type Other Rarity Red Value Sells for 13 gc"
+  },
+  {
+    "id": "item-stardust-in-a-sphere",
+    "title": "Stardust in a Sphere",
+    "category": "Equipment and items",
+    "description": "+1 sentry slot; 16% increased sentry damage; When the occupied slot count is odd, gain 7% personal weapon damage per occupied slot",
+    "aliases": "球中星尘 球中星尘 Stardust in a Sphere",
+    "moves": [],
+    "body": "In-game tooltip +1 sentry slot\n16% increased sentry damage\nWhen the occupied slot count is odd, gain 7% personal weapon damage per occupied slot\nEven occupied slots grant 4 defense per occupied slot Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
   },
   {
     "id": "item-true-qiankun",
     "title": "True Qiankun",
     "category": "Equipment and items",
     "description": "Hold left click for Heaven's Radiance, a piercing white-gold beam; Hold right click for Earth's Abyss, twin spirals of violet energy; At full charge, switch attack buttons to unleash Heaven and Earth United",
-    "aliases": "真·乾坤 真·乾坤",
+    "aliases": "真·乾坤 真·乾坤 True Qiankun",
     "moves": [],
     "body": "In-game tooltip Hold left click for Heaven's Radiance, a piercing white-gold beam\nHold right click for Earth's Abyss, twin spirals of violet energy\nAt full charge, switch attack buttons to unleash Heaven and Earth United Stats Type Weapon Class Magic Base damage 98 Knockback 2 Mana cost 9 Stage Post-Moon Lord Rarity Yellow Value Sells for 12 gc Recipes Infernal Alchemy Furnace ×1, Taiji Seal ×1, Soulof Light ×12, Soulof Night ×12, Heavenborn Silk ×3, Lunar Bar ×8 Lunar Crafting Station —"
+  },
+  {
+    "id": "item-taiji-seal",
+    "title": "Taiji Seal",
+    "category": "Equipment and items",
+    "description": "A seal formed from light and night",
+    "aliases": "太极 太极 Taiji Seal",
+    "moves": [],
+    "body": "In-game tooltip A seal formed from light and night Stats Type Other Rarity Pink Value Sells for 30 sc Recipes Soulof Light ×4, Soulof Night ×4, Crystal Shard ×3 Mythril Anvil — Used to craft True Qiankun Post-Moon Lord"
+  },
+  {
+    "id": "item-burrower-medal",
+    "title": "Riftback Burrower Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall",
+    "aliases": "裂岩穴兽奖章 裂岩穴兽奖章 Riftback Burrower Medal",
+    "moves": [],
+    "body": "In-game tooltip Can be displayed on a background wall Stats Type Other Rarity Orange Obtained from Treasure Bag (Riftback Burrower) Treasure bag Riftback Burrower Drop or reward"
+  },
+  {
+    "id": "item-burrower-trophy",
+    "title": "Riftback Burrower Trophy",
+    "category": "Equipment and items",
+    "description": "A golden likeness of the Riftback Burrower",
+    "aliases": "裂岩穴兽奖杯 裂岩穴兽奖杯 Riftback Burrower Trophy",
+    "moves": [],
+    "body": "In-game tooltip A golden likeness of the Riftback Burrower Stats Type Other Rarity Blue"
+  },
+  {
+    "id": "item-fogscar-plate",
+    "title": "Fogscar Plate",
+    "category": "Equipment and items",
+    "description": "A rock scute split by black fog",
+    "aliases": "雾蚀岩甲 雾蚀岩甲 Fogscar Plate",
+    "moves": [],
+    "body": "In-game tooltip A rock scute split by black fog Stats Type Other Rarity Blue Obtained from Treasure Bag (Riftback Burrower) Treasure bag Riftback Burrower Drop or reward Used to craft Riftclaw Blade Pre-Hardmode bosses Riftback Bow Pre-Hardmode bosses Fogshard Staff Pre-Hardmode bosses"
+  },
+  {
+    "id": "item-burrower-bag",
+    "title": "Treasure Bag (Riftback Burrower)",
+    "category": "Equipment and items",
+    "description": "Right click to open",
+    "aliases": "宝藏袋（裂岩穴兽） 宝藏袋（裂岩穴兽） Treasure Bag (Riftback Burrower)",
+    "moves": [],
+    "body": "In-game tooltip Right click to open Stats Type Other Rarity Expert (rainbow) Obtained from Riftback Burrower Drop or reward"
+  },
+  {
+    "id": "item-burrower-clasp",
+    "title": "Burrower Clasp",
+    "category": "Equipment and items",
+    "description": "8% increased movement speed and 2 defense",
+    "aliases": "穴兽爪扣 穴兽爪扣 Burrower Clasp",
+    "moves": [],
+    "body": "In-game tooltip 8% increased movement speed and 2 defense Stats Type Accessory Stage Pre-Hardmode bosses Rarity Blue Value Sells for 50 sc Obtained from Treasure Bag (Riftback Burrower) Treasure bag Riftback Burrower Drop or reward"
+  },
+  {
+    "id": "item-fogbound-carapace",
+    "title": "Fogbound Carapace",
+    "category": "Equipment and items",
+    "description": "8 defense and immunity to knockback; Double tap any direction to charge up to 60 tiles; Take 90% less damage during the charge",
+    "aliases": "雾缚甲壳 雾缚甲壳 Fogbound Carapace",
+    "moves": [],
+    "body": "In-game tooltip 8 defense and immunity to knockback\nDouble tap any direction to charge up to 60 tiles\nTake 90% less damage during the charge\nRebound on enemy contact; 3-second cooldown Stats Type Accessory Stage Pre-Hardmode bosses Expert item Yes Rarity Expert (rainbow) Value Sells for 1 gc Obtained from Treasure Bag (Riftback Burrower) Treasure bag"
   },
   {
     "id": "item-riftclaw-blade",
     "title": "Riftclaw Blade",
     "category": "Equipment and items",
     "description": "Hewn from the claws of a corrupted cave beast",
-    "aliases": "裂爪刃 裂爪刃",
+    "aliases": "裂爪刃 裂爪刃 Riftclaw Blade",
     "moves": [],
     "body": "In-game tooltip Hewn from the claws of a corrupted cave beast Stats Type Weapon Class Melee Base damage 29 Knockback 5 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10 Anvils —"
   },
@@ -5725,7 +5914,7 @@ globalThis.wikiSearchIndex = [
     "title": "Riftback Bow",
     "category": "Equipment and items",
     "description": "A sturdy bow strung between rock scutes",
-    "aliases": "岩脊弓 岩脊弓",
+    "aliases": "岩脊弓 岩脊弓 Riftback Bow",
     "moves": [],
     "body": "In-game tooltip A sturdy bow strung between rock scutes Stats Type Weapon Class Ranged Base damage 23 Knockback 3 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10 Anvils —"
   },
@@ -5734,16 +5923,133 @@ globalThis.wikiSearchIndex = [
     "title": "Fogshard Staff",
     "category": "Equipment and items",
     "description": "Fires a shard that pierces up to two enemies",
-    "aliases": "雾晶法杖 雾晶法杖",
+    "aliases": "雾晶法杖 雾晶法杖 Fogshard Staff",
     "moves": [],
     "body": "In-game tooltip Fires a shard that pierces up to two enemies Stats Type Weapon Class Magic Base damage 23 Knockback 2 Mana cost 12 Stage Pre-Hardmode bosses Rarity Blue Value Sells for 70 sc Recipes Fogscar Plate ×10, Fallen Star ×2 Anvils —"
+  },
+  {
+    "id": "item-burrower-summon",
+    "title": "Fogstained Ore",
+    "category": "Equipment and items",
+    "description": "Summons the Riftback Burrower in any terrain; Requires the defeat of the Eater of Worlds or Brain of Cthulhu; Not consumed",
+    "aliases": "染雾矿块 染雾矿块 Fogstained Ore",
+    "moves": [],
+    "body": "In-game tooltip Summons the Riftback Burrower in any terrain\nRequires the defeat of the Eater of Worlds or Brain of Cthulhu\nNot consumed Stats Type Other Rarity Blue Recipes Stone Block ×30, Demonite Bar ×6 Anvils — Stone Block ×30, Crimtane Bar ×6 Anvils —"
+  },
+  {
+    "id": "item-mistwhale-treasure-bag",
+    "title": "Mistwhale Treasure Bag",
+    "category": "Equipment and items",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "雾之巨鲸宝藏袋 雾之巨鲸宝藏袋 Mistwhale Treasure Bag",
+    "moves": [],
+    "body": "In-game tooltip {$CommonItemTooltip.RightClickToOpen} Stats Type Other Rarity Expert (rainbow) Obtained from Sky Anomaly boss Drop or reward"
+  },
+  {
+    "id": "item-purge-carrier-treasure-bag",
+    "title": "Purge Carrier Treasure Bag",
+    "category": "Equipment and items",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "清剿母舰宝藏袋 清剿母舰宝藏袋 Purge Carrier Treasure Bag",
+    "moves": [],
+    "body": "In-game tooltip {$CommonItemTooltip.RightClickToOpen} Stats Type Other Rarity Expert (rainbow) Obtained from Sky Anomaly boss Drop or reward"
+  },
+  {
+    "id": "item-mist-eaten-carrier-treasure-bag",
+    "title": "Mist-Eaten Carrier Treasure Bag",
+    "category": "Equipment and items",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "雾蚀母舰宝藏袋 雾蚀母舰宝藏袋 Mist-Eaten Carrier Treasure Bag",
+    "moves": [],
+    "body": "In-game tooltip {$CommonItemTooltip.RightClickToOpen} Stats Type Other Rarity Expert (rainbow)"
+  },
+  {
+    "id": "item-mistwhale-medal",
+    "title": "Mistwhale Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall",
+    "aliases": "雾之巨鲸徽章 雾之巨鲸徽章 Mistwhale Medal",
+    "moves": [],
+    "body": "In-game tooltip Can be displayed on a background wall Stats Type Other Rarity Orange"
+  },
+  {
+    "id": "item-purge-carrier-medal",
+    "title": "Purge Carrier Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall",
+    "aliases": "清剿母舰徽章 清剿母舰徽章 Purge Carrier Medal",
+    "moves": [],
+    "body": "In-game tooltip Can be displayed on a background wall Stats Type Other Rarity Orange"
+  },
+  {
+    "id": "item-mist-eaten-carrier-medal",
+    "title": "Mist-Eaten Carrier Medal",
+    "category": "Equipment and items",
+    "description": "Can be displayed on a background wall",
+    "aliases": "雾蚀母舰徽章 雾蚀母舰徽章 Mist-Eaten Carrier Medal",
+    "moves": [],
+    "body": "In-game tooltip Can be displayed on a background wall Stats Type Other Rarity Orange"
+  },
+  {
+    "id": "item-mistwhale-trophy",
+    "title": "Mistwhale Trophy",
+    "category": "Equipment and items",
+    "description": "A golden whale rising through the mist",
+    "aliases": "雾之巨鲸奖杯 雾之巨鲸奖杯 Mistwhale Trophy",
+    "moves": [],
+    "body": "In-game tooltip A golden whale rising through the mist Stats Type Other Rarity Blue Obtained from Sky Anomaly boss Drop or reward"
+  },
+  {
+    "id": "item-purge-carrier-trophy",
+    "title": "Purge Carrier Trophy",
+    "category": "Equipment and items",
+    "description": "A gilded carrier with its shield generators",
+    "aliases": "清剿母舰奖杯 清剿母舰奖杯 Purge Carrier Trophy",
+    "moves": [],
+    "body": "In-game tooltip A gilded carrier with its shield generators Stats Type Other Rarity Blue"
+  },
+  {
+    "id": "item-mist-eaten-carrier-trophy",
+    "title": "Mist-Eaten Carrier Trophy",
+    "category": "Equipment and items",
+    "description": "A golden carrier with the fog's hooks curled beneath it",
+    "aliases": "雾蚀母舰奖杯 雾蚀母舰奖杯 Mist-Eaten Carrier Trophy",
+    "moves": [],
+    "body": "In-game tooltip A golden carrier with the fog's hooks curled beneath it Stats Type Other Rarity Blue"
+  },
+  {
+    "id": "item-vector-alloy",
+    "title": "Vector Alloy",
+    "category": "Equipment and items",
+    "description": "Light plating built to endure violent course corrections",
+    "aliases": "矢量合金 矢量合金 Vector Alloy",
+    "moves": [],
+    "body": "In-game tooltip Light plating built to endure violent course corrections Stats Type Other Rarity Red Value Sells for 30 sc Obtained from Sky Anomaly loot Drop or reward Used to craft Contrail Gyroscope Post-Moon Lord"
+  },
+  {
+    "id": "item-mist-nacre",
+    "title": "Mist Nacre",
+    "category": "Equipment and items",
+    "description": "Violet shell grown around condensed black mist",
+    "aliases": "雾生珠层 雾生珠层 Mist Nacre",
+    "moves": [],
+    "body": "In-game tooltip Violet shell grown around condensed black mist Stats Type Other Rarity Red Value Sells for 30 sc Obtained from Sky Anomaly loot Drop or reward Used to craft Contrail Gyroscope Post-Moon Lord"
+  },
+  {
+    "id": "item-contrail-gyroscope",
+    "title": "Contrail Gyroscope",
+    "category": "Equipment and items",
+    "description": "Adds 0.75 seconds of wing flight time while unmounted; Increases damage by 10% while rising or falling with wings and no mount",
+    "aliases": "双阵尾迹仪 双阵尾迹仪 Contrail Gyroscope",
+    "moves": [],
+    "body": "In-game tooltip Adds 0.75 seconds of wing flight time while unmounted\nIncreases damage by 10% while rising or falling with wings and no mount Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 10 gc Obtained from Sky Anomaly boss Drop or reward Recipes Vector Alloy ×12, Mist Nacre ×12 Lunar Crafting Station —"
   },
   {
     "id": "item-prism-railcaster",
     "title": "Prism Railcaster",
     "category": "Equipment and items",
     "description": "Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit; Consumes no ammo",
-    "aliases": "棱镜轨枪 棱镜轨枪",
+    "aliases": "棱镜轨枪 棱镜轨枪 Prism Railcaster",
     "moves": [],
     "body": "In-game tooltip Fires a high-speed bolt that pierces up to 5 enemies and refracts sideways on every hit\nConsumes no ammo Stats Type Weapon Class Ranged Base damage 320 Use time 25 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Sky Anomaly loot Drop or reward"
   },
@@ -5752,7 +6058,7 @@ globalThis.wikiSearchIndex = [
     "title": "Cloudburst Mortar",
     "category": "Equipment and items",
     "description": "Launches a shell that splits into 5 explosive fragments on impact or after a short flight; Consumes no ammo",
-    "aliases": "裂云高射炮 裂云高射炮",
+    "aliases": "裂云高射炮 裂云高射炮 Cloudburst Mortar",
     "moves": [],
     "body": "In-game tooltip Launches a shell that splits into 5 explosive fragments on impact or after a short flight\nConsumes no ammo Stats Type Weapon Class Ranged Base damage 430 Use time 34 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Sky Anomaly loot Drop or reward"
   },
@@ -5761,7 +6067,7 @@ globalThis.wikiSearchIndex = [
     "title": "Tide Eye Scepter",
     "category": "Equipment and items",
     "description": "Casts an eye that homes after a short delay and inflicts Shadowflame; On hit, the eyes around the impact fire piercing lances from three sides",
-    "aliases": "雾潮眼杖 雾潮眼杖",
+    "aliases": "雾潮眼杖 雾潮眼杖 Tide Eye Scepter",
     "moves": [],
     "body": "In-game tooltip Casts an eye that homes after a short delay and inflicts Shadowflame\nOn hit, the eyes around the impact fire piercing lances from three sides Stats Type Weapon Class Magic Base damage 265 Use time 24 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Sky Anomaly loot Drop or reward"
   },
@@ -5770,16 +6076,79 @@ globalThis.wikiSearchIndex = [
     "title": "Riftskate Barb",
     "category": "Equipment and items",
     "description": "Throws a piercing barb that rakes enemies with its tether on the way back",
-    "aliases": "裂翼回钩 裂翼回钩",
+    "aliases": "裂翼回钩 裂翼回钩 Riftskate Barb",
     "moves": [],
     "body": "In-game tooltip Throws a piercing barb that rakes enemies with its tether on the way back Stats Type Weapon Class Melee Base damage 500 Use time 23 ticks Knockback 4 Stage Post-Moon Lord Rarity Red Value Sells for 8 gc Obtained from Sky Anomaly loot Drop or reward"
+  },
+  {
+    "id": "item-skyborne-hunt-bag",
+    "title": "Treasure Bag (Skyborne Hunt)",
+    "category": "Equipment and items",
+    "description": "Right click to open",
+    "aliases": "宝藏袋（天穹猎群） 宝藏袋（天穹猎群） Treasure Bag (Skyborne Hunt)",
+    "moves": [],
+    "body": "In-game tooltip Right click to open Stats Type Other Rarity Expert (rainbow) Obtained from The Autonomous Air Wing Drop or reward"
+  },
+  {
+    "id": "item-skyborne-hunt-medal",
+    "title": "Skyborne Hunt Medal",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "天穹猎群奖章 天穹猎群奖章 Skyborne Hunt Medal",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Other Rarity Orange Obtained from Treasure Bag (Skyborne Hunt) Treasure bag"
+  },
+  {
+    "id": "item-skyborne-hunt-trophy",
+    "title": "Skyborne Hunt Trophy",
+    "category": "Equipment and items",
+    "description": "A gilded display of the four airframes",
+    "aliases": "天穹猎群奖杯 天穹猎群奖杯 Skyborne Hunt Trophy",
+    "moves": [],
+    "body": "In-game tooltip A gilded display of the four airframes Stats Type Other Rarity Blue Obtained from The Autonomous Air Wing Drop or reward"
+  },
+  {
+    "id": "item-carrier-recognition-terminal",
+    "title": "Carrier Recognition Terminal",
+    "category": "Equipment and items",
+    "description": "Summons the Skyborne Hunt on the surface or in the sky; Requires the defeat of the Moon Lord; Not consumed",
+    "aliases": "舰载识别终端 舰载识别终端 Carrier Recognition Terminal",
+    "moves": [],
+    "body": "In-game tooltip Summons the Skyborne Hunt on the surface or in the sky\nRequires the defeat of the Moon Lord\nNot consumed Stats Type Other Rarity Red Recipes Lunar Bar ×8, Wire ×30, Soulof Flight ×12 Lunar Crafting Station —"
+  },
+  {
+    "id": "item-parallel-protocol",
+    "title": "Vector Return Wings",
+    "category": "Equipment and items",
+    "description": "Steer against fast horizontal movement to burst back in midair; Launch speed: 30–38 px/tick. Thrust lasts 0.2 seconds; On the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails",
+    "aliases": "矢量回航翼 矢量回航翼 Vector Return Wings",
+    "moves": [],
+    "body": "In-game tooltip Steer against fast horizontal movement to burst back in midair\nLaunch speed: 30–38 px/tick. Thrust lasts 0.2 seconds\nOn the reversal, vector vanes snap open on your back, flip over and fire, leaving twin contrails\n1.2 second cooldown Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag The Autonomous Air Wing Drop or reward"
+  },
+  {
+    "id": "item-hunt-universal-module",
+    "title": "Skyborne Universal Module",
+    "category": "Equipment and items",
+    "description": "Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned",
+    "aliases": "天狩的万用模块 天狩的万用模块 Skyborne Universal Module",
+    "moves": [],
+    "body": "In-game tooltip Hold a weapon on the cursor and left-click the module to store it. Stored weapons are unavailable until returned Stats Type Accessory Stage Post-Moon Lord Expert item Yes Rarity Expert (rainbow) Value Sells for 12 gc Obtained from Treasure Bag (Skyborne Hunt) Treasure bag"
+  },
+  {
+    "id": "item-breach-sample",
+    "title": "Breach Sample",
+    "category": "Equipment and items",
+    "description": "A sealed vial of something that escaped Dorothy's containment; Used to craft the Containment Beacon, the Containment Scattergun and the Director’s Insignia",
+    "aliases": "泄漏样本 泄漏样本 Breach Sample",
+    "moves": [],
+    "body": "In-game tooltip A sealed vial of something that escaped Dorothy's containment\nUsed to craft the Containment Beacon, the Containment Scattergun and the Director’s Insignia Stats Type Other Rarity Pink Value Sells for 12 sc"
   },
   {
     "id": "item-carapace-cleaver",
     "title": "Carapace Cleaver",
     "category": "Equipment and items",
     "description": "Melee / Ranged; A three-stage combo: step slash, rising cut, leap slam; Every hit cracks the shell; the third crack shatters it, hurting nearby enemies",
-    "aliases": "甲壳劈刀 甲壳劈刀",
+    "aliases": "甲壳劈刀 甲壳劈刀 Carapace Cleaver",
     "moves": [],
     "body": "In-game tooltip Melee / Ranged\nA three-stage combo: step slash, rising cut, leap slam\nEvery hit cracks the shell; the third crack shatters it, hurting nearby enemies\nand letting your attacks ignore 10 of its defense for 4 seconds Stats Type Weapon Class Melee + Ranged Stage Early game"
   },
@@ -5788,7 +6157,7 @@ globalThis.wikiSearchIndex = [
     "title": "Frostwool Maul",
     "category": "Equipment and items",
     "description": "Melee / Ranged; Hold to wind frost wool onto the head, release to slam; The slam sends a frost wave along the ground",
-    "aliases": "霜毛重锤 霜毛重锤",
+    "aliases": "霜毛重锤 霜毛重锤 Frostwool Maul",
     "moves": [],
     "body": "In-game tooltip Melee / Ranged\nHold to wind frost wool onto the head, release to slam\nThe slam sends a frost wave along the ground\nA full charge freezes ordinary enemies for 1 second Stats Type Weapon Class Melee + Ranged Stage Early Hardmode"
   },
@@ -5797,7 +6166,7 @@ globalThis.wikiSearchIndex = [
     "title": "Hourglass Saber",
     "category": "Equipment and items",
     "description": "Melee / Magic; Every swing leaves a sand copy of itself that swings again 1 second later for half damage; Briefly slows ordinary enemies",
-    "aliases": "沙漏军刀 沙漏军刀",
+    "aliases": "沙漏军刀 沙漏军刀 Hourglass Saber",
     "moves": [],
     "body": "In-game tooltip Melee / Magic\nEvery swing leaves a sand copy of itself that swings again 1 second later for half damage\nBriefly slows ordinary enemies Stats Type Weapon Class Melee + Magic Stage Early Hardmode"
   },
@@ -5806,7 +6175,7 @@ globalThis.wikiSearchIndex = [
     "title": "Glass Echo Staff",
     "category": "Equipment and items",
     "description": "Ranged / Magic; Two glass echoes curve toward the cursor and meet there; Their meeting opens a rose window that bursts into eight panes",
-    "aliases": "琉璃回响杖 琉璃回响杖",
+    "aliases": "琉璃回响杖 琉璃回响杖 Glass Echo Staff",
     "moves": [],
     "body": "In-game tooltip Ranged / Magic\nTwo glass echoes curve toward the cursor and meet there\nTheir meeting opens a rose window that bursts into eight panes Stats Type Weapon Class Ranged + Magic Mana cost 8 Stage Early Hardmode"
   },
@@ -5815,7 +6184,7 @@ globalThis.wikiSearchIndex = [
     "title": "Rebound Launcher",
     "category": "Equipment and items",
     "description": "Melee / Ranged; Launches a gear that bounces up to three times; Each bounce makes it hotter, faster and 25% stronger, and turns it toward the nearest enemy",
-    "aliases": "回弹发射器 回弹发射器",
+    "aliases": "回弹发射器 回弹发射器 Rebound Launcher",
     "moves": [],
     "body": "In-game tooltip Melee / Ranged\nLaunches a gear that bounces up to three times\nEach bounce makes it hotter, faster and 25% stronger, and turns it toward the nearest enemy\nAfter the last bounce it bursts into small cogs Stats Type Weapon Class Melee + Ranged Stage Early Hardmode"
   },
@@ -5824,7 +6193,7 @@ globalThis.wikiSearchIndex = [
     "title": "Rainfin Scepter",
     "category": "Equipment and items",
     "description": "Ranged / Magic; Three streams merge into a whirlpool ahead of you; A golden koi leaps out of it onto the nearest enemy",
-    "aliases": "雨鳍权杖 雨鳍权杖",
+    "aliases": "雨鳍权杖 雨鳍权杖 Rainfin Scepter",
     "moves": [],
     "body": "In-game tooltip Ranged / Magic\nThree streams merge into a whirlpool ahead of you\nA golden koi leaps out of it onto the nearest enemy Stats Type Weapon Class Ranged + Magic Mana cost 10 Stage Early Hardmode"
   },
@@ -5833,16 +6202,106 @@ globalThis.wikiSearchIndex = [
     "title": "Echowing Chime",
     "category": "Equipment and items",
     "description": "Summon / Magic; Sends a widening sonic ring that marks the enemies it passes through; Ring it again while marks remain: every marked enemy resonates at once",
-    "aliases": "回翼铃 回翼铃",
+    "aliases": "回翼铃 回翼铃 Echowing Chime",
     "moves": [],
     "body": "In-game tooltip Summon / Magic\nSends a widening sonic ring that marks the enemies it passes through\nRing it again while marks remain: every marked enemy resonates at once Stats Type Weapon Class Magic + Summon Mana cost 10 Stage Early Hardmode"
+  },
+  {
+    "id": "item-discarded-lens",
+    "title": "Discarded Lens",
+    "category": "Equipment and items",
+    "description": "A chipped survey lens with a faint cyan afterglow.",
+    "aliases": "废弃镜片 废弃镜片 Discarded Lens",
+    "moves": [],
+    "body": "In-game tooltip A chipped survey lens with a faint cyan afterglow. Stats Type Other"
+  },
+  {
+    "id": "item-lantern-wick",
+    "title": "Lantern Wick",
+    "category": "Equipment and items",
+    "description": "This thread smells of paper and warm wax.",
+    "aliases": "灯芯 灯芯 Lantern Wick",
+    "moves": [],
+    "body": "In-game tooltip This thread smells of paper and warm wax. Stats Type Other"
+  },
+  {
+    "id": "item-crystallized-carapace",
+    "title": "Crystallized Carapace",
+    "category": "Equipment and items",
+    "description": "A mineral crust with claw marks on the inside.",
+    "aliases": "晶化甲壳 晶化甲壳 Crystallized Carapace",
+    "moves": [],
+    "body": "In-game tooltip A mineral crust with claw marks on the inside. Stats Type Other"
+  },
+  {
+    "id": "item-dried-sporecap",
+    "title": "Dried Sporecap",
+    "category": "Equipment and items",
+    "description": "Dry enough to store. Keep it clear of sparks.",
+    "aliases": "干孢盖 干孢盖 Dried Sporecap",
+    "moves": [],
+    "body": "In-game tooltip Dry enough to store. Keep it clear of sparks. Stats Type Other"
+  },
+  {
+    "id": "item-frostwool",
+    "title": "Frostwool",
+    "category": "Equipment and items",
+    "description": "A dense tuft that stays dry in the snow.",
+    "aliases": "霜毛 霜毛 Frostwool",
+    "moves": [],
+    "body": "In-game tooltip A dense tuft that stays dry in the snow. Stats Type Other"
+  },
+  {
+    "id": "item-hourglass-stinger",
+    "title": "Hourglass Stinger",
+    "category": "Equipment and items",
+    "description": "Sand still trickles inside the tail tip.",
+    "aliases": "沙漏尾刺 沙漏尾刺 Hourglass Stinger",
+    "moves": [],
+    "body": "In-game tooltip Sand still trickles inside the tail tip. Stats Type Other"
+  },
+  {
+    "id": "item-stained-glass-shard",
+    "title": "Stained-glass Shard",
+    "category": "Equipment and items",
+    "description": "The color changes as you turn it toward the light.",
+    "aliases": "彩窗碎片 彩窗碎片 Stained-glass Shard",
+    "moves": [],
+    "body": "In-game tooltip The color changes as you turn it toward the light. Stats Type Other"
+  },
+  {
+    "id": "item-gear-scrap",
+    "title": "Gear Scrap",
+    "category": "Equipment and items",
+    "description": "Two missing teeth are probably why the cart never stopped.",
+    "aliases": "齿轮残片 齿轮残片 Gear Scrap",
+    "moves": [],
+    "body": "In-game tooltip Two missing teeth are probably why the cart never stopped. Stats Type Other"
+  },
+  {
+    "id": "item-rain-scale",
+    "title": "Rain Scale",
+    "category": "Equipment and items",
+    "description": "Beads of water cling to both sides of the scale.",
+    "aliases": "雨鳞 雨鳞 Rain Scale",
+    "moves": [],
+    "body": "In-game tooltip Beads of water cling to both sides of the scale. Stats Type Other"
+  },
+  {
+    "id": "item-echo-membrane",
+    "title": "Echo Membrane",
+    "category": "Equipment and items",
+    "description": "It shivers when you tap the side of a bottle.",
+    "aliases": "回声膜 回声膜 Echo Membrane",
+    "moves": [],
+    "body": "In-game tooltip It shivers when you tap the side of a bottle. Stats Type Other"
   },
   {
     "id": "item-survey-repeater",
     "title": "Survey Repeater",
     "category": "Equipment and items",
     "description": "Ranged / Magic; Fires a three-shot pulse burst.",
-    "aliases": "勘测连发器 勘测连发器",
+    "aliases": "勘测连发器 勘测连发器 Survey Repeater",
     "moves": [],
     "body": "In-game tooltip Ranged / Magic\nFires a three-shot pulse burst. Stats Type Weapon Class Ranged + Magic Use time 6 ticks Stage Early game"
   },
@@ -5851,7 +6310,7 @@ globalThis.wikiSearchIndex = [
     "title": "Wickbrand",
     "category": "Equipment and items",
     "description": "Melee / Magic; Lights enemies on fire for 3 seconds.",
-    "aliases": "烛芯烙刃 烛芯烙刃",
+    "aliases": "烛芯烙刃 烛芯烙刃 Wickbrand",
     "moves": [],
     "body": "In-game tooltip Melee / Magic\nLights enemies on fire for 3 seconds. Stats Type Weapon Class Melee + Magic Stage Early game"
   },
@@ -5860,25 +6319,61 @@ globalThis.wikiSearchIndex = [
     "title": "Sporecap Staff",
     "category": "Equipment and items",
     "description": "Summon / Magic; Plants a short-lived sentry that releases poisonous spore pulses.",
-    "aliases": "孢盖法杖 孢盖法杖",
+    "aliases": "孢盖法杖 孢盖法杖 Sporecap Staff",
     "moves": [],
     "body": "In-game tooltip Summon / Magic\nPlants a short-lived sentry that releases poisonous spore pulses. Stats Type Weapon Class Magic + Summon Mana cost 8 Stage Early game"
+  },
+  {
+    "id": "item-tidemoon-scale",
+    "title": "Tidemoon Scale",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "汐月鳞片 汐月鳞片 Tidemoon Scale",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Other Used to craft Skybound Feather — Skywyrm Echo Bow Post-Mechs Tidemoon Terraspark Boots — Tidemoon Dragonwings Post-Plantera Skywyrm Expanding Blade Post-Mechs"
+  },
+  {
+    "id": "item-tidemoon-royal-insignia",
+    "title": "Tidemoon Royal Insignia",
+    "category": "Equipment and items",
+    "description": "See the item page.",
+    "aliases": "汐月禁卫徽 汐月禁卫徽 Tidemoon Royal Insignia",
+    "moves": [],
+    "body": "In-game tooltip — Stats Type Other Obtained from Tidemoon Royal Guard Drop or reward Used to craft Skywyrm Echo Bow Post-Mechs Skywyrm Expanding Blade Post-Mechs"
   },
   {
     "id": "item-tidemoon-bow",
     "title": "Skywyrm Echo Bow",
     "category": "Equipment and items",
     "description": "Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself; The Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst; A quick shot also fires …",
-    "aliases": "天龙响弓 天龙响弓",
+    "aliases": "天龙响弓 天龙响弓 Skywyrm Echo Bow",
     "moves": [],
     "body": "In-game tooltip Hold to draw in three tiers: a three-arrow fan, a small moon-tide dragon, then the Skywyrm itself\nThe Skywyrm pierces everything in its path, circles and roars, then dives into a tidal burst\nA quick shot also fires a moon arrow for 45% of the shot's damage Stats Type Weapon Class Ranged Base damage 49 Knockback 3.5 Stage Post-Mechs Rarity Lime Value Sells for 7 gc Recipes Tidemoon Royal Insignia ×4, Tidemoon Scale ×12, Chlorophyte Bar ×6 Mythril Anvil After Plantera"
+  },
+  {
+    "id": "item-tidemoon-terraspark-boots",
+    "title": "Tidemoon Terraspark Boots",
+    "category": "Equipment and items",
+    "description": "Allows flight for about twice as long as Terraspark Boots with a faster climb, swift movement on ice, and walking on water, honey, and lava; Greatly increases running speed, acceleration, jump speed and air control; G…",
+    "aliases": "汐月闪耀靴 汐月闪耀靴 Tidemoon Terraspark Boots",
+    "moves": [],
+    "body": "In-game tooltip Allows flight for about twice as long as Terraspark Boots with a faster climb, swift movement on ice, and walking on water, honey, and lava\nGreatly increases running speed, acceleration, jump speed and air control\nGrants immunity to burning blocks, reduces damage from lava, and grants 8 seconds of lava immunity Stats Type Other Rarity Lime Value Sells for 8 gc Recipes Terraspark Boots ×1, Tidemoon Scale ×16 Tinkerers Workbench After Plantera"
+  },
+  {
+    "id": "item-tidemoon-wings",
+    "title": "Tidemoon Dragonwings",
+    "category": "Equipment and items",
+    "description": "Fly for up to 3 seconds and fall slowly",
+    "aliases": "汐月龙翼 汐月龙翼 Tidemoon Dragonwings",
+    "moves": [],
+    "body": "In-game tooltip Fly for up to 3 seconds and fall slowly Stats Type Accessory Stage Post-Plantera Rarity Lime Value Sells for 9 gc Recipes Fishron Wings ×1, Tidemoon Scale ×20 Mythril Anvil After Plantera"
   },
   {
     "id": "item-tidemoon-expanding-sword",
     "title": "Skywyrm Expanding Blade",
     "category": "Equipment and items",
     "description": "Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground; Hits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground",
-    "aliases": "天龙扩剑 天龙扩剑",
+    "aliases": "天龙扩剑 天龙扩剑 Skywyrm Expanding Blade",
     "moves": [],
     "body": "In-game tooltip Each swing stretches the blade into a giant edge that sweeps from overhead down to the ground\nHits call down lightning and dragon-claw tears; every fourth swing deals 160% damage and splits the ground Stats Type Weapon Class Melee Base damage 120 Knockback 6 Stage Post-Mechs Rarity Lime Value Sells for 7 gc Recipes Tidemoon Royal Insignia ×4, Tidemoon Scale ×14, Chlorophyte Bar ×8 Mythril Anvil After Plantera"
   }

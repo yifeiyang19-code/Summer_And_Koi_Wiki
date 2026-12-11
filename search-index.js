@@ -26,7 +26,7 @@ globalThis.wikiSearchIndex = [
     "description": "在地表举起相机，召唤第 6 号使徒 · 神秘观察者。",
     "aliases": "Watcher's Camera",
     "moves": [],
-    "body": "类型 首领召唤物 消耗品 否 合成配方 铁锭或铅锭 ×5 徒手 1 件"
+    "body": "类型 首领召唤物 消耗品 否 合成配方 铁锭或铅锭 ×5 徒手 1 件 属性 类型 其他 稀有度 白"
   },
   {
     "id": "item-watcher-treasure-bag",
@@ -35,7 +35,7 @@ globalThis.wikiSearchIndex = [
     "description": "在专家或大师击败第 6 号使徒 · 神秘观察者后，合格参战者各获得一袋。",
     "aliases": "Mysterious Watcher Treasure Bag",
     "moves": [],
-    "body": "类型 宝藏袋 开袋内容 彩虹猫之刃 Mini 1 100% 无羁呆毛 3–5 100% 坠落之星 1–2 100% 凝胶 10–16 100% 编号为D的照相机 1 100% 神秘观察者奖章 1 100%"
+    "body": "类型 宝藏袋 开袋内容 彩虹猫之刃 Mini 1 100% 无羁呆毛 3–5 100% 坠落之星 1–2 100% 凝胶 10–16 100% 编号为D的照相机 1 100% 神秘观察者奖章 1 100% 属性 类型 其他 稀有度 专家（彩虹） 来源 神秘观察者 掉落或奖励"
   },
   {
     "id": "item-rainbow-cat-mini",
@@ -62,7 +62,7 @@ globalThis.wikiSearchIndex = [
     "description": "用于制作瓶中云或月亮钩爪。",
     "aliases": "Unruly Cowlick",
     "moves": [],
-    "body": "获取方式 从第 6 号使徒 · 神秘观察者或神秘观察者宝藏袋取得 3–5 件。 类型 制作材料"
+    "body": "获取方式 从第 6 号使徒 · 神秘观察者或神秘观察者宝藏袋取得 3–5 件。 类型 制作材料 属性 类型 其他 稀有度 蓝 售价 卖价 2 银 来源 神秘观察者宝藏袋 宝藏袋"
   },
   {
     "id": "item-watcher-medal",
@@ -71,7 +71,7 @@ globalThis.wikiSearchIndex = [
     "description": "可挂在背景墙上展示。",
     "aliases": "Mysterious Watcher Medal",
     "moves": [],
-    "body": "获取方式 从神秘观察者宝藏袋固定获得。"
+    "body": "获取方式 从神秘观察者宝藏袋固定获得。 属性 类型 其他 稀有度 橙 来源 神秘观察者 掉落或奖励 神秘观察者宝藏袋 宝藏袋"
   },
   {
     "id": "item-watcher-trophy",
@@ -80,7 +80,7 @@ globalThis.wikiSearchIndex = [
     "description": "可摆放在地面的神秘观察者金像。",
     "aliases": "Mysterious Watcher Trophy",
     "moves": [],
-    "body": "获取方式 大师难度击败第 6 号使徒 · 神秘观察者时直接掉落。"
+    "body": "获取方式 大师难度击败第 6 号使徒 · 神秘观察者时直接掉落。 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "multi-class-damage",
@@ -1605,7 +1605,7 @@ globalThis.wikiSearchIndex = [
     "description": "倾倒可建造酸池，持空桶可采集酸液。",
     "aliases": "Bucket of Laboratory Acid",
     "moves": [],
-    "body": "游戏内提示 倾倒可建造酸池，持空桶可采集酸液。 英文名 Bucket of Laboratory Acid"
+    "body": "游戏内提示 倾倒可建造酸池，持空桶可采集酸液。 英文名 Bucket of Laboratory Acid 属性 类型 其他 来源 Lab Pump Batch 掉落或奖励"
   },
   {
     "id": "item-acid-eel-gill-membrane",
@@ -1614,7 +1614,7 @@ globalThis.wikiSearchIndex = [
     "description": "层叠的鳃膜仍带着酸池的黄绿色。",
     "aliases": "Acid Eel Gill Membrane",
     "moves": [],
-    "body": "游戏内提示 层叠的鳃膜仍带着酸池的黄绿色。 英文名 Acid Eel Gill Membrane"
+    "body": "游戏内提示 层叠的鳃膜仍带着酸池的黄绿色。 英文名 Acid Eel Gill Membrane 属性 类型 其他 稀有度 浅红 售价 卖价 3 银 来源 槽底酸鳗 掉落或奖励 用于合成 耐酸药剂 —"
   },
   {
     "id": "item-acid-resistance-potion",
@@ -1623,7 +1623,7 @@ globalThis.wikiSearchIndex = [
     "description": "使酸水的腐蚀积累速度和持续掉血减半。",
     "aliases": "Acid Resistance Potion",
     "moves": [],
-    "body": "游戏内提示 使酸水的腐蚀积累速度和持续掉血减半。 英文名 Acid Resistance Potion"
+    "body": "游戏内提示 使酸水的腐蚀积累速度和持续掉血减半。 英文名 Acid Resistance Potion 属性 类型 其他 稀有度 蓝 售价 卖价 5 银 合成配方 Bottled Water ×1、酸鳗鳃膜 ×1 放置的瓶子 —"
   },
   {
     "id": "item-afflicted",
@@ -1650,7 +1650,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败余孽聚合体的纪念奖章",
     "aliases": "Amalgamation of Abomination Medal",
     "moves": [],
-    "body": "游戏内提示 击败余孽聚合体的纪念奖章\n可挂在背景墙上展示 英文名 Amalgamation of Abomination Medal"
+    "body": "游戏内提示 击败余孽聚合体的纪念奖章\n可挂在背景墙上展示 英文名 Amalgamation of Abomination Medal 属性 类型 其他 稀有度 橙 来源 余孽聚合体宝藏袋 宝藏袋"
   },
   {
     "id": "item-amalgam-mind-relay",
@@ -1668,7 +1668,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤第3号使徒「余孽聚合体」",
     "aliases": "Amalgam Seed",
     "moves": [],
-    "body": "获取方式 在秘银砧或山铜砧使用凝胶 ×25、狱石锭 ×2、暗影之魂 ×3、铁锭或铅锭 ×3、发光蘑菇 ×10、飞翔之魂 ×3、骨头 ×10 合成。 使用方式 只能在困难模式使用。召唤余孽聚合体，地点影响首个形态。 游戏内提示 召唤第3号使徒「余孽聚合体」\n可重复使用 英文名 Amalgam Seed"
+    "body": "获取方式 在秘银砧或山铜砧使用凝胶 ×25、狱石锭 ×2、暗影之魂 ×3、铁锭或铅锭 ×3、发光蘑菇 ×10、飞翔之魂 ×3、骨头 ×10 合成。 使用方式 只能在困难模式使用。召唤余孽聚合体，地点影响首个形态。 游戏内提示 召唤第3号使徒「余孽聚合体」\n可重复使用 英文名 Amalgam Seed 属性 类型 其他 稀有度 浅紫 售价 卖价 5 金 合成配方 凝胶 ×25、狱石锭 ×2、暗影之魂 ×3、Glowing Mushroom ×10、飞翔之魂 ×3、骨头 ×10、铁锭/铅锭 ×3 秘银砧/山铜砧 —"
   },
   {
     "id": "item-amalgam-treasure-bag",
@@ -1677,7 +1677,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (The Amalgamation of Abomination)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败余孽聚合体时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Amalgamation of Abomination)"
+    "body": "获取方式 专家或大师难度击败余孽聚合体时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Amalgamation of Abomination) 属性 类型 其他 稀有度 粉"
   },
   {
     "id": "item-amalgam-trophy",
@@ -1686,7 +1686,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Amalgamation of Abomination Trophy",
     "moves": [],
-    "body": "英文名 Amalgamation of Abomination Trophy"
+    "body": "英文名 Amalgamation of Abomination Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-amber-lash-clasp",
@@ -1713,7 +1713,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键落锤，在铁砧上敲出一道发亮的工匠印。",
     "aliases": "Maker’s Stamp Press",
     "moves": [],
-    "body": "游戏内提示 右键落锤，在铁砧上敲出一道发亮的工匠印。 英文名 Maker’s Stamp Press"
+    "body": "游戏内提示 右键落锤，在铁砧上敲出一道发亮的工匠印。 英文名 Maker’s Stamp Press 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-bell-workshop-item",
@@ -1722,7 +1722,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键依次敲响三口大小不同的钟。",
     "aliases": "Three-Bell Sounding Rack",
     "moves": [],
-    "body": "游戏内提示 右键依次敲响三口大小不同的钟。 英文名 Three-Bell Sounding Rack"
+    "body": "游戏内提示 右键依次敲响三口大小不同的钟。 英文名 Three-Bell Sounding Rack 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-containment-lab-item",
@@ -1731,7 +1731,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键合上隔离闸，看门栓锁住观察窗。",
     "aliases": "Isolation Shutter",
     "moves": [],
-    "body": "游戏内提示 右键合上隔离闸，看门栓锁住观察窗。 英文名 Isolation Shutter"
+    "body": "游戏内提示 右键合上隔离闸，看门栓锁住观察窗。 英文名 Isolation Shutter 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-edge-workshop-item",
@@ -1740,7 +1740,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键让量针扫过一排刃样。针尖碰到刀口时会闪出火星。",
     "aliases": "Blade Profile Comparator",
     "moves": [],
-    "body": "游戏内提示 右键让量针扫过一排刃样。针尖碰到刀口时会闪出火星。 英文名 Blade Profile Comparator"
+    "body": "游戏内提示 右键让量针扫过一排刃样。针尖碰到刀口时会闪出火星。 英文名 Blade Profile Comparator 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-field-lab-item",
@@ -1749,7 +1749,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键启动记录，跟着左侧浮标看右侧纸鼓上的水位曲线。",
     "aliases": "Water-Level Recorder",
     "moves": [],
-    "body": "游戏内提示 右键启动记录，跟着左侧浮标看右侧纸鼓上的水位曲线。 英文名 Water-Level Recorder"
+    "body": "游戏内提示 右键启动记录，跟着左侧浮标看右侧纸鼓上的水位曲线。 英文名 Water-Level Recorder 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-fusion-item",
@@ -1758,7 +1758,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键接通两只样本槽，看两道脉冲在釜心相遇。",
     "aliases": "Twin-Vessel Reactor",
     "moves": [],
-    "body": "游戏内提示 右键接通两只样本槽，看两道脉冲在釜心相遇。 英文名 Twin-Vessel Reactor"
+    "body": "游戏内提示 右键接通两只样本槽，看两道脉冲在釜心相遇。 英文名 Twin-Vessel Reactor 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-optics-lab-item",
@@ -1767,7 +1767,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键转动棱镜，让一道入射光分成三束。",
     "aliases": "Rotating Prism Bench",
     "moves": [],
-    "body": "游戏内提示 右键转动棱镜，让一道入射光分成三束。 英文名 Rotating Prism Bench"
+    "body": "游戏内提示 右键转动棱镜，让一道入射光分成三束。 英文名 Rotating Prism Bench 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-quench-workshop-item",
@@ -1776,7 +1776,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键放下烧红的试环，槽面会荡开水纹。",
     "aliases": "Quenching Hoist",
     "moves": [],
-    "body": "游戏内提示 右键放下烧红的试环，槽面会荡开水纹。 英文名 Quenching Hoist"
+    "body": "游戏内提示 右键放下烧红的试环，槽面会荡开水纹。 英文名 Quenching Hoist 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-relay-lab-item",
@@ -1785,7 +1785,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键送入一个脉冲，看三组继电触点依次接通。",
     "aliases": "Pulse Relay Panel",
     "moves": [],
-    "body": "游戏内提示 右键送入一个脉冲，看三组继电触点依次接通。 英文名 Pulse Relay Panel"
+    "body": "游戏内提示 右键送入一个脉冲，看三组继电触点依次接通。 英文名 Pulse Relay Panel 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-research-item",
@@ -1794,7 +1794,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键让红绿两镜同时对准一个焦点。",
     "aliases": "Twin-Lens Focuser",
     "moves": [],
-    "body": "游戏内提示 右键让红绿两镜同时对准一个焦点。 英文名 Twin-Lens Focuser"
+    "body": "游戏内提示 右键让红绿两镜同时对准一个焦点。 英文名 Twin-Lens Focuser 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-spring-workshop-item",
@@ -1803,7 +1803,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键把蓝钢游丝卷紧，看它松开后回弹。",
     "aliases": "Hairspring Winder",
     "moves": [],
-    "body": "游戏内提示 右键把蓝钢游丝卷紧，看它松开后回弹。 英文名 Hairspring Winder"
+    "body": "游戏内提示 右键把蓝钢游丝卷紧，看它松开后回弹。 英文名 Hairspring Winder 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-archive-apparatus-tracking-lab-item",
@@ -1812,7 +1812,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键放开靶车，看它沿轨道冲出再折返。",
     "aliases": "Reversing Target Trolley",
     "moves": [],
-    "body": "游戏内提示 右键放开靶车，看它沿轨道冲出再折返。 英文名 Reversing Target Trolley"
+    "body": "游戏内提示 右键放开靶车，看它沿轨道冲出再折返。 英文名 Reversing Target Trolley 属性 类型 其他 售价 卖价 5 银"
   },
   {
     "id": "item-armorbreaker-core",
@@ -1848,7 +1848,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败第 99 号造物的纪念奖章",
     "aliases": "Dorothy’s Mechanical Arsenal Medal",
     "moves": [],
-    "body": "游戏内提示 击败第 99 号造物的纪念奖章\n可挂在背景墙上展示 英文名 Dorothy’s Mechanical Arsenal Medal"
+    "body": "游戏内提示 击败第 99 号造物的纪念奖章\n可挂在背景墙上展示 英文名 Dorothy’s Mechanical Arsenal Medal 属性 类型 其他 稀有度 橙 来源 第99号造物 掉落或奖励"
   },
   {
     "id": "item-arsenal-trophy",
@@ -1857,7 +1857,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Dorothy’s Mechanical Arsenal Trophy",
     "moves": [],
-    "body": "英文名 Dorothy’s Mechanical Arsenal Trophy"
+    "body": "英文名 Dorothy’s Mechanical Arsenal Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-arsenal-victory-bag",
@@ -1866,7 +1866,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Dorothy’s Mechanical Arsenal)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败第 99 号造物 · 桃乐丝的机械武器库时发放。 英文名 Treasure Bag (Dorothy’s Mechanical Arsenal)"
+    "body": "获取方式 专家或大师难度击败第 99 号造物 · 桃乐丝的机械武器库时发放。 英文名 Treasure Bag (Dorothy’s Mechanical Arsenal) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-artisan-archive-chest",
@@ -1875,7 +1875,7 @@ globalThis.wikiSearchIndex = [
     "description": "匣扣上凿着一道金色的印记",
     "aliases": "Artisan's Marked Coffer",
     "moves": [],
-    "body": "游戏内提示 匣扣上凿着一道金色的印记 英文名 Artisan's Marked Coffer"
+    "body": "游戏内提示 匣扣上凿着一道金色的印记 英文名 Artisan's Marked Coffer 属性 类型 其他 售价 卖价 1 银"
   },
   {
     "id": "item-artisan-survey-compass",
@@ -1884,7 +1884,7 @@ globalThis.wikiSearchIndex = [
     "description": "传送到随机一处熙克莱曦斯的地下观测工坊",
     "aliases": "Xi’Craxis’s Survey Compass",
     "moves": [],
-    "body": "游戏内提示 传送到随机一处熙克莱曦斯的地下观测工坊 英文名 Xi’Craxis’s Survey Compass"
+    "body": "游戏内提示 传送到随机一处熙克莱曦斯的地下观测工坊 英文名 Xi’Craxis’s Survey Compass 属性 类型 其他 稀有度 蓝 售价 卖价 15 银 合成配方 链条 ×2、坠落之星 ×1、铁锭/铅锭 ×5 铁砧/铅砧 —"
   },
   {
     "id": "item-backread-scripture",
@@ -1902,7 +1902,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Shrine Bell and Bellpull",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Shrine Bell and Bellpull"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Shrine Bell and Bellpull 属性 类型 其他"
   },
   {
     "id": "item-betsy-medal",
@@ -1911,7 +1911,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败双足翼龙的纪念奖章",
     "aliases": "Betsy Medal",
     "moves": [],
-    "body": "游戏内提示 击败双足翼龙的纪念奖章\n可挂在背景墙上展示 英文名 Betsy Medal"
+    "body": "游戏内提示 击败双足翼龙的纪念奖章\n可挂在背景墙上展示 英文名 Betsy Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-black-mist-essence",
@@ -1920,7 +1920,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Black Mist Essence",
     "moves": [],
-    "body": "英文名 Black Mist Essence"
+    "body": "英文名 Black Mist Essence 属性 类型 其他 稀有度 橙 来源 余孽聚合体宝藏袋 宝藏袋 宝藏袋（焦油挖掘机） 宝藏袋 焦油挖掘机 掉落或奖励 声之形宝藏袋 宝藏袋 用于合成 寂响熔炉 肉后 零噪反应堆 世纪之花后 黑潮驱动核 月后 万声归寂 月后 桃乐丝的啸叫大炮 机械后 少女的彩蛋加农炮 肉后 忒洛玛穆之脊 世纪之花后 如月之华 月后 流转的护手 肉前 · Boss 后 硝火 肉前 · Boss 后 瞬时凝火枪 肉前 · Boss 后 失准的巡星铳 肉后"
   },
   {
     "id": "item-blacktide-drive-core",
@@ -1956,7 +1956,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败克苏鲁之脑的纪念奖章",
     "aliases": "Brain of Cthulhu Medal",
     "moves": [],
-    "body": "游戏内提示 击败克苏鲁之脑的纪念奖章\n可挂在背景墙上展示 英文名 Brain of Cthulhu Medal"
+    "body": "游戏内提示 击败克苏鲁之脑的纪念奖章\n可挂在背景墙上展示 英文名 Brain of Cthulhu Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-briar-hilt",
@@ -1974,7 +1974,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Broken Mask",
     "moves": [],
-    "body": "英文名 Broken Mask"
+    "body": "英文名 Broken Mask 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 面隐祭面 肉后"
   },
   {
     "id": "item-broken-restraint",
@@ -1983,7 +1983,7 @@ globalThis.wikiSearchIndex = [
     "description": "还带着铆钉。断口里残留着一点黑雾",
     "aliases": "Broken Restraint",
     "moves": [],
-    "body": "游戏内提示 还带着铆钉。断口里残留着一点黑雾 英文名 Broken Restraint"
+    "body": "游戏内提示 还带着铆钉。断口里残留着一点黑雾 英文名 Broken Restraint 属性 类型 其他 稀有度 蓝 售价 卖价 6 银 来源 宝藏袋（焦油挖掘机） 宝藏袋 焦油挖掘机 掉落或奖励 用于合成 寂响熔炉 肉后 零噪反应堆 世纪之花后 少女的彩蛋加农炮 肉后 流转的护手 肉前 · Boss 后 硝火 肉前 · Boss 后 失准的巡星铳 肉后"
   },
   {
     "id": "item-bunker-hardlight-core",
@@ -1992,7 +1992,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Hardlight Core",
     "moves": [],
-    "body": "英文名 Hardlight Core"
+    "body": "英文名 Hardlight Core 属性 类型 其他 稀有度 蓝 售价 卖价 1 银"
   },
   {
     "id": "item-bunker-monitor-item",
@@ -2001,7 +2001,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键点击屏幕，再在世界地图上选择实时监测区域",
     "aliases": "Surveillance Monitor",
     "moves": [],
-    "body": "游戏内提示 左键点击屏幕，再在世界地图上选择实时监测区域 英文名 Surveillance Monitor"
+    "body": "游戏内提示 左键点击屏幕，再在世界地图上选择实时监测区域 英文名 Surveillance Monitor 属性 类型 其他"
   },
   {
     "id": "item-bunker-vault",
@@ -2010,7 +2010,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键箱体上半或下半，打开对应的 40 格抽屉",
     "aliases": "Bunker Strongbox",
     "moves": [],
-    "body": "游戏内提示 右键箱体上半或下半，打开对应的 40 格抽屉 英文名 Bunker Strongbox"
+    "body": "游戏内提示 右键箱体上半或下半，打开对应的 40 格抽屉 英文名 Bunker Strongbox 属性 类型 其他 售价 卖价 1 银"
   },
   {
     "id": "item-bursting-arrowhead",
@@ -2046,7 +2046,7 @@ globalThis.wikiSearchIndex = [
     "description": "晶面下封着一朵小小的樱花，可用于制作折扇",
     "aliases": "Cherry Blossom Gem",
     "moves": [],
-    "body": "游戏内提示 晶面下封着一朵小小的樱花，可用于制作折扇 英文名 Cherry Blossom Gem"
+    "body": "游戏内提示 晶面下封着一朵小小的樱花，可用于制作折扇 英文名 Cherry Blossom Gem 属性 类型 其他 稀有度 蓝 售价 买价 15 银 来源 守铃人 商店或 NPC 用于合成 樱花炮弹 机械后 折扇 肉后"
   },
   {
     "id": "item-cherrywind-knot",
@@ -2100,7 +2100,7 @@ globalThis.wikiSearchIndex = [
     "description": "饮用后，2 分钟内每秒额外恢复 1 点生命，移动速度提高 8%",
     "aliases": "Clear-Vessel Wine",
     "moves": [],
-    "body": "游戏内提示 饮用后，2 分钟内每秒额外恢复 1 点生命，移动速度提高 8% 英文名 Clear-Vessel Wine"
+    "body": "游戏内提示 饮用后，2 分钟内每秒额外恢复 1 点生命，移动速度提高 8% 英文名 Clear-Vessel Wine 属性 类型 其他 稀有度 蓝 售价 买价 12 银 来源 守铃人 商店或 NPC"
   },
   {
     "id": "item-commanders-tally",
@@ -2118,7 +2118,7 @@ globalThis.wikiSearchIndex = [
     "description": "许多执念凝结成的灵魂",
     "aliases": "Condensed Soul",
     "moves": [],
-    "body": "游戏内提示 许多执念凝结成的灵魂\n可分解为3个散魂 英文名 Condensed Soul"
+    "body": "游戏内提示 许多执念凝结成的灵魂\n可分解为3个散魂 英文名 Condensed Soul 属性 类型 其他 稀有度 粉 售价 卖价 2 银 来源 神社游魂 掉落或奖励 用于合成 回愿灯 世纪之花后 百魂灯 世纪之花后 结愿绘马 肉后 面隐祭面 肉后 渡魂灯 肉后 结愿铃绳 肉后"
   },
   {
     "id": "item-containment-director-medal",
@@ -2127,7 +2127,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败收容主管的纪念奖章",
     "aliases": "Containment Director Medal",
     "moves": [],
-    "body": "游戏内提示 击败收容主管的纪念奖章\n可挂在背景墙上展示 英文名 Containment Director Medal"
+    "body": "游戏内提示 击败收容主管的纪念奖章\n可挂在背景墙上展示 英文名 Containment Director Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-containment-director-trophy",
@@ -2136,7 +2136,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Containment Director Trophy",
     "moves": [],
-    "body": "英文名 Containment Director Trophy"
+    "body": "英文名 Containment Director Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-containment-director-victory-bag",
@@ -2145,7 +2145,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Containment Director)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败收容主管时发放。 英文名 Treasure Bag (Containment Director)"
+    "body": "获取方式 专家或大师难度击败收容主管时发放。 英文名 Treasure Bag (Containment Director) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-containment-scattergun",
@@ -2163,7 +2163,7 @@ globalThis.wikiSearchIndex = [
     "description": "困难模式击败任一机械首领后，请求桃乐丝投下收容舱。可重复使用。击败双子魔眼后，收容奖励才有视域之魂。",
     "aliases": "Containment Beacon",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧使用电线 ×5、神圣锭 ×1 合成。 使用方式 困难模式击败任一机械首领后，用它启动收容失效。 游戏内提示 困难模式击败任一机械首领后，请求桃乐丝投下收容舱。可重复使用。击败双子魔眼后，收容奖励才有视域之魂。 英文名 Containment Beacon"
+    "body": "获取方式 在铁砧或铅砧使用电线 ×5、神圣锭 ×1 合成。 使用方式 困难模式击败任一机械首领后，用它启动收容失效。 游戏内提示 困难模式击败任一机械首领后，请求桃乐丝投下收容舱。可重复使用。击败双子魔眼后，收容奖励才有视域之魂。 英文名 Containment Beacon 属性 类型 其他 使用时间 30 帧 稀有度 蓝 合成配方 Wire ×5、神圣锭 ×1 铁砧/铅砧 —"
   },
   {
     "id": "item-covenant-bell",
@@ -2181,7 +2181,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Cracked Bell Shard",
     "moves": [],
-    "body": "英文名 Cracked Bell Shard"
+    "body": "英文名 Cracked Bell Shard 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 回响灵铃 肉前 · Boss 后 残响铃 开荒 结愿铃绳 肉后"
   },
   {
     "id": "item-cracked-echo-lens",
@@ -2208,7 +2208,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败黑暗魔法师的纪念奖章",
     "aliases": "Dark Mage Medal",
     "moves": [],
-    "body": "游戏内提示 击败黑暗魔法师的纪念奖章\n可挂在背景墙上展示 英文名 Dark Mage Medal"
+    "body": "游戏内提示 击败黑暗魔法师的纪念奖章\n可挂在背景墙上展示 英文名 Dark Mage Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-dark-mage-victory-bag",
@@ -2217,7 +2217,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Dark Mage)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败黑暗魔法师时发放。 英文名 Treasure Bag (Dark Mage)"
+    "body": "获取方式 专家或大师难度击败黑暗魔法师时发放。 英文名 Treasure Bag (Dark Mage) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-deerclops-medal",
@@ -2226,7 +2226,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败独眼巨鹿的纪念奖章",
     "aliases": "Deerclops Medal",
     "moves": [],
-    "body": "游戏内提示 击败独眼巨鹿的纪念奖章\n可挂在背景墙上展示 英文名 Deerclops Medal"
+    "body": "游戏内提示 击败独眼巨鹿的纪念奖章\n可挂在背景墙上展示 英文名 Deerclops Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-defilement",
@@ -2244,7 +2244,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败毁灭者的纪念奖章",
     "aliases": "The Destroyer Medal",
     "moves": [],
-    "body": "游戏内提示 击败毁灭者的纪念奖章\n可挂在背景墙上展示 英文名 The Destroyer Medal"
+    "body": "游戏内提示 击败毁灭者的纪念奖章\n可挂在背景墙上展示 英文名 The Destroyer Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-digger-bag",
@@ -2253,7 +2253,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (The Tar Digger)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败07 号实验体 · 焦油挖掘者时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Tar Digger)"
+    "body": "获取方式 专家或大师难度击败07 号实验体 · 焦油挖掘者时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Tar Digger) 属性 类型 其他 稀有度 蓝 来源 焦油挖掘机 掉落或奖励"
   },
   {
     "id": "item-digger-summon",
@@ -2262,7 +2262,7 @@ globalThis.wikiSearchIndex = [
     "description": "旧钢罐里的焦油裹着一枚橙色诱芯",
     "aliases": "Bait No. 07",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧使用铁锭或铅锭 ×6、石块 ×20、链条 ×3 合成。 使用方式 在距地表上下 30 格的范围内使用，挑战07 号实验体 · 焦油挖掘者。 游戏内提示 旧钢罐里的焦油裹着一枚橙色诱芯\n可重复召唤焦油挖掘机 英文名 Bait No. 07"
+    "body": "获取方式 在铁砧或铅砧使用铁锭或铅锭 ×6、石块 ×20、链条 ×3 合成。 使用方式 在距地表上下 30 格的范围内使用，挑战07 号实验体 · 焦油挖掘者。 游戏内提示 旧钢罐里的焦油裹着一枚橙色诱芯\n可重复召唤焦油挖掘机 英文名 Bait No. 07 属性 类型 其他 稀有度 蓝 售价 卖价 20 银 合成配方 石块 ×20、链条 ×3、铁锭/铅锭 ×6 铁砧/铅砧 —"
   },
   {
     "id": "item-director-insignia",
@@ -2298,7 +2298,7 @@ globalThis.wikiSearchIndex = [
     "description": "传送到随机一处桃乐丝的地下实验室，包括融合实验室",
     "aliases": "Dorothy’s Transit Lens",
     "moves": [],
-    "body": "游戏内提示 传送到随机一处桃乐丝的地下实验室，包括融合实验室 英文名 Dorothy’s Transit Lens"
+    "body": "游戏内提示 传送到随机一处桃乐丝的地下实验室，包括融合实验室 英文名 Dorothy’s Transit Lens 属性 类型 其他 稀有度 蓝 售价 卖价 15 银 合成配方 Glass ×4、Ruby ×1、Emerald ×1、铁锭/铅锭 ×5 铁砧/铅砧 —"
   },
   {
     "id": "item-dracula-terminator",
@@ -2325,7 +2325,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败猪龙鱼公爵的纪念奖章",
     "aliases": "Duke Fishron Medal",
     "moves": [],
-    "body": "游戏内提示 击败猪龙鱼公爵的纪念奖章\n可挂在背景墙上展示 英文名 Duke Fishron Medal"
+    "body": "游戏内提示 击败猪龙鱼公爵的纪念奖章\n可挂在背景墙上展示 英文名 Duke Fishron Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-dungeon-bone-hilt",
@@ -2361,7 +2361,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败世界吞噬怪的纪念奖章",
     "aliases": "Eater of Worlds Medal",
     "moves": [],
-    "body": "游戏内提示 击败世界吞噬怪的纪念奖章\n可挂在背景墙上展示 英文名 Eater of Worlds Medal"
+    "body": "游戏内提示 击败世界吞噬怪的纪念奖章\n可挂在背景墙上展示 英文名 Eater of Worlds Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-echo-bell",
@@ -2388,7 +2388,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Echo Stalactite",
     "moves": [],
-    "body": "英文名 Echo Stalactite"
+    "body": "英文名 Echo Stalactite 属性 类型 其他 稀有度 橙 来源 声之形宝藏袋 宝藏袋 用于合成 万声归寂 月后 瞬时凝火枪 肉前 · Boss 后"
   },
   {
     "id": "item-eclipse-dynamo-item",
@@ -2397,7 +2397,7 @@ globalThis.wikiSearchIndex = [
     "description": "黄铜飞轮持续运转。在地堡一层右键切换该层防卫系统供电。",
     "aliases": "Eclipse Dynamo",
     "moves": [],
-    "body": "游戏内提示 黄铜飞轮持续运转。在地堡一层右键切换该层防卫系统供电。 英文名 Eclipse Dynamo"
+    "body": "游戏内提示 黄铜飞轮持续运转。在地堡一层右键切换该层防卫系统供电。 英文名 Eclipse Dynamo 属性 类型 其他"
   },
   {
     "id": "item-eclipse-hilt",
@@ -2424,7 +2424,7 @@ globalThis.wikiSearchIndex = [
     "description": "挂墙照明",
     "aliases": "Sun Seal Sconce",
     "moves": [],
-    "body": "游戏内提示 挂墙照明 英文名 Sun Seal Sconce"
+    "body": "游戏内提示 挂墙照明 英文名 Sun Seal Sconce 属性 类型 其他"
   },
   {
     "id": "item-eclipse-standard-item",
@@ -2433,7 +2433,7 @@ globalThis.wikiSearchIndex = [
     "description": "挂在背景墙上",
     "aliases": "Eclipse Standard",
     "moves": [],
-    "body": "游戏内提示 挂在背景墙上 英文名 Eclipse Standard"
+    "body": "游戏内提示 挂在背景墙上 英文名 Eclipse Standard 属性 类型 其他"
   },
   {
     "id": "item-elegy-of-endless-day",
@@ -2451,7 +2451,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Ema Votive Rack",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Ema Votive Rack"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Ema Votive Rack 属性 类型 其他"
   },
   {
     "id": "item-empress-of-light-medal",
@@ -2460,7 +2460,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败光之女皇的纪念奖章",
     "aliases": "Empress of Light Medal",
     "moves": [],
-    "body": "游戏内提示 击败光之女皇的纪念奖章\n可挂在背景墙上展示 英文名 Empress of Light Medal"
+    "body": "游戏内提示 击败光之女皇的纪念奖章\n可挂在背景墙上展示 英文名 Empress of Light Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-endless-cannonball-box",
@@ -2505,7 +2505,7 @@ globalThis.wikiSearchIndex = [
     "description": "无限供应尖桩弹药",
     "aliases": "Endless Stake Bag",
     "moves": [],
-    "body": "游戏内提示 无限供应尖桩弹药\n使用这袋弹药射出的尖桩伤害和击退提高 20%，可多穿透 1 个敌人 英文名 Endless Stake Bag"
+    "body": "游戏内提示 无限供应尖桩弹药\n使用这袋弹药射出的尖桩伤害和击退提高 20%，可多穿透 1 个敌人 英文名 Endless Stake Bag 属性 类型 其他 稀有度 黄 售价 卖价 2 金 合成配方 Stake ×3996 水晶球 —"
   },
   {
     "id": "item-endless-surge-arrow",
@@ -2559,7 +2559,7 @@ globalThis.wikiSearchIndex = [
     "description": "恢复 120 生命，6 秒内首次非致命受伤再恢复 40。使用时照常触发药水病",
     "aliases": "Endless Surge Healing Potion",
     "moves": [],
-    "body": "游戏内提示 恢复 120 生命，6 秒内首次非致命受伤再恢复 40。使用时照常触发药水病 英文名 Endless Surge Healing Potion"
+    "body": "游戏内提示 恢复 120 生命，6 秒内首次非致命受伤再恢复 40。使用时照常触发药水病 英文名 Endless Surge Healing Potion 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-mana-potion",
@@ -2568,7 +2568,7 @@ globalThis.wikiSearchIndex = [
     "description": "恢复 160 魔力，8 秒内施法耗到不足 40 时再恢复 40。使用时照常触发魔力病",
     "aliases": "Endless Surge Mana Potion",
     "moves": [],
-    "body": "游戏内提示 恢复 160 魔力，8 秒内施法耗到不足 40 时再恢复 40。使用时照常触发魔力病 英文名 Endless Surge Mana Potion"
+    "body": "游戏内提示 恢复 160 魔力，8 秒内施法耗到不足 40 时再恢复 40。使用时照常触发魔力病 英文名 Endless Surge Mana Potion 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-endless-surge-remnant-gel",
@@ -2613,7 +2613,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Eternal Wick",
     "moves": [],
-    "body": "英文名 Eternal Wick"
+    "body": "英文名 Eternal Wick 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 灵火灯 — 引魂灯 开荒 魂火香囊 肉前 · Boss 后"
   },
   {
     "id": "item-everscream-medal",
@@ -2622,7 +2622,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败常绿尖叫怪的纪念奖章",
     "aliases": "Everscream Medal",
     "moves": [],
-    "body": "游戏内提示 击败常绿尖叫怪的纪念奖章\n可挂在背景墙上展示 英文名 Everscream Medal"
+    "body": "游戏内提示 击败常绿尖叫怪的纪念奖章\n可挂在背景墙上展示 英文名 Everscream Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-everscream-victory-bag",
@@ -2631,7 +2631,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Everscream)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败常绿尖叫怪时发放。 英文名 Treasure Bag (Everscream)"
+    "body": "获取方式 专家或大师难度击败常绿尖叫怪时发放。 英文名 Treasure Bag (Everscream) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-eye-of-cthulhu-medal",
@@ -2640,7 +2640,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败克苏鲁之眼的纪念奖章",
     "aliases": "Eye of Cthulhu Medal",
     "moves": [],
-    "body": "游戏内提示 击败克苏鲁之眼的纪念奖章\n可挂在背景墙上展示 英文名 Eye of Cthulhu Medal"
+    "body": "游戏内提示 击败克苏鲁之眼的纪念奖章\n可挂在背景墙上展示 英文名 Eye of Cthulhu Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-flame-regulator",
@@ -2667,7 +2667,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败荷兰飞盗船的纪念奖章",
     "aliases": "Flying Dutchman Medal",
     "moves": [],
-    "body": "游戏内提示 击败荷兰飞盗船的纪念奖章\n可挂在背景墙上展示 英文名 Flying Dutchman Medal"
+    "body": "游戏内提示 击败荷兰飞盗船的纪念奖章\n可挂在背景墙上展示 英文名 Flying Dutchman Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-flying-dutchman-victory-bag",
@@ -2676,7 +2676,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Flying Dutchman)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败荷兰飞盗船时发放。 英文名 Treasure Bag (Flying Dutchman)"
+    "body": "获取方式 专家或大师难度击败荷兰飞盗船时发放。 英文名 Treasure Bag (Flying Dutchman) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-fog-mother-medal",
@@ -2685,7 +2685,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败雾之母的纪念奖章",
     "aliases": "Mother of Fog Medal",
     "moves": [],
-    "body": "游戏内提示 击败雾之母的纪念奖章\n可挂在背景墙上展示 英文名 Mother of Fog Medal"
+    "body": "游戏内提示 击败雾之母的纪念奖章\n可挂在背景墙上展示 英文名 Mother of Fog Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-fog-mother-trophy",
@@ -2694,7 +2694,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Mother of Fog Trophy",
     "moves": [],
-    "body": "英文名 Mother of Fog Trophy"
+    "body": "英文名 Mother of Fog Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-fog-mother-veil",
@@ -2712,7 +2712,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Mother of Fog)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败雾之母时发放。 英文名 Treasure Bag (Mother of Fog)"
+    "body": "获取方式 专家或大师难度击败雾之母时发放。 英文名 Treasure Bag (Mother of Fog) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-fog-relay",
@@ -2721,7 +2721,7 @@ globalThis.wikiSearchIndex = [
     "description": "对 6 格内的实心地面使用。预热 1 秒后，在 16 格内压制黑雾强化并阻止新附身，持续 12 秒。部署冷却 45 秒。",
     "aliases": "Fog Suppression Relay",
     "moves": [],
-    "body": "游戏内提示 对 6 格内的实心地面使用。预热 1 秒后，在 16 格内压制黑雾强化并阻止新附身，持续 12 秒。部署冷却 45 秒。 英文名 Fog Suppression Relay"
+    "body": "游戏内提示 对 6 格内的实心地面使用。预热 1 秒后，在 16 格内压制黑雾强化并阻止新附身，持续 12 秒。部署冷却 45 秒。 英文名 Fog Suppression Relay 属性 类型 其他 稀有度 粉"
   },
   {
     "id": "item-fog-signal",
@@ -2730,7 +2730,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败声之形或焦油挖掘者后，在肉山前入夜时引来黑雾潮汐。可重复使用。",
     "aliases": "Fog Wick",
     "moves": [],
-    "body": "获取方式 在工作台使用火把 ×3、坠落之星 ×1 合成。 使用方式 击败声之形或07 号实验体 · 焦油挖掘者后，肉山前夜间使用可启动黑雾潮汐。 游戏内提示 击败声之形或焦油挖掘者后，在肉山前入夜时引来黑雾潮汐。可重复使用。 英文名 Fog Wick"
+    "body": "获取方式 在工作台使用火把 ×3、坠落之星 ×1 合成。 使用方式 击败声之形或07 号实验体 · 焦油挖掘者后，肉山前夜间使用可启动黑雾潮汐。 游戏内提示 击败声之形或焦油挖掘者后，在肉山前入夜时引来黑雾潮汐。可重复使用。 英文名 Fog Wick 属性 类型 其他 使用时间 30 帧 稀有度 蓝 合成配方 火把 ×3、坠落之星 ×1 工作台 —"
   },
   {
     "id": "item-fogthread-sickle",
@@ -2784,7 +2784,7 @@ globalThis.wikiSearchIndex = [
     "description": "手持时防御力 +12",
     "aliases": "Radiant Shield of Four Seasons",
     "moves": [],
-    "body": "获取方式 从宝藏袋（天诞神明之影）开出。 装备或使用效果 手持加 12 防御，按住左键才把盾架起来。防御和免伤先结算，再由护盾吸收，最多储存 1,000 点。完整挡下一击时会向前推一道能拦弹的冲击波。脱离首领战时每秒回 60 点盾，首领在场时每秒回 30 点。 游戏内提示 手持时防御力 +12\n按住左键举盾。先计算防御和免伤，再吸收至多 1000 点伤害。溢出伤害由你承受。\n完全挡住一击时，向前推出护佑冲击波，击伤并击退敌人、拦截来袭弹幕。\n平时每秒恢复 60 点护盾，首领在场时每秒恢复 30 点。 英文名 Radiant Shield of Four Seasons"
+    "body": "获取方式 从宝藏袋（天诞神明之影）开出。 装备或使用效果 手持加 12 防御，按住左键才把盾架起来。防御和免伤先结算，再由护盾吸收，最多储存 1,000 点。完整挡下一击时会向前推一道能拦弹的冲击波。脱离首领战时每秒回 60 点盾，首领在场时每秒回 30 点。 游戏内提示 手持时防御力 +12\n按住左键举盾。先计算防御和免伤，再吸收至多 1000 点伤害。溢出伤害由你承受。\n完全挡住一击时，向前推出护佑冲击波，击伤并击退敌人、拦截来袭弹幕。\n平时每秒恢复 60 点护盾，首领在场时每秒恢复 30 点。 英文名 Radiant Shield of Four Seasons 属性 类型 其他 稀有度 红 售价 卖价 12 金 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋 合成配方 天诞神绢 ×10、日耀碎片 ×12、星尘碎片 ×12 远古操纵机 —"
   },
   {
     "id": "item-foxfire-bell",
@@ -2802,7 +2802,7 @@ globalThis.wikiSearchIndex = [
     "description": "铜束带把箱盖压在一圈厚衬垫上",
     "aliases": "Sealed Specimen Chest",
     "moves": [],
-    "body": "游戏内提示 铜束带把箱盖压在一圈厚衬垫上 英文名 Sealed Specimen Chest"
+    "body": "游戏内提示 铜束带把箱盖压在一圈厚衬垫上 英文名 Sealed Specimen Chest 属性 类型 其他 售价 卖价 1 银"
   },
   {
     "id": "item-gaze-of-the-weak",
@@ -2838,7 +2838,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败石巨人的纪念奖章",
     "aliases": "Golem Medal",
     "moves": [],
-    "body": "游戏内提示 击败石巨人的纪念奖章\n可挂在背景墙上展示 英文名 Golem Medal"
+    "body": "游戏内提示 击败石巨人的纪念奖章\n可挂在背景墙上展示 英文名 Golem Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-grand-sigil-of-all-laws",
@@ -2892,7 +2892,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Komainu Guardian",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Komainu Guardian"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Komainu Guardian 属性 类型 其他"
   },
   {
     "id": "item-guardian-medal",
@@ -2901,7 +2901,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败第 91 号生命体的纪念奖章",
     "aliases": "Dorothy’s Guardian Medal",
     "moves": [],
-    "body": "游戏内提示 击败第 91 号生命体的纪念奖章\n可挂在背景墙上展示 英文名 Dorothy’s Guardian Medal"
+    "body": "游戏内提示 击败第 91 号生命体的纪念奖章\n可挂在背景墙上展示 英文名 Dorothy’s Guardian Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-guardian-servo",
@@ -2919,7 +2919,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Dorothy’s Guardian Trophy",
     "moves": [],
-    "body": "英文名 Dorothy’s Guardian Trophy"
+    "body": "英文名 Dorothy’s Guardian Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-guardian-victory-bag",
@@ -2928,7 +2928,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Dorothy’s Guardian)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败第 91 号生命体 · 桃乐丝的守护者时发放。 英文名 Treasure Bag (Dorothy’s Guardian)"
+    "body": "获取方式 专家或大师难度击败第 91 号生命体 · 桃乐丝的守护者时发放。 英文名 Treasure Bag (Dorothy’s Guardian) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-harvest-understudy-mask",
@@ -3009,7 +3009,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Holo Lens Shard",
     "moves": [],
-    "body": "英文名 Holo Lens Shard"
+    "body": "英文名 Holo Lens Shard 属性 类型 其他 稀有度 蓝 售价 卖价 1 银"
   },
   {
     "id": "item-honeycell-hilt",
@@ -3036,7 +3036,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键装填自己并打开世界地图",
     "aliases": "Human Cannon",
     "moves": [],
-    "body": "获取方式 专家或大师难度，从荷兰飞盗船宝藏袋固定开出。 使用方式 手持大炮，在全屏地图选定同一世界内的落点并发射。 游戏内提示 左键装填自己并打开世界地图\n右键定点，滚轮缩放，再按左键发射 英文名 Human Cannon"
+    "body": "获取方式 专家或大师难度，从荷兰飞盗船宝藏袋固定开出。 使用方式 手持大炮，在全屏地图选定同一世界内的落点并发射。 游戏内提示 左键装填自己并打开世界地图\n右键定点，滚轮缩放，再按左键发射 英文名 Human Cannon 属性 类型 其他 稀有度 专家（彩虹） 售价 卖价 4 金 来源 荷兰飞盗船宝藏袋 宝藏袋"
   },
   {
     "id": "item-hundred-soul-lantern",
@@ -3063,7 +3063,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败冰雪女王的纪念奖章",
     "aliases": "Ice Queen Medal",
     "moves": [],
-    "body": "游戏内提示 击败冰雪女王的纪念奖章\n可挂在背景墙上展示 英文名 Ice Queen Medal"
+    "body": "游戏内提示 击败冰雪女王的纪念奖章\n可挂在背景墙上展示 英文名 Ice Queen Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-ice-queen-victory-bag",
@@ -3072,7 +3072,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Ice Queen)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败冰雪女王时发放。 英文名 Treasure Bag (Ice Queen)"
+    "body": "获取方式 专家或大师难度击败冰雪女王时发放。 英文名 Treasure Bag (Ice Queen) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-imperial-command-seat-item",
@@ -3081,7 +3081,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键入座",
     "aliases": "Last Sovereign’s Chair",
     "moves": [],
-    "body": "游戏内提示 右键入座 英文名 Last Sovereign’s Chair"
+    "body": "游戏内提示 右键入座 英文名 Last Sovereign’s Chair 属性 类型 其他"
   },
   {
     "id": "item-imperial-seal-press-item",
@@ -3090,7 +3090,7 @@ globalThis.wikiSearchIndex = [
     "description": "可用作重型工作台",
     "aliases": "Imperial Seal Press",
     "moves": [],
-    "body": "游戏内提示 可用作重型工作台 英文名 Imperial Seal Press"
+    "body": "游戏内提示 可用作重型工作台 英文名 Imperial Seal Press 属性 类型 其他"
   },
   {
     "id": "item-indomitable-ark",
@@ -3144,7 +3144,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败史莱姆王的纪念奖章",
     "aliases": "King Slime Medal",
     "moves": [],
-    "body": "游戏内提示 击败史莱姆王的纪念奖章\n可挂在背景墙上展示 英文名 King Slime Medal"
+    "body": "游戏内提示 击败史莱姆王的纪念奖章\n可挂在背景墙上展示 英文名 King Slime Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-lab-access-key",
@@ -3153,7 +3153,7 @@ globalThis.wikiSearchIndex = [
     "description": "首胜前在实验室外使用可开启通道。在主厅内使用两次确认挑战。首胜后可在野外使用两次挑战，或右键开启通道。",
     "aliases": "Laboratory Access Key",
     "moves": [],
-    "body": "获取方式 可在融合实验室准备间的宝箱内找到。 使用方式 在实验室外开启入口传送门。进入实验室后，道具切换为挑战形态，使用并确认即可挑战第 5 号使徒 · 融合巨鳄。 游戏内提示 首胜前在实验室外使用可开启通道。在主厅内使用两次确认挑战。首胜后可在野外使用两次挑战，或右键开启通道。 英文名 Laboratory Access Key"
+    "body": "获取方式 可在融合实验室准备间的宝箱内找到。 使用方式 在实验室外开启入口传送门。进入实验室后，道具切换为挑战形态，使用并确认即可挑战第 5 号使徒 · 融合巨鳄。 游戏内提示 首胜前在实验室外使用可开启通道。在主厅内使用两次确认挑战。首胜后可在野外使用两次挑战，或右键开启通道。 英文名 Laboratory Access Key 属性 类型 其他"
   },
   {
     "id": "item-lab-drone-optical-core",
@@ -3162,7 +3162,7 @@ globalThis.wikiSearchIndex = [
     "description": "取自吊台巡检机的多面镜芯。",
     "aliases": "Survey Drone Optical Core",
     "moves": [],
-    "body": "游戏内提示 取自吊台巡检机的多面镜芯。 英文名 Survey Drone Optical Core"
+    "body": "游戏内提示 取自吊台巡检机的多面镜芯。 英文名 Survey Drone Optical Core 属性 类型 其他 稀有度 浅红 售价 卖价 5 银 来源 吊台巡检机 掉落或奖励 用于合成 巡检探灯 肉前 · Boss 后"
   },
   {
     "id": "item-lab-pump-item",
@@ -3171,7 +3171,7 @@ globalThis.wikiSearchIndex = [
     "description": "首次击败融合巨鳄后，右键放入空桶，灌装并取出桶装酸水。",
     "aliases": "Laboratory Acid Pump",
     "moves": [],
-    "body": "游戏内提示 首次击败融合巨鳄后，右键放入空桶，灌装并取出桶装酸水。 英文名 Laboratory Acid Pump"
+    "body": "游戏内提示 首次击败融合巨鳄后，右键放入空桶，灌装并取出桶装酸水。 英文名 Laboratory Acid Pump 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-lab-survey-lamp",
@@ -3198,7 +3198,7 @@ globalThis.wikiSearchIndex = [
     "description": "击退空天利维坦的纪念奖章",
     "aliases": "Sky Leviathan Medal",
     "moves": [],
-    "body": "游戏内提示 击退空天利维坦的纪念奖章\n可挂在背景墙上展示 英文名 Sky Leviathan Medal"
+    "body": "游戏内提示 击退空天利维坦的纪念奖章\n可挂在背景墙上展示 英文名 Sky Leviathan Medal 属性 类型 其他 稀有度 橙 来源 自律型造物 · 空天利维坦 掉落或奖励 宝藏袋（空天利维坦） 宝藏袋"
   },
   {
     "id": "item-leviathan-signal",
@@ -3207,7 +3207,7 @@ globalThis.wikiSearchIndex = [
     "description": "召唤自律型造物：空天利维坦",
     "aliases": "Leviathan Command Signal",
     "moves": [],
-    "body": "获取方式 现行测试配方在远古操纵机制作，消耗夜明锭 ×8 与力量、视域、恐惧之魂各 ×5。 使用方式 在距当地地表上下 30 格范围内使用，召唤自律型造物 · 空天利维坦。 游戏内提示 召唤自律型造物：空天利维坦\n测试道具：正式召唤条件尚未确定 英文名 Leviathan Command Signal"
+    "body": "获取方式 现行测试配方在远古操纵机制作，消耗夜明锭 ×8 与力量、视域、恐惧之魂各 ×5。 使用方式 在距当地地表上下 30 格范围内使用，召唤自律型造物 · 空天利维坦。 游戏内提示 召唤自律型造物：空天利维坦\n测试道具：正式召唤条件尚未确定 英文名 Leviathan Command Signal 属性 类型 其他 稀有度 红 售价 卖价 10 金 合成配方 夜明锭 ×8、力量之魂 ×5、视域之魂 ×5、恐惧之魂 ×5 远古操纵机 —"
   },
   {
     "id": "item-leviathan-treasure-bag",
@@ -3216,7 +3216,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (Autonomous Leviathan)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败自律型造物 · 空天利维坦时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (Autonomous Leviathan)"
+    "body": "获取方式 专家或大师难度击败自律型造物 · 空天利维坦时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (Autonomous Leviathan) 属性 类型 其他 稀有度 专家（彩虹） 来源 自律型造物 · 空天利维坦 掉落或奖励"
   },
   {
     "id": "item-leviathan-trophy",
@@ -3225,7 +3225,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Sky Leviathan Trophy",
     "moves": [],
-    "body": "英文名 Sky Leviathan Trophy"
+    "body": "英文名 Sky Leviathan Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-living-root-harness",
@@ -3252,7 +3252,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败拜月教邪教徒的纪念奖章",
     "aliases": "Lunatic Cultist Medal",
     "moves": [],
-    "body": "游戏内提示 击败拜月教邪教徒的纪念奖章\n可挂在背景墙上展示 英文名 Lunatic Cultist Medal"
+    "body": "游戏内提示 击败拜月教邪教徒的纪念奖章\n可挂在背景墙上展示 英文名 Lunatic Cultist Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-lunatic-cultist-victory-bag",
@@ -3261,7 +3261,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Lunatic Cultist)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败拜月教邪教徒时发放。 英文名 Treasure Bag (Lunatic Cultist)"
+    "body": "获取方式 专家或大师难度击败拜月教邪教徒时发放。 英文名 Treasure Bag (Lunatic Cultist) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-maiden-egg-cannon",
@@ -3306,7 +3306,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败火星飞碟的纪念奖章",
     "aliases": "Martian Saucer Medal",
     "moves": [],
-    "body": "游戏内提示 击败火星飞碟的纪念奖章\n可挂在背景墙上展示 英文名 Martian Saucer Medal"
+    "body": "游戏内提示 击败火星飞碟的纪念奖章\n可挂在背景墙上展示 英文名 Martian Saucer Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-martian-saucer-victory-bag",
@@ -3315,7 +3315,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Martian Saucer)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败火星飞碟时发放。 英文名 Treasure Bag (Martian Saucer)"
+    "body": "获取方式 专家或大师难度击败火星飞碟时发放。 英文名 Treasure Bag (Martian Saucer) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-mask-veil",
@@ -3333,7 +3333,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败机械美杜莎的纪念奖章",
     "aliases": "Mechdusa Medal",
     "moves": [],
-    "body": "游戏内提示 击败机械美杜莎的纪念奖章\n可挂在背景墙上展示 英文名 Mechdusa Medal"
+    "body": "游戏内提示 击败机械美杜莎的纪念奖章\n可挂在背景墙上展示 英文名 Mechdusa Medal 属性 类型 其他 稀有度 橙 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-mechdusa-trophy",
@@ -3342,7 +3342,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Mechdusa Trophy",
     "moves": [],
-    "body": "英文名 Mechdusa Trophy"
+    "body": "英文名 Mechdusa Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-mechdusa-victory-bag",
@@ -3351,7 +3351,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Mechdusa)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败机械美杜莎时发放。 英文名 Treasure Bag (Mechdusa)"
+    "body": "获取方式 专家或大师难度击败机械美杜莎时发放。 英文名 Treasure Bag (Mechdusa) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-miko-duster",
@@ -3423,7 +3423,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败月亮领主的纪念奖章",
     "aliases": "Moon Lord Medal",
     "moves": [],
-    "body": "游戏内提示 击败月亮领主的纪念奖章\n可挂在背景墙上展示 英文名 Moon Lord Medal"
+    "body": "游戏内提示 击败月亮领主的纪念奖章\n可挂在背景墙上展示 英文名 Moon Lord Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-moonwatch-lantern",
@@ -3441,7 +3441,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败哀木的纪念奖章",
     "aliases": "Mourning Wood Medal",
     "moves": [],
-    "body": "游戏内提示 击败哀木的纪念奖章\n可挂在背景墙上展示 英文名 Mourning Wood Medal"
+    "body": "游戏内提示 击败哀木的纪念奖章\n可挂在背景墙上展示 英文名 Mourning Wood Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-mourning-wood-victory-bag",
@@ -3450,7 +3450,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Mourning Wood)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败哀木时发放。 英文名 Treasure Bag (Mourning Wood)"
+    "body": "获取方式 专家或大师难度击败哀木时发放。 英文名 Treasure Bag (Mourning Wood) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-mudwall-spurs",
@@ -3468,7 +3468,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败星云柱的纪念奖章",
     "aliases": "Nebula Pillar Medal",
     "moves": [],
-    "body": "游戏内提示 击败星云柱的纪念奖章\n可挂在背景墙上展示 英文名 Nebula Pillar Medal"
+    "body": "游戏内提示 击败星云柱的纪念奖章\n可挂在背景墙上展示 英文名 Nebula Pillar Medal 属性 类型 其他 稀有度 橙 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-nebula-pillar-trophy",
@@ -3477,7 +3477,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Nebula Pillar Trophy",
     "moves": [],
-    "body": "英文名 Nebula Pillar Trophy"
+    "body": "英文名 Nebula Pillar Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-nebula-pillar-victory-bag",
@@ -3486,7 +3486,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Nebula Pillar)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败星云柱时发放。 英文名 Treasure Bag (Nebula Pillar)"
+    "body": "获取方式 专家或大师难度击败星云柱时发放。 英文名 Treasure Bag (Nebula Pillar) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-nebula-prism",
@@ -3495,7 +3495,7 @@ globalThis.wikiSearchIndex = [
     "description": "用于进化余孽心智枢",
     "aliases": "Nebula Prism",
     "moves": [],
-    "body": "游戏内提示 用于进化余孽心智枢\n也可炼成 3 个星云碎片 英文名 Nebula Prism"
+    "body": "游戏内提示 用于进化余孽心智枢\n也可炼成 3 个星云碎片 英文名 Nebula Prism 属性 类型 其他 稀有度 红 售价 卖价 50 银 来源 Celestial Pillar Loot 掉落或奖励"
   },
   {
     "id": "item-nebula-reservoir",
@@ -3585,7 +3585,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败食人魔的纪念奖章",
     "aliases": "Ogre Medal",
     "moves": [],
-    "body": "游戏内提示 击败食人魔的纪念奖章\n可挂在背景墙上展示 英文名 Ogre Medal"
+    "body": "游戏内提示 击败食人魔的纪念奖章\n可挂在背景墙上展示 英文名 Ogre Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-ogre-victory-bag",
@@ -3594,7 +3594,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Ogre)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败食人魔时发放。 英文名 Treasure Bag (Ogre)"
+    "body": "获取方式 专家或大师难度击败食人魔时发放。 英文名 Treasure Bag (Ogre) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-old-wish-cord",
@@ -3603,7 +3603,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Old Wish Cord",
     "moves": [],
-    "body": "英文名 Old Wish Cord"
+    "body": "英文名 Old Wish Cord 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 回愿灯 世纪之花后 结愿绘马 肉后 结愿铃绳 肉后"
   },
   {
     "id": "item-ominous-crown",
@@ -3648,7 +3648,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Otherphase Fragment",
     "moves": [],
-    "body": "英文名 Otherphase Fragment"
+    "body": "英文名 Otherphase Fragment 属性 类型 其他 稀有度 粉 来源 余孽聚合体宝藏袋 宝藏袋 用于合成 噬界之瞳 世纪之花后 巨龙之息·沉晷 世纪之花后 余孽凝胶 肉后 无限余孽凝胶 肉后 忒洛玛穆之脊 世纪之花后 如月之华 月后"
   },
   {
     "id": "item-overreach-protocol",
@@ -3684,7 +3684,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败百鬼之首的纪念奖章",
     "aliases": "Chief of the Night Parade Medal",
     "moves": [],
-    "body": "游戏内提示 击败百鬼之首的纪念奖章\n可挂在背景墙上展示 英文名 Chief of the Night Parade Medal"
+    "body": "游戏内提示 击败百鬼之首的纪念奖章\n可挂在背景墙上展示 英文名 Chief of the Night Parade Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-parade-chief-trophy",
@@ -3693,7 +3693,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Chief of the Night Parade Trophy",
     "moves": [],
-    "body": "英文名 Chief of the Night Parade Trophy"
+    "body": "英文名 Chief of the Night Parade Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-parade-chief-victory-bag",
@@ -3702,7 +3702,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Chief of the Night Parade)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败百鬼之首时发放。 英文名 Treasure Bag (Chief of the Night Parade)"
+    "body": "获取方式 专家或大师难度击败百鬼之首时发放。 英文名 Treasure Bag (Chief of the Night Parade) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-parade-signal",
@@ -3711,7 +3711,7 @@ globalThis.wikiSearchIndex = [
     "description": "困难模式的任意夜晚、上半夜使用。每晚至多召来一次百鬼夜行。可重复使用。",
     "aliases": "Procession Candle",
     "moves": [],
-    "body": "获取方式 在织布机使用丝绸 ×3、坠落之星 ×1 合成。 使用方式 困难模式前半夜使用，启动百鬼夜行。 游戏内提示 困难模式的任意夜晚、上半夜使用。每晚至多召来一次百鬼夜行。可重复使用。 英文名 Procession Candle"
+    "body": "获取方式 在织布机使用丝绸 ×3、坠落之星 ×1 合成。 使用方式 困难模式前半夜使用，启动百鬼夜行。 游戏内提示 困难模式的任意夜晚、上半夜使用。每晚至多召来一次百鬼夜行。可重复使用。 英文名 Procession Candle 属性 类型 其他 使用时间 30 帧 稀有度 蓝 合成配方 丝绸 ×3、坠落之星 ×1 织布机 —"
   },
   {
     "id": "item-plantera-medal",
@@ -3720,7 +3720,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败世纪之花的纪念奖章",
     "aliases": "Plantera Medal",
     "moves": [],
-    "body": "游戏内提示 击败世纪之花的纪念奖章\n可挂在背景墙上展示 英文名 Plantera Medal"
+    "body": "游戏内提示 击败世纪之花的纪念奖章\n可挂在背景墙上展示 英文名 Plantera Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-prayer-of-the-eight-million",
@@ -3765,7 +3765,7 @@ globalThis.wikiSearchIndex = [
     "description": "放置后飞轮自行转动。右键开阀排汽，接入电线可启停飞轮",
     "aliases": "Twin-Chamber Pulse Pump",
     "moves": [],
-    "body": "游戏内提示 放置后飞轮自行转动。右键开阀排汽，接入电线可启停飞轮 英文名 Twin-Chamber Pulse Pump"
+    "body": "游戏内提示 放置后飞轮自行转动。右键开阀排汽，接入电线可启停飞轮 英文名 Twin-Chamber Pulse Pump 属性 类型 其他 售价 卖价 2 银"
   },
   {
     "id": "item-pumpking-medal",
@@ -3774,7 +3774,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败南瓜王的纪念奖章",
     "aliases": "Pumpking Medal",
     "moves": [],
-    "body": "游戏内提示 击败南瓜王的纪念奖章\n可挂在背景墙上展示 英文名 Pumpking Medal"
+    "body": "游戏内提示 击败南瓜王的纪念奖章\n可挂在背景墙上展示 英文名 Pumpking Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-pumpking-victory-bag",
@@ -3783,7 +3783,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Pumpking)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败南瓜王时发放。 英文名 Treasure Bag (Pumpking)"
+    "body": "获取方式 专家或大师难度击败南瓜王时发放。 英文名 Treasure Bag (Pumpking) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-queen-bee-medal",
@@ -3792,7 +3792,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败蜂王的纪念奖章",
     "aliases": "Queen Bee Medal",
     "moves": [],
-    "body": "游戏内提示 击败蜂王的纪念奖章\n可挂在背景墙上展示 英文名 Queen Bee Medal"
+    "body": "游戏内提示 击败蜂王的纪念奖章\n可挂在背景墙上展示 英文名 Queen Bee Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-queen-slime-medal",
@@ -3801,7 +3801,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败史莱姆皇后的纪念奖章",
     "aliases": "Queen Slime Medal",
     "moves": [],
-    "body": "游戏内提示 击败史莱姆皇后的纪念奖章\n可挂在背景墙上展示 英文名 Queen Slime Medal"
+    "body": "游戏内提示 击败史莱姆皇后的纪念奖章\n可挂在背景墙上展示 英文名 Queen Slime Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-raging-dragon-king",
@@ -3819,7 +3819,7 @@ globalThis.wikiSearchIndex = [
     "description": "挂在背景墙上。射中时指示灯闪亮，并发出金属声。",
     "aliases": "Wall-Mounted Range Target",
     "moves": [],
-    "body": "游戏内提示 挂在背景墙上。射中时指示灯闪亮，并发出金属声。 英文名 Wall-Mounted Range Target"
+    "body": "游戏内提示 挂在背景墙上。射中时指示灯闪亮，并发出金属声。 英文名 Wall-Mounted Range Target 属性 类型 其他 合成配方 Wire ×2、铁锭/铅锭 ×4 工作台 —"
   },
   {
     "id": "item-rapid-bones",
@@ -3855,7 +3855,7 @@ globalThis.wikiSearchIndex = [
     "description": "红绿镜片嵌在两枚搭扣上",
     "aliases": "Dorothy's Twin-Lens Archive Case",
     "moves": [],
-    "body": "游戏内提示 红绿镜片嵌在两枚搭扣上 英文名 Dorothy's Twin-Lens Archive Case"
+    "body": "游戏内提示 红绿镜片嵌在两枚搭扣上 英文名 Dorothy's Twin-Lens Archive Case 属性 类型 其他 售价 卖价 1 银"
   },
   {
     "id": "item-returning-vow-lantern",
@@ -3882,7 +3882,7 @@ globalThis.wikiSearchIndex = [
     "description": "以花纹标记的祭祀石砖",
     "aliases": "Ritual Sigil",
     "moves": [],
-    "body": "游戏内提示 以花纹标记的祭祀石砖 英文名 Ritual Sigil"
+    "body": "游戏内提示 以花纹标记的祭祀石砖 英文名 Ritual Sigil 属性 类型 其他"
   },
   {
     "id": "item-roadworn-hilt",
@@ -3918,7 +3918,7 @@ globalThis.wikiSearchIndex = [
     "description": "可摆放酒瓶、书籍和其他桌面物件",
     "aliases": "Shrine Offering Table",
     "moves": [],
-    "body": "游戏内提示 可摆放酒瓶、书籍和其他桌面物件 英文名 Shrine Offering Table"
+    "body": "游戏内提示 可摆放酒瓶、书籍和其他桌面物件 英文名 Shrine Offering Table 属性 类型 其他"
   },
   {
     "id": "item-sakura-cannonball",
@@ -3936,7 +3936,7 @@ globalThis.wikiSearchIndex = [
     "description": "守铃人收集的樱花碎片，用于制作樱花炮弹",
     "aliases": "Sakura Fragment",
     "moves": [],
-    "body": "游戏内提示 守铃人收集的樱花碎片，用于制作樱花炮弹 英文名 Sakura Fragment"
+    "body": "游戏内提示 守铃人收集的樱花碎片，用于制作樱花炮弹 英文名 Sakura Fragment 属性 类型 其他 稀有度 蓝 售价 买价 1 银 来源 守铃人 商店或 NPC 用于合成 樱花炮弹 机械后"
   },
   {
     "id": "item-santa-mega-tank6767",
@@ -3954,7 +3954,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败圣诞坦克的纪念奖章",
     "aliases": "Santa-NK1 Medal",
     "moves": [],
-    "body": "游戏内提示 击败圣诞坦克的纪念奖章\n可挂在背景墙上展示 英文名 Santa-NK1 Medal"
+    "body": "游戏内提示 击败圣诞坦克的纪念奖章\n可挂在背景墙上展示 英文名 Santa-NK1 Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-santa-nk1-victory-bag",
@@ -3963,7 +3963,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Santa-NK1)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败圣诞坦克时发放。 英文名 Treasure Bag (Santa-NK1)"
+    "body": "获取方式 专家或大师难度击败圣诞坦克时发放。 英文名 Treasure Bag (Santa-NK1) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-scattered-soul",
@@ -3972,7 +3972,7 @@ globalThis.wikiSearchIndex = [
     "description": "仍在寻找归处的微光",
     "aliases": "Scattered Soul",
     "moves": [],
-    "body": "游戏内提示 仍在寻找归处的微光 英文名 Scattered Soul"
+    "body": "游戏内提示 仍在寻找归处的微光 英文名 Scattered Soul 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 樱风结 肉前 · Boss 后 魂光瓶 — 灵火灯 — 游魂瓶 肉前 · Boss 后 引魂灯 开荒 残响铃 开荒 樱缚枝 开荒 魂火香囊 肉前 · Boss 后 樱灵结 肉前 · Boss 后"
   },
   {
     "id": "item-scrap-circuit",
@@ -3981,7 +3981,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Scrap Circuit",
     "moves": [],
-    "body": "英文名 Scrap Circuit"
+    "body": "英文名 Scrap Circuit 属性 类型 其他 稀有度 蓝 售价 卖价 1 银"
   },
   {
     "id": "item-screech-cannon",
@@ -4017,7 +4017,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Segment Plating",
     "moves": [],
-    "body": "英文名 Segment Plating"
+    "body": "英文名 Segment Plating 属性 类型 其他 稀有度 蓝 售价 卖价 1 银"
   },
   {
     "id": "item-self",
@@ -4044,7 +4044,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败声之形的纪念奖章",
     "aliases": "Shape of Voices Medal",
     "moves": [],
-    "body": "游戏内提示 击败声之形的纪念奖章\n可挂在背景墙上展示 英文名 Shape of Voices Medal"
+    "body": "游戏内提示 击败声之形的纪念奖章\n可挂在背景墙上展示 英文名 Shape of Voices Medal 属性 类型 其他 稀有度 橙 来源 声之形宝藏袋 宝藏袋"
   },
   {
     "id": "item-shape-of-voices-trophy",
@@ -4053,7 +4053,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shape of Voices Trophy",
     "moves": [],
-    "body": "英文名 Shape of Voices Trophy"
+    "body": "英文名 Shape of Voices Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-shimenawa-decor",
@@ -4062,7 +4062,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Shimenawa and Shide",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Shimenawa and Shide"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Shimenawa and Shide 属性 类型 其他"
   },
   {
     "id": "item-shrine-art-wall-item",
@@ -4071,7 +4071,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Art Wall Item",
     "moves": [],
-    "body": "英文名 Shrine Art Wall Item"
+    "body": "英文名 Shrine Art Wall Item 属性 类型 其他"
   },
   {
     "id": "item-shrine-bamboo-large",
@@ -4080,7 +4080,7 @@ globalThis.wikiSearchIndex = [
     "description": "随风轻摇的高竹丛，可以直接穿过",
     "aliases": "Tall Bamboo Clump",
     "moves": [],
-    "body": "游戏内提示 随风轻摇的高竹丛，可以直接穿过 英文名 Tall Bamboo Clump"
+    "body": "游戏内提示 随风轻摇的高竹丛，可以直接穿过 英文名 Tall Bamboo Clump 属性 类型 其他 售价 卖价 20 银"
   },
   {
     "id": "item-shrine-bamboo-medium",
@@ -4089,7 +4089,7 @@ globalThis.wikiSearchIndex = [
     "description": "随风轻摇的竹丛，可以直接穿过",
     "aliases": "Bamboo Clump",
     "moves": [],
-    "body": "游戏内提示 随风轻摇的竹丛，可以直接穿过 英文名 Bamboo Clump"
+    "body": "游戏内提示 随风轻摇的竹丛，可以直接穿过 英文名 Bamboo Clump 属性 类型 其他 售价 卖价 20 银"
   },
   {
     "id": "item-shrine-bamboo-small",
@@ -4098,7 +4098,7 @@ globalThis.wikiSearchIndex = [
     "description": "随风轻摇的小竹丛，可以直接穿过",
     "aliases": "Small Bamboo Clump",
     "moves": [],
-    "body": "游戏内提示 随风轻摇的小竹丛，可以直接穿过 英文名 Small Bamboo Clump"
+    "body": "游戏内提示 随风轻摇的小竹丛，可以直接穿过 英文名 Small Bamboo Clump 属性 类型 其他 售价 卖价 20 银"
   },
   {
     "id": "item-shrine-bell",
@@ -4107,7 +4107,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键敲响铜钟",
     "aliases": "Great Shrine Bell",
     "moves": [],
-    "body": "游戏内提示 右键敲响铜钟 英文名 Great Shrine Bell"
+    "body": "游戏内提示 右键敲响铜钟 英文名 Great Shrine Bell 属性 类型 其他 售价 卖价 1 金"
   },
   {
     "id": "item-shrine-folding-fan",
@@ -4125,7 +4125,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Gilded Trim",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Gilded Trim"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Gilded Trim 属性 类型 其他 合成配方 神社白石砖 ×10、金锭 ×1 工作台 —"
   },
   {
     "id": "item-shrine-lantern",
@@ -4134,7 +4134,7 @@ globalThis.wikiSearchIndex = [
     "description": "供奉在神社里的石灯笼",
     "aliases": "Stone Shrine Lantern",
     "moves": [],
-    "body": "游戏内提示 供奉在神社里的石灯笼 英文名 Stone Shrine Lantern"
+    "body": "游戏内提示 供奉在神社里的石灯笼 英文名 Stone Shrine Lantern 属性 类型 其他 售价 卖价 50 银"
   },
   {
     "id": "item-shrine-lantern-item",
@@ -4143,7 +4143,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Lantern Block",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Lantern Block"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Lantern Block 属性 类型 其他 合成配方 神社朱漆木 ×4、火把 ×4 工作台 —"
   },
   {
     "id": "item-shrine-lattice-wall-item",
@@ -4152,7 +4152,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Lattice Wall Item",
     "moves": [],
-    "body": "英文名 Shrine Lattice Wall Item"
+    "body": "英文名 Shrine Lattice Wall Item 属性 类型 其他 合成配方 神社朱漆木 ×1 工作台 —"
   },
   {
     "id": "item-shrine-living-wood-item",
@@ -4161,7 +4161,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Living Wood Item",
     "moves": [],
-    "body": "英文名 Shrine Living Wood Item"
+    "body": "英文名 Shrine Living Wood Item 属性 类型 其他 合成配方 任意木材 ×10、粉凝胶 ×1 工作台 —"
   },
   {
     "id": "item-shrine-moss-wall-item",
@@ -4170,7 +4170,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Moss Wall Item",
     "moves": [],
-    "body": "英文名 Shrine Moss Wall Item"
+    "body": "英文名 Shrine Moss Wall Item 属性 类型 其他 合成配方 神社白石砖 ×1、Grass Seeds ×1 工作台 —"
   },
   {
     "id": "item-shrine-offertory-box-item",
@@ -4179,7 +4179,7 @@ globalThis.wikiSearchIndex = [
     "description": "宽大的木制赛钱箱",
     "aliases": "Shrine Offertory Box",
     "moves": [],
-    "body": "游戏内提示 宽大的木制赛钱箱\n可以像普通箱子一样存取物品 英文名 Shrine Offertory Box"
+    "body": "游戏内提示 宽大的木制赛钱箱\n可以像普通箱子一样存取物品 英文名 Shrine Offertory Box 属性 类型 其他 售价 买价 10 银 合成配方 任意木材 ×12、铁锭/铅锭 ×2 工作台 —"
   },
   {
     "id": "item-shrine-petal-item",
@@ -4188,7 +4188,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Cherry Blossom",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Cherry Blossom"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Cherry Blossom 属性 类型 其他 合成配方 任意木材 ×5、粉凝胶 ×1 工作台 —"
   },
   {
     "id": "item-shrine-plaster-wall-item",
@@ -4197,7 +4197,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Plaster Wall Item",
     "moves": [],
-    "body": "英文名 Shrine Plaster Wall Item"
+    "body": "英文名 Shrine Plaster Wall Item 属性 类型 其他 合成配方 丝绸 ×1 工作台 —"
   },
   {
     "id": "item-shrine-roof-item",
@@ -4206,7 +4206,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Glazed Roof Tile",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Glazed Roof Tile"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Glazed Roof Tile 属性 类型 其他 合成配方 Clay Block ×10、坠落之星 ×1 熔炉 —"
   },
   {
     "id": "item-shrine-rune-item",
@@ -4215,7 +4215,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Inlaid Brick",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Inlaid Brick"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Inlaid Brick 属性 类型 其他 合成配方 神社白石砖 ×10、坠落之星 ×1 工作台 —"
   },
   {
     "id": "item-shrine-sanctuary-wall-item",
@@ -4224,7 +4224,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Shrine Sanctuary Wall",
     "moves": [],
-    "body": "英文名 Shrine Sanctuary Wall"
+    "body": "英文名 Shrine Sanctuary Wall 属性 类型 其他"
   },
   {
     "id": "item-shrine-stone-item",
@@ -4233,7 +4233,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Pale Brick",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Pale Brick"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Pale Brick 属性 类型 其他 合成配方 石块 ×10、坠落之星 ×1 工作台 — 用于合成 神社鎏金饰砖 — 神社嵌纹砖 — 神社石砌墙 — 神社苔石墙 —"
   },
   {
     "id": "item-shrine-stone-wall-item",
@@ -4242,7 +4242,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Masonry Wall",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Masonry Wall"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Masonry Wall 属性 类型 其他 合成配方 神社白石砖 ×1 工作台 —"
   },
   {
     "id": "item-shrine-wood-item",
@@ -4251,7 +4251,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Vermilion Timber",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Vermilion Timber"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Vermilion Timber 属性 类型 其他 合成配方 任意木材 ×10、粉凝胶 ×1 工作台 — 用于合成 神社灯砖 — 神社朱木墙 — 神社格栅墙 —"
   },
   {
     "id": "item-shrine-wood-wall-item",
@@ -4260,7 +4260,7 @@ globalThis.wikiSearchIndex = [
     "description": "yumesuzu jinja的建筑材料",
     "aliases": "Shrine Timber Wall",
     "moves": [],
-    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Timber Wall"
+    "body": "游戏内提示 yumesuzu jinja的建筑材料 英文名 Shrine Timber Wall 属性 类型 其他 合成配方 神社朱漆木 ×1 工作台 —"
   },
   {
     "id": "item-sigil-of-four-symbols",
@@ -4314,7 +4314,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败骷髅王的纪念奖章",
     "aliases": "Skeletron Medal",
     "moves": [],
-    "body": "游戏内提示 击败骷髅王的纪念奖章\n可挂在背景墙上展示 英文名 Skeletron Medal"
+    "body": "游戏内提示 击败骷髅王的纪念奖章\n可挂在背景墙上展示 英文名 Skeletron Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-skeletron-prime-medal",
@@ -4323,7 +4323,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败机械骷髅王的纪念奖章",
     "aliases": "Skeletron Prime Medal",
     "moves": [],
-    "body": "游戏内提示 击败机械骷髅王的纪念奖章\n可挂在背景墙上展示 英文名 Skeletron Prime Medal"
+    "body": "游戏内提示 击败机械骷髅王的纪念奖章\n可挂在背景墙上展示 英文名 Skeletron Prime Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-skybound-feather",
@@ -4332,7 +4332,7 @@ globalThis.wikiSearchIndex = [
     "description": "使用后为当前角色永久解锁一个移动饰品栏",
     "aliases": "Skybound Feather",
     "moves": [],
-    "body": "游戏内提示 使用后为当前角色永久解锁一个移动饰品栏 英文名 Skybound Feather"
+    "body": "游戏内提示 使用后为当前角色永久解锁一个移动饰品栏 英文名 Skybound Feather 属性 类型 其他 稀有度 蓝 售价 卖价 1 金 合成配方 汐月鳞片 ×6、坠落之星 ×1 工作台 —"
   },
   {
     "id": "item-solar-aegis",
@@ -4359,7 +4359,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败日耀柱的纪念奖章",
     "aliases": "Solar Pillar Medal",
     "moves": [],
-    "body": "游戏内提示 击败日耀柱的纪念奖章\n可挂在背景墙上展示 英文名 Solar Pillar Medal"
+    "body": "游戏内提示 击败日耀柱的纪念奖章\n可挂在背景墙上展示 英文名 Solar Pillar Medal 属性 类型 其他 稀有度 橙 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-solar-pillar-trophy",
@@ -4368,7 +4368,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Solar Pillar Trophy",
     "moves": [],
-    "body": "英文名 Solar Pillar Trophy"
+    "body": "英文名 Solar Pillar Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-solar-pillar-victory-bag",
@@ -4377,7 +4377,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Solar Pillar)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败日耀柱时发放。 英文名 Treasure Bag (Solar Pillar)"
+    "body": "获取方式 专家或大师难度击败日耀柱时发放。 英文名 Treasure Bag (Solar Pillar) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-solar-sunsteel",
@@ -4386,7 +4386,7 @@ globalThis.wikiSearchIndex = [
     "description": "可在远古操纵机炼成 3 个日耀碎片",
     "aliases": "Sunsteel Shard",
     "moves": [],
-    "body": "游戏内提示 可在远古操纵机炼成 3 个日耀碎片 英文名 Sunsteel Shard"
+    "body": "游戏内提示 可在远古操纵机炼成 3 个日耀碎片 英文名 Sunsteel Shard 属性 类型 其他 稀有度 红 售价 卖价 50 银 来源 Celestial Pillar Loot 掉落或奖励"
   },
   {
     "id": "item-soul-ferry-lantern",
@@ -4404,7 +4404,7 @@ globalThis.wikiSearchIndex = [
     "description": "可放置",
     "aliases": "Spiritfire Lantern",
     "moves": [],
-    "body": "游戏内提示 可放置\n一盏不必添油的灯 英文名 Spiritfire Lantern"
+    "body": "游戏内提示 可放置\n一盏不必添油的灯 英文名 Spiritfire Lantern 属性 类型 其他 售价 卖价 2 银 合成配方 散魂 ×4、不熄灯芯 ×1、石块 ×10 工作台 —"
   },
   {
     "id": "item-soul-glow-jar",
@@ -4413,7 +4413,7 @@ globalThis.wikiSearchIndex = [
     "description": "可放置",
     "aliases": "Soul Glow Jar",
     "moves": [],
-    "body": "游戏内提示 可放置\n瓶中微光照亮附近区域 英文名 Soul Glow Jar"
+    "body": "游戏内提示 可放置\n瓶中微光照亮附近区域 英文名 Soul Glow Jar 属性 类型 其他 售价 卖价 1 银 合成配方 散魂 ×3、玻璃瓶 ×1 工作台 —"
   },
   {
     "id": "item-soul-guide-lantern",
@@ -4431,7 +4431,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Spectral Cherry Petal",
     "moves": [],
-    "body": "英文名 Spectral Cherry Petal"
+    "body": "英文名 Spectral Cherry Petal 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 樱花炮弹 机械后 樱风结 肉前 · Boss 后 樱缚枝 开荒 樱灵结 肉前 · Boss 后"
   },
   {
     "id": "item-spirit-lash-clasp",
@@ -4476,7 +4476,7 @@ globalThis.wikiSearchIndex = [
     "description": "用于进化余孽壳甲枢",
     "aliases": "Stardust Nucleus",
     "moves": [],
-    "body": "游戏内提示 用于进化余孽壳甲枢\n也可炼成 3 个星尘碎片 英文名 Stardust Nucleus"
+    "body": "游戏内提示 用于进化余孽壳甲枢\n也可炼成 3 个星尘碎片 英文名 Stardust Nucleus 属性 类型 其他 稀有度 红 售价 卖价 50 银"
   },
   {
     "id": "item-stardust-pillar-medal",
@@ -4485,7 +4485,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败星尘柱的纪念奖章",
     "aliases": "Stardust Pillar Medal",
     "moves": [],
-    "body": "游戏内提示 击败星尘柱的纪念奖章\n可挂在背景墙上展示 英文名 Stardust Pillar Medal"
+    "body": "游戏内提示 击败星尘柱的纪念奖章\n可挂在背景墙上展示 英文名 Stardust Pillar Medal 属性 类型 其他 稀有度 橙 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-stardust-pillar-trophy",
@@ -4494,7 +4494,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Stardust Pillar Trophy",
     "moves": [],
-    "body": "英文名 Stardust Pillar Trophy"
+    "body": "英文名 Stardust Pillar Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-stardust-pillar-victory-bag",
@@ -4503,7 +4503,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Stardust Pillar)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败星尘柱时发放。 英文名 Treasure Bag (Stardust Pillar)"
+    "body": "获取方式 专家或大师难度击败星尘柱时发放。 英文名 Treasure Bag (Stardust Pillar) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-stardust-sentry-relic",
@@ -4548,7 +4548,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Stone Toro Lantern",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Stone Toro Lantern"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Stone Toro Lantern 属性 类型 其他"
   },
   {
     "id": "item-sudden-dirt-burst",
@@ -4566,7 +4566,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Eulogy Bouquet",
     "moves": [],
-    "body": "合成与使用 在水晶球用丛林玫瑰 ×1、灵气 ×10、甲虫外壳 ×3、光明之魂 ×5 合成。可重复使用，开启夏 · 悼亡者的镜厅遭遇；已有遭遇进行时不能再次使用。 英文名 Eulogy Bouquet 合成配方 丛林玫瑰 ×1、灵气 ×10、甲虫外壳 ×3、光明之魂 ×5 水晶球 1 件"
+    "body": "合成与使用 在水晶球用丛林玫瑰 ×1、灵气 ×10、甲虫外壳 ×3、光明之魂 ×5 合成。可重复使用，开启夏 · 悼亡者的镜厅遭遇；已有遭遇进行时不能再次使用。 英文名 Eulogy Bouquet 合成配方 丛林玫瑰 ×1、灵气 ×10、甲虫外壳 ×3、光明之魂 ×5 水晶球 1 件 属性 类型 其他 稀有度 粉 售价 卖价 50 银"
   },
   {
     "id": "item-summer-medal",
@@ -4575,7 +4575,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败悼念者夏的纪念奖章",
     "aliases": "Summer’s Medal",
     "moves": [],
-    "body": "游戏内提示 击败悼念者夏的纪念奖章\n可挂在背景墙上展示 英文名 Summer’s Medal"
+    "body": "游戏内提示 击败悼念者夏的纪念奖章\n可挂在背景墙上展示 英文名 Summer’s Medal 属性 类型 其他 稀有度 橙 来源 夏·悼亡者宝藏袋 宝藏袋"
   },
   {
     "id": "item-summer-memorial-petal",
@@ -4584,7 +4584,7 @@ globalThis.wikiSearchIndex = [
     "description": "悼念者留下的合成材料",
     "aliases": "Memorial Petal",
     "moves": [],
-    "body": "游戏内提示 悼念者留下的合成材料 英文名 Memorial Petal"
+    "body": "游戏内提示 悼念者留下的合成材料 英文名 Memorial Petal 属性 类型 其他 稀有度 浅红 售价 卖价 15 银 来源 夏·悼亡者宝藏袋 宝藏袋 用于合成 蚀日来信 机械后"
   },
   {
     "id": "item-summer-petal-brooch",
@@ -4602,7 +4602,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (Summer, the Eulogizer)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败夏 · 悼亡者时发放。 当前奖励 夏的镜厅遭遇现已开放。专家与大师在死亡演出结束后，合格参战玩家各获得一个个人宝藏袋。每袋固定含断肠与悲恸信物各一件。 游戏内提示 <right>可打开 英文名 Treasure Bag (Summer, the Eulogizer) 开袋内容 断肠 1 100% 悲恸信物 1 100% 悼念花瓣胸针 1 100% 自我 1 100% 悼念花瓣 10–14 100% 夏的奖章 1 100%"
+    "body": "获取方式 专家或大师难度击败夏 · 悼亡者时发放。 当前奖励 夏的镜厅遭遇现已开放。专家与大师在死亡演出结束后，合格参战玩家各获得一个个人宝藏袋。每袋固定含断肠与悲恸信物各一件。 游戏内提示 <right>可打开 英文名 Treasure Bag (Summer, the Eulogizer) 开袋内容 断肠 1 100% 悲恸信物 1 100% 悼念花瓣胸针 1 100% 自我 1 100% 悼念花瓣 10–14 100% 夏的奖章 1 100% 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-summer-trophy",
@@ -4611,7 +4611,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Summer’s Trophy",
     "moves": [],
-    "body": "英文名 Summer’s Trophy"
+    "body": "英文名 Summer’s Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-sun-moon-dial",
@@ -4620,7 +4620,7 @@ globalThis.wikiSearchIndex = [
     "description": "白天使用：让太阳落下，进入夜晚",
     "aliases": "Sun-Moon Dial",
     "moves": [],
-    "body": "游戏内提示 白天使用：让太阳落下，进入夜晚\n夜晚使用：让太阳升起，进入白天\n首领战或入侵期间无法使用\n不会被消耗 英文名 Sun-Moon Dial"
+    "body": "游戏内提示 白天使用：让太阳落下，进入夜晚\n夜晚使用：让太阳升起，进入白天\n首领战或入侵期间无法使用\n不会被消耗 英文名 Sun-Moon Dial 属性 类型 其他 稀有度 浅红 售价 卖价 3 金 合成配方 bar ×8、坠落之星 ×5、Sunflower ×1 铁砧/铅砧 —"
   },
   {
     "id": "item-sunscored-hilt",
@@ -4638,7 +4638,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键获得 25% 节弹几率，每第 9 次射击的首个命中额外造成 20% 伤害",
     "aliases": "Surge Ammo Box",
     "moves": [],
-    "body": "装备或使用效果 右键取节弹增益。射出的第九次攻击命中第一个目标时，还会额外加 20% 伤害。 游戏内提示 右键获得 25% 节弹几率，每第 9 次射击的首个命中额外造成 20% 伤害 英文名 Surge Ammo Box"
+    "body": "装备或使用效果 右键取节弹增益。射出的第九次攻击命中第一个目标时，还会额外加 20% 伤害。 游戏内提示 右键获得 25% 节弹几率，每第 9 次射击的首个命中额外造成 20% 伤害 英文名 Surge Ammo Box 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-arrow",
@@ -4656,7 +4656,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键增加 1 个仆从上限。仆从首次命中鞭子指定的敌人时追加 35% 伤害，冷却 2 秒",
     "aliases": "Surge Bewitching Table",
     "moves": [],
-    "body": "游戏内提示 右键增加 1 个仆从上限。仆从首次命中鞭子指定的敌人时追加 35% 伤害，冷却 2 秒 英文名 Surge Bewitching Table"
+    "body": "游戏内提示 右键增加 1 个仆从上限。仆从首次命中鞭子指定的敌人时追加 35% 伤害，冷却 2 秒 英文名 Surge Bewitching Table 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-bottle",
@@ -4701,7 +4701,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键获得灵视。累计消耗 120 魔力后，接下来 3 次耗魔施法各少花 25% 魔力",
     "aliases": "Surge Crystal Ball",
     "moves": [],
-    "body": "游戏内提示 右键获得灵视。累计消耗 120 魔力后，接下来 3 次耗魔施法各少花 25% 魔力 英文名 Surge Crystal Ball"
+    "body": "游戏内提示 右键获得灵视。累计消耗 120 魔力后，接下来 3 次耗魔施法各少花 25% 魔力 英文名 Surge Crystal Ball 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-feast",
@@ -4710,7 +4710,7 @@ globalThis.wikiSearchIndex = [
     "description": "提供 20 分钟顶级饱食。移动 2 秒后，下一次主动攻击多造成 12% 伤害，每 6 秒最多一次",
     "aliases": "Surge Feast",
     "moves": [],
-    "body": "游戏内提示 提供 20 分钟顶级饱食。移动 2 秒后，下一次主动攻击多造成 12% 伤害，每 6 秒最多一次 英文名 Surge Feast"
+    "body": "游戏内提示 提供 20 分钟顶级饱食。移动 2 秒后，下一次主动攻击多造成 12% 伤害，每 6 秒最多一次 英文名 Surge Feast 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-gel",
@@ -4728,7 +4728,7 @@ globalThis.wikiSearchIndex = [
     "description": "世界运行时每 5 秒生产 1 个狂涌粒子，最多储存 120 个。右键收取。",
     "aliases": "Surge Energy Generation Sequence",
     "moves": [],
-    "body": "装备或使用效果 世界运行时，每 5 秒产生一粒狂涌粒子，最多攒 120 粒。靠近后右击取出，多台机器的粒子可以合在一起做消耗品。 游戏内提示 世界运行时每 5 秒生产 1 个狂涌粒子，最多储存 120 个。右键收取。 英文名 Surge Energy Generation Sequence"
+    "body": "装备或使用效果 世界运行时，每 5 秒产生一粒狂涌粒子，最多攒 120 粒。靠近后右击取出，多台机器的粒子可以合在一起做消耗品。 游戏内提示 世界运行时每 5 秒生产 1 个狂涌粒子，最多储存 120 个。右键收取。 英文名 Surge Energy Generation Sequence 属性 类型 其他 稀有度 粉 售价 买价 20 金 来源 桃乐丝博士 商店或 NPC"
   },
   {
     "id": "item-surge-healing-potion",
@@ -4737,7 +4737,7 @@ globalThis.wikiSearchIndex = [
     "description": "立即恢复 120 生命。6 秒内首次受到非致命伤害后再恢复 40 生命",
     "aliases": "Surge Healing Potion",
     "moves": [],
-    "body": "游戏内提示 立即恢复 120 生命。6 秒内首次受到非致命伤害后再恢复 40 生命 英文名 Surge Healing Potion"
+    "body": "游戏内提示 立即恢复 120 生命。6 秒内首次受到非致命伤害后再恢复 40 生命 英文名 Surge Healing Potion 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-mana-potion",
@@ -4746,7 +4746,7 @@ globalThis.wikiSearchIndex = [
     "description": "立即恢复 160 魔力。8 秒内施法耗到不足 40 魔力时，再恢复 40",
     "aliases": "Surge Mana Potion",
     "moves": [],
-    "body": "游戏内提示 立即恢复 160 魔力。8 秒内施法耗到不足 40 魔力时，再恢复 40 英文名 Surge Mana Potion"
+    "body": "游戏内提示 立即恢复 160 魔力。8 秒内施法耗到不足 40 魔力时，再恢复 40 英文名 Surge Mana Potion 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-particle",
@@ -4755,7 +4755,7 @@ globalThis.wikiSearchIndex = [
     "description": "凝结成形的狂涌能源。",
     "aliases": "Surge Particle",
     "moves": [],
-    "body": "游戏内提示 凝结成形的狂涌能源。 英文名 Surge Particle"
+    "body": "游戏内提示 凝结成形的狂涌能源。 英文名 Surge Particle 属性 类型 其他 稀有度 粉 来源 Surge Generator Storage 掉落或奖励"
   },
   {
     "id": "item-surge-remnant-gel",
@@ -4782,7 +4782,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键获得 16 点近战护甲穿透，3 秒内对同一目标的第二击再多穿透 12 点",
     "aliases": "Surge Sharpening Station",
     "moves": [],
-    "body": "游戏内提示 右键获得 16 点近战护甲穿透，3 秒内对同一目标的第二击再多穿透 12 点 英文名 Surge Sharpening Station"
+    "body": "游戏内提示 右键获得 16 点近战护甲穿透，3 秒内对同一目标的第二击再多穿透 12 点 英文名 Surge Sharpening Station 属性 类型 其他 稀有度 浅紫"
   },
   {
     "id": "item-surge-stake",
@@ -4818,7 +4818,7 @@ globalThis.wikiSearchIndex = [
     "description": "从融合巨鳄身上回收的样本",
     "aliases": "Swampdile Specimen",
     "moves": [],
-    "body": "游戏内提示 从融合巨鳄身上回收的样本 英文名 Swampdile Specimen"
+    "body": "游戏内提示 从融合巨鳄身上回收的样本 英文名 Swampdile Specimen 属性 类型 其他 稀有度 黄 来源 融合巨鳄宝藏袋 宝藏袋 用于合成 嵌合进化体 世纪之花后 忒洛玛穆之脊 世纪之花后"
   },
   {
     "id": "item-swampdile-medal",
@@ -4827,7 +4827,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败融合巨鳄的纪念奖章",
     "aliases": "Mishmashed Swampdile Medal",
     "moves": [],
-    "body": "游戏内提示 击败融合巨鳄的纪念奖章\n可挂在背景墙上展示 英文名 Mishmashed Swampdile Medal"
+    "body": "游戏内提示 击败融合巨鳄的纪念奖章\n可挂在背景墙上展示 英文名 Mishmashed Swampdile Medal 属性 类型 其他 稀有度 橙 来源 融合巨鳄宝藏袋 宝藏袋"
   },
   {
     "id": "item-swampdile-organ-log",
@@ -4854,7 +4854,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Fused Tissue Sample",
     "moves": [],
-    "body": "英文名 Fused Tissue Sample"
+    "body": "英文名 Fused Tissue Sample 属性 类型 其他 稀有度 黄 来源 融合巨鳄宝藏袋 宝藏袋 用于合成 嵌合进化体 世纪之花后 忒洛玛穆之脊 世纪之花后"
   },
   {
     "id": "item-swampdile-tear",
@@ -4872,7 +4872,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (The Mishmashed Swampdile)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败第 5 号使徒 · 融合巨鳄时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Mishmashed Swampdile)"
+    "body": "获取方式 专家或大师难度击败第 5 号使徒 · 融合巨鳄时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (The Mishmashed Swampdile) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-swampdile-trophy",
@@ -4881,7 +4881,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Mishmashed Swampdile Trophy",
     "moves": [],
-    "body": "英文名 Mishmashed Swampdile Trophy"
+    "body": "英文名 Mishmashed Swampdile Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-taiko-decor",
@@ -4890,7 +4890,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Votive Taiko Drum",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Votive Taiko Drum"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Votive Taiko Drum 属性 类型 其他"
   },
   {
     "id": "item-tar-digger-medal",
@@ -4899,7 +4899,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败 07 号实验体的纪念奖章",
     "aliases": "Tar Digger Medal",
     "moves": [],
-    "body": "游戏内提示 击败 07 号实验体的纪念奖章\n可挂在背景墙上展示 英文名 Tar Digger Medal"
+    "body": "游戏内提示 击败 07 号实验体的纪念奖章\n可挂在背景墙上展示 英文名 Tar Digger Medal 属性 类型 其他 稀有度 橙 来源 宝藏袋（焦油挖掘机） 宝藏袋 焦油挖掘机 掉落或奖励"
   },
   {
     "id": "item-tar-digger-trophy",
@@ -4908,7 +4908,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Tar Digger Trophy",
     "moves": [],
-    "body": "英文名 Tar Digger Trophy"
+    "body": "英文名 Tar Digger Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-telomamu-spine",
@@ -4962,7 +4962,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败天诞神明之影的纪念奖章",
     "aliases": "Tiandan Medal",
     "moves": [],
-    "body": "游戏内提示 击败天诞神明之影的纪念奖章\n可挂在背景墙上展示 英文名 Tiandan Medal"
+    "body": "游戏内提示 击败天诞神明之影的纪念奖章\n可挂在背景墙上展示 英文名 Tiandan Medal 属性 类型 其他 稀有度 橙 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋"
   },
   {
     "id": "item-tiandan-treasure-bag",
@@ -4971,7 +4971,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败第 4 号使徒 · 天诞神明之影时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity)"
+    "body": "获取方式 专家或大师难度击败第 4 号使徒 · 天诞神明之影时发放。 游戏内提示 <right>可打开 英文名 Treasure Bag (Envoy #4 · Heavenborn - Shadow of the Deity) 属性 类型 其他 来源 天诞神明之影 掉落或奖励"
   },
   {
     "id": "item-tiandan-trophy",
@@ -4980,7 +4980,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Tiandan Trophy",
     "moves": [],
-    "body": "英文名 Tiandan Trophy"
+    "body": "英文名 Tiandan Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-tide-cannon-collar",
@@ -5043,7 +5043,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Turret Barrel Part",
     "moves": [],
-    "body": "英文名 Turret Barrel Part"
+    "body": "英文名 Turret Barrel Part 属性 类型 其他 稀有度 蓝 售价 卖价 1 银"
   },
   {
     "id": "item-twin-blade-rack",
@@ -5052,7 +5052,7 @@ globalThis.wikiSearchIndex = [
     "description": "可当作铁砧使用。放置后右键轻敲两把刀，听它们的回音",
     "aliases": "Twin-Blade Calibration Rack",
     "moves": [],
-    "body": "游戏内提示 可当作铁砧使用。放置后右键轻敲两把刀，听它们的回音 英文名 Twin-Blade Calibration Rack"
+    "body": "游戏内提示 可当作铁砧使用。放置后右键轻敲两把刀，听它们的回音 英文名 Twin-Blade Calibration Rack 属性 类型 其他 售价 卖价 2 银"
   },
   {
     "id": "item-twin-control-terminal",
@@ -5061,7 +5061,7 @@ globalThis.wikiSearchIndex = [
     "description": "占用一个宠物栏，同时召唤微型红镜和绿镜",
     "aliases": "Twin Control Terminal",
     "moves": [],
-    "body": "装备或使用效果 把终端放入宠物栏即可带出红镜和绿镜，只占一个普通宠物栏。红镜远处射击，绿镜靠近后冲刺或放弹。双镜继承手持武器当前形态的职业。 游戏内提示 占用一个宠物栏，同时召唤微型红镜和绿镜\n双镜随你参战，继承手持武器当前形态的职业\n「控制对象已更新。红镜、绿镜，进入随行状态。」 英文名 Twin Control Terminal"
+    "body": "装备或使用效果 把终端放入宠物栏即可带出红镜和绿镜，只占一个普通宠物栏。红镜远处射击，绿镜靠近后冲刺或放弹。双镜继承手持武器当前形态的职业。 游戏内提示 占用一个宠物栏，同时召唤微型红镜和绿镜\n双镜随你参战，继承手持武器当前形态的职业\n「控制对象已更新。红镜、绿镜，进入随行状态。」 英文名 Twin Control Terminal 属性 类型 其他 稀有度 粉 售价 卖价 3 金"
   },
   {
     "id": "item-twin-lens-bench",
@@ -5070,7 +5070,7 @@ globalThis.wikiSearchIndex = [
     "description": "双镜会自行扫动并照亮房间。放置后右键进行一次交叉扫描",
     "aliases": "Twin-Lens Calibration Bench",
     "moves": [],
-    "body": "游戏内提示 双镜会自行扫动并照亮房间。放置后右键进行一次交叉扫描 英文名 Twin-Lens Calibration Bench"
+    "body": "游戏内提示 双镜会自行扫动并照亮房间。放置后右键进行一次交叉扫描 英文名 Twin-Lens Calibration Bench 属性 类型 其他 售价 卖价 2 银"
   },
   {
     "id": "item-twin-lens-gimbal",
@@ -5088,7 +5088,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败 18 号样本红镜与绿镜的纪念奖章",
     "aliases": "Twin Lens Medal",
     "moves": [],
-    "body": "游戏内提示 击败 18 号样本红镜与绿镜的纪念奖章\n可挂在背景墙上展示 英文名 Twin Lens Medal"
+    "body": "游戏内提示 击败 18 号样本红镜与绿镜的纪念奖章\n可挂在背景墙上展示 英文名 Twin Lens Medal 属性 类型 其他 稀有度 橙"
   },
   {
     "id": "item-twin-lens-rangefinder",
@@ -5097,7 +5097,7 @@ globalThis.wikiSearchIndex = [
     "description": "左键依次选取两格，读取水平间距、垂直间距和直线距离",
     "aliases": "Dorothy's Twin-Lens Rangefinder",
     "moves": [],
-    "body": "游戏内提示 左键依次选取两格，读取水平间距、垂直间距和直线距离\n绿光标记起点，右键取消本次测量 英文名 Dorothy's Twin-Lens Rangefinder"
+    "body": "游戏内提示 左键依次选取两格，读取水平间距、垂直间距和直线距离\n绿光标记起点，右键取消本次测量 英文名 Dorothy's Twin-Lens Rangefinder 属性 类型 其他 稀有度 蓝 售价 卖价 15 银"
   },
   {
     "id": "item-twin-lens-synchronizer",
@@ -5115,7 +5115,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Twin Lens Trophy",
     "moves": [],
-    "body": "英文名 Twin Lens Trophy"
+    "body": "英文名 Twin Lens Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-twin-lens-victory-bag",
@@ -5124,7 +5124,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Twin Lens)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败18 号样本 · 双子魔眼时发放。 英文名 Treasure Bag (Twin Lens)"
+    "body": "获取方式 专家或大师难度击败18 号样本 · 双子魔眼时发放。 英文名 Treasure Bag (Twin Lens) 属性 类型 其他 稀有度 专家（彩虹）"
   },
   {
     "id": "item-twin-ward-mask",
@@ -5151,7 +5151,7 @@ globalThis.wikiSearchIndex = [
     "description": "右键切换目标：第18号生命体 / 第91号生命体 / 第99号造物",
     "aliases": "Universal Lure Pulse Emitter",
     "moves": [],
-    "body": "游戏内提示 右键切换目标：第18号生命体 / 第91号生命体 / 第99号造物\n左键在夜晚发出诱饵脉冲，召唤选中的目标\n不会被消耗 英文名 Universal Lure Pulse Emitter"
+    "body": "游戏内提示 右键切换目标：第18号生命体 / 第91号生命体 / 第99号造物\n左键在夜晚发出诱饵脉冲，召唤选中的目标\n不会被消耗 英文名 Universal Lure Pulse Emitter 属性 类型 其他 稀有度 粉 售价 卖价 10 金 来源 Lure Test Command 掉落或奖励 合成配方 18号双镜唤醒钥 ×1、91号巡轨耦合器 ×1、99号兵装点火芯 ×1、神圣锭 ×10 秘银砧/山铜砧 击败世纪之花后"
   },
   {
     "id": "item-unreturning-silk",
@@ -5160,7 +5160,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Unreturning Silk",
     "moves": [],
-    "body": "英文名 Unreturning Silk"
+    "body": "英文名 Unreturning Silk 属性 类型 其他 稀有度 蓝 售价 卖价 40 铜 来源 神社游魂 掉落或奖励 用于合成 月巡灯 月后 百魂灯 世纪之花后 渡魂灯 肉后"
   },
   {
     "id": "item-vanilla-twins-medal",
@@ -5169,7 +5169,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败原版双子魔眼的纪念奖章",
     "aliases": "The Twins Medal",
     "moves": [],
-    "body": "游戏内提示 击败原版双子魔眼的纪念奖章\n可挂在背景墙上展示 英文名 The Twins Medal"
+    "body": "游戏内提示 击败原版双子魔眼的纪念奖章\n可挂在背景墙上展示 英文名 The Twins Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-voice-envoy-summon",
@@ -5178,7 +5178,7 @@ globalThis.wikiSearchIndex = [
     "description": "摇响它，召唤第1号使徒「声之形」",
     "aliases": "Echo Fuse",
     "moves": [],
-    "body": "获取方式 在铁砧或铅砧使用紫晶 ×3、坠落之星 ×1 合成。 使用方式 召唤声之形，可重复使用。 游戏内提示 摇响它，召唤第1号使徒「声之形」 英文名 Echo Fuse"
+    "body": "获取方式 在铁砧或铅砧使用紫晶 ×3、坠落之星 ×1 合成。 使用方式 召唤声之形，可重复使用。 游戏内提示 摇响它，召唤第1号使徒「声之形」 英文名 Echo Fuse 属性 类型 其他 稀有度 蓝 合成配方 紫晶 ×3、坠落之星 ×1 铁砧/铅砧 —"
   },
   {
     "id": "item-voice-treasure-bag",
@@ -5187,7 +5187,7 @@ globalThis.wikiSearchIndex = [
     "description": "<right>可打开",
     "aliases": "Treasure Bag (Shape of Voices)",
     "moves": [],
-    "body": "游戏内提示 <right>可打开 英文名 Treasure Bag (Shape of Voices)"
+    "body": "游戏内提示 <right>可打开 英文名 Treasure Bag (Shape of Voices) 属性 类型 其他 稀有度 橙 来源 声之形掉落 掉落或奖励"
   },
   {
     "id": "item-vortex-ballistics-terminal",
@@ -5214,7 +5214,7 @@ globalThis.wikiSearchIndex = [
     "description": "可在远古操纵机炼成 3 个星旋碎片",
     "aliases": "Vortex Flux Core",
     "moves": [],
-    "body": "游戏内提示 可在远古操纵机炼成 3 个星旋碎片 英文名 Vortex Flux Core"
+    "body": "游戏内提示 可在远古操纵机炼成 3 个星旋碎片 英文名 Vortex Flux Core 属性 类型 其他 稀有度 红 售价 卖价 50 银 来源 Celestial Pillar Loot 掉落或奖励"
   },
   {
     "id": "item-vortex-inductor",
@@ -5232,7 +5232,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败星旋柱的纪念奖章",
     "aliases": "Vortex Pillar Medal",
     "moves": [],
-    "body": "游戏内提示 击败星旋柱的纪念奖章\n可挂在背景墙上展示 英文名 Vortex Pillar Medal"
+    "body": "游戏内提示 击败星旋柱的纪念奖章\n可挂在背景墙上展示 英文名 Vortex Pillar Medal 属性 类型 其他 稀有度 橙 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-vortex-pillar-trophy",
@@ -5241,7 +5241,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "Vortex Pillar Trophy",
     "moves": [],
-    "body": "英文名 Vortex Pillar Trophy"
+    "body": "英文名 Vortex Pillar Trophy 属性 类型 其他 稀有度 蓝"
   },
   {
     "id": "item-vortex-pillar-victory-bag",
@@ -5250,7 +5250,7 @@ globalThis.wikiSearchIndex = [
     "description": "专家和大师胜利奖励。",
     "aliases": "Treasure Bag (Vortex Pillar)",
     "moves": [],
-    "body": "获取方式 专家或大师难度击败星旋柱时发放。 英文名 Treasure Bag (Vortex Pillar)"
+    "body": "获取方式 专家或大师难度击败星旋柱时发放。 英文名 Treasure Bag (Vortex Pillar) 属性 类型 其他 稀有度 专家（彩虹） 来源 Boss Medal Victory 掉落或奖励"
   },
   {
     "id": "item-votive-bell",
@@ -5259,7 +5259,7 @@ globalThis.wikiSearchIndex = [
     "description": "增加 14 点防御，每秒额外恢复 4 点生命",
     "aliases": "Votive Bell",
     "moves": [],
-    "body": "装备或使用效果 常驻 14 点防御和每秒 4 点额外生命恢复。铃鸣就绪时，下一记达到 40 点的非 PvP 伤害减半，接下来 3 秒每秒再回 12 点生命。触发后等 12 秒才能再挡一次。 游戏内提示 增加 14 点防御，每秒额外恢复 4 点生命\n将下一次至少 40 点的非 PvP 伤害减半，随后 3 秒内每秒额外恢复 12 点生命\n铃鸣间隔 12 秒 英文名 Votive Bell 属性 类型 饰品 获得时期 四柱与天诞 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋 用于合成 结缘神乐铃 四柱与天诞 天诞之守护 四柱与天诞"
+    "body": "装备或使用效果 常驻 14 点防御和每秒 4 点额外生命恢复。铃鸣就绪时，下一记达到 40 点的非 PvP 伤害减半，接下来 3 秒每秒再回 12 点生命。触发后等 12 秒才能再挡一次。 游戏内提示 增加 14 点防御，每秒额外恢复 4 点生命\n将下一次至少 40 点的非 PvP 伤害减半，随后 3 秒内每秒额外恢复 12 点生命\n铃鸣间隔 12 秒 英文名 Votive Bell 属性 类型 饰品 获得时期 四柱与天诞 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋 用于合成 天诞之守护 四柱与天诞 结缘神乐铃 四柱与天诞"
   },
   {
     "id": "item-votive-silk",
@@ -5268,7 +5268,7 @@ globalThis.wikiSearchIndex = [
     "description": "朱红的绢边，缝着一线金光",
     "aliases": "Heavenborn Silk",
     "moves": [],
-    "body": "游戏内提示 朱红的绢边，缝着一线金光 英文名 Heavenborn Silk"
+    "body": "游戏内提示 朱红的绢边，缝着一线金光 英文名 Heavenborn Silk 属性 类型 其他 稀有度 黄 售价 卖价 10 银 来源 天诞神明之影 掉落或奖励 宝藏袋（天诞神明之影） 宝藏袋 用于合成 八百万神祈 月后 真·乾坤 月后 耀丽四时盾 — 天诞之守护 四柱与天诞 结缘神乐铃 四柱与天诞 四灵巡礼结 四柱与天诞"
   },
   {
     "id": "item-wailer",
@@ -5286,7 +5286,7 @@ globalThis.wikiSearchIndex = [
     "description": "击败血肉墙的纪念奖章",
     "aliases": "Wall of Flesh Medal",
     "moves": [],
-    "body": "游戏内提示 击败血肉墙的纪念奖章\n可挂在背景墙上展示 英文名 Wall of Flesh Medal"
+    "body": "游戏内提示 击败血肉墙的纪念奖章\n可挂在背景墙上展示 英文名 Wall of Flesh Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
   },
   {
     "id": "item-watchful-tripod",
@@ -5304,7 +5304,7 @@ globalThis.wikiSearchIndex = [
     "description": "可拆卸的景观装饰，不阻挡移动",
     "aliases": "Temizuya Purification Pavilion",
     "moves": [],
-    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Temizuya Purification Pavilion"
+    "body": "游戏内提示 可拆卸的景观装饰，不阻挡移动 英文名 Temizuya Purification Pavilion 属性 类型 其他"
   },
   {
     "id": "item-wayward-starlock",
@@ -5433,24 +5433,6 @@ globalThis.wikiSearchIndex = [
     "body": "怎么看 每组内按获得时期从早到晚排列。单职业武器按攻击方式细分；同时属于两种以上职业的武器归在「多职业」，标签列出它吃哪几种职业的加成（倍率相乘）。弹药按炮弹、狂涌弹药和凝胶分开。 近战 · 挥砍 (4) 回声折刃 肉前 · Boss 后 挥刀后在原处留下残影，0.3 秒后补斩一次；残影造成 65% 武器伤害 近战 渣沟 肉前 · Boss 后 挥砍时向前甩出熔渣火芯 近战 裂爪刃 肉前 · Boss 后 用受侵蚀穴兽的掘地爪制成 近战 天龙扩剑 机械后 挥砍时剑刃伸长为巨刃，从头顶横扫至地面；命中召来落雷与龙爪撕裂，每第四刀为重击，造成 160% 伤害并震裂地面 近战 近战 · 突刺 (2) 碎石短剑 开荒 连续两次远距离戳刺，然后把剑平直地掷出去；掷出的剑命中必定暴击并自动飞回；没打中则会落下并插在地上；右键立即召回已掷出的短剑，并伤害回程路径上的敌人 近战 地牢破甲刃 肉前 · Boss 后 8 点护甲穿透；一套连招：冲刺突刺，横扫出巨大的弧月并将敌人挑上半空，跃起追击空中三连斩，最后下劈落地引爆震地冲击；突刺与上挑使敌人护甲开裂，落地冲击击碎裂了两层的护甲：伤害提高 50%，目标短时间内受到的伤害提高… 近战 近战 · 投掷 (1) 裂翼回钩 月后 投出能贯穿敌人的翼钩，折返时用钩索扫过沿线敌人 近战 远程 · 喷火器 (3) —  延长持续喷焰。  凝胶喷灯 开荒 按住喷火，消耗凝胶；喷口自带照明；被它烧死的敌人有 25% 概率送回 1–2 个凝胶 远程 狱焰喷灯 肉前 · Boss 后 按住喷火，消耗凝胶；火焰会滴下熔渣，落地后变成烧 2 秒的黏火 远程 加压火焰喷射器 肉后 按住喷火，消耗凝胶，同时积攒压力；右键泄压：放出扇形高压火墙，推开敌人；压力越满，射得越远、伤害越高 远程 远程 · 大炮 (3) —  给大炮炮弹加跳弹。同时装备时基础增伤只取最高的一件。  铁箍手炮 开荒 沿准星发射低弧度的炮弹，命中或撞地时炸开；使用普通、樱花、狂涌炮弹或任意炮弹箱；普通炮弹可用铁锭或铅锭和石块在砧上制作 远程 狱石迫击炮 肉前 · Boss 后 把炮弹高抛过障碍，落点爆炸范围更大；飞行中的炮弹会滴下熔渣，落地形成短暂燃烧的熔池；使用普通、樱花、狂涌炮弹或任意炮弹箱 远程 裂云高射炮 月后 炮弹撞击或短暂飞行后炸成五枚弹片，弹片再次引爆；无需弹药 远程 远程 · 枪械 (4) 编号为D的照相机 开荒 对取景框内 40 格以内且视线可及的每个敌人发射一枚猫爪导弹；每个敌人最多锁定 4 层，每次拍摄按此前的层数追加回放导弹；按住左键最多连拍 5 张；连拍至少 2 张且发射过导弹时冷却 3 秒 专家、远程 折光校准器 肉前 · Boss 后 将子弹变成可在实心地形上反弹一次的折光弹；反弹后的折光弹伤害提高 35% 远程 瞬时凝火枪 肉前 · Boss 后 左键发射钟乳石锥；右键喷出凝胶束，使敌人沾上黏液，可与左键同时使用；钟乳石锥命中沾有黏液的敌人时引发范围爆炸 远程 棱镜轨枪 月后 高速棱光可贯穿 5 个敌人，每次命中向两侧折射；无需弹药 远程 远程 · 弓弩 (3) 熄炉连弩 肉前 · Boss 后 在冷却的炉架之间绷紧弩弦 远程 岩脊弓 肉前 · Boss 后 在两片岩甲间绷紧弓弦 远程 天龙响弓 机械后 按住拉弓蓄力，共三档：一档射出扇形三箭，二档放出月潮小龙，三档放出天龙；天龙贯穿沿途敌人，盘旋咆哮后俯冲，掀起潮汐爆；轻点射击时额外放出一支月矢，造成当次射击伤害的 45% 远程 远程 · 投掷 (3) 狂涌瓶 机械后 投掷后撞地或撞敌碎裂，半秒后在落点释放电柱 远程 无限狂涌瓶 机械后 可反复投掷的狂涌瓶，碎裂半秒后释放电柱 远程 酸液瓶 世纪之花后 掷出后碎裂，造成一次范围伤害，不留下酸池。 远程 魔法武器 (10) 引魂灯 开荒 释放会轻微追踪附近敌人的魂火 魔法 残响铃 开荒 释放短程音波，最多穿透3个敌人 魔法 络月丝梭 肉前 · Boss 后 将丝梭钉在地形上，从施法点拉出一道伤敌的丝线；丝线持续 1.2 秒，场上最多存在两道丝梭或丝线 魔法 雾晶法杖 肉前 · Boss 后 发射最多穿透两名敌人的晶片 魔法 渡魂灯 肉后 魂灯停留片刻后，释放三枚寻敌魂火；最多同时存在两盏待发魂灯 魔法 折扇 肉后 左键展开樱花屏风，扇骨飞出钉进敌人；右键合扇，扯回扇骨，身上有3根以上扇骨的敌人会被花风卷起 魔法 神乐铃 肉后 左键摇铃甩出三颗小铃，每次消耗8魔力；小铃挂在敌人身上留下余音，最多3层，4秒后消散；右键消耗18魔力引动650像素内至多5名敌人的余音 魔法 魔瘾龙后·瓦塞奈迦娜 世纪之花后 左键射出红色魔弹造成烧伤，右键射出蓝色魔弹造成冻伤；同时按住可一起射击；魔弹无视无敌帧，但每发最多造成 3 次伤害；魔瘾：魔弹命中时喝掉背包里的一瓶回魔药水，获得 1 层（最多 20 层，每 0.5 秒最多 1 层） 魔法 真·乾坤 月后 长按左键：乾·天光，射出白金色穿透光束；长按右键：坤·归墟，释放紫黑色螺旋能量；阴阳充能满后按另一个攻击键，释放乾坤·合 魔法 雾潮眼杖 月后 雾眼短暂飞行后开始追踪，命中施加暗影焰；命中处周围亮起裂眼，从三个方向射出贯穿矛 魔法 召唤 · 仆从 (6) 樱缚枝 开荒 召唤樱灵，在敌人脚下唤出灵枝 召唤 回响灵铃 肉前 · Boss 后 召唤一只回响灵，摇铃放出追踪声波。命中处还会再回响两声。 召唤 逐风灵杖 肉后 召唤逐风灵，在你身边发射追踪风刃，优先攻击你标记的目标。 召唤 双宿守灵面具 机械后 召唤双宿守灵，同时发射紫月与金日两枚追踪灵弹。附近有第二名敌人时，较弱的金日灵弹优先追击它。 召唤 回愿灯 世纪之花后 召唤守愿灵，它会飞到敌人身边，掷出一柄系着愿线的灵刃；灵刃命中后很快折返，回程还能再伤敌一次 召唤 月巡灯 月后 召唤巡月灵，它会飞近敌人；依次发射新月、半月、满月三枚威力递增的追踪月矢 召唤 召唤 · 哨兵 (1) 亡军操演书 四柱与天诞 左键放置占用全部哨兵栏位的法典；按住右键移动，记录最多四秒的路线。松开后，骸骨骑士沿路线冲锋；每 2.5 秒重演一次。长路线会先跑完。部署其他哨兵会驱散法典 专家、召唤 召唤 · 鞭子 (1) 结愿铃绳 肉后 5 点召唤标记伤害；你的召唤物会集中攻击你鞭击的目标 召唤 多职业 · 近战＋远程 (8) —  同时吃两种职业的加成，倍率相乘。  彩虹猫之刃 Mini 开荒 挥出短刃，并放出会弹跳的彩虹小猫；右键哈气，凶退前方的敌人 近战、远程 甲壳劈刀 开荒 近战 / 远程；三段连招：踏步斩、上挑、跃起重劈；每次命中都会让外壳开裂，第三道裂痕会让外壳碎裂，伤及附近敌人 近战、远程 狼头锤 肉前 · Boss 后 同时视为近战和远程武器；左键重砸地面，造成 3 倍伤害，向两侧放出造成 2 倍伤害的地波；按住右键蓄力，松开甩出锁链锤头，可推开首领 近战、远程 失准的巡星铳 肉后 近战／远程武器，两类分别参与双职业饰品判定；左键快刺、翻腕挑斩、转枪三段连击，刀尖外有一段星光刃；命中可让铳内星盘复位；右键发射燃烧的小陨石，无需弹药，挥砍时也可开火 近战、远程 霜毛重锤 肉后 近战 / 远程；按住在锤头缠上霜毛，松开砸地；砸击沿地面推出一道霜波 近战、远程 回弹发射器 肉后 近战 / 远程；发射一枚最多弹跳三次的齿轮；每次弹跳都会更热、更快、伤害提高 25%，并转向最近的敌人 近战、远程 收容散射枪 机械后 扇形发射三道硬光脉冲，无需弹药；同一敌人累计命中三道脉冲后会被关进收容舱 3 秒；超过 3 秒未继续命中，面板消散；收容舱碎裂时，以积蓄的最强脉冲伤害乘二后计算防御 近战、远程 巨壑榔头锤 世纪之花后 同时视为近战和远程武器；左键  重砸地面，落点造成 3 倍伤害，两侧地波造成 2 倍伤害；右键  按住蓄力，松开甩出锁链锤。飞锤能强制击退首领 近战、远程 多职业 · 近战＋魔法 (3) 烛芯烙刃 开荒 近战 / 魔法；点燃敌人 3 秒。 近战、魔法 沙漏军刀 肉后 近战 / 魔法；每次挥砍都会留下一道沙影，1 秒后以一半伤害再挥一次；短暂减速普通敌人 近战、魔法 如月之华 月后 同时视为近战和魔法武器；左键  四段连斩，完成一套获得一枚印记 近战、魔法 多职业 · 近战＋召唤 (2) 流转的护手 肉前 · Boss 后 同时视为近战和召唤武器；左键  三段连击。命中叠黑雾，短暂减伤并加快回血；右键  连击中也能消耗首领叠满的黑雾，发射 8 倍武器伤害的声波炮 近战、召唤 缚雾镰 肉前 · Boss 后 一套连贯的挥镰：下劈、回挑、回旋、横扫；四段挥镰的刀刃触及距离与判定宽度均扩大至原来的 3 倍；最后一段横扫收魂，灵魂替你作战 4 秒，最多同时 3 个 近战、召唤 多职业 · 远程＋魔法 (7) 勘测连发器 开荒 远程 / 魔法；发射三连发脉冲弹。 远程、魔法 硝火 肉前 · Boss 后 同时视为魔法和远程武器；长按左键  消耗凝胶喷焰，持续灼烧同一敌人更易引来追踪坠星；长按右键  耗魔强化喷焰，提高坠星概率。喷射中也可切换 远程、魔法 琉璃回响杖 肉后 远程 / 魔法；两道琉璃回响弯向光标并在那里相遇；相遇处展开一扇玫瑰花窗，碎成八块窗片 远程、魔法 雨鳍权杖 肉后 远程 / 魔法；三道水流在你前方汇成漩涡；一条金色锦鲤从漩涡中跃出，扑向最近的敌人 远程、魔法 巨龙之息·沉晷 世纪之花后 同时视为魔法和远程武器；按住左键喷出落日之焰，消耗凝胶；持续喷射 2 秒后，火焰向上盘成 S 形，从火焰最前端长出巨龙之首 远程、魔法 暴怒龙王·瓦塞兹萨克 世纪之花后 同时视为远程和魔法武器，消耗凝胶；头顶浮现一颗巨龙之心；持续用火焰命中敌人 2 秒即可充满；充满后背后展开龙翼（远程 / 魔法伤害提高 25%，移动速度提高 60%，飞行时间不消耗），巨龙之心朝最近的敌人喷出第二道火焰 远程、魔法 真·德古拉终结者 世纪之花后 从空膛开始，每次装入两根，最多装入 20 根。松手后按装填根数齐射；每装入一根，整轮尖桩伤害提高 5%。装填也会提高弹速；只有第一次装填耗尽当前魔力。每消耗 1 点，整轮尖桩伤害额外提高 0.5% 专家、远程、魔法 多职业 · 远程＋召唤 (1) 桃乐丝的啸叫大炮 机械后 远程与召唤伤害加成共同生效；至多布置两台，每台占用一个哨兵位置；右键让最先部署的一台收脚展翅飞向选定位置，途中持续开炮 远程、召唤 多职业 · 魔法＋召唤 (5) 孢盖法杖 开荒 召唤 / 魔法；放置一座短暂存在的哨兵，持续释放毒孢子脉冲。 魔法、召唤 地狱炼丹炉 肉前 · Boss 后 发射火种，可攻击敌人或投入自己的丹炉；右键摆炉，占一个哨兵栏位，每人限一座；投入三颗火种后，丹炉激活15秒，每秒向可攻击的敌人抛出一颗爆裂火丹 魔法、召唤 少女的彩蛋加农炮 肉后 同时视为召唤和魔法武器；左键  耗尽当前魔力部署自动炮台。落地爆炸，耗魔越多炮弹越强；右键  靠近自己的就绪炮台优先踹炮，手持任意物品均可 魔法、召唤 回翼铃 肉后 召唤 / 魔法；发出一道不断扩大的声环，标记穿过的敌人；标记还在时再摇一次：所有被标记的敌人同时共鸣 魔法、召唤 引狐铃 世纪之花后 摇一次铃，一盏狐火跟到身后，依次为青、赤、翠、紫、金，最多五盏；最后一次摇铃决定方向，视线内锁定的敌人亮起金色标记，狐火会随其修正路线；队满或停手一秒后，狐火按顺序沿同一条路线出发 魔法、召唤 多职业 · 三职业武器 (1) 忒洛玛穆之脊 世纪之花后 近战／远程／魔法武器；手持时脊尾长在你的背上。按住攻击蓄力，脊尾不动，只有光不断上升；三段狩猎：钉、缚、决 近战、远程、魔法 多职业 · 四职业武器 (1) 熙克莱曦斯的万象锤 机械后 按住左键连续攻击，每出手三次自动换形；开坯锤：回旋 → 上挑锻坯 → 旋转砸出锻星；铆钉弩：连钉 → 链钉串起钉子 → 熔铆引爆锁链 近战、远程、魔法、召唤 弹药 · 炮弹 (7) 无限普通炮弹箱 开荒 为原版大炮和啸叫大炮提供无限普通炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害 — 樱花炮弹 机械后 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成1.25倍伤害；直击敌人时散出10片樱花，每片造成直击伤害的4%；每发的樱花对同一敌人最多造成2次伤害 — 无限樱花炮弹箱 机械后 为原版大炮和啸叫大炮提供无限樱花炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；直击敌人时散出10片樱花，每片造成直击伤害的4% — 狂涌樱花炮弹 机械后 可用于原版大炮和啸叫大炮，啸叫大炮装填时造成1.5倍伤害，爆炸范围为128像素；直击敌人时散出10片樱花，每片造成直击伤害的4%；每发的樱花对同一敌人最多造成2次伤害 — 无限狂涌樱花炮弹箱 机械后 为原版大炮和啸叫大炮提供无限狂涌樱花炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；爆炸后向外释放狂涌余震，击退附近敌人并造成15%炮弹伤害 — 狂涌炮弹 机械后 啸叫大炮装填时造成1.5倍伤害，爆炸范围为128像素 — 无限狂涌普通炮弹箱 机械后 为原版大炮和啸叫大炮提供无限狂涌炮弹；使用此箱装填时，炮弹弹速提高5%，不再额外提高伤害；爆炸后向外释放狂涌余震，击退附近敌人并造成15%炮弹伤害 — 弹药 · 狂涌弹药 (6) 狂涌子弹 机械后 对同一敌人每命中 6 次就放电，追加本次命中 60% 的伤害 — 无限狂涌子弹袋 机械后 无限供应狂涌子弹，保留第 6 次命中的放电 — 狂涌箭 机械后 飞过 20 格蓄满电，命中时向前放出 8 格电弧，对至多两个其他敌人造成 60% 伤害 — 无限狂涌箭袋 机械后 无限供应狂涌箭，保留长距离飞行放电 — 狂涌尖桩 机械后 贯穿两名敌人。首击后 0.4 秒回爆，追加 45% 伤害。同一敌人的回爆间隔至少 0.6 秒 — 无限狂涌尖桩袋 机械后 无限供应可贯穿并延时回爆的狂涌尖桩 — 弹药 · 凝胶 (7) 无限凝胶生成泵 开荒 提供无限的凝胶弹药；喷火器的伤害间隔缩短 10%，射程提高 15%；对免疫着火的敌人伤害提高 15%，其他敌人的着火时间翻倍 — 余孽凝胶 肉后 喷火器的弹药，也可用于合成；喷火器的伤害间隔缩短 15%，射程提高 25%；每次命中额外造成 10% 的真实伤害（无视防御） — 无限余孽凝胶 肉后 提供无限的余孽凝胶弹药；喷火器的伤害间隔缩短 15%，射程提高 25%；每次命中额外造成 10% 的真实伤害，并叠加余孽黏附：每层使非首领敌人减速 5%，最多 5 层 — 狂涌凝胶 机械后 持续喷火每 0.75 秒产生一次激波，短暂增加 25% 喷焰射程 — 无限狂涌凝胶泵 机械后 无限供应狂涌凝胶，保留喷焰激波 — 狂涌余孽凝胶 机械后 保留余孽凝胶特性。持续灼烧同一敌人 1 秒，对 6 格内至多两名其他敌人放电 — 无限狂涌余孽凝胶泵 机械后 无限供应狂涌余孽凝胶，保留持续灼烧放电 — 盔甲 (7) 面隐祭面 肉后 面具背后传来一声叹息 头盔 熙克莱曦斯的古神之目 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：魔力恢复速度 +10%　远程：10%几率节省子弹；魔法：魔力消耗 −10%　召唤：召唤栏位 +1 头盔 熙克莱曦斯的不朽之躯 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：攻击速度 +8%　远程：子弹伤害 +10%；魔法：暴击率 +8%　召唤：护甲穿透 +8 胸甲 熙克莱曦斯的暴风之胫 机械后 根据手持武器的职业获得对应增益，多职业可同时生效；近战：水平移动速度 +10%　远程：跳跃和下落速度 +10%；魔法：翅膀飞行速度和时间 +10%　召唤：重力 +10% 护腿 四音发结 世纪之花后 所有伤害提高 4.8% 头盔 四音白衣 世纪之花后 护甲穿透增加4点 胸甲 四音朱袴 世纪之花后 移动速度提高12% 护腿 坐骑 (1) 惊人的白胡子神秘老爷爷的炫狂坦克6767-bombardilo 世纪之花后 装备在矿车栏。两种形态都自带全部武装；按住左键发射链炮，按住右键发射坦克炮；移动时尾气会点燃敌人，驯鹿火箭会自动索敌 —"
   },
   {
-    "id": "item-reclaimer-capacitor",
-    "title": "回收触发电容",
-    "category": "装备与道具",
-    "description": "水平移动速度达到每帧 4 像素时，远程攻击速度提高 8%",
-    "aliases": "Reclaimer Capacitor",
-    "moves": [],
-    "body": "游戏内提示 水平移动速度达到每帧 4 像素时，远程攻击速度提高 8% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 事件敌怪掉落 掉落或奖励"
-  },
-  {
-    "id": "item-miko-shinpu",
-    "title": "巫女神符",
-    "category": "装备与道具",
-    "description": "将原生远程武器或远程形态的射击替换为樱花神符弹幕；每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状；神符沿瞄准方向最远飞行 120 格",
-    "aliases": "Miko's Sacred Talisman",
-    "moves": [],
-    "body": "游戏内提示 将原生远程武器或远程形态的射击替换为樱花神符弹幕\n每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状\n神符沿瞄准方向最远飞行 120 格\n伤害和目标上限随武器种类变化，后续目标受到较低伤害\n喷火器可按住连续发射，消耗原有燃料 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 4 金"
-  },
-  {
     "id": "item-xi-craxis-temperance",
     "title": "熙克莱曦斯的节制",
     "category": "装备与道具",
@@ -5505,13 +5487,94 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 魔法伤害和你施加的持续状态伤害各提高 {3}%\n魔法命中附加 {0} 种蚀痕，持续 {2} 秒，每秒造成 {1} 点伤害，并在持续期间额外造成该次命中 {4}% 的伤害\n敌人身上每有一种蚀痕，受到的魔法伤害提高 1%\n每个敌人每秒至多触发一次，可由星云瘟疫立即结算 属性 类型 饰品 获得时期 四柱与天诞"
   },
   {
-    "id": "item-stardust-in-a-sphere",
-    "title": "球中星尘",
+    "id": "item-queen-star",
+    "title": "女王之星",
     "category": "装备与道具",
-    "description": "哨兵栏上限 +1；哨兵伤害提高 16%；已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%",
-    "aliases": "Stardust in a Sphere",
+    "description": "向面朝方向展开可供行走的寒冰毯，最多 36 格；铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结；冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效",
+    "aliases": "Queen's Star",
     "moves": [],
-    "body": "游戏内提示 哨兵栏上限 +1\n哨兵伤害提高 16%\n已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%\n已用哨兵栏为偶数时，每栏为你提供 4 点防御 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
+    "body": "游戏内提示 向面朝方向展开可供行走的寒冰毯，最多 36 格\n铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结\n冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 冰雪女王宝藏袋 宝藏袋"
+  },
+  {
+    "id": "item-clockwork-prototype",
+    "title": "奇巧原型",
+    "category": "装备与道具",
+    "description": "桃乐丝制作的发条原型",
+    "aliases": "Clockwork Prototype",
+    "moves": [],
+    "body": "游戏内提示 桃乐丝制作的发条原型 属性 类型 其他 稀有度 橙 售价 买价 5 金 来源 桃乐丝博士 商店或 NPC 用于合成 黄金海水过滤器 机械后 暴怒龙王·瓦塞兹萨克 世纪之花后 魔瘾龙后·瓦塞奈迦娜 世纪之花后"
+  },
+  {
+    "id": "item-golden-seawater-filter",
+    "title": "黄金海水过滤器",
+    "category": "装备与道具",
+    "description": "手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶；过滤后的瓶装水不造成药水疾病；饮水饱胀每层将跑速再乘以 86%，层数无上限",
+    "aliases": "Golden Seawater Filter 海水净化器 河豚净化器 净化器 净水器 过滤器 filter",
+    "moves": [],
+    "body": "游戏内提示 手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶\n过滤后的瓶装水不造成药水疾病\n饮水饱胀每层将跑速再乘以 86%，层数无上限\n停喝后每 7 秒消退一层\n非 Boss 战中，停喝且连续 5 秒未受伤时清除全部饮水饱胀 属性 类型 饰品 获得时期 机械后 稀有度 橙 售价 卖价 2 金 合成配方 奇巧原型 ×1、珊瑚 ×3 铁砧/铅砧 — 用于合成 黄金河豚过滤器 开荒"
+  },
+  {
+    "id": "item-quest-fish-filter",
+    "title": "黄金河豚过滤器",
+    "category": "装备与道具",
+    "description": "合成时加入一种任务鱼，获得对应的饮水效果",
+    "aliases": "Golden Pufferfish Filter 海水净化器 河豚净化器 净化器 净水器 过滤器 filter",
+    "moves": [],
+    "body": "游戏内提示 合成时加入一种任务鱼，获得对应的饮水效果 属性 类型 饰品 获得时期 开荒 稀有度 浅红 售价 卖价 4 金 合成配方 黄金海水过滤器 ×1、气球河豚 ×1 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-sample18-optic-key",
+    "title": "18号双镜唤醒钥",
+    "category": "装备与道具",
+    "description": "击败任一机械首领后，可在夜晚唤醒18号样本；可重复使用",
+    "aliases": "Sample 18 Optic Key",
+    "moves": [],
+    "body": "游戏内提示 击败任一机械首领后，可在夜晚唤醒18号样本\n可重复使用 属性 类型 其他 稀有度 粉 用于合成 万能诱饵脉冲发射器 —"
+  },
+  {
+    "id": "item-guardian91-track-coupler",
+    "title": "91号巡轨耦合器",
+    "category": "装备与道具",
+    "description": "击败世纪之花后，可在夜晚呼叫91号守护者；可重复使用",
+    "aliases": "Guardian 91 Track Coupler",
+    "moves": [],
+    "body": "游戏内提示 击败世纪之花后，可在夜晚呼叫91号守护者\n可重复使用 属性 类型 其他 稀有度 粉 用于合成 万能诱饵脉冲发射器 —"
+  },
+  {
+    "id": "item-arsenal99-ignition-core",
+    "title": "99号兵装点火芯",
+    "category": "装备与道具",
+    "description": "击败全部机械三王后，可在夜晚启动99号兵装；可重复使用",
+    "aliases": "Arsenal 99 Ignition Core",
+    "moves": [],
+    "body": "游戏内提示 击败全部机械三王后，可在夜晚启动99号兵装\n可重复使用 属性 类型 其他 稀有度 粉 用于合成 万能诱饵脉冲发射器 —"
+  },
+  {
+    "id": "item-dragon-princess-medal",
+    "title": "巨龙公主奖章",
+    "category": "装备与道具",
+    "description": "可挂在背景墙上展示",
+    "aliases": "Dragon Princess Medal",
+    "moves": [],
+    "body": "游戏内提示 可挂在背景墙上展示 属性 类型 其他 稀有度 橙 来源 龙女宝藏袋 宝藏袋 第七号使徒：汐月城的巨龙公主 掉落或奖励"
+  },
+  {
+    "id": "item-dragon-princess-trophy",
+    "title": "巨龙公主奖杯",
+    "category": "装备与道具",
+    "description": "公主振翅腾空时的金像",
+    "aliases": "Dragon Princess Trophy",
+    "moves": [],
+    "body": "游戏内提示 公主振翅腾空时的金像 属性 类型 其他 稀有度 蓝"
+  },
+  {
+    "id": "item-dragon-princess-treasure-bag",
+    "title": "龙女宝藏袋",
+    "category": "装备与道具",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "Dragon Princess Treasure Bag",
+    "moves": [],
+    "body": "游戏内提示 {$CommonItemTooltip.RightClickToOpen} 属性 类型 其他 稀有度 专家（彩虹） 来源 第七号使徒：汐月城的巨龙公主 掉落或奖励"
   },
   {
     "id": "item-dragon-codex",
@@ -5523,22 +5586,13 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 每种生效的增益或减益使所有伤害 +0.4%\n装备时随机翻开一页，每 30 秒换一页 属性 类型 饰品 获得时期 机械后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 3 金 来源 龙女宝藏袋 宝藏袋"
   },
   {
-    "id": "item-royal-etiquette",
-    "title": "皇家礼仪",
+    "id": "item-riftmarked-dragon-scale",
+    "title": "隙纹龙鳞",
     "category": "装备与道具",
-    "description": "每名敌人对你的第一次伤害降低 90%；随后 3 秒内，对该敌人的伤害 +50%",
-    "aliases": "Royal Etiquette",
+    "description": "龙女恢复人形时脱落的鳞片，缝里还透着紫光。",
+    "aliases": "Riftmarked Dragon Scale",
     "moves": [],
-    "body": "游戏内提示 每名敌人对你的第一次伤害降低 90%\n随后 3 秒内，对该敌人的伤害 +50% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 龙女宝藏袋 宝藏袋"
-  },
-  {
-    "id": "item-contrail-gyroscope",
-    "title": "双阵尾迹仪",
-    "category": "装备与道具",
-    "description": "有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒；有翅膀且未骑乘时，上升或下落期间伤害提高 10%",
-    "aliases": "Contrail Gyroscope",
-    "moves": [],
-    "body": "游戏内提示 有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒\n有翅膀且未骑乘时，上升或下落期间伤害提高 10% 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 10 金 来源 空天异象首领 掉落或奖励 合成配方 矢量合金 ×12、雾生珠层 ×12 远古操纵机 —"
+    "body": "游戏内提示 龙女恢复人形时脱落的鳞片，缝里还透着紫光。 属性 类型 其他 稀有度 粉 售价 卖价 8 银 来源 龙女宝藏袋 宝藏袋 第七号使徒：汐月城的巨龙公主 掉落或奖励 用于合成 隙鳞回镜 机械后"
   },
   {
     "id": "item-rift-scale-mirror",
@@ -5550,103 +5604,13 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 被敌怪打伤时，在受伤位置留下一道持续 2.5 秒的裂隙\n命中距裂隙 4–30 格且与裂隙之间无遮挡的敌怪，裂隙会朝命中点补出一道斩线\n补斩延迟 0.2 秒，基础伤害为触发命中的 50%，最高 90 点\n每 6 秒可留下一个裂隙。仆从、哨兵和饰品追加攻击不会触发补斩 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 3 金 合成配方 隙纹龙鳞 ×12、暗影之魂 ×6、黑曜石 ×4 秘银砧/山铜砧 —"
   },
   {
-    "id": "item-molten-shell-carapace",
-    "title": "熔壳背甲",
+    "id": "item-royal-etiquette",
+    "title": "皇家礼仪",
     "category": "装备与道具",
-    "description": "防御力 +5；从背后受到的伤害降低15%",
-    "aliases": "Molten Shell Carapace",
+    "description": "每名敌人对你的第一次伤害降低 90%；随后 3 秒内，对该敌人的伤害 +50%",
+    "aliases": "Royal Etiquette",
     "moves": [],
-    "body": "游戏内提示 防御力 +5\n从背后受到的伤害降低15% 属性 类型 饰品 防御 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 合成配方 熔壳片 ×12、监炉者炉心 ×1、余烬 ×8 铁砧/铅砧 —"
-  },
-  {
-    "id": "item-burrower-clasp",
-    "title": "穴兽爪扣",
-    "category": "装备与道具",
-    "description": "移动速度提高8%，防御力提高2点",
-    "aliases": "Burrower Clasp",
-    "moves": [],
-    "body": "游戏内提示 移动速度提高8%，防御力提高2点 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 50 银 来源 宝藏袋（裂岩穴兽） 宝藏袋 裂岩穴兽 掉落或奖励"
-  },
-  {
-    "id": "item-queen-star",
-    "title": "女王之星",
-    "category": "装备与道具",
-    "description": "向面朝方向展开可供行走的寒冰毯，最多 36 格；铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结；冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效",
-    "aliases": "Queen's Star",
-    "moves": [],
-    "body": "游戏内提示 向面朝方向展开可供行走的寒冰毯，最多 36 格\n铺到尽头时，寒风从毯头爆发，沿毯面一路卷向斜上方；被吹到的飞行弹体会冻住、坠落并摔碎，友方弹体也会冻结\n冰毯展开后保留 6 秒，冷却 16 秒，只在专家与大师难度生效 属性 类型 饰品 获得时期 世纪之花后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 5 金 来源 冰雪女王宝藏袋 宝藏袋"
-  },
-  {
-    "id": "item-kiln-ward",
-    "title": "熄炉护符",
-    "category": "装备与道具",
-    "description": "免疫灼热地块和普通燃烧；增加2秒岩浆保护时间",
-    "aliases": "Kiln Ward",
-    "moves": [],
-    "body": "游戏内提示 免疫灼热地块和普通燃烧\n增加2秒岩浆保护时间 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、黑曜石 ×10 铁砧/铅砧 —"
-  },
-  {
-    "id": "item-ashstep-seal",
-    "title": "灰步印",
-    "category": "装备与道具",
-    "description": "在地狱中移动速度提高8%；免疫着火",
-    "aliases": "Ashstep Seal",
-    "moves": [],
-    "body": "游戏内提示 在地狱中移动速度提高8%\n免疫着火 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 80 银 来源 事件敌怪掉落 掉落或奖励"
-  },
-  {
-    "id": "item-tidemoon-wings",
-    "title": "汐月龙翼",
-    "category": "装备与道具",
-    "description": "可以飞行和缓降，最多持续飞行 3 秒",
-    "aliases": "Tidemoon Dragonwings",
-    "moves": [],
-    "body": "游戏内提示 可以飞行和缓降，最多持续飞行 3 秒 属性 类型 饰品 获得时期 世纪之花后 稀有度 青柠 售价 卖价 9 金 合成配方 猪龙鱼之翼 ×1、汐月鳞片 ×20 秘银砧/山铜砧 击败世纪之花后"
-  },
-  {
-    "id": "item-parallel-protocol",
-    "title": "矢量回航翼",
-    "category": "装备与道具",
-    "description": "高速横向移动时，按反方向可在空中爆发折返；折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒；急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹",
-    "aliases": "Vector Return Wings",
-    "moves": [],
-    "body": "游戏内提示 高速横向移动时，按反方向可在空中爆发折返\n折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒\n急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹\n冷却1.2秒 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋 自律型造物·天穹猎群 掉落或奖励"
-  },
-  {
-    "id": "item-fogbound-carapace",
-    "title": "雾缚甲壳",
-    "category": "装备与道具",
-    "description": "防御力提高8点，免疫击退；双击任一方向键，向该方向突击至多60格；突击期间受到的伤害降低90%",
-    "aliases": "Fogbound Carapace",
-    "moves": [],
-    "body": "游戏内提示 防御力提高8点，免疫击退\n双击任一方向键，向该方向突击至多60格\n突击期间受到的伤害降低90%\n撞到敌人时反弹，冷却3秒 属性 类型 饰品 获得时期 肉前 · Boss 后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 1 金 来源 宝藏袋（裂岩穴兽） 宝藏袋"
-  },
-  {
-    "id": "item-quest-fish-filter",
-    "title": "黄金河豚过滤器",
-    "category": "装备与道具",
-    "description": "合成时加入一种任务鱼，获得对应的饮水效果",
-    "aliases": "Golden Pufferfish Filter",
-    "moves": [],
-    "body": "游戏内提示 合成时加入一种任务鱼，获得对应的饮水效果 属性 类型 饰品 获得时期 开荒 稀有度 浅红 售价 卖价 4 金 合成配方 黄金海水过滤器 ×1、气球河豚 ×1 铁砧/铅砧 —"
-  },
-  {
-    "id": "item-golden-seawater-filter",
-    "title": "黄金海水过滤器",
-    "category": "装备与道具",
-    "description": "手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶；过滤后的瓶装水不造成药水疾病；饮水饱胀每层将跑速再乘以 86%，层数无上限",
-    "aliases": "Golden Seawater Filter",
-    "moves": [],
-    "body": "游戏内提示 手持饮用瓶装水时恢复 25 点生命，并返还一个空瓶\n过滤后的瓶装水不造成药水疾病\n饮水饱胀每层将跑速再乘以 86%，层数无上限\n停喝后每 7 秒消退一层\n非 Boss 战中，停喝且连续 5 秒未受伤时清除全部饮水饱胀 属性 类型 饰品 获得时期 机械后 稀有度 橙 售价 卖价 2 金 合成配方 奇巧原型 ×1、珊瑚 ×3 铁砧/铅砧 — 用于合成 黄金河豚过滤器 开荒"
-  },
-  {
-    "id": "item-hunt-universal-module",
-    "title": "天狩的万用模块",
-    "category": "装备与道具",
-    "description": "将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用",
-    "aliases": "Skyborne Universal Module",
-    "moves": [],
-    "body": "游戏内提示 将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用 属性 类型 饰品 获得时期 月后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋"
+    "body": "游戏内提示 每名敌人对你的第一次伤害降低 90%\n随后 3 秒内，对该敌人的伤害 +50% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 龙女宝藏袋 宝藏袋"
   },
   {
     "id": "item-echo-fold-blade",
@@ -5685,6 +5649,60 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 挥砍时向前甩出熔渣火芯 属性 类型 武器 职业 近战 基础伤害 25 击退 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 92 银 来源 事件敌怪掉落 掉落或奖励"
   },
   {
+    "id": "item-reclaimer-capacitor",
+    "title": "回收触发电容",
+    "category": "装备与道具",
+    "description": "水平移动速度达到每帧 4 像素时，远程攻击速度提高 8%",
+    "aliases": "Reclaimer Capacitor",
+    "moves": [],
+    "body": "游戏内提示 水平移动速度达到每帧 4 像素时，远程攻击速度提高 8% 属性 类型 饰品 获得时期 机械后 稀有度 粉 售价 卖价 2 金 来源 事件敌怪掉落 掉落或奖励"
+  },
+  {
+    "id": "item-ashstep-seal",
+    "title": "灰步印",
+    "category": "装备与道具",
+    "description": "在地狱中移动速度提高8%；免疫着火",
+    "aliases": "Ashstep Seal",
+    "moves": [],
+    "body": "游戏内提示 在地狱中移动速度提高8%\n免疫着火 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 80 银 来源 事件敌怪掉落 掉落或奖励"
+  },
+  {
+    "id": "item-miko-shinpu",
+    "title": "巫女神符",
+    "category": "装备与道具",
+    "description": "将原生远程武器或远程形态的射击替换为樱花神符弹幕；每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状；神符沿瞄准方向最远飞行 120 格",
+    "aliases": "Miko's Sacred Talisman",
+    "moves": [],
+    "body": "游戏内提示 将原生远程武器或远程形态的射击替换为樱花神符弹幕\n每次射击从圆圈、弧形、直线、双螺旋、三螺旋和曲线波中抽取两种不同形状\n神符沿瞄准方向最远飞行 120 格\n伤害和目标上限随武器种类变化，后续目标受到较低伤害\n喷火器可按住连续发射，消耗原有燃料 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 4 金"
+  },
+  {
+    "id": "item-soulflame-sachet",
+    "title": "魂火香囊",
+    "category": "装备与道具",
+    "description": "魔力上限增加20点；魔法伤害提高6%；魔力低于60%时，魔法攻击命中敌人回复4点魔力，每0.5秒最多一次",
+    "aliases": "Soulflame Sachet",
+    "moves": [],
+    "body": "游戏内提示 魔力上限增加20点\n魔法伤害提高6%\n魔力低于60%时，魔法攻击命中敌人回复4点魔力，每0.5秒最多一次 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 30 银 来源 神社游魂 掉落或奖励 合成配方 散魂 ×12、不熄灯芯 ×2、丝绸 ×3 织布机 —"
+  },
+  {
+    "id": "item-cherry-spirit-knot",
+    "title": "樱灵结",
+    "category": "装备与道具",
+    "description": "仆从数量上限增加1个",
+    "aliases": "Cherry Spirit Knot",
+    "moves": [],
+    "body": "游戏内提示 仆从数量上限增加1个 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 30 银 来源 神社游魂 掉落或奖励 合成配方 散魂 ×12、幽樱瓣 ×12、丝绸 ×3 织布机 —"
+  },
+  {
+    "id": "item-shrine-gate-charm",
+    "title": "归社符",
+    "category": "装备与道具",
+    "description": "传送到神社竞技场的压力板旁；使用后不消耗",
+    "aliases": "Shrine Gate Charm",
+    "moves": [],
+    "body": "游戏内提示 传送到神社竞技场的压力板旁\n使用后不消耗 属性 类型 其他 稀有度 蓝 售价 买价 50 银 来源 守铃人 商店或 NPC 合成配方 任意木材 ×10、坠落之星 ×1 工作台 —"
+  },
+  {
     "id": "item-infernal-alchemy-furnace",
     "title": "地狱炼丹炉",
     "category": "装备与道具",
@@ -5692,6 +5710,33 @@ globalThis.wikiSearchIndex = [
     "aliases": "Infernal Alchemy Furnace",
     "moves": [],
     "body": "游戏内提示 发射火种，可攻击敌人或投入自己的丹炉\n右键摆炉，占一个哨兵栏位，每人限一座\n投入三颗火种后，丹炉激活15秒，每秒向可攻击的敌人抛出一颗爆裂火丹\n同时受魔法和召唤伤害加成 属性 类型 武器 职业 魔法 ＋ 召唤 基础伤害 19 击退 1.5 魔力消耗 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、黑曜石 ×8 铁砧/铅砧 击败骷髅王后 用于合成 真·乾坤 月后"
+  },
+  {
+    "id": "item-cold-furnace-bell",
+    "title": "地狱引擎",
+    "category": "装备与道具",
+    "description": "骷髅王后，在地狱开启熄炉游行；不消耗",
+    "aliases": "Underworld Engine",
+    "moves": [],
+    "body": "游戏内提示 骷髅王后，在地狱开启熄炉游行\n不消耗 属性 类型 其他 稀有度 橙 合成配方 黑曜石 ×15、骨头 ×10 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-banked-ember",
+    "title": "余烬",
+    "category": "装备与道具",
+    "description": "冷却的炉膛中留下的最后一点温暖",
+    "aliases": "Banked Ember",
+    "moves": [],
+    "body": "游戏内提示 冷却的炉膛中留下的最后一点温暖 属性 类型 其他 稀有度 橙 来源 Procession World 掉落或奖励 用于合成 地狱炼丹炉 肉前 · Boss 后 熄炉护符 肉前 · Boss 后 熄炉连弩 肉前 · Boss 后 熔壳背甲 肉前 · Boss 后"
+  },
+  {
+    "id": "item-kiln-ward",
+    "title": "熄炉护符",
+    "category": "装备与道具",
+    "description": "免疫灼热地块和普通燃烧；增加2秒岩浆保护时间",
+    "aliases": "Kiln Ward",
+    "moves": [],
+    "body": "游戏内提示 免疫灼热地块和普通燃烧\n增加2秒岩浆保护时间 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、黑曜石 ×10 铁砧/铅砧 —"
   },
   {
     "id": "item-kiln-repeater",
@@ -5703,6 +5748,87 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 在冷却的炉架之间绷紧弩弦 属性 类型 武器 职业 远程 基础伤害 24 击退 2 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 1 金 合成配方 余烬 ×12、狱石锭 ×6 铁砧/铅砧 —"
   },
   {
+    "id": "item-ember-plume",
+    "title": "熄焰羽",
+    "category": "装备与道具",
+    "description": "熄焰蝠身上掉下的焦黑羽毛，还有一点余温",
+    "aliases": "Ember Plume",
+    "moves": [],
+    "body": "游戏内提示 熄焰蝠身上掉下的焦黑羽毛，还有一点余温 属性 类型 其他 稀有度 橙 售价 卖价 6 银 用于合成 炉魂药剂 —"
+  },
+  {
+    "id": "item-molten-shell-plate",
+    "title": "熔壳片",
+    "category": "装备与道具",
+    "description": "熔壳龟冷却的背甲碎片",
+    "aliases": "Molten Shell Plate",
+    "moves": [],
+    "body": "游戏内提示 熔壳龟冷却的背甲碎片 属性 类型 其他 稀有度 橙 售价 卖价 6 银 用于合成 熔壳背甲 肉前 · Boss 后"
+  },
+  {
+    "id": "item-ash-gel",
+    "title": "灰潮胶",
+    "category": "装备与道具",
+    "description": "吸饱了炉灰的黏胶",
+    "aliases": "Ash Gel",
+    "moves": [],
+    "body": "游戏内提示 吸饱了炉灰的黏胶 属性 类型 其他 稀有度 橙 售价 卖价 6 银 用于合成 炉魂药剂 —"
+  },
+  {
+    "id": "item-kiln-soul-shard",
+    "title": "炉魂残片",
+    "category": "装备与道具",
+    "description": "炉魂散去后剩下的一点火",
+    "aliases": "Kiln Soul Shard",
+    "moves": [],
+    "body": "游戏内提示 炉魂散去后剩下的一点火 属性 类型 其他 稀有度 橙 售价 卖价 6 银 用于合成 炉魂药剂 —"
+  },
+  {
+    "id": "item-warden-hearth",
+    "title": "监炉者炉心",
+    "category": "装备与道具",
+    "description": "监炉者胸口那座小炉，火还没灭",
+    "aliases": "Warden's Hearth",
+    "moves": [],
+    "body": "游戏内提示 监炉者胸口那座小炉，火还没灭 属性 类型 其他 稀有度 橙 售价 卖价 1 金 用于合成 熔壳背甲 肉前 · Boss 后"
+  },
+  {
+    "id": "item-molten-shell-carapace",
+    "title": "熔壳背甲",
+    "category": "装备与道具",
+    "description": "防御力 +5；从背后受到的伤害降低15%",
+    "aliases": "Molten Shell Carapace",
+    "moves": [],
+    "body": "游戏内提示 防御力 +5\n从背后受到的伤害降低15% 属性 类型 饰品 防御 5 获得时期 肉前 · Boss 后 稀有度 橙 售价 卖价 2 金 合成配方 熔壳片 ×12、监炉者炉心 ×1、余烬 ×8 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-kiln-soul-draught",
+    "title": "炉魂药剂",
+    "category": "装备与道具",
+    "description": "攻击使敌人受到狱火；对燃烧中的敌人伤害提高8%",
+    "aliases": "Kiln Soul Draught",
+    "moves": [],
+    "body": "游戏内提示 攻击使敌人受到狱火\n对燃烧中的敌人伤害提高8% 属性 类型 其他 稀有度 橙 售价 卖价 20 银 合成配方 Bottled Water ×1、炉魂残片 ×2、灰潮胶 ×1、熄焰羽 ×1 放置的瓶子 —"
+  },
+  {
+    "id": "item-evolved-telomamu-spine",
+    "title": "复仇盛宴",
+    "category": "装备与道具",
+    "description": "召唤伏在你背后的忒洛玛穆；它会自动蓄力「钉」刺击最近的敌人，使其防御降低 50%，持续 5 秒；鲜血滴过绿鳞，它终于吼出了那一声",
+    "aliases": "Feast of Vengeance",
+    "moves": [],
+    "body": "游戏内提示 召唤伏在你背后的忒洛玛穆\n它会自动蓄力「钉」刺击最近的敌人，使其防御降低 50%，持续 5 秒\n鲜血滴过绿鳞，它终于吼出了那一声 属性 类型 其他 稀有度 红 售价 卖价 13 金"
+  },
+  {
+    "id": "item-stardust-in-a-sphere",
+    "title": "球中星尘",
+    "category": "装备与道具",
+    "description": "哨兵栏上限 +1；哨兵伤害提高 16%；已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%",
+    "aliases": "Stardust in a Sphere",
+    "moves": [],
+    "body": "游戏内提示 哨兵栏上限 +1\n哨兵伤害提高 16%\n已用哨兵栏为奇数时，每栏使玩家自身武器伤害提高 7%\n已用哨兵栏为偶数时，每栏为你提供 4 点防御 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
+  },
+  {
     "id": "item-true-qiankun",
     "title": "真·乾坤",
     "category": "装备与道具",
@@ -5710,6 +5836,69 @@ globalThis.wikiSearchIndex = [
     "aliases": "True Qiankun",
     "moves": [],
     "body": "游戏内提示 长按左键：乾·天光，射出白金色穿透光束\n长按右键：坤·归墟，释放紫黑色螺旋能量\n阴阳充能满后按另一个攻击键，释放乾坤·合 属性 类型 武器 职业 魔法 基础伤害 98 击退 2 魔力消耗 9 获得时期 月后 稀有度 黄 售价 卖价 12 金 合成配方 地狱炼丹炉 ×1、太极 ×1、光明之魂 ×12、暗影之魂 ×12、天诞神绢 ×3、夜明锭 ×8 远古操纵机 —"
+  },
+  {
+    "id": "item-taiji-seal",
+    "title": "太极",
+    "category": "装备与道具",
+    "description": "以光明与黑暗之魂凝成的阵心",
+    "aliases": "Taiji Seal",
+    "moves": [],
+    "body": "游戏内提示 以光明与黑暗之魂凝成的阵心 属性 类型 其他 稀有度 粉 售价 卖价 30 银 合成配方 光明之魂 ×4、暗影之魂 ×4、水晶碎块 ×3 秘银砧/山铜砧 — 用于合成 真·乾坤 月后"
+  },
+  {
+    "id": "item-burrower-medal",
+    "title": "裂岩穴兽奖章",
+    "category": "装备与道具",
+    "description": "可挂在背景墙上展示",
+    "aliases": "Riftback Burrower Medal",
+    "moves": [],
+    "body": "游戏内提示 可挂在背景墙上展示 属性 类型 其他 稀有度 橙 来源 宝藏袋（裂岩穴兽） 宝藏袋 裂岩穴兽 掉落或奖励"
+  },
+  {
+    "id": "item-burrower-trophy",
+    "title": "裂岩穴兽奖杯",
+    "category": "装备与道具",
+    "description": "裂岩穴兽的金色雕像",
+    "aliases": "Riftback Burrower Trophy",
+    "moves": [],
+    "body": "游戏内提示 裂岩穴兽的金色雕像 属性 类型 其他 稀有度 蓝"
+  },
+  {
+    "id": "item-fogscar-plate",
+    "title": "雾蚀岩甲",
+    "category": "装备与道具",
+    "description": "被黑雾撑裂的坚硬甲片",
+    "aliases": "Fogscar Plate",
+    "moves": [],
+    "body": "游戏内提示 被黑雾撑裂的坚硬甲片 属性 类型 其他 稀有度 蓝 来源 宝藏袋（裂岩穴兽） 宝藏袋 裂岩穴兽 掉落或奖励 用于合成 裂爪刃 肉前 · Boss 后 岩脊弓 肉前 · Boss 后 雾晶法杖 肉前 · Boss 后"
+  },
+  {
+    "id": "item-burrower-bag",
+    "title": "宝藏袋（裂岩穴兽）",
+    "category": "装备与道具",
+    "description": "右键打开",
+    "aliases": "Treasure Bag (Riftback Burrower)",
+    "moves": [],
+    "body": "游戏内提示 右键打开 属性 类型 其他 稀有度 专家（彩虹） 来源 裂岩穴兽 掉落或奖励"
+  },
+  {
+    "id": "item-burrower-clasp",
+    "title": "穴兽爪扣",
+    "category": "装备与道具",
+    "description": "移动速度提高8%，防御力提高2点",
+    "aliases": "Burrower Clasp",
+    "moves": [],
+    "body": "游戏内提示 移动速度提高8%，防御力提高2点 属性 类型 饰品 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 50 银 来源 宝藏袋（裂岩穴兽） 宝藏袋 裂岩穴兽 掉落或奖励"
+  },
+  {
+    "id": "item-fogbound-carapace",
+    "title": "雾缚甲壳",
+    "category": "装备与道具",
+    "description": "防御力提高8点，免疫击退；双击任一方向键，向该方向突击至多60格；突击期间受到的伤害降低90%",
+    "aliases": "Fogbound Carapace",
+    "moves": [],
+    "body": "游戏内提示 防御力提高8点，免疫击退\n双击任一方向键，向该方向突击至多60格\n突击期间受到的伤害降低90%\n撞到敌人时反弹，冷却3秒 属性 类型 饰品 获得时期 肉前 · Boss 后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 1 金 来源 宝藏袋（裂岩穴兽） 宝藏袋"
   },
   {
     "id": "item-riftclaw-blade",
@@ -5737,6 +5926,123 @@ globalThis.wikiSearchIndex = [
     "aliases": "Fogshard Staff",
     "moves": [],
     "body": "游戏内提示 发射最多穿透两名敌人的晶片 属性 类型 武器 职业 魔法 基础伤害 23 击退 2 魔力消耗 12 获得时期 肉前 · Boss 后 稀有度 蓝 售价 卖价 70 银 合成配方 雾蚀岩甲 ×10、坠落之星 ×2 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-burrower-summon",
+    "title": "染雾矿块",
+    "category": "装备与道具",
+    "description": "可在任意地层和地形召唤裂岩穴兽；需要击败世界吞噬者或克苏鲁之脑；使用后不消耗",
+    "aliases": "Fogstained Ore",
+    "moves": [],
+    "body": "游戏内提示 可在任意地层和地形召唤裂岩穴兽\n需要击败世界吞噬者或克苏鲁之脑\n使用后不消耗 属性 类型 其他 稀有度 蓝 合成配方 石块 ×30、Demonite Bar ×6 铁砧/铅砧 — 石块 ×30、Crimtane Bar ×6 铁砧/铅砧 —"
+  },
+  {
+    "id": "item-mistwhale-treasure-bag",
+    "title": "雾之巨鲸宝藏袋",
+    "category": "装备与道具",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "Mistwhale Treasure Bag",
+    "moves": [],
+    "body": "游戏内提示 {$CommonItemTooltip.RightClickToOpen} 属性 类型 其他 稀有度 专家（彩虹） 来源 空天异象首领 掉落或奖励"
+  },
+  {
+    "id": "item-purge-carrier-treasure-bag",
+    "title": "清剿母舰宝藏袋",
+    "category": "装备与道具",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "Purge Carrier Treasure Bag",
+    "moves": [],
+    "body": "游戏内提示 {$CommonItemTooltip.RightClickToOpen} 属性 类型 其他 稀有度 专家（彩虹） 来源 空天异象首领 掉落或奖励"
+  },
+  {
+    "id": "item-mist-eaten-carrier-treasure-bag",
+    "title": "雾蚀母舰宝藏袋",
+    "category": "装备与道具",
+    "description": "{$CommonItemTooltip.RightClickToOpen}",
+    "aliases": "Mist-Eaten Carrier Treasure Bag",
+    "moves": [],
+    "body": "游戏内提示 {$CommonItemTooltip.RightClickToOpen} 属性 类型 其他 稀有度 专家（彩虹）"
+  },
+  {
+    "id": "item-mistwhale-medal",
+    "title": "雾之巨鲸徽章",
+    "category": "装备与道具",
+    "description": "可挂在背景墙上展示",
+    "aliases": "Mistwhale Medal",
+    "moves": [],
+    "body": "游戏内提示 可挂在背景墙上展示 属性 类型 其他 稀有度 橙"
+  },
+  {
+    "id": "item-purge-carrier-medal",
+    "title": "清剿母舰徽章",
+    "category": "装备与道具",
+    "description": "可挂在背景墙上展示",
+    "aliases": "Purge Carrier Medal",
+    "moves": [],
+    "body": "游戏内提示 可挂在背景墙上展示 属性 类型 其他 稀有度 橙"
+  },
+  {
+    "id": "item-mist-eaten-carrier-medal",
+    "title": "雾蚀母舰徽章",
+    "category": "装备与道具",
+    "description": "可挂在背景墙上展示",
+    "aliases": "Mist-Eaten Carrier Medal",
+    "moves": [],
+    "body": "游戏内提示 可挂在背景墙上展示 属性 类型 其他 稀有度 橙"
+  },
+  {
+    "id": "item-mistwhale-trophy",
+    "title": "雾之巨鲸奖杯",
+    "category": "装备与道具",
+    "description": "巨鲸破雾而起的金像",
+    "aliases": "Mistwhale Trophy",
+    "moves": [],
+    "body": "游戏内提示 巨鲸破雾而起的金像 属性 类型 其他 稀有度 蓝 来源 空天异象首领 掉落或奖励"
+  },
+  {
+    "id": "item-purge-carrier-trophy",
+    "title": "清剿母舰奖杯",
+    "category": "装备与道具",
+    "description": "清剿母舰与护盾发生器的金像",
+    "aliases": "Purge Carrier Trophy",
+    "moves": [],
+    "body": "游戏内提示 清剿母舰与护盾发生器的金像 属性 类型 其他 稀有度 蓝"
+  },
+  {
+    "id": "item-mist-eaten-carrier-trophy",
+    "title": "雾蚀母舰奖杯",
+    "category": "装备与道具",
+    "description": "雾蚀母舰垂下双钩的金像",
+    "aliases": "Mist-Eaten Carrier Trophy",
+    "moves": [],
+    "body": "游戏内提示 雾蚀母舰垂下双钩的金像 属性 类型 其他 稀有度 蓝"
+  },
+  {
+    "id": "item-vector-alloy",
+    "title": "矢量合金",
+    "category": "装备与道具",
+    "description": "清剿机群用来承受急转变向的轻质合金",
+    "aliases": "Vector Alloy",
+    "moves": [],
+    "body": "游戏内提示 清剿机群用来承受急转变向的轻质合金 属性 类型 其他 稀有度 红 售价 卖价 30 银 来源 空天异象战利品 掉落或奖励 用于合成 双阵尾迹仪 月后"
+  },
+  {
+    "id": "item-mist-nacre",
+    "title": "雾生珠层",
+    "category": "装备与道具",
+    "description": "黑雾在异种体内凝成的紫色硬壳",
+    "aliases": "Mist Nacre",
+    "moves": [],
+    "body": "游戏内提示 黑雾在异种体内凝成的紫色硬壳 属性 类型 其他 稀有度 红 售价 卖价 30 银 来源 空天异象战利品 掉落或奖励 用于合成 双阵尾迹仪 月后"
+  },
+  {
+    "id": "item-contrail-gyroscope",
+    "title": "双阵尾迹仪",
+    "category": "装备与道具",
+    "description": "有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒；有翅膀且未骑乘时，上升或下落期间伤害提高 10%",
+    "aliases": "Contrail Gyroscope",
+    "moves": [],
+    "body": "游戏内提示 有翅膀且未骑乘时，翅膀飞行时间增加 0.75 秒\n有翅膀且未骑乘时，上升或下落期间伤害提高 10% 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 10 金 来源 空天异象首领 掉落或奖励 合成配方 矢量合金 ×12、雾生珠层 ×12 远古操纵机 —"
   },
   {
     "id": "item-prism-railcaster",
@@ -5773,6 +6079,69 @@ globalThis.wikiSearchIndex = [
     "aliases": "Riftskate Barb",
     "moves": [],
     "body": "游戏内提示 投出能贯穿敌人的翼钩，折返时用钩索扫过沿线敌人 属性 类型 武器 职业 近战 基础伤害 500 使用时间 23 帧 击退 4 获得时期 月后 稀有度 红 售价 卖价 8 金 来源 空天异象战利品 掉落或奖励"
+  },
+  {
+    "id": "item-skyborne-hunt-bag",
+    "title": "宝藏袋（天穹猎群）",
+    "category": "装备与道具",
+    "description": "右键打开",
+    "aliases": "Treasure Bag (Skyborne Hunt)",
+    "moves": [],
+    "body": "游戏内提示 右键打开 属性 类型 其他 稀有度 专家（彩虹） 来源 自律型造物·天穹猎群 掉落或奖励"
+  },
+  {
+    "id": "item-skyborne-hunt-medal",
+    "title": "天穹猎群奖章",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "Skyborne Hunt Medal",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 其他 稀有度 橙 来源 宝藏袋（天穹猎群） 宝藏袋"
+  },
+  {
+    "id": "item-skyborne-hunt-trophy",
+    "title": "天穹猎群奖杯",
+    "category": "装备与道具",
+    "description": "四型舰载机的镀金展台",
+    "aliases": "Skyborne Hunt Trophy",
+    "moves": [],
+    "body": "游戏内提示 四型舰载机的镀金展台 属性 类型 其他 稀有度 蓝 来源 自律型造物·天穹猎群 掉落或奖励"
+  },
+  {
+    "id": "item-carrier-recognition-terminal",
+    "title": "舰载识别终端",
+    "category": "装备与道具",
+    "description": "在地表或高空召唤天穹猎群；需要击败月亮领主；不会消耗",
+    "aliases": "Carrier Recognition Terminal",
+    "moves": [],
+    "body": "游戏内提示 在地表或高空召唤天穹猎群\n需要击败月亮领主\n不会消耗 属性 类型 其他 稀有度 红 合成配方 夜明锭 ×8、Wire ×30、飞翔之魂 ×12 远古操纵机 —"
+  },
+  {
+    "id": "item-parallel-protocol",
+    "title": "矢量回航翼",
+    "category": "装备与道具",
+    "description": "高速横向移动时，按反方向可在空中爆发折返；折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒；急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹",
+    "aliases": "Vector Return Wings",
+    "moves": [],
+    "body": "游戏内提示 高速横向移动时，按反方向可在空中爆发折返\n折返瞬间的水平速度为30–38像素/tick，推进持续0.2秒\n急转时背后的矢量翼展开并翻转喷出推进焰，拖出两道尾迹\n冷却1.2秒 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋 自律型造物·天穹猎群 掉落或奖励"
+  },
+  {
+    "id": "item-hunt-universal-module",
+    "title": "天狩的万用模块",
+    "category": "装备与道具",
+    "description": "将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用",
+    "aliases": "Skyborne Universal Module",
+    "moves": [],
+    "body": "游戏内提示 将武器拿在光标上，左键投入饰品。投入后武器暂时无法使用 属性 类型 饰品 获得时期 月后 专家物品 是 稀有度 专家（彩虹） 售价 卖价 12 金 来源 宝藏袋（天穹猎群） 宝藏袋"
+  },
+  {
+    "id": "item-breach-sample",
+    "title": "泄漏样本",
+    "category": "装备与道具",
+    "description": "一管密封的样本，来自从桃乐丝收容中逃出的东西；可用于合成收容信标、收容散射枪和主管徽章",
+    "aliases": "Breach Sample",
+    "moves": [],
+    "body": "游戏内提示 一管密封的样本，来自从桃乐丝收容中逃出的东西\n可用于合成收容信标、收容散射枪和主管徽章 属性 类型 其他 稀有度 粉 售价 卖价 12 银"
   },
   {
     "id": "item-carapace-cleaver",
@@ -5838,6 +6207,96 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 召唤 / 魔法\n发出一道不断扩大的声环，标记穿过的敌人\n标记还在时再摇一次：所有被标记的敌人同时共鸣 属性 类型 武器 职业 魔法 ＋ 召唤 魔力消耗 10 获得时期 肉后"
   },
   {
+    "id": "item-discarded-lens",
+    "title": "废弃镜片",
+    "category": "装备与道具",
+    "description": "一片缺了角的勘测镜片，残留着淡淡的青色余光。",
+    "aliases": "Discarded Lens",
+    "moves": [],
+    "body": "游戏内提示 一片缺了角的勘测镜片，残留着淡淡的青色余光。 属性 类型 其他"
+  },
+  {
+    "id": "item-lantern-wick",
+    "title": "灯芯",
+    "category": "装备与道具",
+    "description": "这截线绳带着纸和温蜡的气味。",
+    "aliases": "Lantern Wick",
+    "moves": [],
+    "body": "游戏内提示 这截线绳带着纸和温蜡的气味。 属性 类型 其他"
+  },
+  {
+    "id": "item-crystallized-carapace",
+    "title": "晶化甲壳",
+    "category": "装备与道具",
+    "description": "一层矿物外壳，内侧留着爪痕。",
+    "aliases": "Crystallized Carapace",
+    "moves": [],
+    "body": "游戏内提示 一层矿物外壳，内侧留着爪痕。 属性 类型 其他"
+  },
+  {
+    "id": "item-dried-sporecap",
+    "title": "干孢盖",
+    "category": "装备与道具",
+    "description": "晒得够干，可以存放。别靠近火星。",
+    "aliases": "Dried Sporecap",
+    "moves": [],
+    "body": "游戏内提示 晒得够干，可以存放。别靠近火星。 属性 类型 其他"
+  },
+  {
+    "id": "item-frostwool",
+    "title": "霜毛",
+    "category": "装备与道具",
+    "description": "一团厚实的毛，在雪里也不会湿。",
+    "aliases": "Frostwool",
+    "moves": [],
+    "body": "游戏内提示 一团厚实的毛，在雪里也不会湿。 属性 类型 其他"
+  },
+  {
+    "id": "item-hourglass-stinger",
+    "title": "沙漏尾刺",
+    "category": "装备与道具",
+    "description": "尾尖里还有沙子在流。",
+    "aliases": "Hourglass Stinger",
+    "moves": [],
+    "body": "游戏内提示 尾尖里还有沙子在流。 属性 类型 其他"
+  },
+  {
+    "id": "item-stained-glass-shard",
+    "title": "彩窗碎片",
+    "category": "装备与道具",
+    "description": "对着光转动时，颜色会跟着变。",
+    "aliases": "Stained-glass Shard",
+    "moves": [],
+    "body": "游戏内提示 对着光转动时，颜色会跟着变。 属性 类型 其他"
+  },
+  {
+    "id": "item-gear-scrap",
+    "title": "齿轮残片",
+    "category": "装备与道具",
+    "description": "缺了两个齿，大概就是那辆车停不下来的原因。",
+    "aliases": "Gear Scrap",
+    "moves": [],
+    "body": "游戏内提示 缺了两个齿，大概就是那辆车停不下来的原因。 属性 类型 其他"
+  },
+  {
+    "id": "item-rain-scale",
+    "title": "雨鳞",
+    "category": "装备与道具",
+    "description": "鳞片两面都挂着水珠。",
+    "aliases": "Rain Scale",
+    "moves": [],
+    "body": "游戏内提示 鳞片两面都挂着水珠。 属性 类型 其他"
+  },
+  {
+    "id": "item-echo-membrane",
+    "title": "回声膜",
+    "category": "装备与道具",
+    "description": "敲一下瓶壁，它就跟着颤。",
+    "aliases": "Echo Membrane",
+    "moves": [],
+    "body": "游戏内提示 敲一下瓶壁，它就跟着颤。 属性 类型 其他"
+  },
+  {
     "id": "item-survey-repeater",
     "title": "勘测连发器",
     "category": "装备与道具",
@@ -5865,6 +6324,24 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 召唤 / 魔法\n放置一座短暂存在的哨兵，持续释放毒孢子脉冲。 属性 类型 武器 职业 魔法 ＋ 召唤 魔力消耗 8 获得时期 开荒"
   },
   {
+    "id": "item-tidemoon-scale",
+    "title": "汐月鳞片",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "Tidemoon Scale",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 其他 用于合成 翔空羽 — 天龙响弓 机械后 汐月闪耀靴 — 汐月龙翼 世纪之花后 天龙扩剑 机械后"
+  },
+  {
+    "id": "item-tidemoon-royal-insignia",
+    "title": "汐月禁卫徽",
+    "category": "装备与道具",
+    "description": "见物品条目。",
+    "aliases": "Tidemoon Royal Insignia",
+    "moves": [],
+    "body": "游戏内提示 — 属性 类型 其他 来源 汐月禁卫军 掉落或奖励 用于合成 天龙响弓 机械后 天龙扩剑 机械后"
+  },
+  {
     "id": "item-tidemoon-bow",
     "title": "天龙响弓",
     "category": "装备与道具",
@@ -5872,6 +6349,24 @@ globalThis.wikiSearchIndex = [
     "aliases": "Skywyrm Echo Bow",
     "moves": [],
     "body": "游戏内提示 按住拉弓蓄力，共三档：一档射出扇形三箭，二档放出月潮小龙，三档放出天龙\n天龙贯穿沿途敌人，盘旋咆哮后俯冲，掀起潮汐爆\n轻点射击时额外放出一支月矢，造成当次射击伤害的 45% 属性 类型 武器 职业 远程 基础伤害 49 击退 3.5 获得时期 机械后 稀有度 青柠 售价 卖价 7 金 合成配方 汐月禁卫徽 ×4、汐月鳞片 ×12、叶绿锭 ×6 秘银砧/山铜砧 击败世纪之花后"
+  },
+  {
+    "id": "item-tidemoon-terraspark-boots",
+    "title": "汐月闪耀靴",
+    "category": "装备与道具",
+    "description": "可飞行，飞行时间约为闪耀靴的两倍且上升更快，在冰上疾跑，并在水、蜂蜜和熔岩表面行走；大幅提高奔跑速度、加速度、跳跃初速和空中横向移动速度；免疫灼热地块，减轻熔岩伤害，并提供 8 秒熔岩免疫",
+    "aliases": "Tidemoon Terraspark Boots",
+    "moves": [],
+    "body": "游戏内提示 可飞行，飞行时间约为闪耀靴的两倍且上升更快，在冰上疾跑，并在水、蜂蜜和熔岩表面行走\n大幅提高奔跑速度、加速度、跳跃初速和空中横向移动速度\n免疫灼热地块，减轻熔岩伤害，并提供 8 秒熔岩免疫 属性 类型 其他 稀有度 青柠 售价 卖价 8 金 合成配方 Terraspark Boots ×1、汐月鳞片 ×16 工匠作坊 击败世纪之花后"
+  },
+  {
+    "id": "item-tidemoon-wings",
+    "title": "汐月龙翼",
+    "category": "装备与道具",
+    "description": "可以飞行和缓降，最多持续飞行 3 秒",
+    "aliases": "Tidemoon Dragonwings",
+    "moves": [],
+    "body": "游戏内提示 可以飞行和缓降，最多持续飞行 3 秒 属性 类型 饰品 获得时期 世纪之花后 稀有度 青柠 售价 卖价 9 金 合成配方 猪龙鱼之翼 ×1、汐月鳞片 ×20 秘银砧/山铜砧 击败世纪之花后"
   },
   {
     "id": "item-tidemoon-expanding-sword",
