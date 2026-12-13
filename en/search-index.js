@@ -2103,15 +2103,6 @@ globalThis.wikiSearchIndex = [
     "body": "In-game tooltip Grants 1 extra life regeneration per second and 8% movement speed for 2 minutes Stats Type Other Rarity Blue Value Buy 12 sc Obtained from Bellkeeper Shop or NPC"
   },
   {
-    "id": "item-commanders-tally",
-    "title": "Worn Commander's Tally",
-    "category": "Equipment and items",
-    "description": "Summons the Restless Mist-Cursed General in the Dungeon",
-    "aliases": "旧将兵符 Worn Commander's Tally",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
-  },
-  {
     "id": "item-condensed-soul",
     "title": "Condensed Soul",
     "category": "Equipment and items",
@@ -2227,15 +2218,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "独眼巨鹿奖章 Deerclops Medal",
     "moves": [],
     "body": "In-game tooltip Commemorates defeating Deerclops\nCan be hung on a background wall for display Stats Type Other Rarity Orange Obtained from Vanilla Bag Medals Treasure bag"
-  },
-  {
-    "id": "item-defilement",
-    "title": "Defilement",
-    "category": "Equipment and items",
-    "description": "Counts as both a magic and a summon weapon",
-    "aliases": "玷污 Defilement",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
   },
   {
     "id": "item-destroyer-medal",
@@ -3379,33 +3361,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "巫女之心 Miko's Heart",
     "moves": [],
     "body": "In-game tooltip Gain a spiritual surge every 8 seconds, each granting 12% magic damage\nSurges grant damage only while you hold a pure magic weapon (hybrid weapons do not count)\nEach active surge fades over 6 accumulated seconds, even when you are not attacking\nHolding anything else stores surges and suspends their damage bonus\nSurge damage bonuses add together, up to 3 surges at once\nUnequipping, dying or entering a world clears surges and resets the cycle Stats Type Accessory Stage Early Hardmode Rarity Light Purple Value Sells for 8 gc"
-  },
-  {
-    "id": "item-mist-general-medal",
-    "title": "Mist-Cursed General Medal",
-    "category": "Equipment and items",
-    "description": "Can be hung on a background wall for display",
-    "aliases": "雾诅将军奖章 Mist-Cursed General Medal",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
-  },
-  {
-    "id": "item-mist-general-trophy",
-    "title": "Mist-Cursed General Trophy",
-    "category": "Equipment and items",
-    "description": "A gilded likeness of the Restless Mist-Cursed General",
-    "aliases": "雾诅将军奖杯 Mist-Cursed General Trophy",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
-  },
-  {
-    "id": "item-mist-general-victory-bag",
-    "title": "Treasure Bag (The Restless Mist-Cursed General)",
-    "category": "Equipment and items",
-    "description": "",
-    "aliases": "不休的雾诅骷髅将军宝藏袋 Treasure Bag (The Restless Mist-Cursed General)",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
   },
   {
     "id": "item-moon-bloom",
@@ -4803,15 +4758,6 @@ globalThis.wikiSearchIndex = [
     "body": "Player size The player’s sprite and hitbox keep their usual size throughout the charge. Newly fired eligible projectiles still gain up to 50% in size. In-game tooltip 15% increased damage and 12% increased attack speed\nInherits 8% of each of your last five kills' defense and knockback resistance and 6.4% of their damage (3% and 2.4% for a boss)\nBuilds up power over 20 seconds near an active boss, gaining up to +24% damage, +20 defense and 10% damage reduction\nEach unique boss defeated in this world grants +0.8% damage, up to +8%\nAt full charge, unleashes a random part rampage every 12 seconds during a boss fight\nDealing damage marks enemies for Purge; at 20% life or less, the Autonomous Leviathan executes them, bosses included Stats Type Accessory Stage Post-Moon Lord Rarity Red Value Sells for 24 gc Recipes The Final Chimera ×1, Surge Core ×1, Lunar Ore ×24 Lunar Crafting Station —"
   },
   {
-    "id": "item-swampdile-acid-log",
-    "title": "Dorothy's Notes · Waterline",
-    "category": "Equipment and items",
-    "description": "Use to read",
-    "aliases": "桃乐丝的记录 · 池水 Dorothy's Notes · Waterline",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
-  },
-  {
     "id": "item-swampdile-core-sample",
     "title": "Swampdile Specimen",
     "category": "Equipment and items",
@@ -4828,15 +4774,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "融合巨鳄奖章 Mishmashed Swampdile Medal",
     "moves": [],
     "body": "In-game tooltip Commemorates the defeat of the Mishmashed Swampdile\nHang on a background wall to display Stats Type Other Rarity Orange Obtained from Treasure Bag (The Mishmashed Swampdile) Treasure bag"
-  },
-  {
-    "id": "item-swampdile-organ-log",
-    "title": "Dorothy's Notes · Forceps",
-    "category": "Equipment and items",
-    "description": "Use to read",
-    "aliases": "桃乐丝的记录 · 放钳处 Dorothy's Notes · Forceps",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
   },
   {
     "id": "item-swampdile-revenge",
@@ -5026,15 +4963,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "三位一体协议 Trinity Protocol",
     "moves": [],
     "body": "In-game tooltip Combines the Twin-Lens Synchronizer, Array Protocol and Heterogeneous Arsenal\nWhen one effect activates, the shared counter goes up and the other two charge faster Stats Type Accessory Stage Post-Mechs Value Sells for 5 gc Recipes Twin-Lens Gimbal ×1, Array Protocol ×1, Heterogeneous Arsenal ×1, Hallowed Bar ×12, Soulof Fright ×10, Soulof Might ×10, Soulof Sight ×10 Mythril Anvil — Used to craft Overreach Protocol Post-Plantera"
-  },
-  {
-    "id": "item-triune-spellarm",
-    "title": "Threefold Spellarm",
-    "category": "Equipment and items",
-    "description": "Left click chains three attacks. A skill takes the place of one attack.",
-    "aliases": "三相法腕 Threefold Spellarm",
-    "moves": [],
-    "body": "Current status New drops or use are disabled for this content."
   },
   {
     "id": "item-turret-barrel-part",

@@ -2103,15 +2103,6 @@ globalThis.wikiSearchIndex = [
     "body": "游戏内提示 饮用后，2 分钟内每秒额外恢复 1 点生命，移动速度提高 8% 英文名 Clear-Vessel Wine 属性 类型 其他 稀有度 蓝 售价 买价 12 银 来源 守铃人 商店或 NPC"
   },
   {
-    "id": "item-commanders-tally",
-    "title": "旧将兵符",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Worn Commander's Tally",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Worn Commander's Tally"
-  },
-  {
     "id": "item-condensed-soul",
     "title": "凝魂",
     "category": "装备与道具",
@@ -2227,15 +2218,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "Deerclops Medal",
     "moves": [],
     "body": "游戏内提示 击败独眼巨鹿的纪念奖章\n可挂在背景墙上展示 英文名 Deerclops Medal 属性 类型 其他 稀有度 橙 来源 Vanilla Bag Medals 宝藏袋"
-  },
-  {
-    "id": "item-defilement",
-    "title": "玷污",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Defilement",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Defilement"
   },
   {
     "id": "item-destroyer-medal",
@@ -3379,33 +3361,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "Miko's Heart",
     "moves": [],
     "body": "游戏内提示 装备时每8秒获得1层灵力，每层刚获得时提供12%魔法伤害加成\n只有手持原本就是魔法职业的武器时灵力才生效（混合职业武器不算），每层独立在6秒内逐渐耗尽\n换成其他装备可储存灵力，期间储存的灵力不提供伤害加成\n各层加成相加，最多同时存3层；卸下、死亡或重进世界会清空灵力并重置计时 英文名 Miko's Heart 属性 类型 饰品 获得时期 肉后 稀有度 浅紫 售价 卖价 8 金"
-  },
-  {
-    "id": "item-mist-general-medal",
-    "title": "雾诅将军奖章",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Mist-Cursed General Medal",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Mist-Cursed General Medal"
-  },
-  {
-    "id": "item-mist-general-trophy",
-    "title": "雾诅将军奖杯",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Mist-Cursed General Trophy",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Mist-Cursed General Trophy"
-  },
-  {
-    "id": "item-mist-general-victory-bag",
-    "title": "不休的雾诅骷髅将军宝藏袋",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Treasure Bag (The Restless Mist-Cursed General)",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Treasure Bag (The Restless Mist-Cursed General)"
   },
   {
     "id": "item-moon-bloom",
@@ -4803,15 +4758,6 @@ globalThis.wikiSearchIndex = [
     "body": "玩家体型 蓄力期间，玩家外观与受击范围维持原尺寸。蓄满后，符合条件的新发射攻击射弹仍扩大 50%。 游戏内提示 所有伤害提高 15%，攻击速度提高 12%\n记录最近五次击杀，继承普通敌人 8%、Boss 3% 的防御和击退抗性，以及普通敌人 6.4%、Boss 2.4% 的伤害\n接近交战中的 Boss 时逐渐蓄力，20 秒内最多获得所有伤害提高 24%、20 防御和 10% 减伤\n本世界每击败一种不同的 Boss，所有伤害提高 0.8%，最多 8%\n蓄满且处于 Boss 战时，每 12 秒随机发动一次部位暴走\n造成伤害时附着「肃清」，目标生命降至 20% 或以下时由空天利维坦处决，对首领同样生效 英文名 Surging Chimera 属性 类型 饰品 获得时期 月后 稀有度 红 售价 卖价 24 金 合成配方 终焉嵌合体 ×1、狂涌核心 ×1、夜明矿 ×24 远古操纵机 —"
   },
   {
-    "id": "item-swampdile-acid-log",
-    "title": "桃乐丝的记录 · 池水",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Dorothy's Notes · Waterline",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Dorothy's Notes · Waterline"
-  },
-  {
     "id": "item-swampdile-core-sample",
     "title": "融合巨鳄样本",
     "category": "装备与道具",
@@ -4828,15 +4774,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "Mishmashed Swampdile Medal",
     "moves": [],
     "body": "游戏内提示 击败融合巨鳄的纪念奖章\n可挂在背景墙上展示 英文名 Mishmashed Swampdile Medal 属性 类型 其他 稀有度 橙 来源 融合巨鳄宝藏袋 宝藏袋"
-  },
-  {
-    "id": "item-swampdile-organ-log",
-    "title": "桃乐丝的记录 · 放钳处",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Dorothy's Notes · Forceps",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Dorothy's Notes · Forceps"
   },
   {
     "id": "item-swampdile-revenge",
@@ -5026,15 +4963,6 @@ globalThis.wikiSearchIndex = [
     "aliases": "Trinity Protocol",
     "moves": [],
     "body": "怎么用 把三件机械首领饰品合在一起，触发任何一种都会给另外两种充能。前提还是得真的切着职业打。 游戏内提示 合并双镜同调仪、阵列协议与异构兵装\n三者共用一个计数。触发任意一种都会增加计数，让另外两种充能更快 英文名 Trinity Protocol 属性 类型 饰品 获得时期 机械后 售价 卖价 5 金 合成配方 双镜云台 ×1、阵列协议 ×1、异构兵装 ×1、神圣锭 ×12、恐惧之魂 ×10、力量之魂 ×10、视域之魂 ×10 秘银砧/山铜砧 — 用于合成 越界协议 世纪之花后"
-  },
-  {
-    "id": "item-triune-spellarm",
-    "title": "三相法腕",
-    "category": "装备与道具",
-    "description": "暂停开放",
-    "aliases": "Threefold Spellarm",
-    "moves": [],
-    "body": "当前状态 当前版本暂停加载此物品。 英文名 Threefold Spellarm"
   },
   {
     "id": "item-turret-barrel-part",
