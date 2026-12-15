@@ -317,7 +317,7 @@ globalThis.wikiSearchIndex = [
     "title": "The Amalgamation of Abomination",
     "category": "Bosses",
     "description": "",
-    "aliases": "余孽聚合体 Amalgamation 真视之胶 弱者之瞳 余孽残片",
+    "aliases": "余孽聚合体 Amalgamation 真视凝胶 弱者之瞳 余孽残片",
     "moves": [
       "魔线",
       "Line cast",
@@ -2833,7 +2833,7 @@ globalThis.wikiSearchIndex = [
     "title": "Gel of True Sight",
     "category": "Equipment and items",
     "description": "Within 3 tiles of solid terrain or an enemy, +15% damage",
-    "aliases": "真视之胶 Gel of True Sight",
+    "aliases": "真视凝胶 Gel of True Sight",
     "moves": [],
     "body": "In-game tooltip Within 3 tiles of solid terrain or an enemy, +15% damage\nMelee weapons gain a further +15% damage\nIt sees where the walls are thin. Stats Type Accessory Series Black Mist Series Stage Early Hardmode Rarity Light Purple Value Sells for 6 gc Obtained from Treasure Bag (The Amalgamation of Abomination) Treasure bag Used to craft World-Eater's Iris Post-Plantera"
   },
