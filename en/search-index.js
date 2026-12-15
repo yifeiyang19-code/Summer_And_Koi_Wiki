@@ -1179,7 +1179,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "雾缚躯壳 Mistbound Husk",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It pursues along the ground. When it falls, attack the escaped mist before it reaches another host."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Pursues the player along the ground. When defeated, it releases a Mist Wisp that seeks a nearby vanilla enemy to possess; the wisp can be destroyed before it reaches a host."
   },
   {
     "id": "enemy-tar-crawler",
@@ -1188,7 +1188,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "焦油爬行者 Tar Crawler",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It trails tar that lasts about six seconds. Torchlight, lava and fire projectiles can set it alight."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Leaves a trail of tar that lasts about 6 seconds. Torches, lava and fire projectiles can ignite the tar."
   },
   {
     "id": "enemy-echo-mimic",
@@ -1197,7 +1197,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "回声拟态 Echo Mimic",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It looks like a rabbit until a player comes within about three tiles. A hit that reveals it also deals that hit’s damage back to the attacker."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Looks identical to a bunny until a player comes within about 3 tiles. A player who attacks it before it reveals itself takes damage equal to that attack."
   },
   {
     "id": "enemy-eyeless-listener",
@@ -1206,7 +1206,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "静听者 Eyeless Listener",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior It detects nearby running, jumping and attacks. Hold Down and walk slowly without attacking to get past it."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Detects players by sound: nearby running, jumping and attacking. Players walking slowly while holding Down and not attacking can pass undetected."
   },
   {
     "id": "enemy-fog-crow",
@@ -1215,7 +1215,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "雾鸦群 Fog Crow",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior The leader winds up and dives while the other three follow. Defeating the leader disperses the flock. Look for it on the surface at night."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Appears as a flock of one leader and three followers. The leader charges in the air before diving at the player. Defeating the leader scatters the rest. Spawns on the surface at night."
   },
   {
     "id": "enemy-gravelamp",
@@ -1224,7 +1224,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "墓灯 Gravelamp",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Kills near the lit lamp can create Mist Shades. Put out the lamp first."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior While its lamp is lit, ordinary enemies killed nearby may turn into Mist Shades. Extinguishing the lamp stops this."
   },
   {
     "id": "enemy-tar-vent",
@@ -1233,7 +1233,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "焦油泉眼 Tar Vent",
     "moves": [],
-    "body": "Habitat Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior This cavern vent fires a tar ball about every 1.7 seconds. Place a solid tile directly over the opening to plug it."
+    "body": "Spawning Before Hardmode on the surface at night or underground, after The Shape of Voices or Experiment No. 07 · Tar Digger. Also appears during Black Mist Tide. Behavior Stationary; fires a ball of tar about every 1.7 seconds. Placing a solid block directly above the vent plugs it. Spawns only in caverns."
   },
   {
     "id": "enemy-calibration-sentinel",
@@ -1242,7 +1242,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "校准哨兵 Calibration Sentinel",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior It sights with a red light before firing. Its shot marks the player for six seconds, increasing the damage of other incoming hits."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Aims with a red light before firing. Its shot marks the player for 6 seconds, increasing damage taken from other enemies."
   },
   {
     "id": "enemy-failed-specimen",
@@ -1251,7 +1251,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "失败样本 Failed Specimen",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Its color changes after a hit. For two seconds it takes 25% less damage from that class. The first hit from a different class deals full damage."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Changes color to match the damage class of the last hit and takes 25% less damage from that class for 2 seconds. The first hit from a different class deals full damage."
   },
   {
     "id": "enemy-hardlight-echo",
@@ -1260,7 +1260,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "硬光残影 Hardlight Echo",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Follow the visible link. The tower reduces its damage taken by 35%. Break the tower or move it out of range."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Takes 35% less damage while linked to a Light Emitter. Destroying the tower or drawing the echo out of range removes the protection."
   },
   {
     "id": "enemy-reclaimer",
@@ -1269,7 +1269,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "回收机 Reclaimer",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior It takes up to five unattended item or coin stacks and flees. Catch it to get them back. If it escapes, the goods drop where it left."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Picks up to five unattended item or coin stacks, then flees. Defeating it drops the collected items; if it escapes, they drop where it left."
   },
   {
     "id": "enemy-coupled-specimen",
@@ -1278,7 +1278,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "双联样本 Coupled Specimen",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Reduce both health bars before finishing one. The survivor moves and fires more aggressively for five seconds."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Appears in pairs linked by a beam. When one is defeated, the other speeds up and fires rapidly for 5 seconds."
   },
   {
     "id": "enemy-segment-crawler",
@@ -1287,7 +1287,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "节段爬虫 Segment Crawler",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior A hit dealing at least 110 damage can split it into three independently pursuing pieces. Leave room to dodge before using a heavy hit."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior A single hit of 110 damage or more can split it into three Crawler Sections that pursue the player independently."
   },
   {
     "id": "enemy-mirror-guard",
@@ -1296,7 +1296,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "镜面护卫 Mirror Guard",
     "moves": [],
-    "body": "Habitat Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior A normal projectile approaching the front prompts a return shot. The player's projectiles still pass. Attack from the side or use a whip, spear or summon."
+    "body": "Spawning Underground after defeating a mechanical boss in Hardmode, or during Containment Breach. Behavior Carries a shield on its front. A normal projectile approaching the shield triggers an extra return shot; the original projectile still passes. Attacks from the side, whips, spears and minions do not trigger it."
   },
   {
     "id": "enemy-lantern-child",
@@ -1305,7 +1305,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "提灯童子 Lantern Child",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior The lit lantern shoots fire and has its own health. Put it out and the child stops attacking, leaves one gold and departs."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior Its lantern shoots fire at the player while lit. The Lantern Flame has its own health; once it is put out, the child stops attacking, drops a gold coin and leaves after a few seconds."
   },
   {
     "id": "enemy-umbrella-yokai",
@@ -1314,7 +1314,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "唐伞妖 Umbrella Yokai",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior It opens the umbrella for about 0.9 seconds after jumping and blocks projectiles. Fire after it closes. It spawns naturally on the surface in rain."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior Opens its umbrella for about 0.9 seconds after jumping, blocking projectiles. Melee attacks are not blocked. Spawns naturally only on the surface during rain."
   },
   {
     "id": "enemy-jorogumo",
@@ -1323,7 +1323,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "络新妇 Jorogumo",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior Avoid the bright strand. It latches to terrain or hangs in the air and pulls the player toward the web origin. It can also spawn in caverns at night or in rain."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior Casts a long strand that attaches to walls or hangs in midair. Players touching the strand are pulled toward the web origin and slowed. Can also spawn in caverns at night or during rain."
   },
   {
     "id": "enemy-triune-wisp",
@@ -1332,7 +1332,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "鬼火三连 Triune Wisp",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior Hit the lit one. The two side flames activate in turn before the main flame. Shots pass through dark flames and minions target only the lit one."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior Consists of a main flame and two side flames. Only lit flames can be damaged; attacks pass through dark ones. The main flame can only be damaged after both side flames are destroyed. Minions target only the lit flame."
   },
   {
     "id": "enemy-mask-tsukumogami",
@@ -1341,7 +1341,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "面具付丧神 Mask Tsukumogami",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior The purple glow reacts to the class of the player's held weapon. It answers melee with a rush, ranged with a direct shot, magic with a fan, and summons with a Shade."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior When it glows purple, its attack depends on the class of the player's held weapon: a rush for melee, a direct shot for ranged, a fan of projectiles for magic and a Mist Shade for summon."
   },
   {
     "id": "enemy-foxfire-messenger",
@@ -1350,7 +1350,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "狐火信使 Foxfire Messenger",
     "moves": [],
-    "body": "Habitat After Plantera at night. Some also join the Night Parade. Behavior It flees without attacking. Catch it for four minutes of 10% damage reduction. Killing it applies a two-minute curse that raises damage taken by 15%."
+    "body": "Spawning After Plantera at night. Some also join the Night Parade. Behavior Does not attack and only flees. A player who catches and touches it receives a 4-minute blessing that reduces damage taken by 10%. A player who kills it receives a 2-minute curse that increases damage taken by 15%."
   },
   {
     "id": "enemy-grafted-hound",
@@ -1359,7 +1359,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "嫁接猎犬 Grafted Hound",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Its loose parts provide pounces, direct shots and spreads. Break a part to remove the attack it supplies."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Uses its exposed parts to pounce, fire direct shots and fire spreads. Each Grafted Part destroyed removes the matching attack."
   },
   {
     "id": "enemy-acid-float",
@@ -1368,7 +1368,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "酸液漂浮囊 Acid Float",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior A burst sack leaves a pool for about 5.5 seconds. The acid can hurt both players and enemies."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Bursts into acid when destroyed, leaving a pool on the ground for about 5.5 seconds. The acid damages both players and enemies."
   },
   {
     "id": "enemy-vat-escapee",
@@ -1377,7 +1377,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "培养槽脱逃体 Vat Escapee",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It eats nearby ordinary enemies, growing up to five times and gaining remaining life and contact damage. Fight it away from other enemies."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Devours ordinary enemies it touches, growing up to five times. Each growth increases its remaining life and contact damage."
   },
   {
     "id": "enemy-spore-stitch",
@@ -1386,7 +1386,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "孢子拼接体 Spore Stitch",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It seeds spores beside a wall or rock. The marked circle explodes after about 1.6 seconds."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Plants spores on nearby rock or background walls. A circular warning marks each spore, which explodes after about 1.6 seconds."
   },
   {
     "id": "enemy-lost-shrine-soul",
@@ -1395,7 +1395,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "迷途游魂 Lost Shrine Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior It hovers above the player, pauses, then darts toward the player's previous position. Change direction during the pause."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Floats above the player, pauses briefly in midair, then dashes toward the player's position at that moment."
   },
   {
     "id": "enemy-lantern-keeper-soul",
@@ -1404,7 +1404,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "灯守幽魂 Lantern Keeper Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior It hangs back and fires three amber flames with a clear line of sight. Can drop the Soulflame Sachet."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Keeps its distance high in the air and fires three amber soul flames when it has line of sight. Blocking line of sight prevents the volley. Can drop the Soulflame Sachet."
   },
   {
     "id": "enemy-cherrybound-soul",
@@ -1413,7 +1413,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "樱缚灵 Cherrybound Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior Roots and buds show underfoot before three spikes rise together. Move once the buds light up. It can drop the Cherry Spirit Knot or Cherrybinding Branch."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Roots appear beneath the player and buds light up one by one; about 0.75 seconds later, three cherry spikes erupt from the ground together. Can drop the Cherry Spirit Knot or a Cherrybinding Branch."
   },
   {
     "id": "enemy-echo-shrine-soul",
@@ -1422,7 +1422,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "残响灵 Echo Shrine Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior It releases one horizontal sound wave to each side. Change height as it winds up."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Rises to cast, releasing a purple sound wave to each side that travels at the same height."
   },
   {
     "id": "enemy-masked-wraith",
@@ -1431,7 +1431,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "面隐怨魂 Masked Wraith",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior This Hardmode spirit slows down above the player right before a fast dash. Leave room to sidestep."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Approaches from above and to the side, slows to a stop, then makes a sudden short dash, faster than the Lost Shrine Soul. Appears only in Hardmode."
   },
   {
     "id": "enemy-wishbound-soul",
@@ -1440,7 +1440,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "结愿灵 Wishbound Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior This Hardmode spirit links to an ally and reduces that ally’s damage taken by 20%. Hit the spirit itself to break the tether. It drops Old Wish Cord."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Floats above another low-tier spirit and links to it, reducing the linked spirit's damage taken by 20%. Has no contact damage; hitting it breaks the link. Appears only in Hardmode and can drop the Old Wish Cord."
   },
   {
     "id": "enemy-unreturning-soul",
@@ -1449,7 +1449,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "无归祭魂 Unreturning Soul",
     "moves": [],
-    "body": "Habitat Within the Yumesuzu Shrine. Behavior On Hardmode nights it fires three purple ritual flames and then dives after a short pause. It can drop Unreturning Silk."
+    "body": "Spawning Within the Yumesuzu Shrine. Behavior Fires three purple ritual flames from high up, then pauses briefly and dives at the player, with an audible cue during the pause. Appears on Hardmode nights and can drop Unreturning Silk."
   },
   {
     "id": "enemy-acid-vat-eel",
@@ -1458,7 +1458,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "槽底酸鳗 Acid Vat Eel",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior The gills light before it dashes. It hits only while dashing at players still in the pool. Base drop: 50% chance for 1–2 gill membranes."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Lives in acid pools. After pausing to light its gills, it dashes in a locked direction. It only damages players in the acid while dashing and stops attacking once they leave the pool. Has a 50% chance to drop 1–2 eel gill membranes."
   },
   {
     "id": "enemy-lab-survey-drone",
@@ -1467,7 +1467,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "吊台巡检机 Lab Survey Drone",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Its lens lights and locks before firing a green pulse. Walls stop the pulse and the chassis is safe to touch. Base drop: one in three for a light core."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Hovers near suspended platforms; its lens lights up and locks on before it fires a green pulse. Walls block the pulse, and the drone has no contact damage. Has a 1/3 chance to drop a survey drone light core."
   },
   {
     "id": "enemy-bunker-scavenger",
@@ -1476,7 +1476,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "拾荒机器人 Bunker Scavenger",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior It pauses just before it pounces. It can appear on the unpowered first floor and drops a discarded circuit board."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Stops when it gets close to the player, then suddenly pounces. Also appears on the first floor during the power outage and drops Scrap Circuits."
   },
   {
     "id": "enemy-bunker-wall-turret",
@@ -1485,7 +1485,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "墙嵌炮塔 Bunker Wall Turret",
     "moves": [],
-    "body": "Habitat In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior An orange line marks all three shots. Do not cross after only one. Turning power off silences the first-floor turret."
+    "body": "Spawning In or near the Fusion Laboratory or the underground bunker, depending on the enemy. Behavior Shows an orange aiming line, then fires three shots along it. Turrets on the bunker's first floor stop firing once the power is cut. Drops Scrap Circuits and occasionally a Turret Barrel Part."
   },
   {
     "id": "enemy-mist-wisp",
@@ -1494,7 +1494,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "寄生黑雾 Mist Wisp",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior It escapes a defeated Mistbound Husk and has up to three seconds to reach a new host. Attack it before contact."
+    "body": "Spawning Spawns as part of an encounter. Behavior Released by a defeated Mistbound Husk; it lasts up to 3 seconds while seeking an ordinary enemy to possess. It can be destroyed before reaching a host."
   },
   {
     "id": "enemy-mist-shade",
@@ -1503,7 +1503,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "雾影 Mist Shade",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior It approaches and strikes at close range. Parade shades look like paper shikigami and extend a claw as they get close."
+    "body": "Spawning Spawns as part of an encounter. Behavior Drifts toward the player and strikes at close range. Shades in the Night Parade look like paper shikigami and only reach out once their smoke trail is close."
   },
   {
     "id": "enemy-light-emitter",
@@ -1512,7 +1512,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "硬光发射塔 Light Emitter",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior It protects a linked echo. A shield tower stops normal shots while its wall is up, and other towers can use grenades or flames."
+    "body": "Spawning Spawns as part of an encounter. Behavior Shields linked Hardlight Echoes. Shield towers raise a light wall that blocks normal projectiles. Variants fire grenades or flames."
   },
   {
     "id": "enemy-crawler-section",
@@ -1521,7 +1521,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "爬虫节段 Crawler Section",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior These independently pursue once the Segment Crawler splits. Clear the nearest section first."
+    "body": "Spawning Spawns as part of an encounter. Behavior Produced when a Segment Crawler splits. Each section pursues the player on its own and has low life."
   },
   {
     "id": "enemy-lantern-flame",
@@ -1530,7 +1530,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "童子灯焰 Lantern Flame",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior The Lantern Child carries this flame. It can be targeted separately. Extinguishing it stops the child attacking."
+    "body": "Spawning Spawns as part of an encounter. Behavior The flame in the Lantern Child's lantern, with its own health. Extinguishing it stops the child from attacking."
   },
   {
     "id": "enemy-grafted-part",
@@ -1539,7 +1539,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "嫁接部件 Grafted Part",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior Break attached parts to disable attacks. Detached pieces from the Stitched Colossus can still crawl after the player."
+    "body": "Spawning Spawns as part of an encounter. Behavior A part attached to the Grafted Hound or the Stitched Colossus, each tied to one attack. Parts that fall off the Stitched Colossus keep pursuing the player."
   },
   {
     "id": "enemy-guardian-probe",
@@ -1548,7 +1548,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "第91号探针 Guardian Probe",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior In Containment Breach its shots can hit both players and specimens. In the Lifeform No. 91 · Dorothy’s Guardian fight the escort probes fire just after linked segments."
+    "body": "Spawning Spawns as part of an encounter. Behavior During Containment Breach, probes attack both players and escaped specimens, showing an aiming line before firing. In the Lifeform No. 91 · Dorothy’s Guardian fight, probes follow the segments and fire two extra shots after each segment volley."
   },
   {
     "id": "enemy-parade-palanquin",
@@ -1557,7 +1557,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "夜行神轿 Parade Palanquin",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior In Night Parade players can let it pass or make an offering. Attack the procession and the Parade Chief emerges."
+    "body": "Spawning Spawns as part of an encounter. Behavior The palanquin at the center of the Night Parade, moving east while peaceful. Players can step aside or make an offering. Attacking it or any member angers the whole procession, and the Parade Chief emerges from the palanquin."
   },
   {
     "id": "enemy-containment-pod",
@@ -1566,7 +1566,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "坠落的收容舱 Containment Pod",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior Find the landing marker in Containment Breach. It releases up to three specimens per wave and pauses when eight are active."
+    "body": "Spawning Spawns as part of an encounter. Behavior Dropped by Doctor Dorothy at the start of Containment Breach. After landing, it repeatedly opens to release up to three specimens per wave, pausing while eight event units are active."
   },
   {
     "id": "enemy-lev-grid-drone",
@@ -1575,7 +1575,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "核心网格无人机 Core Grid Drone",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior In Autonomous Creation · Sky Leviathan phase two, gold lenses and health bars mark the drones that can be damaged. Wait for the marks to return after a reset."
+    "body": "Spawning Spawns as part of an encounter. Behavior Only drones whose lens and health bar turn gold can be damaged. All gold lights go out while the formation rearranges and return once it settles. Deployed in groups during Autonomous Creation · Sky Leviathan phase two."
   },
   {
     "id": "enemy-tiandan-prayer",
@@ -1584,7 +1584,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "祈祷者 Tiandan Prayer Disciple",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior Prayer raises both hands and protects Heavenborn and other followers. Look for the glow around protected targets during Envoy #4 · Heavenborn, Shadow of the Deity."
+    "body": "Spawning Spawns as part of an encounter. Behavior Raises both hands and glows, protecting Envoy #4 · Heavenborn, Shadow of the Deity and the other disciples. Protected units show a glow."
   },
   {
     "id": "enemy-tiandan-offering",
@@ -1593,7 +1593,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "供奉者 Tiandan Offering Disciple",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior The follower holds a bowl overhead while healing and helping Envoy #4 · Heavenborn, Shadow of the Deity. Defeat it to stop the healing."
+    "body": "Spawning Spawns as part of an encounter. Behavior Holds a bowl above its head to heal Envoy #4 · Heavenborn, Shadow of the Deity and the other disciples, and strengthens some of the goddess's attacks."
   },
   {
     "id": "enemy-tiandan-singer",
@@ -1602,7 +1602,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "歌颂者 Tiandan Singer Disciple",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior Its presence speeds up casts and strengthens some of Heavenborn’s moves."
+    "body": "Spawning Spawns as part of an encounter. Behavior While present, speeds up Envoy #4 · Heavenborn, Shadow of the Deity's casting and strengthens some of her main attacks."
   },
   {
     "id": "enemy-tiandan-spokesperson",
@@ -1611,7 +1611,7 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "代言者 Tiandan Spokesperson Disciple",
     "moves": [],
-    "body": "Habitat Spawns as part of an encounter. Behavior It mirrors some of Heavenborn’s beams, light shots and talismans. Its ricocheting shots vanish when it falls."
+    "body": "Spawning Spawns as part of an encounter. Behavior Mimics Envoy #4 · Heavenborn, Shadow of the Deity's sweeps, light shots and talismans. Her sweeps alternate with the goddess's from the opposite direction, and her light shots lead the player's movement. Her ricocheting shots disappear when she is defeated."
   },
   {
     "id": "item-abyssal-cartograph",
