@@ -1681,10 +1681,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-amalgam-carapace-relay",
     "title": "余孽壳甲枢",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 2。",
+    "description": "哨兵上限 +3；哨兵伤害提高 26%；哨兵和召唤物攻击获得 16 点护甲穿透",
     "aliases": "Amalgam Carapace Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Carapace Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉后 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +3\n哨兵伤害提高 26%\n哨兵和召唤物攻击获得 16 点护甲穿透 属性 类型 饰品 获得时期 肉后 售价 卖价 3 金 40 银"
   },
   {
     "id": "item-amalgam-medal",
@@ -1699,10 +1699,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-amalgam-mind-relay",
     "title": "余孽心智枢",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 2。",
+    "description": "哨兵上限 +3；哨兵伤害提高 26%；敌人生命不高于一半时，哨兵伤害加成提高至 50%",
     "aliases": "Amalgam Mind Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Amalgam Mind Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉后 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +3\n哨兵伤害提高 26%\n敌人生命不高于一半时，哨兵伤害加成提高至 50% 属性 类型 饰品 获得时期 肉后 售价 卖价 3 金 40 银"
   },
   {
     "id": "item-amalgam-seed",
@@ -2068,10 +2068,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-cerebral-sentry-relay",
     "title": "脑波炮枢",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 2。",
+    "description": "哨兵上限 +2；哨兵伤害提高 20%；敌人生命不高于一半时，哨兵伤害加成提高至 36%",
     "aliases": "Cerebral Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Cerebral Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +2\n哨兵伤害提高 20%\n敌人生命不高于一半时，哨兵伤害加成提高至 36% 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 2 金 40 银"
   },
   {
     "id": "item-cherry-binding-branch",
@@ -2113,10 +2113,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-chitin-sentry-relay",
     "title": "蚀甲炮枢",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 2。",
+    "description": "哨兵上限 +2；哨兵伤害提高 20%；哨兵和召唤物攻击获得 10 点护甲穿透",
     "aliases": "Chitin Relay",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Chitin Relay 额外哨兵栏 +2 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +2\n哨兵伤害提高 20%\n哨兵和召唤物攻击获得 10 点护甲穿透 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 2 金 40 银"
   },
   {
     "id": "item-chorus-of-ten-thousand-woes",
@@ -3508,10 +3508,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-nebula-sentry-relic",
     "title": "星云突触",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 3。",
+    "description": "哨兵上限 +4；哨兵伤害提高 36%；敌人生命不高于一半时，哨兵伤害加成提高至 68%",
     "aliases": "Nebula Synapse",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Nebula Synapse 额外哨兵栏 +3 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +4\n哨兵伤害提高 36%\n敌人生命不高于一半时，哨兵伤害加成提高至 68% 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 4 金 40 银"
   },
   {
     "id": "item-nebula-starwell-ring",
@@ -3743,7 +3743,7 @@ globalThis.wikiSearchIndex = [
     "title": "始源之恶",
     "category": "装备与道具",
     "description": "所有伤害提高 3%，免疫沉默、黑暗、灼热方块和熔岩",
-    "aliases": "Primordial Evil",
+    "aliases": "始源之厄 Primordial Evil",
     "moves": [],
     "body": "游戏内提示 所有伤害提高 3%，免疫沉默、黑暗、灼热方块和熔岩\n咆哮范围扩大 20%，使范围内包括首领在内的敌人恐惧 2 秒\n受到伤害后获得一次保护，使下一次伤害降为 1；消耗后 8 秒内不会再获得\n站定时无法使用武器，每 3 秒受到 1 点灼伤；自身发光亮度增加 15%\n每次化雾可释放一次右键技能。释放后切换形态\n无法与厄之冠冕、万声归寂同时装备 英文名 Primordial Evil 属性 类型 饰品 防御 3 系列 黑雾系列装备 获得时期 机械后 稀有度 黄 售价 卖价 12 金 合成配方 万哀共鸣 ×1、厄之冠冕 ×1、恐惧之魂 ×10 工匠作坊 — 用于合成 万声归寂 月后"
   },
@@ -4030,10 +4030,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-sentry-tripod",
     "title": "守望炮架",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 1。",
+    "description": "哨兵上限 +1；哨兵伤害提高 8%",
     "aliases": "Watchpost Tripod",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchpost Tripod 额外哨兵栏 +1 属性 类型 饰品 获得时期 开荒 售价 卖价 40 银 合成配方 火把 ×4、任意木材 ×10、铁锭/铅锭 ×4 工作台 —"
+    "body": "游戏内提示 哨兵上限 +1\n哨兵伤害提高 8% 属性 类型 饰品 获得时期 开荒 售价 卖价 40 银"
   },
   {
     "id": "item-shape-of-voices-medal",
@@ -4507,10 +4507,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-stardust-sentry-relic",
     "title": "星尘壁垒",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 3。",
+    "description": "哨兵上限 +4；哨兵伤害提高 36%；哨兵和召唤物攻击获得 22 点护甲穿透",
     "aliases": "Stardust Bastion",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Stardust Bastion 额外哨兵栏 +3 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +4\n哨兵伤害提高 36%\n哨兵和召唤物攻击获得 22 点护甲穿透 属性 类型 饰品 获得时期 四柱与天诞 售价 卖价 4 金 40 银"
   },
   {
     "id": "item-stariron-badge",
@@ -5263,10 +5263,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-watchful-tripod",
     "title": "醒目炮架",
     "category": "装备与道具",
-    "description": "哨兵栏上限增加 1。",
+    "description": "哨兵上限 +2；哨兵伤害提高 13%",
     "aliases": "Watchful Tripod",
     "moves": [],
-    "body": "哨兵容量 同时装备多件三脚架系列饰品时，只计算最高阶段的栏位加成。 英文名 Watchful Tripod 额外哨兵栏 +1 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 40 银"
+    "body": "游戏内提示 哨兵上限 +2\n哨兵伤害提高 13% 属性 类型 饰品 获得时期 肉前 · Boss 后 售价 卖价 1 金 40 银"
   },
   {
     "id": "item-water-pavilion-decor",

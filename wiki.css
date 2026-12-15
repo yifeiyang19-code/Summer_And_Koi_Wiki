@@ -216,3 +216,4 @@ footer a { color: #ffe08a; }
 .prose-table{width:100%}
 .data-table.prose-table tbody th,.data-table.prose-table td:nth-child(2){white-space:normal}
 .prose-table tbody th{min-width:4.5em}
+.item-note { display: block; color: #5b6b78; font-size: .8em; line-height: 1.3; }

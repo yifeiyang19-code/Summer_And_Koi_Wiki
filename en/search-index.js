@@ -1681,10 +1681,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-amalgam-carapace-relay",
     "title": "Amalgam Carapace Relay",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 2.",
+    "description": "+3 sentry slots; 26% increased sentry damage; Sentry and minion attacks gain 16 armor penetration",
     "aliases": "余孽壳甲枢 Amalgam Carapace Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Early Hardmode Value Sells for 40 sc"
+    "body": "In-game tooltip +3 sentry slots\n26% increased sentry damage\nSentry and minion attacks gain 16 armor penetration Stats Type Accessory Stage Early Hardmode Value Sells for 3 gc 40 sc"
   },
   {
     "id": "item-amalgam-medal",
@@ -1699,10 +1699,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-amalgam-mind-relay",
     "title": "Amalgam Mind Relay",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 2.",
+    "description": "+3 sentry slots; 26% increased sentry damage; Sentry damage bonus rises to 50% against targets at half life or less",
     "aliases": "余孽心智枢 Amalgam Mind Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Early Hardmode Value Sells for 40 sc"
+    "body": "In-game tooltip +3 sentry slots\n26% increased sentry damage\nSentry damage bonus rises to 50% against targets at half life or less Stats Type Accessory Stage Early Hardmode Value Sells for 3 gc 40 sc"
   },
   {
     "id": "item-amalgam-seed",
@@ -2068,10 +2068,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-cerebral-sentry-relay",
     "title": "Cerebral Relay",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 2.",
+    "description": "+2 sentry slots; 20% increased sentry damage; Sentry damage bonus rises to 36% against targets at half life or less",
     "aliases": "脑波炮枢 Cerebral Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
+    "body": "In-game tooltip +2 sentry slots\n20% increased sentry damage\nSentry damage bonus rises to 36% against targets at half life or less Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 2 gc 40 sc"
   },
   {
     "id": "item-cherry-binding-branch",
@@ -2113,10 +2113,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-chitin-sentry-relay",
     "title": "Chitin Relay",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 2.",
+    "description": "+2 sentry slots; 20% increased sentry damage; Sentry and minion attacks gain 10 armor penetration",
     "aliases": "蚀甲炮枢 Chitin Relay",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +2 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
+    "body": "In-game tooltip +2 sentry slots\n20% increased sentry damage\nSentry and minion attacks gain 10 armor penetration Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 2 gc 40 sc"
   },
   {
     "id": "item-chorus-of-ten-thousand-woes",
@@ -3508,10 +3508,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-nebula-sentry-relic",
     "title": "Nebula Synapse",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 3.",
+    "description": "+4 sentry slots; 36% increased sentry damage; Sentry damage bonus rises to 68% against targets at half life or less",
     "aliases": "星云突触 Nebula Synapse",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3 Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
+    "body": "In-game tooltip +4 sentry slots\n36% increased sentry damage\nSentry damage bonus rises to 68% against targets at half life or less Stats Type Accessory Stage Pillars and Tiandan Value Sells for 4 gc 40 sc"
   },
   {
     "id": "item-nebula-starwell-ring",
@@ -3743,7 +3743,7 @@ globalThis.wikiSearchIndex = [
     "title": "Primordial Evil",
     "category": "Equipment and items",
     "description": "3% increased damage; immunity to Silence, Darkness, hot blocks and lava",
-    "aliases": "始源之恶 Primordial Evil",
+    "aliases": "始源之厄 Primordial Doom 始源之恶 Primordial Evil",
     "moves": [],
     "body": "In-game tooltip 3% increased damage; immunity to Silence, Darkness, hot blocks and lava\nYour roar is 20% larger and frightens enemies including bosses for 2 seconds\nTaking damage grants protection that reduces the next hit to 1 damage; it cannot recharge for 8 seconds after being spent\nWhile standing still, you cannot use weapons and take 1 fire damage every 3 seconds; adds 15% personal light\nYour right-click skill can be used once per mist transformation and switches the accessory's form\nCannot be equipped together with the Ominous Crown or Requiem of Silence Stats Type Accessory Defense 3 Series Black Mist Series Stage Post-Mechs Rarity Yellow Value Sells for 12 gc Recipes Chorus of Ten Thousand Woes ×1, Ominous Crown ×1, Soulof Fright ×10 Tinkerers Workbench — Used to craft Requiem of Silence Post-Moon Lord"
   },
@@ -4030,10 +4030,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-sentry-tripod",
     "title": "Watchpost Tripod",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 1.",
+    "description": "+1 sentry slot; 8% increased sentry damage",
     "aliases": "守望炮架 Watchpost Tripod",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1 Stats Type Accessory Stage Early game Value Sells for 40 sc Recipes Torch ×4, Wood ×10, Iron Bar ×4 Work Benches —"
+    "body": "In-game tooltip +1 sentry slot\n8% increased sentry damage Stats Type Accessory Stage Early game Value Sells for 40 sc"
   },
   {
     "id": "item-shape-of-voices-medal",
@@ -4507,10 +4507,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-stardust-sentry-relic",
     "title": "Stardust Bastion",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 3.",
+    "description": "+4 sentry slots; 36% increased sentry damage; Sentry and minion attacks gain 22 armor penetration",
     "aliases": "星尘壁垒 Stardust Bastion",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +3 Stats Type Accessory Stage Pillars and Tiandan Value Sells for 40 sc"
+    "body": "In-game tooltip +4 sentry slots\n36% increased sentry damage\nSentry and minion attacks gain 22 armor penetration Stats Type Accessory Stage Pillars and Tiandan Value Sells for 4 gc 40 sc"
   },
   {
     "id": "item-stariron-badge",
@@ -5263,10 +5263,10 @@ globalThis.wikiSearchIndex = [
     "id": "item-watchful-tripod",
     "title": "Watchful Tripod",
     "category": "Equipment and items",
-    "description": "Increases sentry capacity by 1.",
+    "description": "+2 sentry slots; 13% increased sentry damage",
     "aliases": "醒目炮架 Watchful Tripod",
     "moves": [],
-    "body": "Sentry capacity Only the highest tier applies if several tripod accessories are equipped. Their slot bonuses do not stack. Extra sentry slots +1 Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 40 sc"
+    "body": "In-game tooltip +2 sentry slots\n13% increased sentry damage Stats Type Accessory Stage Pre-Hardmode bosses Value Sells for 1 gc 40 sc"
   },
   {
     "id": "item-water-pavilion-decor",
