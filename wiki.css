@@ -212,3 +212,7 @@ footer a { color: #ffe08a; }
 .move-list .move{margin:.55rem 0;line-height:1.65}
 .move-list .move strong{color:#8a4b12}
 .move-cond{color:#5c6b80;font-size:.93em}
+/* 说明文字较长的表格：允许换行，手机上不用横向滚动 */
+.prose-table{width:100%}
+.data-table.prose-table tbody th,.data-table.prose-table td:nth-child(2){white-space:normal}
+.prose-table tbody th{min-width:4.5em}
