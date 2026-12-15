@@ -208,3 +208,7 @@ footer a { color: #ffe08a; }
 .section-list{margin:.4rem 0 .8rem 1.3rem;padding:0}
 .section-list li{margin:.25rem 0}
 .item-lead{font-size:1.02rem;margin:0 0 1rem}
+.move-list{list-style:none;margin:.4rem 0 1rem;padding:0}
+.move-list .move{margin:.55rem 0;line-height:1.65}
+.move-list .move strong{color:#8a4b12}
+.move-cond{color:#5c6b80;font-size:.93em}
