@@ -137,7 +137,7 @@ article > .status { margin: .75rem 0 0; }
   .top { flex-wrap: wrap; gap: .5rem; }
   .header-actions { flex-basis: 100%; justify-content: space-between; }
   .article-intro:has(.infobox), .welcome, .feature { grid-template-columns: minmax(0, 1fr); }
-  .welcome img { max-height: 9rem; }
+  .welcome img { height: auto; aspect-ratio: 16 / 9; }
   .infobox { grid-area: auto; width: min(100%, 24rem); }
   .summary { grid-area: auto; grid-row: 1; }
   .move dl > div { grid-template-columns: 5.5rem minmax(0, 1fr); }
