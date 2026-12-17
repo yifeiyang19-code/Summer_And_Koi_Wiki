@@ -16,7 +16,7 @@ if (query) {
   const matches = index.map(entry => {
     const title = normalize(entry.title);
     const alias = normalize(entry.aliases);
-    const detail = normalize(entry.category + ' ' + entry.description + ' ' + entry.body);
+    const detail = normalize(entry.category + ' ' + entry.description + ' ' + entry.body + ' ' + (entry.fishModels?.flat().join(' ') ?? ''));
     const moves = (entry.moves ?? []).map(normalize);
     const exact = title === normalizedQuery || alias === normalizedQuery ? 100 : moves.includes(normalizedQuery) ? 60 : 0;
     const ranks = words.map(word => title.includes(word) ? 4 : alias.includes(word) ? 3 :
@@ -43,6 +43,17 @@ if (query) {
     const description = document.createElement('p');
     description.textContent = entry.description ? entry.category + ' · ' + entry.description : entry.category;
     link.append(title, description);
+    if (entry.fishModels) {
+      const matched = entry.fishModels.filter(([n,roman,zh,en,effect])=>{
+        const code=normalizedQuery.replace(/^type|^第|型号$|型$/g,'');
+        if (/^[ivxl]+$/.test(code)) return normalize(roman)===code;
+        if (/^\d+$/.test(code)) return String(n)===code;
+        return normalize(zh+en+effect).includes(normalizedQuery);
+      });
+      if (matched.length===1) link.href += '#model-'+matched[0][0];
+      if (matched.length>0 && matched.length<=4)
+        description.textContent=matched.map(([n,roman,zh,en,effect])=>roman+' · '+(isEnglish?en:zh+' ('+en+')')+' · '+effect).join(' / ');
+    }
     item.append(link);
     results.append(item);
   }

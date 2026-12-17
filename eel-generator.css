@@ -1,0 +1,31 @@
+.portrait img#fish-badge {
+  position:absolute; left:75%; top:68.75%; transform:translate(-50%,-50%);
+  width:37.5%; height:37.5%; object-fit:contain; image-rendering:pixelated;
+}
+.eel-preview {display:block; margin:.55rem auto .25rem; font-size:.93rem; font-weight:600}
+#fish-select {display:block; width:100%; min-height:2.25rem; padding:.2rem; font:inherit; border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:.25rem}
+#fish-benefit {text-align:left; margin:.55rem 0 .2rem; font-size:.95rem; line-height:1.55}
+.eel-search:not([hidden]) {display:flex; align-items:center; flex-wrap:wrap; gap:.55rem; background:var(--wash); padding:.75rem; margin:1rem 0; border-block:1px solid var(--line)}
+.eel-search label {font-weight:600}
+.eel-search input {font:inherit; color:var(--ink); background:var(--paper); border:1px solid var(--line); min-width:0; flex:1 1 12rem; padding:.45rem}
+.eel-search button {font:inherit; font-size:.94rem; padding:.45rem .65rem; cursor:pointer}
+.eel-search output {font-variant-numeric:tabular-nums}
+.eel-table {border-collapse:collapse; width:100%; table-layout:fixed; font-size:1rem}
+.eel-table td,.eel-table th {white-space:normal; text-align:left; vertical-align:middle; padding:.55rem .65rem; border:1px solid var(--line); overflow-wrap:anywhere}
+.eel-table thead th:first-child {width:6rem}
+.eel-table thead th:nth-child(2) {width:33%}
+.eel-table td img {width:36px; height:36px; object-fit:contain; image-rendering:pixelated; display:inline-block; vertical-align:middle; margin-right:.5rem}
+.eel-table tbody tr {cursor:pointer; scroll-margin-top:4rem}
+.eel-table tbody th {font-variant-numeric:tabular-nums}
+.eel-table tbody th small {display:block; color:var(--muted); font-weight:400}
+.eel-table tbody tr:nth-child(even) {background:var(--wash)}
+.eel-table tbody tr:hover,.eel-table tbody tr.fish-active {background:#fff2c9}
+.eel-table tbody tr.fish-active th {box-shadow:inset 4px 0 #ad711c}
+@media (max-width:650px){
+  .eel-search label {width:100%}
+  .eel-search input {flex-basis:100%; width:100%}
+  .eel-table {font-size:.94rem}
+  .eel-table td,.eel-table th {padding:.45rem .32rem; line-height:1.45}
+  .eel-table thead th:first-child {width:4rem}
+  .eel-table td img {display:block; margin-right:0; margin-bottom:.25rem}
+}
