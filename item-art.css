@@ -1,0 +1,39 @@
+.inventory-art, .art-piece { position:relative; display:grid; place-items:center; isolation:isolate }
+.art-piece[hidden] { display:none }
+.directory .inventory-art { width:48px; min-height:48px; flex:0 0 48px }
+.directory a { gap:.65rem; min-height:3.7rem; overflow-wrap:anywhere }
+.directory .item-note { font-size:.88rem; line-height:1.4; color:var(--muted); margin-top:.12rem }
+.portrait .inventory-art { min-height:108px; padding-block:.55rem; gap:.8rem }
+.art-piece, .inventory-art .sprite-window, .inventory-art .art-light {
+  width:var(--art-w); height:var(--art-h); max-width:none; max-height:none; margin:0;
+}
+.inventory-art .sprite-window, .inventory-art .art-light, .art-pulse {
+  position:absolute; inset:0; display:block; image-rendering:pixelated; background-repeat:no-repeat;
+  background-position:var(--art-x) var(--art-y);
+}
+.inventory-art .sprite-animated {
+  animation:atlas-step var(--sprite-duration) steps(var(--sprite-frames),end) var(--delay) infinite;
+}
+@keyframes atlas-step {
+  from {background-position:var(--art-x) var(--art-y)}
+  to {background-position:var(--art-x) calc(var(--art-y) + var(--dy))}
+}
+.art-pulse { animation:art-pulse var(--pulse) ease-in-out infinite alternate }
+@keyframes art-pulse {from {opacity:var(--low)} to {opacity:var(--high)}}
+.inventory-art .art-form { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:.35rem; font-size:.9rem }
+.art-form select { font:inherit; max-width:100%; border:1px solid var(--line); border-radius:4px; background:var(--paper); color:inherit; padding:.18rem .32rem }
+.art-control:not([hidden]) { display:flex; justify-content:flex-end; margin:.35rem 0 }
+.art-control button { padding:.33rem .62rem; font:inherit; font-size:.9rem; cursor:pointer }
+.art-control button:focus-visible, .art-form select:focus-visible { outline:3px solid var(--link); outline-offset:3px }
+.art-still .inventory-art *, .art-piece.offscreen * { animation-play-state:paused !important }
+@media (prefers-reduced-motion: reduce) {
+  html:not(.art-play) .inventory-art * { animation-play-state:paused !important }
+}
+@media (max-width:480px) { .portrait .inventory-art { min-height:82px } }
+.art-lamp {
+  position:absolute; transform:translate(-50%,-50%); background:white; width:calc(1.2 * var(--dot)); height:calc(1.2 * var(--dot));
+  box-shadow:0 0 0 var(--dot) rgb(var(--rgb)/.35),0 0 0 calc(2 * var(--dot)) rgb(var(--rgb)/.175),0 0 0 calc(3 * var(--dot)) rgb(var(--rgb)/.117);
+  animation:art-pulse var(--pulse) ease-in-out alternate infinite;
+}
+.surge-mark { position:absolute; width:100%; height:100%; image-rendering:pixelated; pointer-events:none }
+.directory .inventory-art + span { min-width:0 }
