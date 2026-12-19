@@ -220,3 +220,6 @@ footer a { color: #ffe08a; }
 .compare-table td:last-child{white-space:pre-line}.compare-table tbody th{white-space:normal;width:6.5em;min-width:5.5em}.compare-table .current-row>*{background:#fff3d6}
 .compare-table tbody th{overflow-wrap:normal;word-break:normal}
 #stats td,#sources td,#sources th,#used-in th,#item-recipes th,#item-recipes td{white-space:normal}
+.download-cta { margin: .8rem 0; }
+.download-button { display: inline-block; padding: .6rem 1.1rem; background: var(--teal); color: var(--paper); border: 1px solid var(--line); font-weight: 700; text-decoration: none; }
+.download-button:hover, .download-button:focus { filter: brightness(1.1); text-decoration: underline; }
