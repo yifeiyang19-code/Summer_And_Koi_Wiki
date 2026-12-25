@@ -1017,14 +1017,30 @@ globalThis.wikiSearchIndex = [
     "description": "",
     "aliases": "蜂王 Queen Bee",
     "moves": [
-      "平飞冲撞",
-      "Horizontal charge",
-      "放蜂",
-      "Bee release",
-      "尖刺射击",
-      "Stinger fire"
+      "五段生命",
+      "Five health bars",
+      "读令与拆旗",
+      "Reading orders",
+      "蜜泉与托日",
+      "Honey springs",
+      "采火 · 缺列下压",
+      "First Light",
+      "筑城 · 双排横冲",
+      "Founding the city",
+      "授粉 · 先压后扫",
+      "Pollination",
+      "举日 · 先扫后压",
+      "Raising the sun",
+      "黑雾侵城 · 错列轮进",
+      "Black Tide",
+      "高低夹击",
+      "Pincer",
+      "同台驻军",
+      "Garrison",
+      "追兵与蜂苞",
+      "Reserves and buds"
     ],
-    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. The boss and its parts also take 12% more damage from every hit. Summoning, progression and vanilla equipment remain supported. Where it appears Break a larva in the Underground Jungle or use an Abeemination in the Jungle. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Queen Bee 4508 6312 8047 The Queen lines up near your height and turns toward you. She crosses the arena at speed and hurts on contact. Change height once she has lined up. The Queen pauses above you. Small bees chase and can clog the arena. Clear the bees while she hovers, then return fire at her. She holds diagonally above you and turns her abdomen toward you. The stingers deal projectile damage and can poison. Keep moving sideways and arc around the volley."
+    "body": "Current mod stats Single-player, normal-world life in the current mod. Expert, Master, multiplayer and special-seed scaling are applied before the mod multiplier. Attack multipliers apply before player defense and damage reduction; the defense column is added to the boss’s phase-dependent defense. The boss and its parts also take 12% more damage from every hit. Summoning, progression and vanilla equipment remain supported. Where it appears Break a larva in the Underground Jungle or use an Abeemination in the Jungle. Mod loot The vanilla Expert and Master treasure bag also includes a victory medal. Queen Bee 4508 6312 8047 The mural comes alive in five forms. The swarm gives way to the King, the Queen, both rulers and finally their fusion. Each form starts with 55%, 80%, 50%, 90% or 100% of the listed base health, rounded down. The pair shares one bar. Each of the first four forms drops six honey drops worth 12 HP each. Collect them before the next opening attack. Ice-blue arrows point along the charge and turn pink in the last 10 ticks. A hexagon marks the captain. Charging ranks hurt on contact. Kill a captain to recall its wing, repair the current ledge and expose the core for 70 ticks. Cut both supply routes for a 112-tick opening. If only a red flag flies, it controls both routes. When the sun moves over a flower, stand beside it and press Up. Catching the sun repairs the whole ledge and drops one honey drop. Each flower needs solid wax beneath it and takes eight seconds to recharge. Use springs between sun calls to block stingers and close a corresponding hive entrance. Jump early in the jet for a boost and a fresh extra jump. The swarm forms a broken line overhead. Ranks dive through the spaces below them. Wait for the line to stop tracking, then step into the gap or shoot another lane open. The King lowers his body behind two rows. He follows the low rank across the ledge and can catch an early landing. Shoot the rear red flag or use the extra pollen jump to stay airborne. The Queen sends three columns down the middle. A low sweep follows 42 ticks later. Step out of the columns, then jump the sweep. Break the teal wing early to keep a landing spot. The pair opens with a high sweep. Downward arrows then appear on the far side. Columns cut off the far landing 42 ticks later. Stay low and move clear of the floor brackets. If the Queen shields the King, break or dash through the shield to interrupt both for 84 ticks. The fused rulers open with staggered columns. The next row dives 42 ticks later, offset by 112 pixels. Captains can bite through the wax. Step into a lane the first row just cleared. The original gap may close. Low and high ranks signal from opposite sides. The high rank follows the low sweep by 42 ticks. Hop over the first rank and land promptly. Staying in one area makes this formation more likely. Three lights mark a held entrance when the next order targets the same ledge. Brackets frame the sentries. Red sweeps low from the left and teal intercepts jumps from the right. From chapter two, two held entrances can also send a column to the predicted landing. Change ledges before the next order or destroy a sentry. Closing either supply route also recalls this column. Double arrows warn of reinforcements. Six short marks surround a budding swarm. A rear sweep and a dive ahead can trap a straight run. Buds fire in six directions after 64 ticks. Dodge the ranks first. Break a bud for one honey drop or slip between the marked rays."
   },
   {
     "id": "skeletron",
