@@ -107,7 +107,7 @@ globalThis.wikiSearchIndex = [
     "description": "从新世界的神社探索，到机械三王和神社祭坛。",
     "aliases": "进度 开荒 安装 Getting Started",
     "moves": [],
-    "body": "下载 SummerAndKoi.tmod（1.5.476） 安装说明 进入游戏 从 下载页 获取 SummerAndKoi.tmod，安装到 tModLoader 并启用。想探索自然生成的神社和地下设施时，建议开启新世界。 困难模式前 找到 梦铃神社 后可以先和 神社守铃人 问路，再收集材料制作 魂火香囊 或 樱灵结 。想挑战早期首领，可从 07 号实验体 · 焦油挖掘机 开始。 困难模式 机械魔眼、机械蠕虫和机械骷髅头仍在夜间使用，分别进入 第18号生命体 · 桃乐丝之目 、 第91号生命体 · 桃乐丝的守护者 和 第99号造物 · 桃乐丝的机械武器库 的重制战。击败任一机械首领后可以参加 收容失控 。 神社深处 击败拜月教邪教徒后，回到神社地下祭坛，和提灯祭官对话，挑战 第4号使徒 · 天诞神明之影 。 开荒首领 用铁锭或铅锭 ×5 徒手制作 观察者的相机 ，在地表使用即可挑战 第 6 号使徒 · 神秘观察者 。无前置首领要求。"
+    "body": "下载 SummerAndKoi.tmod（1.5.742） 安装说明 进入游戏 从 下载页 获取 SummerAndKoi.tmod，安装到 tModLoader 并启用。想探索自然生成的神社和地下设施时，建议开启新世界。 困难模式前 找到 梦铃神社 后可以先和 神社守铃人 问路，再收集材料制作 魂火香囊 或 樱灵结 。想挑战早期首领，可从 07 号实验体 · 焦油挖掘机 开始。 困难模式 机械魔眼、机械蠕虫和机械骷髅头仍在夜间使用，分别进入 第18号生命体 · 桃乐丝之目 、 第91号生命体 · 桃乐丝的守护者 和 第99号造物 · 桃乐丝的机械武器库 的重制战。击败任一机械首领后可以参加 收容失控 。 神社深处 击败拜月教邪教徒后，回到神社地下祭坛，和提灯祭官对话，挑战 第4号使徒 · 天诞神明之影 。 开荒首领 用铁锭或铅锭 ×5 徒手制作 观察者的相机 ，在地表使用即可挑战 第 6 号使徒 · 神秘观察者 。无前置首领要求。"
   },
   {
     "id": "digger",
@@ -9765,7 +9765,7 @@ globalThis.wikiSearchIndex = [
     "description": "下载桃子与锦鲤（Summer and Koi）1.5.476 模组文件并安装到 tModLoader。",
     "aliases": "Download",
     "moves": [],
-    "body": "桃子与锦鲤（Summer and Koi）当前版本为 1.5.476，需要 tModLoader 2026.10.3.1 或更新版本。 下载 下载 SummerAndKoi.tmod（1.5.476） 上面的链接始终指向最新发布的文件。历史版本和更新说明见 GitHub 发布页 。 下载链接在 1.5.476 版本于 GitHub 发布后才可用；发布前打开链接会显示“找不到页面”。 项目 内容 版本 1.5.476 文件 SummerAndKoi.tmod 大小 约 480 MB MD5 48f5ec14f0ac140401d1d5fe97d8e7a9 需要 tModLoader 2026.10.3.1 或更新版本 模组显示名 Summer and Koi 安装 下载 SummerAndKoi.tmod 。 将文件放入 文档/My Games/Terraria/tModLoader/Mods （Documents/My Games/Terraria/tModLoader/Mods）。 启动 tModLoader，进入「创意工坊 / 模组」（Workshop / Mods）。 启用「Summer and Koi」，然后点击「重新加载」。 校验文件 文件约 480 MB。下载不完整时 tModLoader 无法加载模组。可用以下命令核对 MD5 是否为 48f5ec14f0ac140401d1d5fe97d8e7a9 ： Windows： certutil -hashfile SummerAndKoi.tmod MD5 macOS： md5 SummerAndKoi.tmod Linux： md5sum SummerAndKoi.tmod 安装后 首次进入游戏可参阅 新手指南 。模组的按键在 tModLoader 的「控制」设置中修改，见 按键绑定 ；客户端选项见 模组设置 。"
+    "body": "桃子与锦鲤（Summer and Koi）当前版本为 1.5.742，需要 tModLoader 2026.10.3.1 或更新版本。 下载 下载 SummerAndKoi.tmod（1.5.742） 上面的链接始终指向最新发布的文件。历史版本和更新说明见 GitHub 发布页 。 下载链接在 1.5.476 版本于 GitHub 发布后才可用；发布前打开链接会显示“找不到页面”。 项目 内容 版本 1.5.476 文件 SummerAndKoi.tmod 大小 约 1.2 GB MD5 491672d6e20ea985ae2724cbef9d6658 需要 tModLoader 2026.10.3.1 或更新版本 模组显示名 Summer and Koi 安装 下载 SummerAndKoi.tmod 。 将文件放入 文档/My Games/Terraria/tModLoader/Mods （Documents/My Games/Terraria/tModLoader/Mods）。 启动 tModLoader，进入「创意工坊 / 模组」（Workshop / Mods）。 启用「Summer and Koi」，然后点击「重新加载」。 校验文件 文件约 1.2 GB。下载不完整时 tModLoader 无法加载模组。可用以下命令核对 MD5 是否为 491672d6e20ea985ae2724cbef9d6658 ： Windows： certutil -hashfile SummerAndKoi.tmod MD5 macOS： md5 SummerAndKoi.tmod Linux： md5sum SummerAndKoi.tmod 安装后 首次进入游戏可参阅 新手指南 。模组的按键在 tModLoader 的「控制」设置中修改，见 按键绑定 ；客户端选项见 模组设置 。"
   },
   {
     "id": "enemy-echo-bat",
