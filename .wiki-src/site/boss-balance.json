@@ -1,0 +1,654 @@
+{
+  "king-slime": [
+    {
+      "id": 50,
+      "zh": "史莱姆王",
+      "life": [
+        2295,
+        3213,
+        4097
+      ],
+      "lifeFactor": 1.147,
+      "attackFactor": 1.075,
+      "armorBonus": 0.6
+    }
+  ],
+  "eye-of-cthulhu": [
+    {
+      "id": 4,
+      "zh": "始源之子嗣",
+      "life": [
+        4225,
+        5492,
+        7002
+      ],
+      "lifeFactor": 1.509,
+      "attackFactor": 1.075,
+      "armorBonus": 0.6
+    }
+  ],
+  "eater-of-worlds": [
+    {
+      "id": 13,
+      "zh": "世界吞噬怪",
+      "life": [
+        194,
+        272,
+        346
+      ],
+      "lifeFactor": 1.296,
+      "attackFactor": 1.09,
+      "armorBonus": 1.2
+    },
+    {
+      "id": 14,
+      "zh": "世界吞噬怪",
+      "life": [
+        194,
+        272,
+        346
+      ],
+      "lifeFactor": 1.296,
+      "attackFactor": 1.09,
+      "armorBonus": 1.2
+    },
+    {
+      "id": 15,
+      "zh": "世界吞噬怪",
+      "life": [
+        194,
+        272,
+        346
+      ],
+      "lifeFactor": 1.296,
+      "attackFactor": 1.09,
+      "armorBonus": 1.2
+    }
+  ],
+  "brain-of-cthulhu": [
+    {
+      "id": 266,
+      "zh": "克苏鲁之脑",
+      "life": [
+        1620,
+        2755,
+        3512
+      ],
+      "lifeFactor": 1.296,
+      "attackFactor": 1.09,
+      "armorBonus": 1.2
+    }
+  ],
+  "queen-bee": [
+    {
+      "id": 222,
+      "zh": "蜂王",
+      "life": [
+        4508,
+        6312,
+        8047
+      ],
+      "lifeFactor": 1.326,
+      "attackFactor": 1.1,
+      "armorBonus": 1.8
+    }
+  ],
+  "skeletron": [
+    {
+      "id": 35,
+      "zh": "骷髅王",
+      "life": [
+        6358,
+        12716,
+        16213
+      ],
+      "lifeFactor": 1.445,
+      "attackFactor": 1.1,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 36,
+      "zh": "骷髅王",
+      "life": [
+        689,
+        1790,
+        2282
+      ],
+      "lifeFactor": 1.147,
+      "attackFactor": 1.1,
+      "armorBonus": 1.8
+    }
+  ],
+  "deerclops": [
+    {
+      "id": 668,
+      "zh": "鹿角怪",
+      "life": [
+        10115,
+        17196,
+        21924
+      ],
+      "lifeFactor": 1.445,
+      "attackFactor": 1.1,
+      "armorBonus": 2.4
+    }
+  ],
+  "wall-of-flesh": [
+    {
+      "id": 113,
+      "zh": "血肉墙",
+      "life": [
+        12750,
+        17850,
+        22759
+      ],
+      "lifeFactor": 1.594,
+      "attackFactor": 1.11,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 114,
+      "zh": "血肉墙",
+      "life": [
+        12750,
+        17850,
+        22759
+      ],
+      "lifeFactor": 1.594,
+      "attackFactor": 1.11,
+      "armorBonus": 2.4
+    }
+  ],
+  "queen-slime": [
+    {
+      "id": 657,
+      "zh": "史莱姆皇后",
+      "life": [
+        31365,
+        50184,
+        63985
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.125,
+      "armorBonus": 3.6
+    }
+  ],
+  "plantera": [
+    {
+      "id": 262,
+      "zh": "世纪之花",
+      "life": [
+        47813,
+        66938,
+        85345
+      ],
+      "lifeFactor": 1.594,
+      "attackFactor": 1.15,
+      "armorBonus": 2.4
+    }
+  ],
+  "golem": [
+    {
+      "id": 245,
+      "zh": "石巨人",
+      "life": [
+        30600,
+        45900,
+        58521
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.175,
+      "armorBonus": 3.6
+    },
+    {
+      "id": 246,
+      "zh": "石巨人头",
+      "life": [
+        51000,
+        76500,
+        97536
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.175,
+      "armorBonus": 3.6
+    },
+    {
+      "id": 249,
+      "zh": "石巨人头",
+      "life": [
+        32640,
+        48960,
+        62424
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.175,
+      "armorBonus": 3.6
+    },
+    {
+      "id": 247,
+      "zh": "石巨人之拳",
+      "life": [
+        17425,
+        26138,
+        33325
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.175,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 248,
+      "zh": "石巨人之拳",
+      "life": [
+        17425,
+        26138,
+        33325
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.175,
+      "armorBonus": 2.4
+    }
+  ],
+  "duke-fishron": [
+    {
+      "id": 370,
+      "zh": "猪龙鱼公爵",
+      "life": [
+        122400,
+        159120,
+        202878
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "empress-of-light": [
+    {
+      "id": 636,
+      "zh": "光之女皇",
+      "life": [
+        163625,
+        229075,
+        292071
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "moon-lord": [
+    {
+      "id": 398,
+      "zh": "月亮领主心脏",
+      "life": [
+        131750,
+        197625,
+        251972
+      ],
+      "lifeFactor": 2.635,
+      "attackFactor": 1.2,
+      "armorBonus": 4.8
+    },
+    {
+      "id": 396,
+      "zh": "月亮领主",
+      "life": [
+        118575,
+        177862,
+        226773
+      ],
+      "lifeFactor": 2.635,
+      "attackFactor": 1.2,
+      "armorBonus": 4.8
+    },
+    {
+      "id": 397,
+      "zh": "月亮领主手",
+      "life": [
+        65875,
+        98812,
+        125985
+      ],
+      "lifeFactor": 2.635,
+      "attackFactor": 1.2,
+      "armorBonus": 4.8
+    }
+  ],
+  "lunatic-cultist": [
+    {
+      "id": 439,
+      "zh": "拜月教邪教徒",
+      "life": [
+        74800,
+        112200,
+        143055
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "sample-18": [
+    {
+      "id": 125,
+      "zh": "Lens-A",
+      "life": [
+        23205,
+        34808,
+        44380
+      ],
+      "lifeFactor": 2.125,
+      "attackFactor": 1.25,
+      "armorBonus": 4.8
+    },
+    {
+      "id": 126,
+      "zh": "Lens-D",
+      "life": [
+        26686,
+        40029,
+        51036
+      ],
+      "lifeFactor": 2.125,
+      "attackFactor": 1.25,
+      "armorBonus": 4.8
+    }
+  ],
+  "guardian-91": [
+    {
+      "id": 134,
+      "zh": "第91号生命体 · 桃乐丝的守护者",
+      "life": [
+        39151,
+        58726,
+        74876
+      ],
+      "lifeFactor": 2.125,
+      "attackFactor": 1.25,
+      "armorBonus": 4.8
+    }
+  ],
+  "arsenal-99": [
+    {
+      "id": 127,
+      "zh": "第99号造物 · 桃乐丝的机械武器库",
+      "life": [
+        44744,
+        67116,
+        85573
+      ],
+      "lifeFactor": 2.125,
+      "attackFactor": 1.25,
+      "armorBonus": 4.8
+    }
+  ],
+  "dark-mage": [
+    {
+      "id": 564,
+      "zh": "黑暗魔法师",
+      "life": [
+        1061,
+        2122,
+        2705
+      ],
+      "lifeFactor": 1.326,
+      "attackFactor": 1.1,
+      "armorBonus": 1.8
+    },
+    {
+      "id": 565,
+      "zh": "黑暗魔法师",
+      "life": [
+        8160,
+        16320,
+        20808
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "ogre": [
+    {
+      "id": 576,
+      "zh": "食人魔",
+      "life": [
+        8713,
+        17425,
+        22217
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.125,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 577,
+      "zh": "食人魔",
+      "life": [
+        26520,
+        53040,
+        67626
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "betsy": [
+    {
+      "id": 551,
+      "zh": "双足翼龙",
+      "life": [
+        116875,
+        175313,
+        223523
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "flying-dutchman": [
+    {
+      "id": 491,
+      "zh": "荷兰飞盗船",
+      "life": [
+        102,
+        204,
+        306
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.125,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 492,
+      "zh": "荷兰大炮",
+      "life": [
+        4080,
+        8160,
+        12240
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.125,
+      "armorBonus": 2.4
+    }
+  ],
+  "martian-saucer": [
+    {
+      "id": 392,
+      "zh": "火星飞碟",
+      "life": [
+        234,
+        468,
+        701
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    },
+    {
+      "id": 395,
+      "zh": "火星飞碟",
+      "life": [
+        23375,
+        46750,
+        70125
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    },
+    {
+      "id": 393,
+      "zh": "火星飞碟炮塔",
+      "life": [
+        8713,
+        17425,
+        26138
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.175,
+      "armorBonus": 2.4
+    },
+    {
+      "id": 394,
+      "zh": "火星飞碟炮",
+      "life": [
+        6099,
+        12198,
+        18296
+      ],
+      "lifeFactor": 1.742,
+      "attackFactor": 1.175,
+      "armorBonus": 2.4
+    }
+  ],
+  "mourning-wood": [
+    {
+      "id": 325,
+      "zh": "哀木",
+      "life": [
+        28560,
+        37128,
+        47338
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "pumpking": [
+    {
+      "id": 327,
+      "zh": "南瓜王",
+      "life": [
+        60775,
+        79008,
+        100735
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "everscream": [
+    {
+      "id": 344,
+      "zh": "常绿尖叫怪",
+      "life": [
+        26520,
+        34476,
+        43956
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "santa-tank": [
+    {
+      "id": 346,
+      "zh": "圣诞坦克",
+      "life": [
+        36720,
+        47736,
+        60863
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "ice-queen": [
+    {
+      "id": 345,
+      "zh": "冰雪女王",
+      "life": [
+        79475,
+        103318,
+        131730
+      ],
+      "lifeFactor": 2.337,
+      "attackFactor": 1.175,
+      "armorBonus": 4.2
+    }
+  ],
+  "solar-pillar": [
+    {
+      "id": 517,
+      "zh": "日耀柱",
+      "life": [
+        40800,
+        40800,
+        40800
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "vortex-pillar": [
+    {
+      "id": 422,
+      "zh": "星旋柱",
+      "life": [
+        40800,
+        40800,
+        40800
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "nebula-pillar": [
+    {
+      "id": 507,
+      "zh": "星云柱",
+      "life": [
+        40800,
+        40800,
+        40800
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ],
+  "stardust-pillar": [
+    {
+      "id": 493,
+      "zh": "星尘柱",
+      "life": [
+        40800,
+        40800,
+        40800
+      ],
+      "lifeFactor": 2.04,
+      "attackFactor": 1.15,
+      "armorBonus": 3.6
+    }
+  ]
+}

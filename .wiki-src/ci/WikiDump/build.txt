@@ -1,0 +1,4 @@
+displayName = Wiki Dump
+author = Chesovo
+version = 1.0
+side = Both

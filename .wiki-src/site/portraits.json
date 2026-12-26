@@ -1,0 +1,6238 @@
+{
+  "enemy-mistbound-husk": {
+    "file": "game/enemy-mistbound-husk.png",
+    "size": [
+      51,
+      714
+    ],
+    "frame": [
+      0,
+      0,
+      51,
+      51
+    ]
+  },
+  "enemy-tar-crawler": {
+    "file": "game/enemy-tar-crawler.png",
+    "size": [
+      53,
+      390
+    ],
+    "frame": [
+      0,
+      0,
+      53,
+      26
+    ]
+  },
+  "enemy-echo-mimic": {
+    "file": "game/enemy-echo-mimic.png",
+    "size": [
+      48,
+      680
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      40
+    ]
+  },
+  "enemy-eyeless-listener": {
+    "file": "game/enemy-eyeless-listener.png",
+    "size": [
+      57,
+      825
+    ],
+    "frame": [
+      0,
+      0,
+      57,
+      55
+    ]
+  },
+  "enemy-fog-crow": {
+    "file": "game/enemy-fog-crow.png",
+    "size": [
+      51,
+      720
+    ],
+    "frame": [
+      0,
+      0,
+      51,
+      40
+    ]
+  },
+  "enemy-gravelamp": {
+    "file": "game/enemy-gravelamp.png",
+    "size": [
+      32,
+      405
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      45
+    ]
+  },
+  "enemy-tar-vent": {
+    "file": "game/enemy-tar-vent.png",
+    "size": [
+      54,
+      306
+    ],
+    "frame": [
+      0,
+      0,
+      54,
+      34
+    ]
+  },
+  "enemy-mist-wisp": {
+    "file": "game/enemy-mist-wisp.png",
+    "size": [
+      28,
+      144
+    ],
+    "frame": [
+      0,
+      0,
+      28,
+      24
+    ]
+  },
+  "enemy-mist-shade": {
+    "file": "game/enemy-mist-shade.png",
+    "size": [
+      43,
+      288
+    ],
+    "frame": [
+      0,
+      0,
+      43,
+      48
+    ]
+  },
+  "fog-mother": {
+    "file": "game/fog-mother.png",
+    "size": [
+      142,
+      2268
+    ],
+    "frame": [
+      0,
+      0,
+      142,
+      162
+    ]
+  },
+  "enemy-foxfire-messenger": {
+    "file": "game/enemy-foxfire-messenger.png",
+    "size": [
+      52,
+      476
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      34
+    ]
+  },
+  "enemy-lantern-child": {
+    "file": "game/enemy-lantern-child.png",
+    "size": [
+      40,
+      1300
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      50
+    ]
+  },
+  "enemy-mask-tsukumogami": {
+    "file": "game/enemy-mask-tsukumogami.png",
+    "size": [
+      52,
+      1296
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      54
+    ]
+  },
+  "enemy-jorogumo": {
+    "file": "game/enemy-jorogumo.png",
+    "size": [
+      64,
+      696
+    ],
+    "frame": [
+      0,
+      0,
+      64,
+      58
+    ]
+  },
+  "enemy-umbrella-yokai": {
+    "file": "game/enemy-umbrella-yokai.png",
+    "size": [
+      48,
+      1064
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      56
+    ]
+  },
+  "enemy-triune-wisp": {
+    "file": "game/enemy-triune-wisp.png",
+    "size": [
+      20,
+      480
+    ],
+    "frame": [
+      0,
+      0,
+      20,
+      30
+    ]
+  },
+  "enemy-lantern-flame": {
+    "file": "game/enemy-lantern-flame.png",
+    "size": [
+      14,
+      80
+    ],
+    "frame": [
+      0,
+      0,
+      14,
+      20
+    ]
+  },
+  "enemy-parade-palanquin": {
+    "file": "game/enemy-parade-palanquin.png",
+    "size": [
+      140,
+      1890
+    ],
+    "frame": [
+      0,
+      0,
+      140,
+      126
+    ]
+  },
+  "enemy-calibration-sentinel": {
+    "file": "game/enemy-calibration-sentinel.png",
+    "size": [
+      88,
+      456
+    ],
+    "frame": [
+      0,
+      0,
+      88,
+      76
+    ]
+  },
+  "enemy-failed-specimen": {
+    "file": "game/enemy-failed-specimen.png",
+    "size": [
+      92,
+      456
+    ],
+    "frame": [
+      0,
+      0,
+      92,
+      76
+    ]
+  },
+  "enemy-hardlight-echo": {
+    "file": "game/enemy-hardlight-echo.png",
+    "size": [
+      60,
+      276
+    ],
+    "frame": [
+      0,
+      0,
+      60,
+      92
+    ]
+  },
+  "enemy-light-emitter": {
+    "file": "game/enemy-light-emitter.png",
+    "size": [
+      52,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      64
+    ]
+  },
+  "enemy-reclaimer": {
+    "file": "game/enemy-reclaimer.png",
+    "size": [
+      108,
+      544
+    ],
+    "frame": [
+      0,
+      0,
+      108,
+      68
+    ]
+  },
+  "enemy-coupled-specimen": {
+    "file": "game/enemy-coupled-specimen.png",
+    "size": [
+      60,
+      240
+    ],
+    "frame": [
+      0,
+      0,
+      60,
+      60
+    ]
+  },
+  "enemy-segment-crawler": {
+    "file": "game/enemy-segment-crawler.png",
+    "size": [
+      68,
+      104
+    ],
+    "frame": [
+      0,
+      0,
+      68,
+      52
+    ]
+  },
+  "enemy-crawler-section": {
+    "file": "game/enemy-crawler-section.png",
+    "size": [
+      48,
+      48
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  "enemy-mirror-guard": {
+    "file": "game/enemy-mirror-guard.png",
+    "size": [
+      88,
+      896
+    ],
+    "frame": [
+      0,
+      0,
+      88,
+      112
+    ]
+  },
+  "enemy-guardian-probe": {
+    "file": "game/enemy-guardian-probe.png",
+    "size": [
+      68,
+      36
+    ],
+    "frame": [
+      0,
+      0,
+      68,
+      36
+    ]
+  },
+  "enemy-containment-pod": {
+    "file": "game/enemy-containment-pod.png",
+    "size": [
+      96,
+      304
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      152
+    ]
+  },
+  "containment-director": {
+    "file": "game/containment-director.png",
+    "size": [
+      1728,
+      1000
+    ],
+    "frame": [
+      1440,
+      200,
+      288,
+      200
+    ]
+  },
+  "parade-chief": {
+    "file": "game/parade-chief.png",
+    "size": [
+      580,
+      545
+    ],
+    "preview": true
+  },
+  "enemy-acid-vat-eel": {
+    "file": "game/enemy-acid-vat-eel.png",
+    "size": [
+      84,
+      1026
+    ],
+    "frame": [
+      0,
+      0,
+      84,
+      38
+    ]
+  },
+  "enemy-lab-survey-drone": {
+    "file": "game/enemy-lab-survey-drone.png",
+    "size": [
+      60,
+      1104
+    ],
+    "frame": [
+      0,
+      0,
+      60,
+      48
+    ]
+  },
+  "enemy-lost-shrine-soul": {
+    "file": "game/enemy-lost-shrine-soul.png",
+    "size": [
+      38,
+      42
+    ]
+  },
+  "enemy-lantern-keeper-soul": {
+    "file": "game/enemy-lantern-keeper-soul.png",
+    "size": [
+      40,
+      50
+    ]
+  },
+  "enemy-cherrybound-soul": {
+    "file": "game/enemy-cherrybound-soul.png",
+    "size": [
+      40,
+      48
+    ]
+  },
+  "enemy-echo-shrine-soul": {
+    "file": "game/enemy-echo-shrine-soul.png",
+    "size": [
+      40,
+      50
+    ]
+  },
+  "enemy-masked-wraith": {
+    "file": "game/enemy-masked-wraith.png",
+    "size": [
+      50,
+      54
+    ]
+  },
+  "enemy-wishbound-soul": {
+    "file": "game/enemy-wishbound-soul.png",
+    "size": [
+      44,
+      48
+    ]
+  },
+  "enemy-unreturning-soul": {
+    "file": "game/enemy-unreturning-soul.png",
+    "size": [
+      66,
+      68
+    ]
+  },
+  "digger": {
+    "file": "game/digger.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "shape-of-voices": {
+    "file": "game/shape-of-voices.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "amalgamation": {
+    "file": "game/amalgamation.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "summer": {
+    "file": "game/summer.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "mist-general": {
+    "file": "game/mist-general.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "king-slime": {
+    "file": "game/king-slime.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "eye-of-cthulhu": {
+    "file": "game/eye-of-cthulhu.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "eater-of-worlds": {
+    "file": "game/eater-of-worlds.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "brain-of-cthulhu": {
+    "file": "game/brain-of-cthulhu.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "queen-bee": {
+    "file": "game/queen-bee.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "skeletron": {
+    "file": "game/skeletron.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "deerclops": {
+    "file": "game/deerclops.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "wall-of-flesh": {
+    "file": "game/wall-of-flesh.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "queen-slime": {
+    "file": "game/queen-slime.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "plantera": {
+    "file": "game/plantera.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "golem": {
+    "file": "game/golem.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "duke-fishron": {
+    "file": "game/duke-fishron.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "empress-of-light": {
+    "file": "game/empress-of-light.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "moon-lord": {
+    "file": "game/moon-lord.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "lunatic-cultist": {
+    "file": "game/lunatic-cultist.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "mechdusa": {
+    "file": "game/mechdusa.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "dark-mage": {
+    "file": "game/dark-mage.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "ogre": {
+    "file": "game/ogre.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "betsy": {
+    "file": "game/betsy.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "flying-dutchman": {
+    "file": "game/flying-dutchman.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "martian-saucer": {
+    "file": "game/martian-saucer.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "mourning-wood": {
+    "file": "game/mourning-wood.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "pumpking": {
+    "file": "game/pumpking.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "everscream": {
+    "file": "game/everscream.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "santa-tank": {
+    "file": "game/santa-tank.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "ice-queen": {
+    "file": "game/ice-queen.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "solar-pillar": {
+    "file": "game/solar-pillar.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "vortex-pillar": {
+    "file": "game/vortex-pillar.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "nebula-pillar": {
+    "file": "game/nebula-pillar.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "stardust-pillar": {
+    "file": "game/stardust-pillar.png",
+    "size": [
+      32,
+      38
+    ],
+    "medal": true
+  },
+  "item-abyssal-cartograph": {
+    "file": "game/item-abyssal-cartograph.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-acid-bottle": {
+    "file": "game/item-acid-bottle.png",
+    "size": [
+      18,
+      26
+    ]
+  },
+  "item-acid-bucket": {
+    "file": "game/item-acid-bucket.png",
+    "size": [
+      26,
+      26
+    ]
+  },
+  "item-acid-eel-gill-membrane": {
+    "file": "game/item-acid-eel-gill-membrane.png",
+    "size": [
+      28,
+      28
+    ]
+  },
+  "item-acid-resistance-potion": {
+    "file": "game/item-acid-resistance-potion.png",
+    "size": [
+      28,
+      28
+    ]
+  },
+  "item-afflicted": {
+    "file": "game/item-afflicted.png",
+    "size": [
+      34,
+      272
+    ],
+    "frame": [
+      0,
+      0,
+      34,
+      34
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-amalgam-carapace-relay": {
+    "file": "game/item-amalgam-carapace-relay.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-amalgam-medal": {
+    "file": "game/item-amalgam-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 6
+    },
+    "glow": "game/item-amalgam-medal-glow.png"
+  },
+  "item-amalgam-mind-relay": {
+    "file": "game/item-amalgam-mind-relay.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-amalgam-seed": {
+    "file": "game/item-amalgam-seed.png",
+    "size": [
+      32,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 6
+    },
+    "zh": "常态",
+    "en": "Neutral",
+    "variants": [
+      {
+        "zh": "地牢",
+        "en": "Dungeon",
+        "file": "game/item-amalgam-seed-dungeon.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "地狱",
+        "en": "Underworld",
+        "file": "game/item-amalgam-seed-hell.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "腐化之地",
+        "en": "Corruption",
+        "file": "game/item-amalgam-seed-corruption.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "猩红之地",
+        "en": "Crimson",
+        "file": "game/item-amalgam-seed-crimson.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "发光蘑菇地",
+        "en": "Glowing Mushroom biome",
+        "file": "game/item-amalgam-seed-fungus.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "太空",
+        "en": "Space",
+        "file": "game/item-amalgam-seed-sky.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      },
+      {
+        "zh": "洞穴层",
+        "en": "Caverns",
+        "file": "game/item-amalgam-seed-rock.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 6
+        }
+      }
+    ]
+  },
+  "item-amalgam-treasure-bag": {
+    "file": "game/item-amalgam-treasure-bag.png",
+    "size": [
+      44,
+      44
+    ]
+  },
+  "item-amalgam-trophy": {
+    "file": "game/item-amalgam-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-amber-lash-clasp": {
+    "file": "game/item-amber-lash-clasp.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-apprentice-hilt": {
+    "file": "game/item-apprentice-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-archive-apparatus-artisan-item": {
+    "file": "game/item-archive-apparatus-artisan-item.png",
+    "size": [
+      38,
+      28
+    ]
+  },
+  "item-archive-apparatus-bell-workshop-item": {
+    "file": "game/item-archive-apparatus-bell-workshop-item.png",
+    "size": [
+      38,
+      21
+    ]
+  },
+  "item-archive-apparatus-containment-lab-item": {
+    "file": "game/item-archive-apparatus-containment-lab-item.png",
+    "size": [
+      38,
+      24
+    ]
+  },
+  "item-archive-apparatus-edge-workshop-item": {
+    "file": "game/item-archive-apparatus-edge-workshop-item.png",
+    "size": [
+      38,
+      20
+    ]
+  },
+  "item-archive-apparatus-field-lab-item": {
+    "file": "game/item-archive-apparatus-field-lab-item.png",
+    "size": [
+      38,
+      22
+    ]
+  },
+  "item-archive-apparatus-fusion-item": {
+    "file": "game/item-archive-apparatus-fusion-item.png",
+    "size": [
+      38,
+      28
+    ]
+  },
+  "item-archive-apparatus-optics-lab-item": {
+    "file": "game/item-archive-apparatus-optics-lab-item.png",
+    "size": [
+      38,
+      30
+    ]
+  },
+  "item-archive-apparatus-quench-workshop-item": {
+    "file": "game/item-archive-apparatus-quench-workshop-item.png",
+    "size": [
+      38,
+      21
+    ]
+  },
+  "item-archive-apparatus-relay-lab-item": {
+    "file": "game/item-archive-apparatus-relay-lab-item.png",
+    "size": [
+      38,
+      21
+    ]
+  },
+  "item-archive-apparatus-research-item": {
+    "file": "game/item-archive-apparatus-research-item.png",
+    "size": [
+      38,
+      23
+    ]
+  },
+  "item-archive-apparatus-spring-workshop-item": {
+    "file": "game/item-archive-apparatus-spring-workshop-item.png",
+    "size": [
+      38,
+      28
+    ]
+  },
+  "item-archive-apparatus-tracking-lab-item": {
+    "file": "game/item-archive-apparatus-tracking-lab-item.png",
+    "size": [
+      38,
+      17
+    ]
+  },
+  "item-armorbreaker-core": {
+    "file": "game/item-armorbreaker-core.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-array-protocol": {
+    "file": "game/item-array-protocol.png",
+    "size": [
+      32,
+      512
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 7.5
+    }
+  },
+  "item-arsenal-capacitor": {
+    "file": "game/item-arsenal-capacitor.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-arsenal-medal": {
+    "file": "game/item-arsenal-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 24
+    },
+    "glow": "game/item-arsenal-medal-glow.png"
+  },
+  "item-arsenal-trophy": {
+    "file": "game/item-arsenal-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-arsenal-victory-bag": {
+    "file": "game/item-arsenal-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-artisan-archive-chest": {
+    "file": "game/item-artisan-archive-chest.png",
+    "size": [
+      32,
+      25
+    ]
+  },
+  "item-artisan-survey-compass": {
+    "file": "game/item-artisan-survey-compass.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-backread-scripture": {
+    "file": "game/item-backread-scripture.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-bell-decor": {
+    "file": "game/item-bell-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-betsy-medal": {
+    "file": "game/item-betsy-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 18
+    },
+    "glow": "game/item-betsy-medal-glow.png"
+  },
+  "item-black-mist-essence": {
+    "file": "game/item-black-mist-essence.png",
+    "size": [
+      28,
+      448
+    ],
+    "frame": [
+      0,
+      0,
+      28,
+      28
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-blacktide-drive-core": {
+    "file": "game/item-blacktide-drive-core.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-blue-fluorescent-reagent": {
+    "file": "game/item-blue-fluorescent-reagent.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-bone-edgeguard": {
+    "file": "game/item-bone-edgeguard.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-brain-of-cthulhu-medal": {
+    "file": "game/item-brain-of-cthulhu-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 3
+    },
+    "glow": "game/item-brain-of-cthulhu-medal-glow.png"
+  },
+  "item-briar-hilt": {
+    "file": "game/item-briar-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-broken-mask": {
+    "file": "game/item-broken-mask.png",
+    "size": [
+      24,
+      30
+    ]
+  },
+  "item-broken-restraint": {
+    "file": "game/item-broken-restraint.png",
+    "size": [
+      28,
+      24
+    ]
+  },
+  "item-bunker-hardlight-core": {
+    "file": "game/item-bunker-hardlight-core.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-bunker-monitor-item": {
+    "file": "game/item-bunker-monitor-item.png",
+    "size": [
+      38,
+      16
+    ]
+  },
+  "item-bunker-vault": {
+    "file": "game/item-bunker-vault.png",
+    "size": [
+      32,
+      26
+    ]
+  },
+  "item-bursting-arrowhead": {
+    "file": "game/item-bursting-arrowhead.png",
+    "size": [
+      32,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-cerebral-sentry-relay": {
+    "file": "game/item-cerebral-sentry-relay.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-cherry-binding-branch": {
+    "file": "game/item-cherry-binding-branch.png",
+    "size": [
+      42,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      42,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-cherry-blossom-gem": {
+    "file": "game/item-cherry-blossom-gem.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "cherry-spirit-knot": {
+    "file": "game/cherry-spirit-knot.png",
+    "size": [
+      30,
+      34
+    ]
+  },
+  "item-cherrywind-knot": {
+    "file": "game/item-cherrywind-knot.png",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "item-chimeric-ascendant": {
+    "file": "game/item-chimeric-ascendant.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-chitin-sentry-relay": {
+    "file": "game/item-chitin-sentry-relay.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-chorus-of-ten-thousand-woes": {
+    "file": "game/item-chorus-of-ten-thousand-woes.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-cinder-flame-regulator": {
+    "file": "game/item-cinder-flame-regulator.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-clear-vessel-wine": {
+    "file": "game/item-clear-vessel-wine.png",
+    "size": [
+      24,
+      28
+    ]
+  },
+  "item-commanders-tally": {
+    "file": "game/item-commanders-tally.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-condensed-soul": {
+    "file": "game/item-condensed-soul.png",
+    "size": [
+      30,
+      32
+    ]
+  },
+  "item-containment-director-medal": {
+    "file": "game/item-containment-director-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 24
+    },
+    "glow": "game/item-containment-director-medal-glow.png"
+  },
+  "item-containment-director-trophy": {
+    "file": "game/item-containment-director-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-containment-director-victory-bag": {
+    "file": "game/item-containment-director-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-containment-scattergun": {
+    "file": "game/item-containment-scattergun.png",
+    "size": [
+      58,
+      38
+    ]
+  },
+  "item-containment-signal": {
+    "file": "game/item-containment-signal.png",
+    "size": [
+      24,
+      312
+    ],
+    "frame": [
+      0,
+      0,
+      24,
+      26
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-covenant-bell": {
+    "file": "game/item-covenant-bell.png",
+    "size": [
+      44,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 12
+    }
+  },
+  "item-cracked-bell-shard": {
+    "file": "game/item-cracked-bell-shard.png",
+    "size": [
+      28,
+      30
+    ]
+  },
+  "item-cracked-echo-lens": {
+    "file": "game/item-cracked-echo-lens.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-crocsteel-hilt": {
+    "file": "game/item-crocsteel-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-dark-mage-medal": {
+    "file": "game/item-dark-mage-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 12
+    },
+    "glow": "game/item-dark-mage-medal-glow.png"
+  },
+  "item-dark-mage-victory-bag": {
+    "file": "game/item-dark-mage-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-deerclops-medal": {
+    "file": "game/item-deerclops-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 12
+    },
+    "glow": "game/item-deerclops-medal-glow.png"
+  },
+  "item-defilement": {
+    "file": "game/item-defilement.png",
+    "size": [
+      40,
+      40
+    ]
+  },
+  "item-destroyer-medal": {
+    "file": "game/item-destroyer-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 24
+    },
+    "glow": "game/item-destroyer-medal-glow.png"
+  },
+  "item-digger-bag": {
+    "file": "game/item-digger-bag.png",
+    "size": [
+      42,
+      528
+    ],
+    "frame": [
+      0,
+      0,
+      42,
+      44
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-digger-summon": {
+    "file": "game/item-digger-summon.png",
+    "size": [
+      48,
+      2240
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      56
+    ],
+    "animation": {
+      "frames": 40,
+      "ticksPerFrame": 3
+    }
+  },
+  "item-director-insignia": {
+    "file": "game/item-director-insignia.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-director-keycard": {
+    "file": "game/item-director-keycard.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-dorothy-bowblade": {
+    "file": "game/item-dorothy-bowblade.png",
+    "size": [
+      52,
+      624
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      52
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-dorothy-transit-lens": {
+    "file": "game/item-dorothy-transit-lens.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-dracula-terminator": {
+    "file": "game/item-dracula-terminator.png",
+    "size": [
+      78,
+      32
+    ]
+  },
+  "item-dragons-breath-sunset": {
+    "file": "game/item-dragons-breath-sunset.png",
+    "size": [
+      64,
+      28
+    ]
+  },
+  "item-duke-fishron-medal": {
+    "file": "game/item-duke-fishron-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 0
+    },
+    "glow": "game/item-duke-fishron-medal-glow.png"
+  },
+  "item-dungeon-bone-hilt": {
+    "file": "game/item-dungeon-bone-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-dungeon-breaker": {
+    "file": "game/item-dungeon-breaker.png",
+    "size": [
+      44,
+      1056
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 4
+    }
+  },
+  "item-dungeon-rib-clasp": {
+    "file": "game/item-dungeon-rib-clasp.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-eater-of-worlds-medal": {
+    "file": "game/item-eater-of-worlds-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 0
+    },
+    "glow": "game/item-eater-of-worlds-medal-glow.png"
+  },
+  "item-echo-bell": {
+    "file": "game/item-echo-bell.png",
+    "size": [
+      34,
+      38
+    ]
+  },
+  "item-echo-chime": {
+    "file": "game/item-echo-chime.png",
+    "size": [
+      40,
+      304
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      38
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-echo-stalactite": {
+    "file": "game/item-echo-stalactite.png",
+    "size": [
+      20,
+      36
+    ]
+  },
+  "item-eclipse-dynamo-item": {
+    "file": "game/item-eclipse-dynamo-item.png",
+    "size": [
+      48,
+      26
+    ]
+  },
+  "item-eclipse-hilt": {
+    "file": "game/item-eclipse-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-eclipse-resonator": {
+    "file": "game/item-eclipse-resonator.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-eclipse-sconce-item": {
+    "file": "game/item-eclipse-sconce-item.png",
+    "size": [
+      48,
+      36
+    ]
+  },
+  "item-eclipse-standard-item": {
+    "file": "game/item-eclipse-standard-item.png",
+    "size": [
+      30,
+      48
+    ]
+  },
+  "item-elegy-of-endless-day": {
+    "file": "game/item-elegy-of-endless-day.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-ema-rack-decor": {
+    "file": "game/item-ema-rack-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-empress-of-light-medal": {
+    "file": "game/item-empress-of-light-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 3
+    },
+    "glow": "game/item-empress-of-light-medal-glow.png"
+  },
+  "item-endless-cannonball-box": {
+    "file": "game/item-endless-cannonball-box.png",
+    "size": [
+      34,
+      30
+    ]
+  },
+  "item-endless-gel-pump": {
+    "file": "game/item-endless-gel-pump.png",
+    "size": [
+      28,
+      30
+    ]
+  },
+  "item-endless-remnant-gel": {
+    "file": "game/item-endless-remnant-gel.png",
+    "size": [
+      28,
+      30
+    ]
+  },
+  "item-endless-sakura-cannonball-box": {
+    "file": "game/item-endless-sakura-cannonball-box.png",
+    "size": [
+      34,
+      30
+    ]
+  },
+  "item-endless-stake-bag": {
+    "file": "game/item-endless-stake-bag.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-endless-surge-arrow": {
+    "file": "game/item-endless-surge-arrow.png",
+    "size": [
+      32,
+      32
+    ],
+    "surge": {
+      "motion": "Coil",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-bottle": {
+    "file": "game/item-endless-surge-bottle.png",
+    "size": [
+      20,
+      26
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0
+    }
+  },
+  "item-endless-surge-bullet": {
+    "file": "game/item-endless-surge-bullet.png",
+    "size": [
+      26,
+      34
+    ],
+    "surge": {
+      "motion": "Feed",
+      "cycle": 48,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-cannonball": {
+    "file": "game/item-endless-surge-cannonball.png",
+    "size": [
+      34,
+      360
+    ],
+    "frame": [
+      0,
+      0,
+      34,
+      30
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    },
+    "surge": {
+      "motion": "Feed",
+      "cycle": 48,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-gel": {
+    "file": "game/item-endless-surge-gel.png",
+    "size": [
+      28,
+      30
+    ],
+    "surge": {
+      "motion": "Gel",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-healing-potion": {
+    "file": "game/item-endless-surge-healing-potion.png",
+    "size": [
+      20,
+      30
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-mana-potion": {
+    "file": "game/item-endless-surge-mana-potion.png",
+    "size": [
+      20,
+      30
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-remnant-gel": {
+    "file": "game/item-endless-surge-remnant-gel.png",
+    "size": [
+      28,
+      30
+    ],
+    "surge": {
+      "motion": "Gel",
+      "cycle": 72,
+      "remnant": true,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-endless-surge-sakura-cannonball-box": {
+    "file": "game/item-endless-surge-sakura-cannonball-box.png",
+    "size": [
+      34,
+      360
+    ],
+    "frame": [
+      0,
+      0,
+      34,
+      30
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    },
+    "surge": {
+      "motion": "Feed",
+      "cycle": 48,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0
+    }
+  },
+  "item-endless-surge-stake": {
+    "file": "game/item-endless-surge-stake.png",
+    "size": [
+      36,
+      36
+    ],
+    "surge": {
+      "motion": "Coil",
+      "cycle": 72,
+      "remnant": false,
+      "endless": true,
+      "lightGreen": 0.35
+    }
+  },
+  "item-enmusubi-charm": {
+    "file": "game/item-enmusubi-charm.png",
+    "size": [
+      24,
+      32
+    ]
+  },
+  "item-eternal-wick": {
+    "file": "game/item-eternal-wick.png",
+    "size": [
+      24,
+      32
+    ]
+  },
+  "item-everscream-medal": {
+    "file": "game/item-everscream-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 30
+    },
+    "glow": "game/item-everscream-medal-glow.png"
+  },
+  "item-everscream-victory-bag": {
+    "file": "game/item-everscream-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-eye-of-cthulhu-medal": {
+    "file": "game/item-eye-of-cthulhu-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 33
+    },
+    "glow": "game/item-eye-of-cthulhu-medal-glow.png"
+  },
+  "item-flame-regulator": {
+    "file": "game/item-flame-regulator.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-flowing-gauntlet": {
+    "file": "game/item-flowing-gauntlet.png",
+    "size": [
+      60,
+      38
+    ]
+  },
+  "item-flying-dutchman-medal": {
+    "file": "game/item-flying-dutchman-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 21
+    },
+    "glow": "game/item-flying-dutchman-medal-glow.png"
+  },
+  "item-flying-dutchman-victory-bag": {
+    "file": "game/item-flying-dutchman-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-fog-mother-medal": {
+    "file": "game/item-fog-mother-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 21
+    },
+    "glow": "game/item-fog-mother-medal-glow.png"
+  },
+  "item-fog-mother-trophy": {
+    "file": "game/item-fog-mother-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-fog-mother-veil": {
+    "file": "game/item-fog-mother-veil.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-fog-mother-victory-bag": {
+    "file": "game/item-fog-mother-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-fog-relay": {
+    "file": "game/item-fog-relay.png",
+    "size": [
+      20,
+      20
+    ]
+  },
+  "item-fog-signal": {
+    "file": "game/item-fog-signal.png",
+    "size": [
+      24,
+      312
+    ],
+    "frame": [
+      0,
+      0,
+      24,
+      26
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-fogthread-sickle": {
+    "file": "game/item-fogthread-sickle.png",
+    "size": [
+      46,
+      48
+    ]
+  },
+  "item-four-seasons-shield": {
+    "file": "game/item-four-seasons-shield.png",
+    "size": [
+      40,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-fourfold-knot": {
+    "file": "game/item-fourfold-knot.png",
+    "size": [
+      36,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-fourfold-rite-greaves": {
+    "file": "game/item-fourfold-rite-greaves.png",
+    "size": [
+      38,
+      38
+    ]
+  },
+  "item-fourfold-rite-mantle": {
+    "file": "game/item-fourfold-rite-mantle.png",
+    "size": [
+      38,
+      38
+    ]
+  },
+  "item-fourfold-rite-mask": {
+    "file": "game/item-fourfold-rite-mask.png",
+    "size": [
+      38,
+      38
+    ]
+  },
+  "item-foxfire-bell": {
+    "file": "game/item-foxfire-bell.png",
+    "size": [
+      30,
+      480
+    ],
+    "frame": [
+      0,
+      0,
+      30,
+      40
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-fusion-archive-chest": {
+    "file": "game/item-fusion-archive-chest.png",
+    "size": [
+      32,
+      24
+    ]
+  },
+  "item-gaze-of-the-weak": {
+    "file": "game/item-gaze-of-the-weak.png",
+    "size": [
+      64,
+      640
+    ],
+    "frame": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "animation": {
+      "frames": 10,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-gel-of-true-sight": {
+    "file": "game/item-gel-of-true-sight.png",
+    "size": [
+      64,
+      640
+    ],
+    "frame": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "animation": {
+      "frames": 10,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-gel-torch": {
+    "file": "game/item-gel-torch.png",
+    "size": [
+      34,
+      18
+    ]
+  },
+  "item-golem-medal": {
+    "file": "game/item-golem-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 33
+    },
+    "glow": "game/item-golem-medal-glow.png"
+  },
+  "item-grand-sigil-of-all-laws": {
+    "file": "game/item-grand-sigil-of-all-laws.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-gravel-shortsword": {
+    "file": "game/item-gravel-shortsword.png",
+    "size": [
+      44,
+      44
+    ]
+  },
+  "item-great-chasm-maul": {
+    "file": "game/item-great-chasm-maul.png",
+    "size": [
+      80,
+      104
+    ]
+  },
+  "item-great-roar": {
+    "file": "game/item-great-roar.png",
+    "size": [
+      34,
+      272
+    ],
+    "frame": [
+      0,
+      0,
+      34,
+      34
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-greenheart-rib-clasp": {
+    "file": "game/item-greenheart-rib-clasp.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-guardian-decor": {
+    "file": "game/item-guardian-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-guardian-medal": {
+    "file": "game/item-guardian-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 21
+    },
+    "glow": "game/item-guardian-medal-glow.png"
+  },
+  "item-guardian-servo": {
+    "file": "game/item-guardian-servo.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-guardian-trophy": {
+    "file": "game/item-guardian-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-guardian-victory-bag": {
+    "file": "game/item-guardian-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-harvest-understudy-mask": {
+    "file": "game/item-harvest-understudy-mask.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-heart-of-permafrost": {
+    "file": "game/item-heart-of-permafrost.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-heartbreak": {
+    "file": "game/item-heartbreak.png",
+    "size": [
+      80,
+      3840
+    ],
+    "frame": [
+      0,
+      0,
+      80,
+      80
+    ],
+    "animation": {
+      "frames": 48,
+      "ticksPerFrame": 2
+    }
+  },
+  "item-hellbound-rib-clasp": {
+    "file": "game/item-hellbound-rib-clasp.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-hellfire-torch": {
+    "file": "game/item-hellfire-torch.png",
+    "size": [
+      42,
+      20
+    ]
+  },
+  "item-hellforged-tide-cannon-collar": {
+    "file": "game/item-hellforged-tide-cannon-collar.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-hellstone-mortar": {
+    "file": "game/item-hellstone-mortar.png",
+    "size": [
+      56,
+      30
+    ]
+  },
+  "item-heterogeneous-arsenal": {
+    "file": "game/item-heterogeneous-arsenal.png",
+    "size": [
+      32,
+      768
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 7.5
+    }
+  },
+  "item-holo-lens-shard": {
+    "file": "game/item-holo-lens-shard.png",
+    "size": [
+      16,
+      22
+    ]
+  },
+  "item-honeycell-hilt": {
+    "file": "game/item-honeycell-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-honeythorn-hilt": {
+    "file": "game/item-honeythorn-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-human-cannon": {
+    "file": "game/item-human-cannon.png",
+    "size": [
+      49,
+      30
+    ]
+  },
+  "item-hundred-soul-lantern": {
+    "file": "game/item-hundred-soul-lantern.png",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "item-hushforge": {
+    "file": "game/item-hushforge.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-ice-queen-medal": {
+    "file": "game/item-ice-queen-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 0
+    },
+    "glow": "game/item-ice-queen-medal-glow.png"
+  },
+  "item-ice-queen-victory-bag": {
+    "file": "game/item-ice-queen-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-imperial-command-seat-item": {
+    "file": "game/item-imperial-command-seat-item.png",
+    "size": [
+      32,
+      48
+    ]
+  },
+  "item-imperial-seal-press-item": {
+    "file": "game/item-imperial-seal-press-item.png",
+    "size": [
+      48,
+      44
+    ]
+  },
+  "item-indomitable-ark": {
+    "file": "game/item-indomitable-ark.png",
+    "size": [
+      50,
+      368
+    ],
+    "frame": [
+      0,
+      0,
+      50,
+      46
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-iron-edgeguard": {
+    "file": "game/item-iron-edgeguard.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-iron-field-cannon": {
+    "file": "game/item-iron-field-cannon.png",
+    "size": [
+      58,
+      28
+    ]
+  },
+  "item-iron-scattershot-tip": {
+    "file": "game/item-iron-scattershot-tip.png",
+    "size": [
+      32,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-kagura-bell": {
+    "file": "game/item-kagura-bell.png",
+    "size": [
+      28,
+      36
+    ]
+  },
+  "item-king-slime-medal": {
+    "file": "game/item-king-slime-medal.png",
+    "size": [
+      32,
+      38
+    ]
+  },
+  "item-lab-access-key": {
+    "file": "game/item-lab-access-key.png",
+    "size": [
+      26,
+      312
+    ],
+    "frame": [
+      0,
+      0,
+      26,
+      26
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    },
+    "zh": "实验室通行钥匙",
+    "en": "Laboratory Access Key",
+    "variants": [
+      {
+        "zh": "实验体解锁钥匙",
+        "en": "Experiment Release Key",
+        "file": "game/item-lab-access-key-inside.png",
+        "size": [
+          26,
+          312
+        ],
+        "frame": [
+          0,
+          0,
+          26,
+          26
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 5
+        }
+      }
+    ]
+  },
+  "item-lab-drone-optical-core": {
+    "file": "game/item-lab-drone-optical-core.png",
+    "size": [
+      28,
+      28
+    ]
+  },
+  "item-lab-pump-item": {
+    "file": "game/item-lab-pump-item.png",
+    "size": [
+      32,
+      28
+    ]
+  },
+  "item-lab-survey-lamp": {
+    "file": "game/item-lab-survey-lamp.png",
+    "size": [
+      32,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-letter-from-the-eclipse": {
+    "file": "game/item-letter-from-the-eclipse.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-leviathan-medal": {
+    "file": "game/item-leviathan-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 27
+    },
+    "glow": "game/item-leviathan-medal-glow.png"
+  },
+  "item-leviathan-signal": {
+    "file": "game/item-leviathan-signal.png",
+    "size": [
+      56,
+      672
+    ],
+    "frame": [
+      0,
+      0,
+      56,
+      56
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-leviathan-treasure-bag": {
+    "file": "game/item-leviathan-treasure-bag.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-leviathan-trophy": {
+    "file": "game/item-leviathan-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-living-root-harness": {
+    "file": "game/item-living-root-harness.png",
+    "size": [
+      52,
+      624
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      52
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-lunar-cannon-collar": {
+    "file": "game/item-lunar-cannon-collar.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-lunatic-cultist-medal": {
+    "file": "game/item-lunatic-cultist-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 6
+    },
+    "glow": "game/item-lunatic-cultist-medal-glow.png"
+  },
+  "item-lunatic-cultist-victory-bag": {
+    "file": "game/item-lunatic-cultist-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-maiden-egg-cannon": {
+    "file": "game/item-maiden-egg-cannon.png",
+    "size": [
+      64,
+      36
+    ]
+  },
+  "item-mana-addled-dragon-queen": {
+    "file": "game/item-mana-addled-dragon-queen.png",
+    "size": [
+      108,
+      56
+    ]
+  },
+  "item-many-lives": {
+    "file": "game/item-many-lives.png",
+    "size": [
+      40,
+      480
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-martian-gravity-spool": {
+    "file": "game/item-martian-gravity-spool.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-martian-saucer-medal": {
+    "file": "game/item-martian-saucer-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 3
+    },
+    "glow": "game/item-martian-saucer-medal-glow.png"
+  },
+  "item-martian-saucer-victory-bag": {
+    "file": "game/item-martian-saucer-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-mask-veil": {
+    "file": "game/item-mask-veil.png",
+    "size": [
+      42,
+      36
+    ]
+  },
+  "item-mechdusa-medal": {
+    "file": "game/item-mechdusa-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 18
+    },
+    "glow": "game/item-mechdusa-medal-glow.png"
+  },
+  "item-mechdusa-trophy": {
+    "file": "game/item-mechdusa-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-mechdusa-victory-bag": {
+    "file": "game/item-mechdusa-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-miko-duster": {
+    "file": "game/item-miko-duster.png",
+    "size": [
+      60,
+      1440
+    ],
+    "frame": [
+      0,
+      0,
+      60,
+      60
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 4
+    }
+  },
+  "item-miko-hairpin": {
+    "file": "game/item-miko-hairpin.png",
+    "size": [
+      32,
+      816
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      34
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-miko-heart": {
+    "file": "game/item-miko-heart.png",
+    "size": [
+      64,
+      1536
+    ],
+    "frame": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-mist-general-medal": {
+    "file": "game/item-mist-general-medal.png",
+    "size": [
+      32,
+      38
+    ]
+  },
+  "item-mist-general-trophy": {
+    "file": "game/item-mist-general-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-mist-general-victory-bag": {
+    "file": "game/item-mist-general-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-moon-bloom": {
+    "file": "game/item-moon-bloom.png",
+    "size": [
+      64,
+      768
+    ],
+    "frame": [
+      0,
+      0,
+      64,
+      64
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-moon-lord-medal": {
+    "file": "game/item-moon-lord-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 9
+    },
+    "glow": "game/item-moon-lord-medal-glow.png"
+  },
+  "item-moonwatch-lantern": {
+    "file": "game/item-moonwatch-lantern.png",
+    "size": [
+      48,
+      48
+    ]
+  },
+  "item-mourning-wood-medal": {
+    "file": "game/item-mourning-wood-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 24
+    },
+    "glow": "game/item-mourning-wood-medal-glow.png"
+  },
+  "item-mourning-wood-victory-bag": {
+    "file": "game/item-mourning-wood-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-mudwall-spurs": {
+    "file": "game/item-mudwall-spurs.png",
+    "size": [
+      52,
+      624
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      52
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-nebula-pillar-medal": {
+    "file": "game/item-nebula-pillar-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 12
+    },
+    "glow": "game/item-nebula-pillar-medal-glow.png"
+  },
+  "item-nebula-pillar-trophy": {
+    "file": "game/item-nebula-pillar-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-nebula-pillar-victory-bag": {
+    "file": "game/item-nebula-pillar-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-nebula-prism": {
+    "file": "game/item-nebula-prism.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-nebula-reservoir": {
+    "file": "game/item-nebula-reservoir.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-nebula-sentry-relic": {
+    "file": "game/item-nebula-sentry-relic.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-nebula-starwell-ring": {
+    "file": "game/item-nebula-starwell-ring.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-night-parade-knot": {
+    "file": "game/item-night-parade-knot.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-nitro-fire": {
+    "file": "game/item-nitro-fire.png",
+    "size": [
+      38,
+      19
+    ]
+  },
+  "item-northern-courage": {
+    "file": "game/item-northern-courage.png",
+    "size": [
+      32,
+      288
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      36
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-null-noise-reactor": {
+    "file": "game/item-null-noise-reactor.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-oath-of-deep-winter": {
+    "file": "game/item-oath-of-deep-winter.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-oculus-starwell-ring": {
+    "file": "game/item-oculus-starwell-ring.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-ogre-medal": {
+    "file": "game/item-ogre-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 15
+    },
+    "glow": "game/item-ogre-medal-glow.png"
+  },
+  "item-ogre-victory-bag": {
+    "file": "game/item-ogre-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-old-wish-cord": {
+    "file": "game/item-old-wish-cord.png",
+    "size": [
+      32,
+      30
+    ]
+  },
+  "item-ominous-crown": {
+    "file": "game/item-ominous-crown.png",
+    "size": [
+      44,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    },
+    "glow": "game/item-ominous-crown-glow.png",
+    "glowPulse": {
+      "base": 0.72,
+      "amplitude": 0.28,
+      "speed": 2.4
+    }
+  },
+  "item-omni-ballistic-core": {
+    "file": "game/item-omni-ballistic-core.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-omnivore-core": {
+    "file": "game/item-omnivore-core.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-opus-zero": {
+    "file": "game/item-opus-zero.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-otherphase-fragment": {
+    "file": "game/item-otherphase-fragment.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-overreach-protocol": {
+    "file": "game/item-overreach-protocol.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-padded-rib-clasp": {
+    "file": "game/item-padded-rib-clasp.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-parade-bell": {
+    "file": "game/item-parade-bell.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-parade-chief-medal": {
+    "file": "game/item-parade-chief-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 27
+    },
+    "glow": "game/item-parade-chief-medal-glow.png"
+  },
+  "item-parade-chief-trophy": {
+    "file": "game/item-parade-chief-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-parade-chief-victory-bag": {
+    "file": "game/item-parade-chief-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-parade-signal": {
+    "file": "game/item-parade-signal.png",
+    "size": [
+      28,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      28,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-plantera-medal": {
+    "file": "game/item-plantera-medal.png",
+    "size": [
+      32,
+      38
+    ]
+  },
+  "item-prayer-of-the-eight-million": {
+    "file": "game/item-prayer-of-the-eight-million.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-pressure-flamer": {
+    "file": "game/item-pressure-flamer.png",
+    "size": [
+      52,
+      24
+    ]
+  },
+  "item-primordial-evil": {
+    "file": "game/item-primordial-evil.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    },
+    "zh": "始源之恶",
+    "en": "Primordial Evil",
+    "variants": [
+      {
+        "zh": "始源之厄",
+        "en": "Primordial Doom",
+        "file": "game/item-primordial-evil-doom.png",
+        "size": [
+          40,
+          320
+        ],
+        "frame": [
+          0,
+          0,
+          40,
+          40
+        ],
+        "animation": {
+          "frames": 8,
+          "ticksPerFrame": 7
+        }
+      }
+    ]
+  },
+  "item-procession-knot": {
+    "file": "game/item-procession-knot.png",
+    "size": [
+      44,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-pulse-pump": {
+    "file": "game/item-pulse-pump.png",
+    "size": [
+      34,
+      26
+    ]
+  },
+  "item-pumpking-medal": {
+    "file": "game/item-pumpking-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 27
+    },
+    "glow": "game/item-pumpking-medal-glow.png"
+  },
+  "item-pumpking-victory-bag": {
+    "file": "game/item-pumpking-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-queen-bee-medal": {
+    "file": "game/item-queen-bee-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 6
+    },
+    "glow": "game/item-queen-bee-medal-glow.png"
+  },
+  "item-queen-slime-medal": {
+    "file": "game/item-queen-slime-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 18
+    },
+    "glow": "game/item-queen-slime-medal-glow.png"
+  },
+  "item-raging-dragon-king": {
+    "file": "game/item-raging-dragon-king.png",
+    "size": [
+      66,
+      360
+    ],
+    "frame": [
+      0,
+      0,
+      66,
+      30
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-range-target-item": {
+    "file": "game/item-range-target-item.png",
+    "size": [
+      28,
+      28
+    ]
+  },
+  "item-rapid-bones": {
+    "file": "game/item-rapid-bones.png",
+    "size": [
+      42,
+      42
+    ]
+  },
+  "item-remnant-gel": {
+    "file": "game/item-remnant-gel.png",
+    "size": [
+      18,
+      16
+    ]
+  },
+  "item-requiem-of-silence": {
+    "file": "game/item-requiem-of-silence.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-research-archive-chest": {
+    "file": "game/item-research-archive-chest.png",
+    "size": [
+      32,
+      24
+    ]
+  },
+  "item-returning-vow-lantern": {
+    "file": "game/item-returning-vow-lantern.png",
+    "size": [
+      40,
+      44
+    ]
+  },
+  "item-ricochet-cannon-collar": {
+    "file": "game/item-ricochet-cannon-collar.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-ritual-sigil": {
+    "file": "game/item-ritual-sigil.png",
+    "size": [
+      16,
+      16
+    ]
+  },
+  "item-roadworn-hilt": {
+    "file": "game/item-roadworn-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-roadworn-rib-clasp": {
+    "file": "game/item-roadworn-rib-clasp.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-roarer": {
+    "file": "game/item-roarer.png",
+    "size": [
+      44,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 1,
+      "ticks": [
+        12,
+        12,
+        12,
+        12,
+        10,
+        5,
+        5,
+        8
+      ]
+    },
+    "glow": "game/item-roarer-glow.png",
+    "glowPulse": {
+      "base": 0.72,
+      "amplitude": 0.28,
+      "speed": 2.4
+    }
+  },
+  "item-sake-decor": {
+    "file": "game/item-sake-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-sakura-cannonball": {
+    "file": "game/item-sakura-cannonball.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-sakura-fragment": {
+    "file": "game/item-sakura-fragment.png",
+    "size": [
+      24,
+      22
+    ]
+  },
+  "item-santa-mega-tank6767": {
+    "file": "game/item-santa-mega-tank6767.png",
+    "size": [
+      42,
+      32
+    ]
+  },
+  "item-santa-nk1-medal": {
+    "file": "game/item-santa-nk1-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 33
+    },
+    "glow": "game/item-santa-nk1-medal-glow.png"
+  },
+  "item-santa-nk1-victory-bag": {
+    "file": "game/item-santa-nk1-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-scattered-soul": {
+    "file": "game/item-scattered-soul.png",
+    "size": [
+      26,
+      30
+    ]
+  },
+  "item-scrap-circuit": {
+    "file": "game/item-scrap-circuit.png",
+    "size": [
+      24,
+      12
+    ]
+  },
+  "item-screech-cannon": {
+    "file": "game/item-screech-cannon.png",
+    "size": [
+      256,
+      128
+    ]
+  },
+  "item-sealed-mist-charm": {
+    "file": "game/item-sealed-mist-charm.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-second-self": {
+    "file": "game/item-second-self.png",
+    "size": [
+      28,
+      224
+    ],
+    "frame": [
+      0,
+      0,
+      28,
+      28
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-segment-plating": {
+    "file": "game/item-segment-plating.png",
+    "size": [
+      22,
+      26
+    ]
+  },
+  "item-self": {
+    "file": "game/item-self.png",
+    "size": [
+      28,
+      224
+    ],
+    "frame": [
+      0,
+      0,
+      28,
+      28
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-sentry-tripod": {
+    "file": "game/item-sentry-tripod.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-shape-of-voices-medal": {
+    "file": "game/item-shape-of-voices-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 0
+    },
+    "glow": "game/item-shape-of-voices-medal-glow.png"
+  },
+  "item-shape-of-voices-trophy": {
+    "file": "game/item-shape-of-voices-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-shimenawa-decor": {
+    "file": "game/item-shimenawa-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-shrine-art-wall-item": {
+    "file": "game/item-shrine-art-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-bamboo-large": {
+    "file": "game/item-shrine-bamboo-large.png",
+    "size": [
+      14,
+      32
+    ]
+  },
+  "item-shrine-bamboo-medium": {
+    "file": "game/item-shrine-bamboo-medium.png",
+    "size": [
+      15,
+      32
+    ]
+  },
+  "item-shrine-bamboo-small": {
+    "file": "game/item-shrine-bamboo-small.png",
+    "size": [
+      19,
+      32
+    ]
+  },
+  "item-shrine-bell": {
+    "file": "game/item-shrine-bell.png",
+    "size": [
+      24,
+      30
+    ]
+  },
+  "item-shrine-folding-fan": {
+    "file": "game/item-shrine-folding-fan.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "shrine-return": {
+    "file": "game/shrine-return.png",
+    "size": [
+      30,
+      20
+    ]
+  },
+  "item-shrine-gold-item": {
+    "file": "game/item-shrine-gold-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-lantern": {
+    "file": "game/item-shrine-lantern.png",
+    "size": [
+      48,
+      96
+    ]
+  },
+  "item-shrine-lantern-item": {
+    "file": "game/item-shrine-lantern-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-lattice-wall-item": {
+    "file": "game/item-shrine-lattice-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-living-wood-item": {
+    "file": "game/item-shrine-living-wood-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-moss-wall-item": {
+    "file": "game/item-shrine-moss-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-offertory-box-item": {
+    "file": "game/item-shrine-offertory-box-item.png",
+    "size": [
+      48,
+      32
+    ]
+  },
+  "item-shrine-petal-item": {
+    "file": "game/item-shrine-petal-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-plaster-wall-item": {
+    "file": "game/item-shrine-plaster-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-roof-item": {
+    "file": "game/item-shrine-roof-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-rune-item": {
+    "file": "game/item-shrine-rune-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-sanctuary-wall-item": {
+    "file": "game/item-shrine-sanctuary-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-stone-item": {
+    "file": "game/item-shrine-stone-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-stone-wall-item": {
+    "file": "game/item-shrine-stone-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-wood-item": {
+    "file": "game/item-shrine-wood-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-shrine-wood-wall-item": {
+    "file": "game/item-shrine-wood-wall-item.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-sigil-of-four-symbols": {
+    "file": "game/item-sigil-of-four-symbols.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-sigil-of-spirits": {
+    "file": "game/item-sigil-of-spirits.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-sigil-of-stars": {
+    "file": "game/item-sigil-of-stars.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-sigil-of-war": {
+    "file": "game/item-sigil-of-war.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-silencer": {
+    "file": "game/item-silencer.png",
+    "size": [
+      40,
+      552
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      46
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-skeletron-medal": {
+    "file": "game/item-skeletron-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 9
+    },
+    "glow": "game/item-skeletron-medal-glow.png"
+  },
+  "item-skeletron-prime-medal": {
+    "file": "game/item-skeletron-prime-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 27
+    },
+    "glow": "game/item-skeletron-prime-medal-glow.png"
+  },
+  "item-skybound-feather": {
+    "file": "game/item-skybound-feather.png",
+    "size": [
+      44,
+      44
+    ]
+  },
+  "item-solar-aegis": {
+    "file": "game/item-solar-aegis.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-solar-edgeguard": {
+    "file": "game/item-solar-edgeguard.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-solar-pillar-medal": {
+    "file": "game/item-solar-pillar-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 6
+    },
+    "glow": "game/item-solar-pillar-medal-glow.png"
+  },
+  "item-solar-pillar-trophy": {
+    "file": "game/item-solar-pillar-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-solar-pillar-victory-bag": {
+    "file": "game/item-solar-pillar-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-solar-sunsteel": {
+    "file": "game/item-solar-sunsteel.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-soul-ferry-lantern": {
+    "file": "game/item-soul-ferry-lantern.png",
+    "size": [
+      40,
+      44
+    ]
+  },
+  "item-soul-fire-lantern": {
+    "file": "game/item-soul-fire-lantern.png",
+    "size": [
+      16,
+      32
+    ]
+  },
+  "item-soul-glow-jar": {
+    "file": "game/item-soul-glow-jar.png",
+    "size": [
+      16,
+      32
+    ]
+  },
+  "item-soul-guide-lantern": {
+    "file": "game/item-soul-guide-lantern.png",
+    "size": [
+      30,
+      42
+    ]
+  },
+  "soulflame-sachet": {
+    "file": "game/soulflame-sachet.png",
+    "size": [
+      30,
+      34
+    ]
+  },
+  "item-spectral-petal": {
+    "file": "game/item-spectral-petal.png",
+    "size": [
+      28,
+      28
+    ]
+  },
+  "item-spirit-lash-clasp": {
+    "file": "game/item-spirit-lash-clasp.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-spiritseed-communicator": {
+    "file": "game/item-spiritseed-communicator.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-stardust-concord": {
+    "file": "game/item-stardust-concord.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-stardust-lash-clasp": {
+    "file": "game/item-stardust-lash-clasp.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-stardust-nucleus": {
+    "file": "game/item-stardust-nucleus.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-stardust-pillar-medal": {
+    "file": "game/item-stardust-pillar-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 15
+    },
+    "glow": "game/item-stardust-pillar-medal-glow.png"
+  },
+  "item-stardust-pillar-trophy": {
+    "file": "game/item-stardust-pillar-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-stardust-pillar-victory-bag": {
+    "file": "game/item-stardust-pillar-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-stardust-sentry-relic": {
+    "file": "game/item-stardust-sentry-relic.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-stariron-badge": {
+    "file": "game/item-stariron-badge.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-starwell-ring": {
+    "file": "game/item-starwell-ring.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-starwoven-brood": {
+    "file": "game/item-starwoven-brood.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-stone-lantern-decor": {
+    "file": "game/item-stone-lantern-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-sudden-dirt-burst": {
+    "file": "game/item-sudden-dirt-burst.png",
+    "size": [
+      56,
+      32
+    ]
+  },
+  "item-summer-eulogy-summon": {
+    "file": "game/item-summer-eulogy-summon.png",
+    "size": [
+      48,
+      448
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      56
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-summer-medal": {
+    "file": "game/item-summer-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 3
+    },
+    "glow": "game/item-summer-medal-glow.png"
+  },
+  "item-summer-memorial-petal": {
+    "file": "game/item-summer-memorial-petal.png",
+    "size": [
+      12,
+      16
+    ]
+  },
+  "item-summer-petal-brooch": {
+    "file": "game/item-summer-petal-brooch.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-summer-treasure-bag": {
+    "file": "game/item-summer-treasure-bag.png",
+    "size": [
+      34,
+      36
+    ]
+  },
+  "item-summer-trophy": {
+    "file": "game/item-summer-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-sun-moon-dial": {
+    "file": "game/item-sun-moon-dial.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-sunscored-hilt": {
+    "file": "game/item-sunscored-hilt.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-surge-ammo-box": {
+    "file": "game/item-surge-ammo-box.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 4
+    }
+  },
+  "item-surge-arrow": {
+    "file": "game/item-surge-arrow.png",
+    "size": [
+      14,
+      32
+    ],
+    "surge": {
+      "motion": "Coil",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-bewitching-table": {
+    "file": "game/item-surge-bewitching-table.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 10
+    }
+  },
+  "item-surge-bottle": {
+    "file": "game/item-surge-bottle.png",
+    "size": [
+      20,
+      26
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-surge-bullet": {
+    "file": "game/item-surge-bullet.png",
+    "size": [
+      12,
+      12
+    ],
+    "surge": {
+      "motion": "Feed",
+      "cycle": 48,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-cannonball": {
+    "file": "game/item-surge-cannonball.png",
+    "size": [
+      18,
+      18
+    ],
+    "surge": {
+      "motion": "Core",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-core": {
+    "file": "game/item-surge-core.png",
+    "size": [
+      32,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    },
+    "surge": {
+      "motion": "Core",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-surge-crystal-ball": {
+    "file": "game/item-surge-crystal-ball.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 8
+    }
+  },
+  "item-surge-feast": {
+    "file": "game/item-surge-feast.png",
+    "size": [
+      34,
+      22
+    ],
+    "surge": {
+      "motion": "Feast",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.25
+    }
+  },
+  "item-surge-gel": {
+    "file": "game/item-surge-gel.png",
+    "size": [
+      16,
+      14
+    ],
+    "surge": {
+      "motion": "Gel",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-generator-item": {
+    "file": "game/item-surge-generator-item.png",
+    "size": [
+      48,
+      32
+    ],
+    "surge": {
+      "motion": "Wheel",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-surge-healing-potion": {
+    "file": "game/item-surge-healing-potion.png",
+    "size": [
+      20,
+      28
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-mana-potion": {
+    "file": "game/item-surge-mana-potion.png",
+    "size": [
+      20,
+      28
+    ],
+    "surge": {
+      "motion": "Bottle",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-particle": {
+    "file": "game/item-surge-particle.png",
+    "size": [
+      22,
+      22
+    ],
+    "surge": {
+      "motion": "Core",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-surge-remnant-gel": {
+    "file": "game/item-surge-remnant-gel.png",
+    "size": [
+      18,
+      16
+    ],
+    "surge": {
+      "motion": "Gel",
+      "cycle": 72,
+      "remnant": true,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surge-sakura-cannonball": {
+    "file": "game/item-surge-sakura-cannonball.png",
+    "size": [
+      24,
+      288
+    ],
+    "frame": [
+      0,
+      0,
+      24,
+      24
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    },
+    "surge": {
+      "motion": "Coil",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-surge-sharpening-station": {
+    "file": "game/item-surge-sharpening-station.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 4
+    }
+  },
+  "item-surge-stake": {
+    "file": "game/item-surge-stake.png",
+    "size": [
+      36,
+      14
+    ],
+    "surge": {
+      "motion": "Coil",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0.35
+    }
+  },
+  "item-surging-chimera": {
+    "file": "game/item-surging-chimera.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    },
+    "surge": {
+      "motion": "Core",
+      "cycle": 72,
+      "remnant": false,
+      "endless": false,
+      "lightGreen": 0
+    }
+  },
+  "item-swampdile-acid-log": {
+    "file": "game/item-swampdile-acid-log.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-swampdile-core-sample": {
+    "file": "game/item-swampdile-core-sample.png",
+    "size": [
+      13,
+      13
+    ]
+  },
+  "item-swampdile-medal": {
+    "file": "game/item-swampdile-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 9
+    },
+    "glow": "game/item-swampdile-medal-glow.png"
+  },
+  "item-swampdile-organ-log": {
+    "file": "game/item-swampdile-organ-log.png",
+    "size": [
+      24,
+      24
+    ]
+  },
+  "item-swampdile-revenge": {
+    "file": "game/item-swampdile-revenge.png",
+    "size": [
+      32,
+      768
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-swampdile-sample": {
+    "file": "game/item-swampdile-sample.png",
+    "size": [
+      24,
+      22
+    ]
+  },
+  "item-swampdile-tear": {
+    "file": "game/item-swampdile-tear.png",
+    "size": [
+      22,
+      312
+    ],
+    "frame": [
+      0,
+      0,
+      22,
+      26
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-swampdile-treasure-bag": {
+    "file": "game/item-swampdile-treasure-bag.png",
+    "size": [
+      32,
+      272
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      34
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-swampdile-trophy": {
+    "file": "game/item-swampdile-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-taiko-decor": {
+    "file": "game/item-taiko-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-tar-digger-medal": {
+    "file": "game/item-tar-digger-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 15
+    },
+    "glow": "game/item-tar-digger-medal-glow.png"
+  },
+  "item-tar-digger-trophy": {
+    "file": "game/item-tar-digger-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-telomamu-spine": {
+    "file": "game/item-telomamu-spine.png",
+    "size": [
+      48,
+      768
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-temple-cannon-collar": {
+    "file": "game/item-temple-cannon-collar.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-the-final-chimera": {
+    "file": "game/item-the-final-chimera.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-thundering-engine": {
+    "file": "game/item-thundering-engine.png",
+    "size": [
+      42,
+      528
+    ],
+    "frame": [
+      0,
+      0,
+      42,
+      44
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-tiandan-guardian": {
+    "file": "game/item-tiandan-guardian.png",
+    "size": [
+      44,
+      352
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      44
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-tiandan-medal": {
+    "file": "game/item-tiandan-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 12
+    },
+    "glow": "game/item-tiandan-medal-glow.png"
+  },
+  "item-tiandan-treasure-bag": {
+    "file": "game/item-tiandan-treasure-bag.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-tiandan-trophy": {
+    "file": "game/item-tiandan-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-tide-cannon-collar": {
+    "file": "game/item-tide-cannon-collar.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-token-of-grief": {
+    "file": "game/item-token-of-grief.png",
+    "size": [
+      44,
+      288
+    ],
+    "frame": [
+      0,
+      0,
+      44,
+      36
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    },
+    "glow": "game/item-token-of-grief-glow.png"
+  },
+  "item-tormented": {
+    "file": "game/item-tormented.png",
+    "size": [
+      34,
+      272
+    ],
+    "frame": [
+      0,
+      0,
+      34,
+      34
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-trifold-ballistic-hinge": {
+    "file": "game/item-trifold-ballistic-hinge.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-trinity-protocol": {
+    "file": "game/item-trinity-protocol.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-triune-spellarm": {
+    "file": "game/item-triune-spellarm.png",
+    "size": [
+      44,
+      44
+    ]
+  },
+  "item-turret-barrel-part": {
+    "file": "game/item-turret-barrel-part.png",
+    "size": [
+      30,
+      22
+    ]
+  },
+  "item-twin-blade-rack": {
+    "file": "game/item-twin-blade-rack.png",
+    "size": [
+      34,
+      20
+    ]
+  },
+  "item-twin-control-terminal": {
+    "file": "game/item-twin-control-terminal.png",
+    "size": [
+      32,
+      512
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 7.5
+    }
+  },
+  "item-twin-lens-bench": {
+    "file": "game/item-twin-lens-bench.png",
+    "size": [
+      34,
+      18
+    ]
+  },
+  "item-twin-lens-gimbal": {
+    "file": "game/item-twin-lens-gimbal.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-twin-lens-medal": {
+    "file": "game/item-twin-lens-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 18
+    },
+    "glow": "game/item-twin-lens-medal-glow.png"
+  },
+  "item-twin-lens-rangefinder": {
+    "file": "game/item-twin-lens-rangefinder.png",
+    "size": [
+      40,
+      14
+    ]
+  },
+  "item-twin-lens-synchronizer": {
+    "file": "game/item-twin-lens-synchronizer.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-twin-lens-trophy": {
+    "file": "game/item-twin-lens-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-twin-lens-victory-bag": {
+    "file": "game/item-twin-lens-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-twin-ward-mask": {
+    "file": "game/item-twin-ward-mask.png",
+    "size": [
+      40,
+      42
+    ]
+  },
+  "item-undead-drill-book": {
+    "file": "game/item-undead-drill-book.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-universal-lure-emitter": {
+    "file": "game/item-universal-lure-emitter.png",
+    "size": [
+      32,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    },
+    "zh": "第18号生命体 · 桃乐丝之目",
+    "en": "Lifeform #18 · Dorothy's Eyes",
+    "lamp": {
+      "x": 13.5,
+      "y": 18,
+      "rgb": [
+        252,
+        134,
+        123
+      ],
+      "base": 0.65,
+      "amplitude": 0.35,
+      "speed": 5
+    },
+    "variants": [
+      {
+        "file": "game/item-universal-lure-emitter.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 5
+        },
+        "zh": "第91号生命体 · 桃乐丝的守护者",
+        "en": "Lifeform #91 · Dorothy's Guardian",
+        "lamp": {
+          "x": 16.5,
+          "y": 18,
+          "rgb": [
+            107,
+            230,
+            255
+          ],
+          "base": 0.65,
+          "amplitude": 0.35,
+          "speed": 5
+        }
+      },
+      {
+        "file": "game/item-universal-lure-emitter.png",
+        "size": [
+          32,
+          384
+        ],
+        "frame": [
+          0,
+          0,
+          32,
+          32
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 5
+        },
+        "zh": "第99号造物 · 桃乐丝的机械武器库",
+        "en": "Creation #99 · Dorothy's Mechanical Arsenal",
+        "lamp": {
+          "x": 19.5,
+          "y": 18,
+          "rgb": [
+            255,
+            168,
+            76
+          ],
+          "base": 0.65,
+          "amplitude": 0.35,
+          "speed": 5
+        }
+      }
+    ]
+  },
+  "item-unreturning-silk": {
+    "file": "game/item-unreturning-silk.png",
+    "size": [
+      34,
+      30
+    ]
+  },
+  "item-vanilla-twins-medal": {
+    "file": "game/item-vanilla-twins-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 21
+    },
+    "glow": "game/item-vanilla-twins-medal-glow.png"
+  },
+  "item-voice-envoy-summon": {
+    "file": "game/item-voice-envoy-summon.png",
+    "size": [
+      42,
+      640
+    ],
+    "frame": [
+      0,
+      0,
+      42,
+      40
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 6
+    },
+    "glow": "game/item-voice-envoy-summon-glow.png"
+  },
+  "item-voice-treasure-bag": {
+    "file": "game/item-voice-treasure-bag.png",
+    "size": [
+      34,
+      34
+    ],
+    "glow": "game/item-voice-treasure-bag-glow.png",
+    "glowPulse": {
+      "base": 0.7,
+      "amplitude": 0.3,
+      "speed": 2.4
+    }
+  },
+  "item-vortex-ballistics-terminal": {
+    "file": "game/item-vortex-ballistics-terminal.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-vortex-flame-regulator": {
+    "file": "game/item-vortex-flame-regulator.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-vortex-flux-core": {
+    "file": "game/item-vortex-flux-core.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-vortex-inductor": {
+    "file": "game/item-vortex-inductor.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-vortex-pillar-medal": {
+    "file": "game/item-vortex-pillar-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 9
+    },
+    "glow": "game/item-vortex-pillar-medal-glow.png"
+  },
+  "item-vortex-pillar-trophy": {
+    "file": "game/item-vortex-pillar-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-vortex-pillar-victory-bag": {
+    "file": "game/item-vortex-pillar-victory-bag.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-votive-bell": {
+    "file": "game/item-votive-bell.png",
+    "size": [
+      32,
+      304
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      38
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-votive-silk": {
+    "file": "game/item-votive-silk.png",
+    "size": [
+      40,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-wailer": {
+    "file": "game/item-wailer.png",
+    "size": [
+      32,
+      256
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      32
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-wall-of-flesh-medal": {
+    "file": "game/item-wall-of-flesh-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 15
+    },
+    "glow": "game/item-wall-of-flesh-medal-glow.png"
+  },
+  "item-watchful-tripod": {
+    "file": "game/item-watchful-tripod.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-water-pavilion-decor": {
+    "file": "game/item-water-pavilion-decor.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-wayward-starlock": {
+    "file": "game/item-wayward-starlock.png",
+    "size": [
+      54,
+      32
+    ]
+  },
+  "item-windseeker-staff": {
+    "file": "game/item-windseeker-staff.png",
+    "size": [
+      40,
+      320
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      40
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-wish-plaque": {
+    "file": "game/item-wish-plaque.png",
+    "size": [
+      36,
+      36
+    ]
+  },
+  "item-wishbell-cord": {
+    "file": "game/item-wishbell-cord.png",
+    "size": [
+      32,
+      272
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      34
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-wisp-bottle": {
+    "file": "game/item-wisp-bottle.png",
+    "size": [
+      26,
+      36
+    ]
+  },
+  "item-wolf-head-maul": {
+    "file": "game/item-wolf-head-maul.png",
+    "size": [
+      80,
+      104
+    ]
+  },
+  "item-world-eaters-iris": {
+    "file": "game/item-world-eaters-iris.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-xi-craxis-electric-module": {
+    "file": "game/item-xi-craxis-electric-module.png",
+    "size": [
+      38,
+      28
+    ]
+  },
+  "item-xi-craxis-immortal-skeleton": {
+    "file": "game/item-xi-craxis-immortal-skeleton.png",
+    "size": [
+      42,
+      42
+    ]
+  },
+  "item-xi-craxis-masterwork": {
+    "file": "game/item-xi-craxis-masterwork.png",
+    "size": [
+      64,
+      128
+    ]
+  },
+  "item-xi-craxis-old-god-eye": {
+    "file": "game/item-xi-craxis-old-god-eye.png",
+    "size": [
+      42,
+      42
+    ]
+  },
+  "mysterious-watcher": {
+    "file": "game/mysterious-watcher.png",
+    "size": [
+      32,
+      32
+    ]
+  },
+  "item-watcher-beacon": {
+    "file": "game/item-watcher-beacon.png",
+    "size": [
+      24,
+      288
+    ],
+    "frame": [
+      0,
+      0,
+      24,
+      24
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 6
+    }
+  },
+  "item-watcher-treasure-bag": {
+    "file": "game/item-watcher-treasure-bag.png",
+    "size": [
+      36,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-rainbow-cat-mini": {
+    "file": "game/item-rainbow-cat-mini.png",
+    "size": [
+      34,
+      34
+    ]
+  },
+  "item-camera-d": {
+    "file": "game/item-camera-d.png",
+    "size": [
+      36,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      32
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-unruly-cowlick": {
+    "file": "game/item-unruly-cowlick.png",
+    "size": [
+      26,
+      26
+    ]
+  },
+  "item-watcher-medal": {
+    "file": "game/item-watcher-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 33
+    },
+    "glow": "game/item-watcher-medal-glow.png"
+  },
+  "item-watcher-trophy": {
+    "file": "game/item-watcher-trophy.png",
+    "size": [
+      32,
+      552
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      46
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 15
+    }
+  },
+  "enemy-grafted-hound": {
+    "file": "game/enemy-grafted-hound.png",
+    "size": [
+      96,
+      5376
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-acid-float": {
+    "file": "game/enemy-acid-float.png",
+    "size": [
+      96,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-vat-escapee": {
+    "file": "game/enemy-vat-escapee.png",
+    "size": [
+      96,
+      3840
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-spore-stitch": {
+    "file": "game/enemy-spore-stitch.png",
+    "size": [
+      96,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-bunker-scavenger": {
+    "file": "game/enemy-bunker-scavenger.png",
+    "size": [
+      96,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-bunker-wall-turret": {
+    "file": "game/enemy-bunker-wall-turret.png",
+    "size": [
+      96,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      96,
+      96
+    ]
+  },
+  "enemy-tiandan-prayer": {
+    "file": "game/enemy-tiandan-prayer.png",
+    "size": [
+      400,
+      114
+    ],
+    "frame": [
+      0,
+      0,
+      100,
+      114
+    ]
+  },
+  "enemy-tiandan-offering": {
+    "file": "game/enemy-tiandan-offering.png",
+    "size": [
+      400,
+      114
+    ],
+    "frame": [
+      0,
+      0,
+      100,
+      114
+    ]
+  },
+  "enemy-tiandan-singer": {
+    "file": "game/enemy-tiandan-singer.png",
+    "size": [
+      400,
+      114
+    ],
+    "frame": [
+      0,
+      0,
+      100,
+      114
+    ]
+  },
+  "enemy-tiandan-spokesperson": {
+    "file": "game/enemy-tiandan-spokesperson.png",
+    "size": [
+      400,
+      114
+    ],
+    "frame": [
+      0,
+      0,
+      100,
+      114
+    ]
+  },
+  "item-vasse-primordial-tide": {
+    "file": "game/item-vasse-primordial-tide.png",
+    "size": [
+      70,
+      360
+    ],
+    "frame": [
+      0,
+      0,
+      70,
+      30
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-quest-fish-filter": {
+    "file": "game/item-quest-fish-filter.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "dorothy": {
+    "file": "game/npc-dorothy.png",
+    "size": [
+      40,
+      1400
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      56
+    ]
+  },
+  "artisan": {
+    "file": "game/npc-artisan.png",
+    "size": [
+      40,
+      1400
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      56
+    ]
+  },
+  "dragon-princess": {
+    "file": "game/npc-dragon-princess.png",
+    "size": [
+      40,
+      1400
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      56
+    ]
+  },
+  "bellkeeper": {
+    "file": "game/npc-bellkeeper.png",
+    "size": [
+      40,
+      1400
+    ],
+    "frame": [
+      0,
+      0,
+      40,
+      56
+    ]
+  },
+  "dungeon-dragon": {
+    "file": "game/boss-dungeon-dragon.png",
+    "size": [
+      289,
+      124
+    ]
+  },
+  "mistbound-moon-lord": {
+    "file": "game/boss-mistbound-moon-lord.png",
+    "size": [
+      481,
+      322
+    ]
+  },
+  "item-dorothy-amplifier": {
+    "file": "game/item-dorothy-amplifier.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-mistwhale-treasure-bag": {
+    "file": "game/item-mistwhale-treasure-bag.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-purge-carrier-treasure-bag": {
+    "file": "game/item-purge-carrier-treasure-bag.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-mist-eaten-carrier-treasure-bag": {
+    "file": "game/item-mist-eaten-carrier-treasure-bag.png",
+    "size": [
+      48,
+      576
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 7
+    }
+  },
+  "item-miko-shinpu": {
+    "file": "game/item-miko-shinpu.png",
+    "size": [
+      32,
+      816
+    ],
+    "frame": [
+      0,
+      0,
+      32,
+      34
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-black-mist-curse": {
+    "file": "game/item-black-mist-curse.png",
+    "size": [
+      48,
+      384
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      48
+    ],
+    "animation": {
+      "frames": 8,
+      "ticksPerFrame": 8
+    }
+  },
+  "item-carrier-recognition-terminal": {
+    "file": "game/item-carrier-recognition-terminal.png",
+    "size": [
+      33,
+      408
+    ],
+    "frame": [
+      0,
+      0,
+      33,
+      34
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-zhongmo-skyfall-salute": {
+    "file": "game/item-zhongmo-skyfall-salute.png",
+    "size": [
+      56,
+      1248
+    ],
+    "frame": [
+      0,
+      0,
+      56,
+      104
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-queen-star": {
+    "file": "game/item-queen-star.png",
+    "size": [
+      52,
+      832
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      52
+    ],
+    "animation": {
+      "frames": 16,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-sample18-optic-key": {
+    "file": "game/item-sample18-optic-key.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-guardian91-track-coupler": {
+    "file": "game/item-guardian91-track-coupler.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-arsenal99-ignition-core": {
+    "file": "game/item-arsenal99-ignition-core.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-cold-furnace-bell": {
+    "file": "game/item-cold-furnace-bell.png",
+    "size": [
+      36,
+      432
+    ],
+    "frame": [
+      0,
+      0,
+      36,
+      36
+    ],
+    "animation": {
+      "frames": 12,
+      "ticksPerFrame": 5
+    }
+  },
+  "item-tidemoon-core": {
+    "file": "game/item-tidemoon-core.png",
+    "size": [
+      20,
+      18
+    ]
+  },
+  "item-hallowed-flame-regulator": {
+    "file": "game/item-hallowed-flame-regulator.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-martian-flame-regulator": {
+    "file": "game/item-martian-flame-regulator.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-soul-charge": {
+    "file": "game/item-soul-charge.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-headhunter-sight": {
+    "file": "game/item-headhunter-sight.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-eclipse-badge": {
+    "file": "game/item-eclipse-badge.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-shadow-edgeguard": {
+    "file": "game/item-shadow-edgeguard.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-verdant-edgeguard": {
+    "file": "game/item-verdant-edgeguard.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-hallowed-lash-clasp": {
+    "file": "game/item-hallowed-lash-clasp.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-spooky-lash-clasp": {
+    "file": "game/item-spooky-lash-clasp.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-sight-starwell-ring": {
+    "file": "game/item-sight-starwell-ring.png",
+    "size": [
+      30,
+      30
+    ]
+  },
+  "item-beetle-starwell-ring": {
+    "file": "game/item-beetle-starwell-ring.png",
+    "size": [
+      30,
+      30
+    ]
+  }
+}

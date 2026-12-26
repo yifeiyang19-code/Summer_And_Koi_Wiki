@@ -1,0 +1,1273 @@
+{
+  "src": {
+    "SealedMistCharm": [
+      [
+        "FogMother",
+        "雾之母",
+        "Fog Mother",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "fog-mother"
+      ]
+    ],
+    "NightParadeKnot": [
+      [
+        "ParadeChief",
+        "百鬼之首",
+        "Parade Chief",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "parade-chief"
+      ]
+    ],
+    "DirectorInsignia": [
+      [
+        "ContainmentDirector",
+        "收容主管",
+        "Containment Director",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "containment-director"
+      ]
+    ],
+    "EnmusubiCharm": [
+      [
+        "ShrineChest",
+        "幻乐神社",
+        "Shrine",
+        "奉纳箱内，1 件",
+        "Inside the offering box, 1",
+        "shrine"
+      ]
+    ],
+    "BlackMistCurse": [
+      [
+        "StarterGiftPack",
+        "开局大礼包",
+        "Starter Gift Pack",
+        "打开后必得",
+        "Always inside",
+        "item"
+      ]
+    ],
+    "ParadeBell": [
+      [
+        "ParadeChief",
+        "百鬼之首",
+        "Parade Chief",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "parade-chief"
+      ]
+    ],
+    "Roarer": [
+      [
+        "V",
+        "声之形",
+        "Shape of Voices",
+        "普通难度直接获得，100%",
+        "Given directly in Classic, 100%",
+        "shape-of-voices"
+      ]
+    ],
+    "Wailer": [
+      [
+        "V",
+        "声之形",
+        "Shape of Voices",
+        "普通难度直接获得，100%",
+        "Given directly in Classic, 100%",
+        "shape-of-voices"
+      ]
+    ],
+    "OminousCrown": [
+      [
+        "V",
+        "声之形",
+        "Shape of Voices",
+        "普通难度直接获得，100%",
+        "Given directly in Classic, 100%",
+        "shape-of-voices"
+      ]
+    ],
+    "GelOfTrueSight": [
+      [
+        "A",
+        "余孽聚合体",
+        "Amalgamation",
+        "普通难度直接获得，100%",
+        "Given directly in Classic, 100%",
+        "amalgamation"
+      ]
+    ],
+    "VoiceTreasureBag": [
+      [
+        "shape-of-voices",
+        "声之形",
+        "Shape of Voices",
+        "专家或大师难度击败后，每名参战玩家获得一个",
+        "One for each participating player in Expert or Master",
+        "shape-of-voices"
+      ]
+    ],
+    "AmalgamTreasureBag": [
+      [
+        "amalgamation",
+        "余孽聚合体",
+        "Amalgamation",
+        "专家或大师难度击败后，每名参战玩家获得一个",
+        "One for each participating player in Expert or Master",
+        "amalgamation"
+      ]
+    ],
+    "FogMotherVictoryBag": [
+      [
+        "fog-mother",
+        "雾之母",
+        "Mother of Fog",
+        "专家难度掉落，100%",
+        "Expert drop, 100%",
+        "fog-mother"
+      ]
+    ],
+    "FogMotherTrophy": [
+      [
+        "fog-mother",
+        "雾之母",
+        "Mother of Fog",
+        "大师难度击败后掉落，100%",
+        "Master drop, 100%",
+        "fog-mother"
+      ]
+    ],
+    "FogthreadSickle": [
+      [
+        "fog-mother",
+        "雾之母",
+        "Mother of Fog",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "fog-mother"
+      ]
+    ],
+    "ContainmentDirectorVictoryBag": [
+      [
+        "containment-director",
+        "收容主管",
+        "Containment Director",
+        "专家难度掉落，100%",
+        "Expert drop, 100%",
+        "containment-director"
+      ]
+    ],
+    "ContainmentDirectorTrophy": [
+      [
+        "containment-director",
+        "收容主管",
+        "Containment Director",
+        "大师难度击败后掉落，100%",
+        "Master drop, 100%",
+        "containment-director"
+      ]
+    ],
+    "ContainmentScattergun": [
+      [
+        "containment-director",
+        "收容主管",
+        "Containment Director",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "containment-director"
+      ]
+    ],
+    "ParadeChiefVictoryBag": [
+      [
+        "parade-chief",
+        "百鬼之首",
+        "Chief of the Night Parade",
+        "专家难度掉落，100%",
+        "Expert drop, 100%",
+        "parade-chief"
+      ]
+    ],
+    "ParadeChiefTrophy": [
+      [
+        "parade-chief",
+        "百鬼之首",
+        "Chief of the Night Parade",
+        "大师难度击败后掉落，100%",
+        "Master drop, 100%",
+        "parade-chief"
+      ]
+    ],
+    "FoxfireBell": [
+      [
+        "parade-chief",
+        "百鬼之首",
+        "Chief of the Night Parade",
+        "击败后掉落，100%",
+        "Dropped on defeat, 100%",
+        "parade-chief"
+      ]
+    ],
+    "ShapeOfVoicesTrophy": [
+      [
+        "shape-of-voices",
+        "声之形",
+        "Shape of Voices",
+        "大师难度击败后掉落，100%",
+        "Master drop, 100%",
+        "shape-of-voices"
+      ]
+    ],
+    "AmalgamTrophy": [
+      [
+        "amalgamation",
+        "余孽聚合体",
+        "Amalgamation",
+        "大师难度击败后掉落，100%",
+        "Master drop, 100%",
+        "amalgamation"
+      ]
+    ],
+    "BlackMistEssence": [
+      [
+        "shape-of-voices",
+        "声之形",
+        "Shape of Voices",
+        "普通难度直接获得，24–36 个",
+        "Given directly in Classic, 24–36",
+        "shape-of-voices"
+      ]
+    ],
+    "EchoStalactite": [
+      [
+        "shape-of-voices",
+        "声之形",
+        "Shape of Voices",
+        "普通难度直接获得，6–8 个",
+        "Given directly in Classic, 6–8",
+        "shape-of-voices"
+      ]
+    ],
+    "StarterGiftPack": [
+      [
+        "new",
+        "新角色",
+        "New character",
+        "创建角色时自带",
+        "Every new character starts with one",
+        null
+      ]
+    ],
+    "LabAccessKey": [
+      [
+        "lab",
+        "融合实验室",
+        "Fusion Laboratory",
+        "准备间的宝箱内",
+        "In the preparation room chest",
+        null
+      ]
+    ],
+    "AcidBucket": [
+      [
+        "LabPumpItem",
+        "实验室酸液泵",
+        "Laboratory Acid Pump",
+        "用空桶装取酸液",
+        "Fill Empty Buckets with acid",
+        "item"
+      ]
+    ],
+    "SurgeParticle": [
+      [
+        "SurgeGeneratorItem",
+        "狂涌能量生成序列",
+        "Surge Energy Generation Sequence",
+        "自动产生，右键领取",
+        "Produced over time; right-click to collect",
+        "item"
+      ]
+    ],
+    "FogRelay": [
+      [
+        "bunker",
+        "末日地堡",
+        "Doomsday bunker",
+        "军械库的宝箱内",
+        "In the armory chest",
+        null
+      ]
+    ],
+    "KaguraBell": [
+      [
+        "ShrineChest",
+        "幻乐神社",
+        "Shrine",
+        "奉纳箱内，1 件",
+        "Inside the offering box, 1",
+        "shrine"
+      ]
+    ],
+    "BreachSample": [
+      [
+        "containment",
+        "收容失效",
+        "Containment Breach",
+        "事件中的外泄样本掉落，66.7%，1–2 个",
+        "Dropped by escaped specimens during the event, 66.7%, 1–2",
+        "containment"
+      ]
+    ],
+    "EvolvedTelomamuSpine": [
+      [
+        "TelomamuSpine",
+        "忒洛玛穆之脊",
+        "Spine of Teloma'mu",
+        "用满蓄力攻击击杀桃乐丝后进化",
+        "Evolves after killing Dorothy with a fully charged attack",
+        "item"
+      ]
+    ],
+    "TwinBladeRack": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "宝箱内或挖取陈设",
+        "In the chest or mined from the room",
+        "archives"
+      ]
+    ],
+    "PulsePump": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "宝箱内或挖取陈设",
+        "In the chest or mined from the room",
+        "archives"
+      ]
+    ],
+    "TwinLensRangefinder": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "研究所的宝箱内",
+        "In the research site chest",
+        "archives"
+      ]
+    ],
+    "TwinLensBench": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArtisanArchiveChest": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ResearchArchiveChest": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "FusionArchiveChest": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusArtisanItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusResearchItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusFusionItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusEdgeWorkshopItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusSpringWorkshopItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusQuenchWorkshopItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusBellWorkshopItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusOpticsLabItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusRelayLabItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusTrackingLabItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusContainmentLabItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "ArchiveApparatusFieldLabItem": [
+      [
+        "archives",
+        "地下遗迹",
+        "Underground archives",
+        "遗迹中的固定陈设，挖取获得",
+        "Found as furniture in the ruins",
+        "archives"
+      ]
+    ],
+    "TidemoonCore": [
+      [
+        "dragon-princess",
+        "巨龙公主",
+        "Dragon Princess",
+        "在「力量共鸣」中拼装三把武器",
+        "Assemble three weapons in Power Resonance",
+        "dragon-princess"
+      ]
+    ]
+  },
+  "catalog": {
+    "Yorishiro": {
+      "sec": "multi",
+      "sub": "multi-all",
+      "tags": [
+        "melee",
+        "ranged",
+        "magic",
+        "summon"
+      ],
+      "period": 6
+    },
+    "ReedHone": {
+      "sec": "all",
+      "sub": "all-single",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "PineSeal": {
+      "sec": "all",
+      "sub": "all-single",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "SunlitEdge": {
+      "sec": "all",
+      "sub": "all-single",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "ReefKnot": {
+      "sec": "multi",
+      "sub": "multi-count",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "TideShuttle": {
+      "sec": "multi",
+      "sub": "multi-count",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "MilkyWayLoom": {
+      "sec": "multi",
+      "sub": "multi-count",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "DawnMirror": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "DuskRavenPin": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "CicadaCrown": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "LastWatch": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "ReedPipe": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "RainOcarina": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "SquallShell": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "Firewick": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "HeartKiln": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "EmberStar": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "BrassCalipers": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "AmberFang": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "TwinReeds": {
+      "sec": "multi",
+      "sub": "multi-alternate",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "KoiWheel": {
+      "sec": "multi",
+      "sub": "multi-alternate",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "EmberCrossguard": {
+      "sec": "melee",
+      "sub": "melee-close",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "SunlionGuard": {
+      "sec": "melee",
+      "sub": "melee-close",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "HeartwoodKnot": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [
+        "defense"
+      ],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "OrchidHelmKnot": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [
+        "defense"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "FurnaceBellows": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "DawnWarDrum": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "TemperedWedge": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "ObeliskChisel": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "MourningSeal": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "SettingSunSeal": {
+      "sec": "melee",
+      "sub": "melee-general",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "BrassShotPouch": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "ClockworkFeeder": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "GlassSpyglass": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "TempleSextant": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "VolleyMetronome": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "TempestCylinder": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "KiteFletching": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [
+        "move"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "FalconVane": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [
+        "move"
+      ],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "WispFlare": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "FirecrestBeacon": {
+      "sec": "ranged",
+      "sub": "ranged-general",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "StarSpringVial": {
+      "sec": "magic",
+      "sub": "magic-mana",
+      "tags": [
+        "mana"
+      ],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "FireflyEwer": {
+      "sec": "magic",
+      "sub": "magic-mana",
+      "tags": [
+        "mana"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "NebulaDecanter": {
+      "sec": "magic",
+      "sub": "magic-mana",
+      "tags": [
+        "mana"
+      ],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "TwilightBrush": {
+      "sec": "magic",
+      "sub": "magic-target",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "VerdantQuill": {
+      "sec": "magic",
+      "sub": "magic-target",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "ScarabBrush": {
+      "sec": "magic",
+      "sub": "magic-target",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "SplitLeafCodex": {
+      "sec": "magic",
+      "sub": "magic-target",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "BlankSkyCodex": {
+      "sec": "magic",
+      "sub": "magic-target",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "StargrainGlass": {
+      "sec": "magic",
+      "sub": "magic-mana",
+      "tags": [
+        "mana"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "CountertideDial": {
+      "sec": "magic",
+      "sub": "magic-mana",
+      "tags": [
+        "mana"
+      ],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "SoulTether": {
+      "sec": "summon",
+      "sub": "summon-whip",
+      "tags": [
+        "sentry"
+      ],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "CommandSash": {
+      "sec": "summon",
+      "sub": "summon-whip",
+      "tags": [
+        "sentry"
+      ],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "CelestialStandard": {
+      "sec": "summon",
+      "sub": "summon-whip",
+      "tags": [
+        "sentry"
+      ],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "ClayRoost": {
+      "sec": "summon",
+      "sub": "summon-minion",
+      "tags": [
+        "move"
+      ],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "GoldenAviary": {
+      "sec": "summon",
+      "sub": "summon-minion",
+      "tags": [
+        "move"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "ConstellationNest": {
+      "sec": "summon",
+      "sub": "summon-minion",
+      "tags": [
+        "move"
+      ],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "GarrisonDrum": {
+      "sec": "summon",
+      "sub": "summon-sentry",
+      "tags": [
+        "defense"
+      ],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "LionheartDrum": {
+      "sec": "summon",
+      "sub": "summon-sentry",
+      "tags": [
+        "defense"
+      ],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "KindredSeal": {
+      "sec": "summon",
+      "sub": "summon-minion",
+      "tags": [
+        "sentry"
+      ],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "StarwovenCanopy": {
+      "sec": "summon",
+      "sub": "summon-minion",
+      "tags": [
+        "sentry"
+      ],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "ObsidianMantle": {
+      "sec": "defense",
+      "sub": "def-armor",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "AmberBastion": {
+      "sec": "defense",
+      "sub": "def-armor",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "MirrorFan": {
+      "sec": "defense",
+      "sub": "def-armor",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "SunrayFan": {
+      "sec": "defense",
+      "sub": "def-armor",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "HoneyBobbin": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "OrchidLoom": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "CloverStopper": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "AstralVial": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "NightwatchPrism": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "DawnBeacon": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "SwiftRudder": {
+      "sec": "move",
+      "sub": "move-speed",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "TideHelm": {
+      "sec": "move",
+      "sub": "move-speed",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "CopperRollers": {
+      "sec": "move",
+      "sub": "move-speed",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "DuneRollers": {
+      "sec": "move",
+      "sub": "move-speed",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "SpringKite": {
+      "sec": "move",
+      "sub": "move-air",
+      "tags": [],
+      "period": 3,
+      "moonriseRank": 1
+    },
+    "LyraKite": {
+      "sec": "move",
+      "sub": "move-air",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "LotusTabi": {
+      "sec": "move",
+      "sub": "move-skill",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 3
+    },
+    "WhirlTabi": {
+      "sec": "move",
+      "sub": "move-skill",
+      "tags": [],
+      "period": 6,
+      "moonriseRank": 5
+    },
+    "PaperHare": {
+      "sec": "move",
+      "sub": "move-air",
+      "tags": [],
+      "period": 4,
+      "moonriseRank": 2
+    },
+    "AmberStag": {
+      "sec": "move",
+      "sub": "move-air",
+      "tags": [],
+      "period": 5,
+      "moonriseRank": 4
+    },
+    "SporemineClusterCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "SupernovaStarCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "VerdantSeedlobber": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "WraithwellCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "BloomSprayer": {
+      "sec": "ranged",
+      "sub": "ranged-flame",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "BudOfThePerennial": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [
+        "move"
+      ],
+      "period": 5
+    },
+    "ResurgentCalyx": {
+      "sec": "defense",
+      "sub": "def-save",
+      "tags": [
+        "move"
+      ],
+      "period": 5
+    },
+    "CoronaMortar": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "DawnChimeCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 4
+    },
+    "PrismFrostCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 3
+    },
+    "TriuneStormCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 4
+    },
+    "VortexRefluxCannon": {
+      "sec": "ranged",
+      "sub": "ranged-cannon",
+      "tags": [
+        "ranged"
+      ],
+      "period": 6
+    },
+    "Daywing": {
+      "sec": "ranged",
+      "sub": "ranged-flame",
+      "tags": [
+        "ranged"
+      ],
+      "period": 5
+    },
+    "Lacrima": {
+      "sec": "ranged",
+      "sub": "ranged-flame",
+      "tags": [
+        "ranged"
+      ],
+      "period": 2
+    },
+    "TriuneFurnace": {
+      "sec": "ranged",
+      "sub": "ranged-flame",
+      "tags": [
+        "ranged"
+      ],
+      "period": 3
+    },
+    "VortexSire": {
+      "sec": "ranged",
+      "sub": "ranged-flame",
+      "tags": [
+        "ranged"
+      ],
+      "period": 6
+    }
+  }
+}

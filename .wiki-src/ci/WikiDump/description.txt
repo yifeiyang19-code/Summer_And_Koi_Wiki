@@ -1,0 +1,1 @@
+Exports item data for the Summer and Koi wiki. CI use only.

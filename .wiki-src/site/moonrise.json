@@ -1,0 +1,3054 @@
+{
+  "items": [
+    {
+      "Name": "EmberCrossguard",
+      "Line": 10,
+      "Rank": 1,
+      "title": "炭火剑格",
+      "tip": "近战伤害提高 4.2%\n近战攻速提高 5%\n对 12 格内的敌人造成的近战伤害额外提高 4.2%",
+      "english": "Cinder Guard",
+      "enTip": "4.2% increased melee damage\n5% increased melee speed\nDeals 4.2% extra melee damage to enemies within 12 tiles",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "IronEdgeguard",
+              "stack": 1
+            },
+            {
+              "name": "HellstoneBar",
+              "stack": 4
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "SunlionGuard",
+      "Line": 10,
+      "Rank": 4,
+      "title": "金狮吞口",
+      "tip": "近战伤害提高 6.3%\n近战攻速提高 7%\n对 12 格内的敌人造成的近战伤害额外提高 5.6%\n免疫击退",
+      "english": "Sunlion Guard",
+      "enTip": "6.3% increased melee damage\n7% increased melee speed\nDeals 5.6% extra melee damage to enemies within 12 tiles\nGrants immunity to knockback",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "EmberCrossguard",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "HeartwoodKnot",
+      "Line": 11,
+      "Rank": 2,
+      "title": "心木绳结",
+      "tip": "近战伤害提高 4.9%\n近战命中后，防御增加 12，每秒生命再生增加 2 点，持续 4 秒",
+      "english": "Heartwood Knot",
+      "enTip": "4.9% increased melee damage\nMelee hits grant 12 defense and 2 extra life regeneration per second for 4 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Vine",
+              "stack": 2
+            },
+            {
+              "name": "Silk",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "OrchidHelmKnot",
+      "Line": 11,
+      "Rank": 3,
+      "title": "兰缨盔结",
+      "tip": "近战伤害提高 5.6%\n近战命中后，防御增加 16，每秒生命再生增加 4 点，持续 4 秒",
+      "english": "Orchid Crest Knot",
+      "enTip": "5.6% increased melee damage\nMelee hits grant 16 defense and 4 extra life regeneration per second for 4 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HeartwoodKnot",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "JungleSpores",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "FurnaceBellows",
+      "Line": 12,
+      "Rank": 1,
+      "title": "锻炉风箱",
+      "tip": "近战伤害提高 3.5%\n近战攻速提高 5%\n近战命中时，该次及随后 1 秒内的近战伤害额外提高 8.4%，每 3 秒触发一次",
+      "english": "Smith’s Bellows",
+      "enTip": "3.5% increased melee damage\n5% increased melee speed\nMelee hits deal 8.4% extra damage for 1 second, starting with the triggering hit\nCan trigger once every 3 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Chain",
+              "stack": 3
+            },
+            {
+              "name": "HellstoneBar",
+              "stack": 5
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "DawnWarDrum",
+      "Line": 12,
+      "Rank": 5,
+      "title": "朝阳战鼓",
+      "tip": "近战伤害提高 7%\n近战攻速提高 8%\n近战命中时，该次及随后 1 秒内的近战伤害额外提高 14%，每 3 秒触发一次",
+      "english": "Dawn War Drum",
+      "enTip": "7% increased melee damage\n8% increased melee speed\nMelee hits deal 14% extra damage for 1 second, starting with the triggering hit\nCan trigger once every 3 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FurnaceBellows",
+              "stack": 1
+            },
+            {
+              "name": "FragmentSolar",
+              "stack": 6
+            },
+            {
+              "name": "Silk",
+              "stack": 5
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败日耀柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TemperedWedge",
+      "Line": 13,
+      "Rank": 2,
+      "title": "淬火楔",
+      "tip": "近战伤害提高 4.9%\n近战护甲穿透增加 9\n近战攻速提高 6%\n对防御达到 30 的敌人造成的近战伤害额外提高 4.2%",
+      "english": "Tempered Wedge",
+      "enTip": "4.9% increased melee damage\nIncreases melee armor penetration by 9\n6% increased melee speed\nDeals 4.2% extra melee damage to enemies with at least 30 defense",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BoneEdgeguard",
+              "stack": 1
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofMight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ObeliskChisel",
+      "Line": 13,
+      "Rank": 4,
+      "title": "方尖凿",
+      "tip": "近战伤害提高 6.3%\n近战护甲穿透增加 12\n近战攻速提高 7%\n对防御达到 30 的敌人造成的近战伤害额外提高 5.6%",
+      "english": "Obelisk Chisel",
+      "enTip": "6.3% increased melee damage\nIncreases melee armor penetration by 12\n7% increased melee speed\nDeals 5.6% extra melee damage to enemies with at least 30 defense",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "TemperedWedge",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "MourningSeal",
+      "Line": 14,
+      "Rank": 3,
+      "title": "挽歌印戒",
+      "tip": "近战伤害提高 5.6%\n近战暴击率提高 4%\n对生命值在一半及以下的敌人造成的近战伤害额外提高 7%",
+      "english": "Mourning Signet",
+      "enTip": "5.6% increased melee damage\n4% increased melee critical strike chance\nDeals 7% extra melee damage to enemies at or below half life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            },
+            {
+              "name": "Bone",
+              "stack": 24
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "SettingSunSeal",
+      "Line": 14,
+      "Rank": 5,
+      "title": "残阳玺",
+      "tip": "近战伤害提高 7%\n近战暴击率提高 6%\n对生命值在一半及以下的敌人造成的近战伤害额外提高 9.8%",
+      "english": "Sundown Seal",
+      "enTip": "7% increased melee damage\n6% increased melee critical strike chance\nDeals 9.8% extra melee damage to enemies at or below half life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentSolar",
+              "stack": 8
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "Bone",
+              "stack": 20
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败日耀柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "BrassShotPouch",
+      "Line": 15,
+      "Rank": 1,
+      "title": "黄铜弹袋",
+      "tip": "远程伤害提高 4.2%\n远程暴击率提高 4%\n远程武器有 15% 几率节省常规弹药",
+      "english": "Brass Shot Pouch",
+      "enTip": "4.2% increased ranged damage\n4% increased ranged critical strike chance\n15% chance to conserve standard ammunition with ranged weapons",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "IronScattershotTip",
+              "stack": 1
+            },
+            {
+              "name": "Silk",
+              "stack": 4
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ClockworkFeeder",
+      "Line": 15,
+      "Rank": 2,
+      "title": "棘轮供弹器",
+      "tip": "远程伤害提高 5.6%\n远程暴击率提高 5%\n远程武器有 20% 几率节省常规弹药",
+      "english": "Ratchet Feeder",
+      "enTip": "5.6% increased ranged damage\n5% increased ranged critical strike chance\n20% chance to conserve standard ammunition with ranged weapons",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BrassShotPouch",
+              "stack": 1
+            },
+            {
+              "name": "Cog",
+              "stack": 8
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "GlassSpyglass",
+      "Line": 16,
+      "Rank": 1,
+      "title": "晶砂望远镜",
+      "tip": "远程伤害提高 3.5%\n远程暴击率提高 3%\n对距离至少 20 格的敌人造成的远程伤害额外提高 4.9%",
+      "english": "Crystal Spyglass",
+      "enTip": "3.5% increased ranged damage\n3% increased ranged critical strike chance\nDeals 4.9% extra ranged damage to enemies at least 20 tiles away",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Lens",
+              "stack": 2
+            },
+            {
+              "name": "Glass",
+              "stack": 8
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 6
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TempleSextant",
+      "Line": 16,
+      "Rank": 4,
+      "title": "金羽六分仪",
+      "tip": "远程伤害提高 5.6%\n远程暴击率提高 5%\n对距离至少 20 格的敌人造成的远程伤害额外提高 7%",
+      "english": "Gilded Sextant",
+      "enTip": "5.6% increased ranged damage\n5% increased ranged critical strike chance\nDeals 7% extra ranged damage to enemies at least 20 tiles away",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "GlassSpyglass",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "Feather",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "VolleyMetronome",
+      "Line": 17,
+      "Rank": 2,
+      "title": "连射节拍器",
+      "tip": "远程伤害提高 4.2%\n远程护甲穿透增加 5\n首次远程命中 1 秒后，远程伤害额外提高 4.9%\n连续 2 秒没有远程命中时重置，换目标不会中断",
+      "english": "Volley Metronome",
+      "enTip": "4.2% increased ranged damage\nIncreases ranged armor penetration by 5\nDeals 4.9% extra ranged damage starting 1 second after the first ranged hit\nSwitching targets keeps the bonus. Resets after 2 seconds without a ranged hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BurstingArrowhead",
+              "stack": 1
+            },
+            {
+              "name": "Cog",
+              "stack": 6
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TempestCylinder",
+      "Line": 17,
+      "Rank": 5,
+      "title": "风暴转轮",
+      "tip": "远程伤害提高 6.3%\n远程护甲穿透增加 10\n首次远程命中 1 秒后，远程伤害额外提高 7.7%\n连续 2 秒没有远程命中时重置，换目标不会中断",
+      "english": "Tempest Cylinder",
+      "enTip": "6.3% increased ranged damage\nIncreases ranged armor penetration by 10\nDeals 7.7% extra ranged damage starting 1 second after the first ranged hit\nSwitching targets keeps the bonus. Resets after 2 seconds without a ranged hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "VolleyMetronome",
+              "stack": 1
+            },
+            {
+              "name": "FragmentVortex",
+              "stack": 6
+            },
+            {
+              "name": "Wire",
+              "stack": 12
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败星旋柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "KiteFletching",
+      "Line": 18,
+      "Rank": 3,
+      "title": "飞鸢箭羽",
+      "tip": "远程伤害提高 4.9%\n移动速度提高 8%\n横向每秒移动至少 11.25 格时，远程伤害额外提高 5.6%\n减速后效果保留 2 秒",
+      "english": "Kite Fletching",
+      "enTip": "4.9% increased ranged damage\n8% increased movement speed\nDeals 5.6% extra ranged damage while moving horizontally at least 11.25 tiles per second\nLasts 2 seconds after slowing down",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Feather",
+              "stack": 6
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "Silk",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "FalconVane",
+      "Line": 18,
+      "Rank": 5,
+      "title": "游隼风标",
+      "tip": "远程伤害提高 7%\n移动速度提高 12%\n横向每秒移动至少 11.25 格时，远程伤害额外提高 7.7%\n减速后效果保留 2 秒",
+      "english": "Falcon Vane",
+      "enTip": "7% increased ranged damage\n12% increased movement speed\nDeals 7.7% extra ranged damage while moving horizontally at least 11.25 tiles per second\nLasts 2 seconds after slowing down",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentVortex",
+              "stack": 8
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 6
+            },
+            {
+              "name": "Feather",
+              "stack": 4
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败星旋柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "WispFlare",
+      "Line": 19,
+      "Rank": 3,
+      "title": "引魂信号灯",
+      "tip": "远程伤害提高 4.9%\n远程暴击率提高 4%\n对生命值至少剩 75% 的敌人造成的远程伤害额外提高 8.4%\n连续 1.5 秒没有远程命中时，下次远程命中也享受此加成，两者不叠加",
+      "english": "Wisp Beacon",
+      "enTip": "4.9% increased ranged damage\n4% increased ranged critical strike chance\nDeals 8.4% extra ranged damage to enemies with at least 75% life\nAlso applies to the next hit after 1.5 seconds without a ranged hit, without stacking",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "Torch",
+              "stack": 20
+            },
+            {
+              "name": "Lens",
+              "stack": 3
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "FirecrestBeacon",
+      "Line": 19,
+      "Rank": 4,
+      "title": "焰冠明灯",
+      "tip": "远程伤害提高 5.6%\n远程暴击率提高 5%\n对生命值至少剩 75% 的敌人造成的远程伤害额外提高 11.2%\n连续 1.5 秒没有远程命中时，下次远程命中也享受此加成，两者不叠加",
+      "english": "Firecrest Beacon",
+      "enTip": "5.6% increased ranged damage\n5% increased ranged critical strike chance\nDeals 11.2% extra ranged damage to enemies with at least 75% life\nAlso applies to the next hit after 1.5 seconds without a ranged hit, without stacking",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "WispFlare",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 8
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "StarSpringVial",
+      "Line": 30,
+      "Rank": 1,
+      "title": "星泉小瓶",
+      "tip": "魔法伤害提高 4.2%，最大魔力增加 20\n魔力不足时自动喝魔力药水\n魔法命中敌人时恢复 10 点魔力，每 0.75 秒最多一次",
+      "english": "Starwell Vial",
+      "enTip": "4.2% increased magic damage and +20 maximum mana\nAutomatically use mana potions when needed\nMagic hits restore 10 mana once every 0.75 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "StarwellRing",
+              "stack": 1
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 8
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "FireflyEwer",
+      "Line": 30,
+      "Rank": 3,
+      "title": "流萤水壶",
+      "tip": "魔法伤害提高 5.6%，最大魔力增加 40\n魔力不足时自动喝魔力药水\n魔法命中敌人时恢复 16 点魔力，每 0.75 秒最多一次",
+      "english": "Firefly Ewer",
+      "enTip": "5.6% increased magic damage and +40 maximum mana\nAutomatically use mana potions when needed\nMagic hits restore 16 mana once every 0.75 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "StarSpringVial",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "NebulaDecanter",
+      "Line": 30,
+      "Rank": 5,
+      "title": "无尽星泉",
+      "tip": "魔法伤害提高 7.7%，最大魔力增加 60\n魔力不足时自动喝魔力药水\n魔法命中敌人时恢复 24 点魔力，每 0.75 秒最多一次",
+      "english": "Everlasting Spring",
+      "enTip": "7.7% increased magic damage and +60 maximum mana\nAutomatically use mana potions when needed\nMagic hits restore 24 mana once every 0.75 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FireflyEwer",
+              "stack": 1
+            },
+            {
+              "name": "FragmentNebula",
+              "stack": 8
+            },
+            {
+              "name": "NebulaPrism",
+              "stack": 1
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "TwilightBrush",
+      "Line": 31,
+      "Rank": 1,
+      "title": "残墨笔",
+      "tip": "魔法伤害提高 3.5%，魔法攻击获得 4 点护甲穿透\n每次魔法命中使后续魔法对同一敌人的伤害提高 1.05%，最多叠加 4 次\n换目标或 3 秒内未再命中时清空",
+      "english": "Dusk Quill",
+      "enTip": "3.5% increased magic damage and +4 magic armor penetration\nEach magic hit adds 1.05% damage to later magic hits on that enemy, up to 4 stacks\nSwitching targets or going 3 seconds without a magic hit clears the stacks",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Feather",
+              "stack": 5
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 5
+            },
+            {
+              "name": "Silk",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "VerdantQuill",
+      "Line": 31,
+      "Rank": 2,
+      "title": "叶脉羽笔",
+      "tip": "魔法伤害提高 4.2%，魔法攻击获得 6 点护甲穿透\n每次魔法命中使后续魔法对同一敌人的伤害提高 1.4%，最多叠加 4 次\n换目标或 3 秒内未再命中时清空",
+      "english": "Leafvein Quill",
+      "enTip": "4.2% increased magic damage and +6 magic armor penetration\nEach magic hit adds 1.4% damage to later magic hits on that enemy, up to 4 stacks\nSwitching targets or going 3 seconds without a magic hit clears the stacks",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "TwilightBrush",
+              "stack": 1
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ScarabBrush",
+      "Line": 31,
+      "Rank": 4,
+      "title": "金甲朱毫",
+      "tip": "魔法伤害提高 5.6%，魔法攻击获得 10 点护甲穿透\n每次魔法命中使后续魔法对同一敌人的伤害提高 1.75%，最多叠加 4 次\n换目标或 3 秒内未再命中时清空",
+      "english": "Scarab Brush",
+      "enTip": "5.6% increased magic damage and +10 magic armor penetration\nEach magic hit adds 1.75% damage to later magic hits on that enemy, up to 4 stacks\nSwitching targets or going 3 seconds without a magic hit clears the stacks",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "VerdantQuill",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "SplitLeafCodex",
+      "Line": 32,
+      "Rank": 2,
+      "title": "折页书",
+      "tip": "魔法伤害提高 4.2%，魔法暴击率提高 4 个百分点\n首次魔法命中或切换魔法攻击目标时，该次伤害提高 12.6%\n持续攻击同一敌人时，每 1.5 秒可再次触发",
+      "english": "Dog-Eared Grimoire",
+      "enTip": "4.2% increased magic damage and +4 percentage points of magic critical strike chance\nThe first magic hit and each magic hit that changes targets deal 12.6% more damage\nThis can trigger again every 1.5 seconds on the same target",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Book",
+              "stack": 6
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 8
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "BlankSkyCodex",
+      "Line": 32,
+      "Rank": 5,
+      "title": "无字天书",
+      "tip": "魔法伤害提高 7%，魔法暴击率提高 6 个百分点\n首次魔法命中或切换魔法攻击目标时，该次伤害提高 21%\n持续攻击同一敌人时，每 1.5 秒可再次触发",
+      "english": "Book of Blank Skies",
+      "enTip": "7% increased magic damage and +6 percentage points of magic critical strike chance\nThe first magic hit and each magic hit that changes targets deal 21% more damage\nThis can trigger again every 1.5 seconds on the same target",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SplitLeafCodex",
+              "stack": 1
+            },
+            {
+              "name": "FragmentNebula",
+              "stack": 8
+            },
+            {
+              "name": "NebulaPrism",
+              "stack": 1
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "StargrainGlass",
+      "Line": 33,
+      "Rank": 3,
+      "title": "碎星沙漏",
+      "tip": "魔法伤害提高 4.9%，魔力消耗降低 6%\n魔力病期间，魔法命中伤害额外提高 4.9%",
+      "english": "Stardust Hourglass",
+      "enTip": "4.9% increased magic damage and 6% reduced mana use\nMagic hits deal 4.9% more damage during Mana Sickness",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Glass",
+              "stack": 10
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "FallenStar",
+              "stack": 6
+            },
+            {
+              "name": "GreaterManaPotion",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CountertideDial",
+      "Line": 33,
+      "Rank": 4,
+      "title": "逆流星盘",
+      "tip": "魔法伤害提高 5.6%，魔力消耗降低 8%\n魔力病期间，魔法命中伤害额外提高 7%",
+      "english": "Ebbtide Orrery",
+      "enTip": "5.6% increased magic damage and 8% reduced mana use\nMagic hits deal 7% more damage during Mana Sickness",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "StargrainGlass",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "SoulTether",
+      "Line": 34,
+      "Rank": 1,
+      "title": "牵魂绳",
+      "tip": "鞭子攻击距离增加 6%，鞭子伤害提高 3.5%\n你的仆从和哨兵对鞭子最后击中的敌人造成的伤害提高 4.2%，持续 4 秒",
+      "english": "Soul Tether",
+      "enTip": "6% increased whip range and 3.5% increased whip damage\nYour minions and sentries deal 4.2% more damage to the last enemy you whipped for 4 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SpiritLashClasp",
+              "stack": 1
+            },
+            {
+              "name": "Silk",
+              "stack": 6
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CommandSash",
+      "Line": 34,
+      "Rank": 2,
+      "title": "引灵彩绶",
+      "tip": "鞭子攻击距离增加 10%，鞭子伤害提高 4.9%\n你的仆从和哨兵对鞭子最后击中的敌人造成的伤害提高 6.3%，持续 5 秒",
+      "english": "Shepherd's Sash",
+      "enTip": "10% increased whip range and 4.9% increased whip damage\nYour minions and sentries deal 6.3% more damage to the last enemy you whipped for 5 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SoulTether",
+              "stack": 1
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofSight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CelestialStandard",
+      "Line": 34,
+      "Rank": 5,
+      "title": "星尘旌旗",
+      "tip": "鞭子攻击距离增加 15%，鞭子伤害提高 7%\n你的仆从和哨兵对鞭子最后击中的敌人造成的伤害提高 9.8%，持续 6 秒",
+      "english": "Stardust Standard",
+      "enTip": "15% increased whip range and 7% increased whip damage\nYour minions and sentries deal 9.8% more damage to the last enemy you whipped for 6 seconds",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "CommandSash",
+              "stack": 1
+            },
+            {
+              "name": "FragmentStardust",
+              "stack": 8
+            },
+            {
+              "name": "StardustNucleus",
+              "stack": 1
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "ClayRoost",
+      "Line": 35,
+      "Rank": 1,
+      "title": "寄居陶巢",
+      "tip": "仆从栏增加 1 个，召唤伤害提高 2.8%\n移动速度达到每秒 3.75 格时，仆从命中伤害提高 2.8%",
+      "english": "Clay Roost",
+      "enTip": "+1 minion capacity and 2.8% increased summon damage\nMinions deal 2.8% more damage while you move at least 3.75 tiles per second",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ClayBlock",
+              "stack": 20
+            },
+            {
+              "name": "Feather",
+              "stack": 5
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "GoldenAviary",
+      "Line": 35,
+      "Rank": 3,
+      "title": "金羽鸟笼",
+      "tip": "仆从栏增加 1 个，召唤伤害提高 5.6%\n移动速度达到每秒 3.75 格时，仆从命中伤害提高 4.9%",
+      "english": "Gilt Aviary",
+      "enTip": "+1 minion capacity and 5.6% increased summon damage\nMinions deal 4.9% more damage while you move at least 3.75 tiles per second",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ClayRoost",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 8
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ConstellationNest",
+      "Line": 35,
+      "Rank": 5,
+      "title": "群星归巢",
+      "tip": "仆从栏增加 2 个，召唤伤害提高 7%\n移动速度达到每秒 3.75 格时，仆从命中伤害提高 7%",
+      "english": "Nest of Stars",
+      "enTip": "+2 minion capacity and 7% increased summon damage\nMinions deal 7% more damage while you move at least 3.75 tiles per second",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "GoldenAviary",
+              "stack": 1
+            },
+            {
+              "name": "FragmentStardust",
+              "stack": 8
+            },
+            {
+              "name": "StardustNucleus",
+              "stack": 1
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "GarrisonDrum",
+      "Line": 36,
+      "Rank": 2,
+      "title": "驻守战鼓",
+      "tip": "哨兵栏增加 1 个，防御增加 4\n哨兵对距离你至少 15 格的敌人造成的伤害提高 5.6%",
+      "english": "Garrison Drum",
+      "enTip": "+1 sentry capacity and +4 defense\nSentries deal 5.6% more damage to enemies at least 15 tiles from you",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SentryTripod",
+              "stack": 1
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 5
+            },
+            {
+              "name": "Silk",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LionheartDrum",
+      "Line": 36,
+      "Rank": 4,
+      "title": "狮首战鼓",
+      "tip": "哨兵栏增加 1 个，防御增加 6\n哨兵对距离你至少 15 格的敌人造成的伤害提高 9.8%",
+      "english": "Lionheart Drum",
+      "enTip": "+1 sentry capacity and +6 defense\nSentries deal 9.8% more damage to enemies at least 15 tiles from you",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "GarrisonDrum",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "KindredSeal",
+      "Line": 37,
+      "Rank": 3,
+      "title": "双生墨契",
+      "tip": "仆从栏和哨兵栏各增加 1 个，召唤伤害提高 3.5%\n仆从对哨兵最后命中的敌人造成的伤害提高 4.9%，持续 3 秒\n哨兵也能对仆从最后命中的敌人触发同样的加成",
+      "english": "Kindred Seal",
+      "enTip": "Increases minion and sentry capacity by 1 each and summon damage by 3.5%\nMinions deal 4.9% more damage to the last enemy hit by your sentries for 3 seconds\nSentries gain the same bonus against the last enemy hit by your minions",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "Book",
+              "stack": 4
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 6
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "StarwovenCanopy",
+      "Line": 37,
+      "Rank": 4,
+      "title": "星河帷幕",
+      "tip": "仆从栏和哨兵栏各增加 1 个，召唤伤害提高 5.6%\n仆从对哨兵最后命中的敌人造成的伤害提高 7%，持续 3 秒\n哨兵也能对仆从最后命中的敌人触发同样的加成",
+      "english": "Astral Canopy",
+      "enTip": "Increases minion and sentry capacity by 1 each and summon damage by 5.6%\nMinions deal 7% more damage to the last enemy hit by your sentries for 3 seconds\nSentries gain the same bonus against the last enemy hit by your minions",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "KindredSeal",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            },
+            {
+              "name": "Silk",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "ObsidianMantle",
+      "Line": 50,
+      "Rank": 1,
+      "title": "玄岩披肩",
+      "tip": "防御提高 3 点，受到的敌怪接触伤害降低 10%\n与守夜棱镜或晨曦引航灯合计最多减伤 24%",
+      "english": "Obsidian Mantle",
+      "enTip": "Grants 3 defense and reduces enemy contact damage by 10%\nCombined reduction from this guard and Nightwatch Prism or Dawn Beacon is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Obsidian",
+              "stack": 10
+            },
+            {
+              "name": "Chain",
+              "stack": 3
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 5
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AmberBastion",
+      "Line": 50,
+      "Rank": 4,
+      "title": "琥珀重甲扣",
+      "tip": "防御提高 7 点，免疫击退，受到的敌怪接触伤害降低 16%\n与守夜棱镜或晨曦引航灯合计最多减伤 24%",
+      "english": "Amber Carapace",
+      "enTip": "Grants 7 defense, prevents knockback and reduces enemy contact damage by 16%\nCombined reduction from this guard and Nightwatch Prism or Dawn Beacon is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ObsidianMantle",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "MirrorFan",
+      "Line": 51,
+      "Rank": 2,
+      "title": "碎镜折扇",
+      "tip": "防御提高 4 点，受到的敌怪弹幕伤害降低 9%\n与守夜棱镜或晨曦引航灯合计最多减伤 24%",
+      "english": "Mirror Fan",
+      "enTip": "Grants 4 defense and reduces damage from hostile projectiles by 9%\nCombined reduction from this guard and Nightwatch Prism or Dawn Beacon is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "CrystalShard",
+              "stack": 10
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 5
+            },
+            {
+              "name": "Silk",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "SunrayFan",
+      "Line": 51,
+      "Rank": 5,
+      "title": "流日金扇",
+      "tip": "防御提高 7 点，受到的敌怪弹幕伤害降低 15%\n与守夜棱镜或晨曦引航灯合计最多减伤 24%",
+      "english": "Sunray Fan",
+      "enTip": "Grants 7 defense and reduces damage from hostile projectiles by 15%\nCombined reduction from this guard and Nightwatch Prism or Dawn Beacon is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentSolar",
+              "stack": 6
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 10
+            },
+            {
+              "name": "FallenStar",
+              "stack": 4
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        },
+        {
+          "ingredients": [
+            {
+              "name": "MirrorFan",
+              "stack": 1
+            },
+            {
+              "name": "FragmentSolar",
+              "stack": 3
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "HoneyBobbin",
+      "Line": 52,
+      "Rank": 1,
+      "title": "蜜蜡线轴",
+      "tip": "每秒恢复 1 点生命，受伤后 4 秒内改为 3 点\n生命再生为负时无效",
+      "english": "Honeycomb Spool",
+      "enTip": "Regenerates 1 life per second, rising to 3 for 4 seconds after taking damage\nDoes not work while life regeneration is negative",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BottledHoney",
+              "stack": 3
+            },
+            {
+              "name": "Silk",
+              "stack": 6
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 5
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        },
+        {
+          "ingredients": [
+            {
+              "name": "BandofRegeneration",
+              "stack": 1
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 2
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "OrchidLoom",
+      "Line": 52,
+      "Rank": 3,
+      "title": "兰心绷带",
+      "tip": "防御提高 5 点，每秒恢复 1 点生命，受伤后 4 秒内改为 5 点\n生命再生为负时无效",
+      "english": "Orchid Bandage",
+      "enTip": "Grants 5 defense and regenerates 1 life per second, rising to 5 for 4 seconds after taking damage\nDoes not regenerate life while life regeneration is negative",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HoneyBobbin",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CloverStopper",
+      "Line": 53,
+      "Rank": 2,
+      "title": "三叶瓶塞",
+      "tip": "治疗药水额外恢复 20 点生命，药水冷却期间防御提高 5 点",
+      "english": "Clover Stopper",
+      "enTip": "Healing potions restore 20 extra life and grant 5 defense while on cooldown",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Daybloom",
+              "stack": 4
+            },
+            {
+              "name": "HealingPotion",
+              "stack": 4
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AstralVial",
+      "Line": 53,
+      "Rank": 5,
+      "title": "星云药匣",
+      "tip": "治疗药水额外恢复 35 点生命，药水冷却期间防御提高 9 点",
+      "english": "Nebula Dispensary",
+      "enTip": "Healing potions restore 35 extra life and grant 9 defense while on cooldown",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentNebula",
+              "stack": 6
+            },
+            {
+              "name": "GreaterHealingPotion",
+              "stack": 3
+            },
+            {
+              "name": "Daybloom",
+              "stack": 4
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        },
+        {
+          "ingredients": [
+            {
+              "name": "CloverStopper",
+              "stack": 1
+            },
+            {
+              "name": "FragmentNebula",
+              "stack": 3
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "NightwatchPrism",
+      "Line": 54,
+      "Rank": 3,
+      "title": "守夜棱镜",
+      "tip": "最大生命值提高 30 点\n连续 4 秒未受伤后，下次受到的敌怪接触或弹幕伤害降低 10%\n与披肩、甲扣或折扇合计最多减伤 24%",
+      "english": "Nightwatch Prism",
+      "enTip": "Increases maximum life by 30\nAfter 4 seconds without damage, reduces the next enemy contact or projectile hit by 10%\nCombined reduction from this item and a mantle, carapace or fan is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "Chain",
+              "stack": 3
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "DawnBeacon",
+      "Line": 54,
+      "Rank": 4,
+      "title": "晨曦引航灯",
+      "tip": "最大生命值提高 50 点\n连续 4 秒未受伤后，下次受到的敌怪接触或弹幕伤害降低 15%\n与披肩、甲扣或折扇合计最多减伤 24%",
+      "english": "Dawn Beacon",
+      "enTip": "Increases maximum life by 50\nAfter 4 seconds without damage, reduces the next enemy contact or projectile hit by 15%\nCombined reduction from this item and a mantle, carapace or fan is capped at 24%",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "NightwatchPrism",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 5
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "SwiftRudder",
+      "Line": 55,
+      "Rank": 1,
+      "title": "燕尾舵",
+      "tip": "水平制动和反向加速度提高 50%\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Swallowtail Rudder",
+      "enTip": "Improves horizontal braking and acceleration when reversing direction by 50%\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Feather",
+              "stack": 4
+            },
+            {
+              "name": "Silk",
+              "stack": 5
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 5
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TideHelm",
+      "Line": 55,
+      "Rank": 3,
+      "title": "潮汐舵轮",
+      "tip": "水平制动和反向加速度提高 90%，移动速度提高 10%\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Tidewheel",
+      "enTip": "Improves horizontal braking and acceleration when reversing direction by 90%\nIncreases movement speed by 10%\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SwiftRudder",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            },
+            {
+              "name": "TidemoonScale",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CopperRollers",
+      "Line": 56,
+      "Rank": 2,
+      "title": "发条轮靴",
+      "tip": "可疾跑，疾跑速度至少达到每帧 7 像素\n水平加速度提高 25%，免疫摔落伤害\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Clockwork Skates",
+      "enTip": "Allows sprinting at a top speed of at least 7 pixels per tick\nIncreases horizontal acceleration by 25% and prevents fall damage\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HallowedBar",
+              "stack": 5
+            },
+            {
+              "name": "Wire",
+              "stack": 10
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "DuneRollers",
+      "Line": 56,
+      "Rank": 4,
+      "title": "逐日轮靴",
+      "tip": "可疾跑，疾跑速度至少达到每帧 10 像素\n水平加速度提高 40%，移动速度提高 15%，免疫摔落伤害\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Sunrunner Skates",
+      "enTip": "Allows sprinting at a top speed of at least 10 pixels per tick\nIncreases horizontal acceleration by 40% and movement speed by 15%\nPrevents fall damage\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "CopperRollers",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 4
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 8
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "SpringKite",
+      "Line": 57,
+      "Rank": 1,
+      "title": "樱纸鸢",
+      "tip": "起跳速度提高 1.5，空中水平加速度提高 35%，免疫摔落伤害\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Cherry Kite",
+      "enTip": "Increases jump speed by 1.5 and midair horizontal acceleration by 35%\nPrevents fall damage\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SoulofFlight",
+              "stack": 8
+            },
+            {
+              "name": "Silk",
+              "stack": 8
+            },
+            {
+              "name": "Feather",
+              "stack": 4
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        },
+        {
+          "ingredients": [
+            {
+              "name": "CherrywindKnot",
+              "stack": 1
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 3
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        },
+        {
+          "ingredients": [
+            {
+              "name": "LuckyHorseshoe",
+              "stack": 1
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 3
+            }
+          ],
+          "station": [
+            16
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LyraKite",
+      "Line": 57,
+      "Rank": 5,
+      "title": "天琴风筝",
+      "tip": "起跳速度提高 2.5，空中水平加速度提高 75%\n飞行时间延长 25%，免疫摔落伤害\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Lyra Kite",
+      "enTip": "Increases jump speed by 2.5, midair horizontal acceleration by 75% and wing flight time by 25%\nPrevents fall damage\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentStardust",
+              "stack": 6
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 10
+            },
+            {
+              "name": "Silk",
+              "stack": 8
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        },
+        {
+          "ingredients": [
+            {
+              "name": "SpringKite",
+              "stack": 1
+            },
+            {
+              "name": "FragmentStardust",
+              "stack": 3
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "LotusTabi",
+      "Line": 58,
+      "Rank": 3,
+      "title": "莲影足袋",
+      "tip": "双击左或右方向键即可冲刺，已有冲刺优先\n移动速度提高 8%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Lotus Tabi",
+      "enTip": "Double-tap left or right to dash if you have no other dash\nIncreases movement speed by 8%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            },
+            {
+              "name": "Silk",
+              "stack": 10
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        },
+        {
+          "ingredients": [
+            {
+              "name": "Tabi",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 2
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "WhirlTabi",
+      "Line": 58,
+      "Rank": 5,
+      "title": "星旋行足",
+      "tip": "双击左或右方向键即可冲刺，已有冲刺优先\n移动速度提高 15%，免疫摔落伤害与击退\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Vortex Striders",
+      "enTip": "Double-tap left or right to dash if you have no other dash\nIncreases movement speed by 15% and prevents fall damage and knockback\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "FragmentVortex",
+              "stack": 6
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 3
+            },
+            {
+              "name": "Silk",
+              "stack": 8
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        },
+        {
+          "ingredients": [
+            {
+              "name": "LotusTabi",
+              "stack": 1
+            },
+            {
+              "name": "FragmentVortex",
+              "stack": 3
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "PaperHare",
+      "Line": 59,
+      "Rank": 2,
+      "title": "折纸野兔",
+      "tip": "起跳速度提高 1.5\n受伤后 3 秒内移动速度提高 25%，水平加速度提高 50%\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Paper Hare",
+      "enTip": "Increases jump speed by 1.5\nTaking damage increases movement speed by 25% and horizontal acceleration by 50% for 3 seconds\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HallowedBar",
+              "stack": 4
+            },
+            {
+              "name": "Silk",
+              "stack": 6
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AmberStag",
+      "Line": 59,
+      "Rank": 4,
+      "title": "琥珀跃鹿",
+      "tip": "起跳速度提高 2，免疫击退\n受伤后 3 秒内移动速度提高 35%，水平加速度提高 70%\n舵、轮靴、风筝与跃兽的水平加速度加成合计最多 125%\n可放入翔空羽解锁的移动饰品栏",
+      "english": "Amber Stag",
+      "enTip": "Increases jump speed by 2 and prevents knockback\nTaking damage increases movement speed by 35% and horizontal acceleration by 70% for 3 seconds\nHorizontal acceleration bonuses from rudders, skates, kites and animal charms total at most 125%\nFits the movement slot unlocked by the Skybound Feather",
+      "movement": true,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "PaperHare",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": []
+        }
+      ]
+    },
+    {
+      "Name": "ReedHone",
+      "Line": 0,
+      "Rank": 1,
+      "title": "一心砥石",
+      "tip": "单职业攻击伤害提高 7%，穿甲提高 3",
+      "english": "Riverstone Hone",
+      "enTip": "Single-class attacks deal 7% more damage and gain 3 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "CrystalShard",
+              "stack": 12
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 5
+            },
+            {
+              "name": "StoneBlock",
+              "stack": 25
+            }
+          ],
+          "station": [
+            114
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "PineSeal",
+      "Line": 0,
+      "Rank": 3,
+      "title": "孤松印",
+      "tip": "单职业攻击伤害提高 9.8%，穿甲提高 6",
+      "english": "Lone Pine Seal",
+      "enTip": "Single-class attacks deal 9.8% more damage and gain 6 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ReedHone",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 6
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "SunlitEdge",
+      "Line": 0,
+      "Rank": 5,
+      "title": "独照残阳",
+      "tip": "单职业攻击伤害提高 12.6%，穿甲提高 10",
+      "english": "Solitary Sunset",
+      "enTip": "Single-class attacks deal 12.6% more damage and gain 10 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "PineSeal",
+              "stack": 1
+            },
+            {
+              "name": "FragmentSolar",
+              "stack": 6
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 3
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败日耀柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ReefKnot",
+      "Line": 1,
+      "Rank": 1,
+      "title": "并蒂结",
+      "tip": "多职业攻击伤害提高 7%，有至少三种职业时还获得 4 穿甲",
+      "english": "Reef Knot",
+      "enTip": "Multi-class attacks deal 7% more damage. Attacks with at least three classes also gain 4 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Silk",
+              "stack": 10
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 4
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            114
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TideShuttle",
+      "Line": 1,
+      "Rank": 2,
+      "title": "织潮梭",
+      "tip": "多职业攻击伤害提高 8.4%，有至少三种职业时还获得 6 穿甲",
+      "english": "Tideweaver’s Shuttle",
+      "enTip": "Multi-class attacks deal 8.4% more damage. Attacks with at least three classes also gain 6 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ReefKnot",
+              "stack": 1
+            },
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofSight",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "MilkyWayLoom",
+      "Line": 1,
+      "Rank": 5,
+      "title": "天河锦",
+      "tip": "多职业攻击伤害提高 12.6%，有至少三种职业时还获得 10 穿甲",
+      "english": "Celestial Brocade",
+      "enTip": "Multi-class attacks deal 12.6% more damage. Attacks with at least three classes also gain 10 armor penetration",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "TideShuttle",
+              "stack": 1
+            },
+            {
+              "name": "FragmentStardust",
+              "stack": 6
+            },
+            {
+              "name": "Silk",
+              "stack": 10
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败星尘柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "DawnMirror",
+      "Line": 2,
+      "Rank": 2,
+      "title": "朝露镜",
+      "tip": "伤害提高 4.2%，对生命不低于 65% 的敌人改为提高 9.8%",
+      "english": "Dew Mirror",
+      "enTip": "Deal 4.2% more damage, increased to 9.8% against enemies at or above 65% life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofSight",
+              "stack": 4
+            },
+            {
+              "name": "Glass",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "DuskRavenPin",
+      "Line": 2,
+      "Rank": 2,
+      "title": "暮鸦骨簪",
+      "tip": "伤害提高 4.2%，对生命不高于 40% 的敌人改为提高 9.8%",
+      "english": "Dusk Raven Hairpin",
+      "enTip": "Deal 4.2% more damage, increased to 9.8% against enemies at or below 40% life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HallowedBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofFright",
+              "stack": 4
+            },
+            {
+              "name": "Bone",
+              "stack": 20
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "CicadaCrown",
+      "Line": 2,
+      "Rank": 4,
+      "title": "鸣夏金蝉",
+      "tip": "伤害提高 6.3%，对生命不低于 65% 的敌人改为提高 12.6%",
+      "english": "Gilded Cicada",
+      "enTip": "Deal 6.3% more damage, increased to 12.6% against enemies at or above 65% life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "DawnMirror",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 4
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "LastWatch",
+      "Line": 2,
+      "Rank": 4,
+      "title": "更尽灯",
+      "tip": "伤害提高 6.3%，对生命不高于 40% 的敌人改为提高 12.6%",
+      "english": "Last Watch Lantern",
+      "enTip": "Deal 6.3% more damage, increased to 12.6% against enemies at or below 40% life",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "DuskRavenPin",
+              "stack": 1
+            },
+            {
+              "name": "BeetleHusk",
+              "stack": 4
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "ReedPipe",
+      "Line": 3,
+      "Rank": 1,
+      "title": "苇笛",
+      "tip": "伤害提高 3.5%\n连续 0.75 秒未命中时，下一击起 1.5 秒内改为提高 8.4%",
+      "english": "Reed Pipe",
+      "enTip": "Deal 3.5% more damage\nAfter 0.75 seconds without a hit, deal 8.4% more instead for 1.5 seconds starting with the next hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BambooBlock",
+              "stack": 12
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 5
+            },
+            {
+              "name": "Silk",
+              "stack": 6
+            }
+          ],
+          "station": [
+            114
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "RainOcarina",
+      "Line": 3,
+      "Rank": 3,
+      "title": "听雨埙",
+      "tip": "伤害提高 4.9%\n连续 0.75 秒未命中时，下一击起 1.5 秒内改为提高 11.2%",
+      "english": "Rain Ocarina",
+      "enTip": "Deal 4.9% more damage\nAfter 0.75 seconds without a hit, deal 11.2% more instead for 1.5 seconds starting with the next hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ReedPipe",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 6
+            },
+            {
+              "name": "ClayBlock",
+              "stack": 20
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "SquallShell",
+      "Line": 3,
+      "Rank": 5,
+      "title": "唤风螺",
+      "tip": "伤害提高 5.6%\n连续 0.75 秒未命中时，下一击起 1.5 秒内改为提高 12.6%",
+      "english": "Squall Conch",
+      "enTip": "Deal 5.6% more damage\nAfter 0.75 seconds without a hit, deal 12.6% more instead for 1.5 seconds starting with the next hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "RainOcarina",
+              "stack": 1
+            },
+            {
+              "name": "FragmentVortex",
+              "stack": 6
+            },
+            {
+              "name": "SoulofFlight",
+              "stack": 8
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败星旋柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "Firewick",
+      "Line": 4,
+      "Rank": 1,
+      "title": "引火芯",
+      "tip": "伤害提高 2.8%，首次命中 2 秒后改为提高 7%\n连续 2 秒未命中时重置",
+      "english": "Firewick",
+      "enTip": "Deal 2.8% more damage, rising to 7% after 2 seconds of combat\nResets after 2 seconds without a hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HellstoneBar",
+              "stack": 6
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 5
+            },
+            {
+              "name": "Torch",
+              "stack": 20
+            }
+          ],
+          "station": [
+            114
+          ],
+          "conditions": [
+            "困难模式后"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "HeartKiln",
+      "Line": 4,
+      "Rank": 3,
+      "title": "丹心炉",
+      "tip": "伤害提高 4.2%，首次命中 2 秒后改为提高 9.8%\n连续 2 秒未命中时重置",
+      "english": "Cinnabar Furnace",
+      "enTip": "Deal 4.2% more damage, rising to 9.8% after 2 seconds of combat\nResets after 2 seconds without a hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "Firewick",
+              "stack": 1
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 5
+            },
+            {
+              "name": "HellstoneBar",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败世纪之花"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "EmberStar",
+      "Line": 4,
+      "Rank": 5,
+      "title": "不熄星火",
+      "tip": "伤害提高 5.6%，首次命中 2 秒后改为提高 12.6%\n连续 2 秒未命中时重置",
+      "english": "Undying Ember",
+      "enTip": "Deal 5.6% more damage, rising to 12.6% after 2 seconds of combat\nResets after 2 seconds without a hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "HeartKiln",
+              "stack": 1
+            },
+            {
+              "name": "FragmentNebula",
+              "stack": 6
+            },
+            {
+              "name": "CrystalShard",
+              "stack": 10
+            }
+          ],
+          "station": [
+            412
+          ],
+          "conditions": [
+            "已击败星云柱"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "BrassCalipers",
+      "Line": 5,
+      "Rank": 2,
+      "title": "破壳钳",
+      "tip": "获得 6 穿甲，未暴击的攻击额外造成 4.2% 伤害",
+      "english": "Shell Cracker",
+      "enTip": "Gain 6 armor penetration. Non-critical hits deal 4.2% more damage",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "ChlorophyteBar",
+              "stack": 8
+            },
+            {
+              "name": "SoulofMight",
+              "stack": 5
+            },
+            {
+              "name": "Chain",
+              "stack": 5
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "AmberFang",
+      "Line": 5,
+      "Rank": 4,
+      "title": "琥珀獠牙",
+      "tip": "获得 10 穿甲，未暴击的攻击额外造成 6.3% 伤害",
+      "english": "Amber Fang",
+      "enTip": "Gain 10 armor penetration. Non-critical hits deal 6.3% more damage",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BeetleHusk",
+              "stack": 5
+            },
+            {
+              "name": "ChlorophyteBar",
+              "stack": 8
+            },
+            {
+              "name": "Bone",
+              "stack": 25
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "TwinReeds",
+      "Line": 6,
+      "Rank": 2,
+      "title": "鸳鸯佩",
+      "tip": "伤害提高 4.2%\n4 秒内以两种不同的第一职业命中，从第二击起 4 秒内改为提高 9.8%",
+      "english": "Paired Jade",
+      "enTip": "Deal 4.2% more damage\nLand hits with two different primary classes within 4 seconds to deal 9.8% more instead for 4 seconds, starting with the second hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "SoulofFright",
+              "stack": 4
+            },
+            {
+              "name": "SoulofMight",
+              "stack": 4
+            },
+            {
+              "name": "SoulofSight",
+              "stack": 4
+            },
+            {
+              "name": "Silk",
+              "stack": 10
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "击败全部机械三王"
+          ]
+        }
+      ]
+    },
+    {
+      "Name": "KoiWheel",
+      "Line": 6,
+      "Rank": 4,
+      "title": "双鲤衔月",
+      "tip": "伤害提高 6.3%\n4 秒内以两种不同的第一职业命中，从第二击起 4 秒内改为提高 12.6%",
+      "english": "Koi Moonwheel",
+      "enTip": "Deal 6.3% more damage\nLand hits with two different primary classes within 4 seconds to deal 12.6% more instead for 4 seconds, starting with the second hit",
+      "movement": false,
+      "recipes": [
+        {
+          "ingredients": [
+            {
+              "name": "BeetleHusk",
+              "stack": 5
+            },
+            {
+              "name": "SoulofLight",
+              "stack": 8
+            },
+            {
+              "name": "SoulofNight",
+              "stack": 8
+            },
+            {
+              "name": "Ectoplasm",
+              "stack": 4
+            }
+          ],
+          "station": [
+            134
+          ],
+          "conditions": [
+            "已击败石巨人"
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": {
+    "CrystalShard": [
+      "水晶碎块",
+      "Crystal Shard"
+    ],
+    "SoulofLight": [
+      "光明之魂",
+      "Soul of Light"
+    ],
+    "StoneBlock": [
+      "石块",
+      "Stone Block"
+    ],
+    "Ectoplasm": [
+      "灵气",
+      "Ectoplasm"
+    ],
+    "ChlorophyteBar": [
+      "叶绿锭",
+      "Chlorophyte Bar"
+    ],
+    "FragmentSolar": [
+      "日耀碎片",
+      "Solar Fragment"
+    ],
+    "BeetleHusk": [
+      "甲虫外壳",
+      "Beetle Husk"
+    ],
+    "Silk": [
+      "丝绸",
+      "Silk"
+    ],
+    "SoulofNight": [
+      "暗影之魂",
+      "Soul of Night"
+    ],
+    "HallowedBar": [
+      "神圣锭",
+      "Hallowed Bar"
+    ],
+    "SoulofSight": [
+      "视域之魂",
+      "Soul of Sight"
+    ],
+    "FragmentStardust": [
+      "星尘碎片",
+      "Stardust Fragment"
+    ],
+    "Glass": [
+      "玻璃",
+      "Glass"
+    ],
+    "SoulofFright": [
+      "恐惧之魂",
+      "Soul of Fright"
+    ],
+    "Bone": [
+      "骨头",
+      "Bone"
+    ],
+    "BambooBlock": [
+      "竹子",
+      "Bamboo"
+    ],
+    "ClayBlock": [
+      "粘土块",
+      "Clay Block"
+    ],
+    "FragmentVortex": [
+      "星旋碎片",
+      "Vortex Fragment"
+    ],
+    "SoulofFlight": [
+      "飞翔之魂",
+      "Soul of Flight"
+    ],
+    "HellstoneBar": [
+      "狱石锭",
+      "Hellstone Bar"
+    ],
+    "Torch": [
+      "火把",
+      "Torch"
+    ],
+    "FragmentNebula": [
+      "星云碎片",
+      "Nebula Fragment"
+    ],
+    "SoulofMight": [
+      "力量之魂",
+      "Soul of Might"
+    ],
+    "Chain": [
+      "链条",
+      "Chain"
+    ],
+    "IronEdgeguard": [
+      "磨锋护指",
+      "Iron Edgeguard"
+    ],
+    "Vine": [
+      "藤蔓",
+      "Vine"
+    ],
+    "JungleSpores": [
+      "丛林孢子",
+      "Jungle Spores"
+    ],
+    "BoneEdgeguard": [
+      "骨锋护指",
+      "Bone Edgeguard"
+    ],
+    "IronScattershotTip": [
+      "铁霰弹头",
+      "Iron Scattershot Tip"
+    ],
+    "Cog": [
+      "齿轮",
+      "Cog"
+    ],
+    "Lens": [
+      "晶状体",
+      "Lens"
+    ],
+    "Feather": [
+      "羽毛",
+      "Feather"
+    ],
+    "BurstingArrowhead": [
+      "爆裂箭头",
+      "Bursting Arrowhead"
+    ],
+    "Wire": [
+      "电线",
+      "Wire"
+    ],
+    "StarwellRing": [
+      "凝星指环",
+      "Starwell Ring"
+    ],
+    "NebulaPrism": [
+      "星云棱晶",
+      "Nebula Prism"
+    ],
+    "Book": [
+      "书",
+      "Book"
+    ],
+    "FallenStar": [
+      "坠落之星",
+      "Fallen Star"
+    ],
+    "GreaterManaPotion": [
+      "强效魔力药水",
+      "Greater Mana Potion"
+    ],
+    "SpiritLashClasp": [
+      "驭灵鞭扣",
+      "Spirit Lash Clasp"
+    ],
+    "StardustNucleus": [
+      "星尘星核",
+      "Stardust Nucleus"
+    ],
+    "SentryTripod": [
+      "守望炮架",
+      "Watchpost Tripod"
+    ],
+    "Obsidian": [
+      "黑曜石",
+      "Obsidian"
+    ],
+    "BottledHoney": [
+      "蜂蜜瓶",
+      "Bottled Honey"
+    ],
+    "BandofRegeneration": [
+      "再生手环",
+      "Band of Regeneration"
+    ],
+    "Daybloom": [
+      "太阳花",
+      "Daybloom"
+    ],
+    "HealingPotion": [
+      "治疗药水",
+      "Healing Potion"
+    ],
+    "GreaterHealingPotion": [
+      "强效治疗药水",
+      "Greater Healing Potion"
+    ],
+    "TidemoonScale": [
+      "汐月鳞片",
+      "Tidemoon Scale"
+    ],
+    "CherrywindKnot": [
+      "樱风结",
+      "Cherrywind Knot"
+    ],
+    "LuckyHorseshoe": [
+      "幸运马掌",
+      "Lucky Horseshoe"
+    ],
+    "Tabi": [
+      "分趾厚底袜",
+      "Tabi"
+    ]
+  }
+}

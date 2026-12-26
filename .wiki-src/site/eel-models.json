@@ -1,0 +1,371 @@
+[
+  {
+    "model": 1,
+    "roman": "I",
+    "fishZh": "蝙蝠鱼",
+    "fishEn": "Batfish",
+    "effectZh": "获得夜视。",
+    "effectEn": "Grants Night Owl vision.",
+    "image": "Item_2450.png"
+  },
+  {
+    "model": 2,
+    "roman": "II",
+    "fishZh": "大黄蜂金枪鱼",
+    "fishEn": "Bumblebee Tuna",
+    "effectZh": "每秒额外恢复 2 点生命。",
+    "effectEn": "Regenerates 2 extra life per second.",
+    "image": "Item_2451.png"
+  },
+  {
+    "model": 3,
+    "roman": "III",
+    "fishZh": "鲶鱼",
+    "fishEn": "Catfish",
+    "effectZh": "仇恨值降低 200。",
+    "effectEn": "Reduces aggro by 200.",
+    "image": "Item_2452.png"
+  },
+  {
+    "model": 4,
+    "roman": "IV",
+    "fishZh": "云鱼",
+    "fishEn": "Cloudfish",
+    "effectZh": "免疫坠落伤害。",
+    "effectEn": "Negates fall damage.",
+    "image": "Item_2453.png"
+  },
+  {
+    "model": 5,
+    "roman": "V",
+    "fishZh": "诅咒鱼",
+    "fishEn": "Cursedfish",
+    "effectZh": "清除并免疫诅咒狱火。",
+    "effectEn": "Clears and prevents Cursed Inferno.",
+    "image": "Item_2454.png"
+  },
+  {
+    "model": 6,
+    "roman": "VI",
+    "fishZh": "土鱼",
+    "fishEn": "Dirtfish",
+    "effectZh": "挖掘间隔缩短 20%。",
+    "effectEn": "Reduces mining time by 20%.",
+    "image": "Item_2455.png"
+  },
+  {
+    "model": 7,
+    "roman": "VII",
+    "fishZh": "雷管鱼",
+    "fishEn": "Dynamite Fish",
+    "effectZh": "远程伤害 +12%。",
+    "effectEn": "Increases ranged damage by 12%.",
+    "image": "Item_2456.png"
+  },
+  {
+    "model": 8,
+    "roman": "VIII",
+    "fishZh": "浮游噬鱼",
+    "fishEn": "Eater of Plankton",
+    "effectZh": "强化受击反伤。",
+    "effectEn": "Increases thorns damage on contact.",
+    "image": "Item_2457.png"
+  },
+  {
+    "model": 9,
+    "roman": "IX",
+    "fishZh": "坠落海星",
+    "fishEn": "Fallen Starfish",
+    "effectZh": "加快魔力再生。",
+    "effectEn": "Increases mana regeneration.",
+    "image": "Item_2458.png"
+  },
+  {
+    "model": 10,
+    "roman": "X",
+    "fishZh": "克苏鲁鱼",
+    "fishEn": "The Fish of Cthulhu",
+    "effectZh": "标出附近的生物。",
+    "effectEn": "Highlights nearby creatures.",
+    "image": "Item_2459.png"
+  },
+  {
+    "model": 11,
+    "roman": "XI",
+    "fishZh": "骷髅鱼",
+    "fishEn": "Fishotron",
+    "effectZh": "全伤害护甲穿透 +6。",
+    "effectEn": "Increases armor penetration by 6.",
+    "image": "Item_2460.png"
+  },
+  {
+    "model": 12,
+    "roman": "XII",
+    "fishZh": "鸟妖鱼",
+    "fishEn": "Harpyfish",
+    "effectZh": "提高起跳速度。",
+    "effectEn": "Increases jump speed.",
+    "image": "Item_2461.png"
+  },
+  {
+    "model": 13,
+    "roman": "XIII",
+    "fishZh": "饥饿鱼",
+    "fishEn": "Hungerfish",
+    "effectZh": "生命不高于一半时，全伤害 +10%。",
+    "effectEn": "Increases all damage by 10% at half life or less.",
+    "image": "Item_2462.png"
+  },
+  {
+    "model": 14,
+    "roman": "XIV",
+    "fishZh": "灵液鱼",
+    "fishEn": "Ichorfish",
+    "effectZh": "清除并免疫灵液减益。",
+    "effectEn": "Clears and prevents Ichor.",
+    "image": "Item_2463.png"
+  },
+  {
+    "model": 15,
+    "roman": "XV",
+    "fishZh": "珠宝鱼",
+    "fishEn": "Jewelfish",
+    "effectZh": "标出附近的矿物和宝物。",
+    "effectEn": "Highlights nearby ore and treasure.",
+    "image": "Item_2464.png"
+  },
+  {
+    "model": 16,
+    "roman": "XVI",
+    "fishZh": "幻影鱼",
+    "fishEn": "Mirage Fish",
+    "effectZh": "清除并免疫困惑。",
+    "effectEn": "Clears and prevents Confused.",
+    "image": "Item_2465.png"
+  },
+  {
+    "model": 17,
+    "roman": "XVII",
+    "fishZh": "突变弗林鱼",
+    "fishEn": "Mutant Flinxfin",
+    "effectZh": "武器击退 +30%。",
+    "effectEn": "Increases weapon knockback by 30%.",
+    "image": "Item_2466.png"
+  },
+  {
+    "model": 18,
+    "roman": "XVIII",
+    "fishZh": "企鹅鱼",
+    "fishEn": "Pengfish",
+    "effectZh": "在冰面上获得溜冰鞋的抓地效果。",
+    "effectEn": "Grants the traction of Ice Skates.",
+    "image": "Item_2467.png"
+  },
+  {
+    "model": 19,
+    "roman": "XIX",
+    "fishZh": "妖精鱼",
+    "fishEn": "Pixiefish",
+    "effectZh": "在身边发出暖色光。",
+    "effectEn": "Emits warm light around you.",
+    "image": "Item_2468.png"
+  },
+  {
+    "model": 20,
+    "roman": "XX",
+    "fishZh": "蜘蛛鱼",
+    "fishEn": "Spiderfish",
+    "effectZh": "可以抓住墙面和攀墙跳。",
+    "effectEn": "Lets you cling to and jump off walls.",
+    "image": "Item_2469.png"
+  },
+  {
+    "model": 21,
+    "roman": "XXI",
+    "fishZh": "苔原鳟鱼",
+    "fishEn": "Tundra Trout",
+    "effectZh": "清除并免疫冷冻和冰冻。",
+    "effectEn": "Clears and prevents Chilled and Frozen.",
+    "image": "Item_2470.png"
+  },
+  {
+    "model": 22,
+    "roman": "XXII",
+    "fishZh": "独角兽鱼",
+    "fishEn": "Unicorn Fish",
+    "effectZh": "暴击率 +7 个百分点。",
+    "effectEn": "Increases critical strike chance by 7 percentage points.",
+    "image": "Item_2471.png"
+  },
+  {
+    "model": 23,
+    "roman": "XXIII",
+    "fishZh": "向导巫毒鱼",
+    "fishEn": "Guide Voodoo Fish",
+    "effectZh": "获得熔岩玫瑰的熔岩减伤效果。",
+    "effectEn": "Grants the Lava Rose's reduction to lava damage.",
+    "image": "Item_2472.png"
+  },
+  {
+    "model": 24,
+    "roman": "XXIV",
+    "fishZh": "飞龙尾",
+    "fishEn": "Wyverntail",
+    "effectZh": "缓慢下落，按住下键可加速。",
+    "effectEn": "Slows falling. Hold Down to descend faster.",
+    "image": "Item_2473.png"
+  },
+  {
+    "model": 25,
+    "roman": "XXV",
+    "fishZh": "僵尸鱼",
+    "fishEn": "Zombie Fish",
+    "effectZh": "清除并免疫流血。",
+    "effectEn": "Clears and prevents Bleeding.",
+    "image": "Item_2474.png"
+  },
+  {
+    "model": 26,
+    "roman": "XXVI",
+    "fishZh": "毒菌鱼",
+    "fishEn": "Amanita Fungifin",
+    "effectZh": "静止时每秒额外恢复 4 点生命。",
+    "effectEn": "Regenerates 4 extra life per second while stationary.",
+    "image": "Item_2475.png"
+  },
+  {
+    "model": 27,
+    "roman": "XXVII",
+    "fishZh": "天使鱼",
+    "fishEn": "Angelfish",
+    "effectZh": "伤害减免 +5 个百分点。",
+    "effectEn": "Increases damage reduction by 5 percentage points.",
+    "image": "Item_2476.png"
+  },
+  {
+    "model": 28,
+    "roman": "XXVIII",
+    "fishZh": "血腥战神",
+    "fishEn": "Bloody Manowar",
+    "effectZh": "近战攻速 +10%。",
+    "effectEn": "Increases melee speed by 10%.",
+    "image": "Item_2477.png"
+  },
+  {
+    "model": 29,
+    "roman": "XXIX",
+    "fishZh": "骷髅鱼",
+    "fishEn": "Bonefish",
+    "effectZh": "防御 +5。",
+    "effectEn": "Increases defense by 5.",
+    "image": "Item_2478.png"
+  },
+  {
+    "model": 30,
+    "roman": "XXX",
+    "fishZh": "兔兔鱼",
+    "fishEn": "Bunnyfish",
+    "effectZh": "按住跳跃键可以连续跳跃。",
+    "effectEn": "Hold Jump to jump repeatedly.",
+    "image": "Item_2479.png"
+  },
+  {
+    "model": 31,
+    "roman": "XXXI",
+    "fishZh": "金枪鱼须船长",
+    "fishEn": "Cap'n Tunabeard",
+    "effectZh": "渔力 +15。",
+    "effectEn": "Increases fishing power by 15.",
+    "image": "Item_2480.png"
+  },
+  {
+    "model": 32,
+    "roman": "XXXII",
+    "fishZh": "小丑鱼",
+    "fishEn": "Clownfish",
+    "effectZh": "可以在水中呼吸。",
+    "effectEn": "Lets you breathe underwater.",
+    "image": "Item_2481.png"
+  },
+  {
+    "model": 33,
+    "roman": "XXXIII",
+    "fishZh": "恶魔地狱鱼",
+    "fishEn": "Demonic Hellfish",
+    "effectZh": "清除并免疫着火。",
+    "effectEn": "Clears and prevents the On Fire! debuff.",
+    "image": "Item_2482.png"
+  },
+  {
+    "model": 34,
+    "roman": "XXXIV",
+    "fishZh": "跳跳鱼",
+    "fishEn": "Derpfish",
+    "effectZh": "清除并免疫缓慢。",
+    "effectEn": "Clears and prevents Slow.",
+    "image": "Item_2483.png"
+  },
+  {
+    "model": 35,
+    "roman": "XXXV",
+    "fishZh": "猪龙鱼",
+    "fishEn": "Fishron",
+    "effectZh": "在水中可以按陆地速度移动。",
+    "effectEn": "Removes the normal movement penalty from water.",
+    "image": "Item_2484.png"
+  },
+  {
+    "model": 36,
+    "roman": "XXXVI",
+    "fishZh": "染病鞘鱼",
+    "fishEn": "Infected Scabbardfish",
+    "effectZh": "清除并免疫中毒。",
+    "effectEn": "Clears and prevents Poisoned.",
+    "image": "Item_2485.png"
+  },
+  {
+    "model": 37,
+    "roman": "XXXVII",
+    "fishZh": "泥鱼",
+    "fishEn": "Mudfish",
+    "effectZh": "召唤伤害 +12%。",
+    "effectEn": "Increases summon damage by 12%.",
+    "image": "Item_2486.png"
+  },
+  {
+    "model": 38,
+    "roman": "XXXVIII",
+    "fishZh": "史莱姆鱼",
+    "fishEn": "Slimefish",
+    "effectZh": "免疫受击击退。",
+    "effectEn": "Negates incoming knockback.",
+    "image": "Item_2487.png"
+  },
+  {
+    "model": 39,
+    "roman": "XXXIX",
+    "fishZh": "热带梭鱼",
+    "fishEn": "Tropical Barracuda",
+    "effectZh": "按跳跃键可以游泳。",
+    "effectEn": "Press Jump to swim.",
+    "image": "Item_2488.png"
+  },
+  {
+    "model": 40,
+    "roman": "XL",
+    "fishZh": "甲虫鱼",
+    "fishEn": "Scarab Fish",
+    "effectZh": "方块交互距离 +3 格。",
+    "effectEn": "Increases tile interaction reach by 3 tiles.",
+    "image": "Item_4393.png"
+  },
+  {
+    "model": 41,
+    "roman": "XLI",
+    "fishZh": "蝎子鱼",
+    "fishEn": "Scorpio Fish",
+    "effectZh": "魔法伤害 +12%。",
+    "effectEn": "Increases magic damage by 12%.",
+    "image": "Item_4394.png"
+  }
+]

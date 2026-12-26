@@ -1,0 +1,582 @@
+{
+  "item-dorothy-bowblade": {
+    "sha256": "C87FCCC4090822DF98DFC460E2F25B75EA6AC50682AC4351338A6154A452F0B9",
+    "file": "art-overrides/DorothyBowblade.png"
+  },
+  "item-dorothy-grace": {
+    "sha256": "14C9483E2AA4160EC46F2ADE7F3EF175DB3D92E2142D0906A28D79B63B3B2413",
+    "file": "art-overrides/DorothyGrace.png"
+  },
+  "item-sudden-dirt-burst": {
+    "sha256": "D19C4D762985C9A2202661E220FA2DC2B91CAB2FCF55C6A30EFBBEBACE04A813",
+    "file": "art-overrides/SuddenDirtBurst.png"
+  },
+  "item-echowing-chime": {
+    "sha256": "6A6276F1F3EC7BD6730D92FD23884179D16AC9EF6B08A9868EC64E40A9C1C843",
+    "file": "art-overrides/EchowingChime.png"
+  },
+  "item-rainfin-scepter": {
+    "sha256": "E50E1163D08B5F4AE354688C083A723841F343905B38ACA3A6A47111DCEB6C33",
+    "file": "art-overrides/RainfinScepter.png"
+  },
+  "item-glass-echo-staff": {
+    "sha256": "8BC7DDDC5B7DFBA9DC5508EC2263DCA5AD2D8902B6B9F05972C395B2DD9BE249",
+    "file": "art-overrides/GlassEchoStaff.png"
+  },
+  "item-wickbrand": {
+    "sha256": "64571D72ADCD149FC9419F37047758DA91FFCD57D24C61620B42BC69D6732AA2",
+    "file": "art-overrides/Wickbrand.png"
+  },
+  "item-hourglass-saber": {
+    "sha256": "9296A403053ADB7263ADF108EE0F9EA33E7AA9CB76302862D558F73FA146AFAF",
+    "file": "art-overrides/HourglassSaber.png"
+  },
+  "item-sporecap-staff": {
+    "sha256": "9048A4B975774D71933E58A3880B7062E7A4991D35D87362E14410D3F3E0377D",
+    "file": "art-overrides/SporecapStaff.png"
+  },
+  "item-survey-repeater": {
+    "sha256": "F12625B1B14F1FC31B18BA90E6F8D7E6516A216CD40529A5680C98C74422867F",
+    "file": "art-overrides/SurveyRepeater.png"
+  },
+  "item-carapace-cleaver": {
+    "sha256": "CFA63CB9856A6ED99C91E3374BE8DDFE44071E6C97D613841D7D0C414B6B672B",
+    "file": "art-overrides/CarapaceCleaver.png"
+  },
+  "item-rebound-launcher": {
+    "sha256": "F5B887086BABD75A572DF2BBC7552A7DE1683C907213CFAA07187DB5658EDC0F",
+    "file": "art-overrides/ReboundLauncher.png"
+  },
+  "item-dungeon-breaker": {
+    "sha256": "6CDB335D3BA77AC055EA3BB28B7BCC15CF5C3FFC067739F6B2A7F558C5AE9A16",
+    "file": "art-overrides/DungeonBreaker.png"
+  },
+  "item-frostwool-maul": {
+    "sha256": "198C047980ACAF73E379EEFDA74E249712D88ABE1A82188DB962A80C7BC5322D",
+    "file": "art-overrides/FrostwoolMaul.png"
+  },
+  "item-eclipse-resonator": {
+    "sha256": "363667F9A020E70E742117C1A9AC1542F893521CB3C76C62C501041591564AA6",
+    "file": "art-overrides/EclipseResonator.png"
+  },
+  "item-hellstone-mortar": {
+    "sha256": "B019942A6917FDE44C8037AC7F580E1CFE868D1BAD833D5649D39CCAB93489EC",
+    "file": "art-overrides/HellstoneMortar.png"
+  },
+  "item-iron-field-cannon": {
+    "sha256": "726B2E154BFD2ACD6CFA4A3533981EB9DFC51A441EB0522572B915C9A527787F",
+    "file": "art-overrides/IronFieldCannon.png"
+  },
+  "item-wayward-starlock": {
+    "sha256": "6D97E0A01FE853AF49F0856E25D110EDA2448A659CD3997B0394628F52532AE5",
+    "file": "art-overrides/WaywardStarlock.png"
+  },
+  "item-gravel-shortsword": {
+    "sha256": "E630DB35F646645F738D8A1A42CCD362B2C048E8A6AECA103EE2B4C9D0998AF2",
+    "file": "art-overrides/GravelShortsword.png"
+  },
+  "item-thundering-engine": {
+    "sha256": "9FF138CF8D40380989928C1F655FDC8CB1F234F0B209A396BBF0E3F822977390",
+    "file": "art-overrides/ThunderingEngine.png"
+  },
+  "item-tormented": {
+    "sha256": "7AC8121EAEB73BA20EB849775B842552CEBC5F118A3505B4C1A11F40EA9EFA54",
+    "file": "art-overrides/Tormented.png"
+  },
+  "item-slag-furrow": {
+    "sha256": "BE5E1145FA39E332B59C3B5F7741C24613B123D43CD8DD51DAE9E498E0DE0703",
+    "file": "art-overrides/SlagFurrow.png"
+  },
+  "item-echo-fold-blade": {
+    "sha256": "9C627DC36592DCA57E8D145601D46DFF1EAD315FFBD9786E9B3EDE2F72FC4431",
+    "file": "art-overrides/EchoFoldBlade.png"
+  },
+  "item-echo-chime": {
+    "sha256": "AC790C41717CD4F3DD902AA987048D99CBAA54D8B547F2959A04C51322A53505",
+    "file": "art-overrides/EchoChime.png"
+  },
+  "item-tide-eye-scepter": {
+    "sha256": "CF6EB800B86A254A8B614B2BF5E198FB391294CE0F0CBF7F531BA3C3731A22E7",
+    "file": "art-overrides/TideEyeScepter.png"
+  },
+  "item-fog-mother-veil": {
+    "sha256": "6B910AA111B2F1875E9D5811B0CC7C0DB7AE6BD65D7D980701DA36099123C066",
+    "file": "art-overrides/FogMotherVeil.png"
+  },
+  "item-cherry-binding-branch": {
+    "sha256": "1C2AFAACB8AD65ED55A9CE0B86B99D2A11EAD9D4FCB1D800A74FA607E706026F",
+    "file": "art-overrides/CherryBindingBranch.png"
+  },
+  "item-wishbell-cord": {
+    "sha256": "C8E32C6539BA03BDCD61356373DFAB2BFC07E7C5C3E0AD076DE0F9DC21BE157D",
+    "file": "art-overrides/WishbellCord.png"
+  },
+  "item-windseeker-staff": {
+    "sha256": "0D2522CF4BCD649ACCF6E53EA1A2CC8C0F4D9B930F54EA73C7A924674146AFE9",
+    "file": "art-overrides/WindseekerStaff.png"
+  },
+  "item-fogthread-sickle": {
+    "sha256": "C0985077DDA90D902A31AECF3B5F118E5F9A065D385F70E9ED7B05B8E11AE6D2",
+    "file": "art-overrides/FogthreadSickle.png"
+  },
+  "item-kiln-repeater": {
+    "sha256": "C575C555A64BD74D80E1942CB835456B82B1EC07614705AFF406BCD74A1C5905",
+    "file": "art-overrides/KilnRepeater.png"
+  },
+  "item-riftclaw-blade": {
+    "sha256": "23E5565C4D4077716873EABE159ACC06540839C7918437E381416D3E2DA7F8B9",
+    "file": "art-overrides/RiftclawBlade.png"
+  },
+  "item-gori-xitara-divinity": {
+    "sha256": "D2AE5519CEDF199F6FE0A48571D94D94A25BBA1FAA780F7234BA9E5471337689",
+    "file": "art-overrides/GoriXitaraDivinity.png"
+  },
+  "item-royal-etiquette": {
+    "sha256": "35C3313B9477D05E6CED84EAEEBC859581ACD3E4E2D174A72B383A48F0A80D19",
+    "file": "art-overrides/RoyalEtiquette.png"
+  },
+  "item-moonwatch-lantern": {
+    "sha256": "A12A84BEAF4464885DC3DB51CD26CB3300A935F6698FDE86BE3D8ECAA1F38D5F",
+    "file": "art-overrides/MoonwatchLantern.png"
+  },
+  "item-returning-vow-lantern": {
+    "sha256": "8049182A2971FE0E5591A19EC572EFDBEA78AC46C52B01607887D393747460F9",
+    "file": "art-overrides/ReturningVowLantern.png"
+  },
+  "item-heavenborn-mercy": {
+    "sha256": "0DEA6DED1A839543380802906669C779CE4A45B4AB5E1702AFE12B6D4196E571",
+    "file": "art-overrides/HeavenbornMercy.png"
+  },
+  "item-procession-knot": {
+    "sha256": "A652B3725743057B737C0CAF29F70688B7C861C7BC4070623CDC23CCCECF4B4B",
+    "file": "art-overrides/ProcessionKnot.png"
+  },
+  "item-xi-craxis-temperance": {
+    "sha256": "717546E0BC87F4771B6CEBE3B085C6769F244D35240FCC12FFB2CAB138F5D37F",
+    "file": "art-overrides/XiCraxisTemperance.png"
+  },
+  "item-amalgam-forbearance": {
+    "sha256": "4F3E7D4D2A2BA2F89533FE71983D4EAF3010741207D9C0A2AE1381F347302339",
+    "file": "art-overrides/AmalgamForbearance.png"
+  },
+  "item-stardust-concord": {
+    "sha256": "13A0D0F6478401B539099A218D85B55BA915083B75BE279831D1FE09A58D50C5",
+    "file": "art-overrides/StardustConcord.png"
+  },
+  "item-ominous-crown": {
+    "sha256": "7EBE45335D214F492B89380D1DC3E9680BE3690A8FD0E59715C3484387B1FCF5",
+    "file": "art-overrides/OminousCrown.png"
+  },
+  "item-hunt-universal-module": {
+    "sha256": "6DB5DB7794B0474A1E4C57EACCEEC3BB29C0119F5686099FEF7DE5983D0822E2",
+    "file": "art-overrides/HuntUniversalModule.png"
+  },
+  "item-guardian-servo": {
+    "sha256": "A5F000A5C1F6B46F043E1A9BE78C79872D8825A0972BE253BF360803D7083862",
+    "file": "art-overrides/GuardianServo.png"
+  },
+  "item-tidemoon-terraspark-boots": {
+    "sha256": "D10DFAC57DE315AD9EFC7A109C25DEACF4E15E7C7C7DBAF0AD44BDAF11EABC61",
+    "file": "art-overrides/TidemoonTerrasparkBoots.png"
+  },
+  "item-clockwork-prototype": {
+    "sha256": "A14A8ADA5E8F22CF31F1BB4979BA9B26D68637E7A51BBF5BEC4EB33D3B27F639",
+    "file": "art-overrides/ClockworkPrototype.png"
+  },
+  "item-votive-silk": {
+    "sha256": "86C5CE055A3C70285314A8DF0DC5709355BA5BBC28431B5363A8FF7C099AA04B",
+    "file": "art-overrides/VotiveSilk.png"
+  },
+  "item-miko-heart": {
+    "sha256": "CA81AD9585931C16AB476BE6763385058FF6AA2E91E00CA06FE346FC8359F754",
+    "file": "art-overrides/MikoHeart.png"
+  },
+  "item-sealed-mist-charm": {
+    "sha256": "D3F6504DF428030C0FEB3591F128582AC65F69E4E50D1679CCBD1B7085AEFF9A",
+    "file": "art-overrides/SealedMistCharm.png"
+  },
+  "item-tidemoon-bow": {
+    "sha256": "4BE79EC54ED870D66E1D48FC918E8EB0C102F3E318D0457678DA052606759922",
+    "file": "art-overrides/TidemoonBow.png"
+  },
+  "item-rift-scale-mirror": {
+    "sha256": "5E542F09F0DBBDDCDBB187184CAE5F4E7C41909276A4DC6DA73E26EA0529B1DF",
+    "file": "art-overrides/RiftScaleMirror.png"
+  },
+  "item-night-parade-knot": {
+    "sha256": "00CF23E032995575218DD1826D677913D426FDEB060354F01F6E4AD301A3F24D",
+    "file": "art-overrides/NightParadeKnot.png"
+  },
+  "item-leviathan-signal": {
+    "sha256": "13933BC5D7994D936F2D307D1C8E479EDAE7809E5F2EF536073D370A3A999FBC",
+    "file": "art-overrides/LeviathanSignal.png"
+  },
+  "item-eclipse-sconce-item": {
+    "sha256": "FCAA090C42A7779B5F8E9DA1FBDFCD23D6F34681CD8BF61BB21565FEB3D31D68",
+    "file": "art-overrides/EclipseSconceItem.png"
+  },
+  "item-afflicted": {
+    "sha256": "650912A63A36D2C7BC8395960CD30966587030BA1BB1F93BD621A2EBDE44E1DF",
+    "file": "art-overrides/Afflicted.png"
+  },
+  "item-imperial-seal-press-item": {
+    "sha256": "BC9929D4550A915EFFBBC9DDB5EA924D9AB12D8F496B412336624B49345A9A04",
+    "file": "art-overrides/ImperialSealPressItem.png"
+  },
+  "item-cloudburst-mortar": {
+    "sha256": "BE0774337702FE78AF1783D7AB4A88AE1DBC343A8F000975490B8B3EF0258D20",
+    "file": "art-overrides/CloudburstMortar.png"
+  },
+  "item-eclipse-dynamo-item": {
+    "sha256": "E688FD3A180B6E991FC5D6685B0DB9E6A2B5AC65387FDFBA8FE04D3CD95BCF22",
+    "file": "art-overrides/EclipseDynamoItem.png"
+  },
+  "item-padded-rib-clasp": {
+    "sha256": "7D1CB39E5C1A513B70A356C924138829F7F6067750ECF28581F9FC996FC7B8E1",
+    "file": "art-overrides/PaddedRibClasp.png"
+  },
+  "item-imperial-command-seat-item": {
+    "sha256": "D5C5ED6BA2C85DB7E6D615703D0F78A9C86A5F24A2305D1637DEA72F19ECD1C4",
+    "file": "art-overrides/ImperialCommandSeatItem.png"
+  },
+  "item-roadworn-rib-clasp": {
+    "sha256": "443ABB76DF574938F6E57C97D6C5D7EBB94274B12D2FB82B4E6596DCF7F3AF47",
+    "file": "art-overrides/RoadwornRibClasp.png"
+  },
+  "item-dungeon-rib-clasp": {
+    "sha256": "9036C559C2ADF1136B8C12DE6A5A97DDD3F4F1DB457B65FA15E5099F510FE036",
+    "file": "art-overrides/DungeonRibClasp.png"
+  },
+  "item-hellbound-rib-clasp": {
+    "sha256": "DBA759BF380139B4C9A4073CED06E0AAB0D8BB8530D90F8E9109274C1BD857C5",
+    "file": "art-overrides/HellboundRibClasp.png"
+  },
+  "item-greenheart-rib-clasp": {
+    "sha256": "7A8B6D6C12E6C41A87EC3E92F1E56E85004906696393F7400E39CD5AC0EC9659",
+    "file": "art-overrides/GreenheartRibClasp.png"
+  },
+  "item-black-mist-essence": {
+    "sha256": "60562804EEB4B6191446C5509CB38F407B1E8851D38E7477C2521D244FDD92DB",
+    "file": "art-overrides/BlackMistEssence.png"
+  },
+  "item-lantern-wick": {
+    "sha256": "0DDAA667DBC978312FAEF84402646486DE219441BBE0DA66A0E84965D5BDDF31",
+    "file": "art-overrides/LanternWick.png"
+  },
+  "item-echo-membrane": {
+    "sha256": "EBA89ADFB6EF55DCBF7D565161D7709EFDC422E1C73E78F386FC12429708A3F2",
+    "file": "art-overrides/EchoMembrane.png"
+  },
+  "item-gear-scrap": {
+    "sha256": "0D0A185F23BFDDB7B6E7F46116B175073B49AD9268889E5B582781FB2BF5F544",
+    "file": "art-overrides/GearScrap.png"
+  },
+  "item-dried-sporecap": {
+    "sha256": "0D74FF745CB0EDDE0D5925B653367B43A0DF3DE3D29B60A567FD7246CD8E080A",
+    "file": "art-overrides/DriedSporecap.png"
+  },
+  "item-frostwool": {
+    "sha256": "BCA06E5DA5E9652A81CD6C61EC4BF804495F2C316E0E9D298622E46C9ADE6906",
+    "file": "art-overrides/Frostwool.png"
+  },
+  "item-crystallized-carapace": {
+    "sha256": "A7A7FDBB4D72A396E68FDA3E51E06ADF168913D185BA2ACF45EBD57448A2C56F",
+    "file": "art-overrides/CrystallizedCarapace.png"
+  },
+  "item-acid-eel-gill-membrane": {
+    "sha256": "0718E1E66265205801A8085C5944FBE994C69B8E48BB94E5445DC235AAB55149",
+    "file": "art-overrides/AcidEelGillMembrane.png"
+  },
+  "item-stained-glass-shard": {
+    "sha256": "8E7455B8D1C7318559D192BBD9F0A217E54C96A18E3A8FB9035C43665ACC37A0",
+    "file": "art-overrides/StainedGlassShard.png"
+  },
+  "item-acid-resistance-potion": {
+    "sha256": "18C7303CFDCB80A33B88DA2BDD6DAAC63BDF4704103A76BB009C973340741B43",
+    "file": "art-overrides/AcidResistancePotion.png"
+  },
+  "item-discarded-lens": {
+    "sha256": "02E7DE6FD5745837E211F23B4A71CAE59B46E2DDBF05BF989D3552EAA47CEDF8",
+    "file": "art-overrides/DiscardedLens.png"
+  },
+  "item-rain-scale": {
+    "sha256": "380E741B44831F0109092B7FC7B45E389897E6F09F28DE9336CF93F2A9820890",
+    "file": "art-overrides/RainScale.png"
+  },
+  "item-lab-drone-optical-core": {
+    "sha256": "BC36AB102ED79E4A4273CB9EA79A207304211E01E28D1F3C4C260E3C7574B10E",
+    "file": "art-overrides/LabDroneOpticalCore.png"
+  },
+  "item-silencer": {
+    "sha256": "548E58F35BC18CDE4A659F9E103DAA112D2892D36BB77E93FF2A877C0B7AFD21",
+    "file": "art-overrides/Silencer.png"
+  },
+  "item-many-lives": {
+    "sha256": "B33885EE116D11BD1F052641FFE6B4F84C8F61FE00448ABC0B88666CF4D807C4",
+    "file": "art-overrides/ManyLives.png"
+  },
+  "item-amalgam-seed": {
+    "sha256": "5F3793BA7DC7624D989BCF8FA9AED12AC78F0084CB849C59359C148EBDFAAA7F",
+    "file": "art-overrides/AmalgamSeed.png"
+  },
+  "item-crocsteel-hilt": {
+    "sha256": "C2EA7249F4AB165BEB474AE5DB7B6366D611EA93E3307DF6D55115784110FBEF",
+    "file": "art-overrides/CrocsteelHilt.png"
+  },
+  "item-eclipse-hilt": {
+    "sha256": "B18C3783AB3EA408E90C16BE5ABE70B4CBDB0573D4D478B91BBE37361AAFC994",
+    "file": "art-overrides/EclipseHilt.png"
+  },
+  "item-sunscored-hilt": {
+    "sha256": "3A32ACE0BE917C67D90964079BFF501BD7F215C159DB599D82CDAD2E25FB39AD",
+    "file": "art-overrides/SunscoredHilt.png"
+  },
+  "item-honeycell-hilt": {
+    "sha256": "F12FD2913EC7491D95F3ECD5285FA37C059EE582EA59FACEC2FAED369B7321DD",
+    "file": "art-overrides/HoneycellHilt.png"
+  },
+  "item-honeythorn-hilt": {
+    "sha256": "444FCA15F83276764B592D51CA5136BADDCEDC58C81553F385ED0DE50E5F69E2",
+    "file": "art-overrides/HoneythornHilt.png"
+  },
+  "item-briar-hilt": {
+    "sha256": "CE86E54FD8158CB76A4E271ACF8888A317880E627677EB0D2BA35FABCA5C0C9D",
+    "file": "art-overrides/BriarHilt.png"
+  },
+  "item-apprentice-hilt": {
+    "sha256": "BD315F68C7E508F93DAD10472334EDCDDC8527B19C927D3BFFF3707344148125",
+    "file": "art-overrides/ApprenticeHilt.png"
+  },
+  "item-roadworn-hilt": {
+    "sha256": "357A5858E380935BCF644DDB28DDBEE146D1CB6C13B72D86F3DDDF8AA67DDBA3",
+    "file": "art-overrides/RoadwornHilt.png"
+  },
+  "item-broken-mask": {
+    "sha256": "EEBC93A1188EF35030AC1AF06E68FC1A2A1498A95929259A244EACFB3CB33284",
+    "file": "art-overrides/BrokenMask.png"
+  },
+  "item-fourfold-rite-greaves": {
+    "sha256": "7BA3BA234334DB834C2D9CA149D3AA6E0E567323A8A9F7BE636521455E95F55B",
+    "file": "art-overrides/FourfoldRiteGreaves.png"
+  },
+  "item-fourfold-rite-mantle": {
+    "sha256": "BD03C2927F7C95F478F7C492A0B24495CABD26273AA03C79D45E388B7D4E40AE",
+    "file": "art-overrides/FourfoldRiteMantle.png"
+  },
+  "item-fourfold-rite-mask": {
+    "sha256": "AF6CCF2DEAA3E6B87797DD716994202DC4B6DB01F74788C364430148FE2F2845",
+    "file": "art-overrides/FourfoldRiteMask.png"
+  },
+  "item-stardust-in-a-sphere": {
+    "sha256": "F78DE8F5D004CFBE38EAECE1F6E3F7828ED7CBCF44B2EE4BD7ADAF443919F591",
+    "file": "art-overrides/StardustInASphere.png"
+  },
+  "item-stardust-nucleus": {
+    "sha256": "9786F380B40FEE3E0ED2C3693AD919BA121656ED7272591537AD9E3B3DF88268",
+    "file": "art-overrides/StardustNucleus.png"
+  },
+  "item-surge-generator-item": {
+    "sha256": "A77192762E956C019E46B7C54A7732021DB0340A7CD2F77931A223A9CA8AE04C",
+    "file": "art-overrides/SurgeGeneratorItem.png"
+  },
+  "item-summer-treasure-bag": {
+    "sha256": "604C7E498F2C417ADDBCACCEEFD42370328607397A10DA3A763B0FC46DFC6EC4",
+    "file": "art-overrides/SummerTreasureBag.png"
+  },
+  "item-dragon-codex": {
+    "sha256": "B95B4365C3FC292654228BC6BC01E88EB01580F7F2CEE57DEA646B83FC18924F",
+    "file": "art-overrides/DragonCodex.png"
+  },
+  "item-range-target-item": {
+    "sha256": "C29BEBAC183D51DF0F37937B35778DA36872C08DBCDD3CEFFC007D0A148F33B2",
+    "file": "art-overrides/RangeTargetItem.png"
+  },
+  "item-camera-d": {
+    "sha256": "1335A78E8980A3657731E78F3EA8E0BF82862871DE7AEB8404C720CBD1F81890",
+    "file": "art-overrides/CameraD.png"
+  },
+  "item-undead-drill-book": {
+    "sha256": "98A7FBCFD6A901838F4381DE07EF8FCC16134FBE06A8CD001B193034E8680120",
+    "file": "art-overrides/UndeadDrillBook.png"
+  },
+  "item-covenant-bell": {
+    "sha256": "83AC73F6E5D394501BE3B09A28113084672E340431A3C00C7FED72E8E5E30883",
+    "file": "art-overrides/CovenantBell.png"
+  },
+  "item-backread-scripture": {
+    "sha256": "C83637738F21EF0570EC9799F76668AE71763929DE30681A807E611756D8EAD7",
+    "file": "art-overrides/BackreadScripture.png"
+  },
+  "item-sakura-fragment": {
+    "sha256": "2828D6BFDC2AB82D5BE55A204C652A52FAB5AC3190F36214C547965859BB9241",
+    "file": "art-overrides/SakuraFragment.png"
+  },
+  "item-clear-vessel-wine": {
+    "sha256": "B6050298F1D5A42AECAA6ACFC626D299E2D1C657FEFCDA1D3A38B92C1A965B57",
+    "file": "art-overrides/ClearVesselWine.png"
+  },
+  "item-miko-duster": {
+    "sha256": "15B25DE40046EE6F746D58293DCEDD0F5DFBC48CB927D6AF092DA6EEF5C8920E",
+    "file": "art-overrides/MikoDuster.png"
+  },
+  "item-surge-particle": {
+    "sha256": "E3F35BB20CFD25BB7EFAFE1FF76298B1ADE35CF7112D08CC3ADB778CA93E09F6",
+    "file": "art-overrides/SurgeParticle.png"
+  },
+  "item-acid-bottle": {
+    "sha256": "7DC59EB6E50509376A4354EA49FC4F82468BC4AE901F9CEDC6EF64A3A1E65C1F",
+    "file": "art-overrides/AcidBottle.png"
+  },
+  "item-array-protocol": {
+    "sha256": "91701FA44A5C882C78AAC5DD1C1098B2410FD8A22768DE9ACBF8FFC7FB486142",
+    "file": "art-overrides/ArrayProtocol.png"
+  },
+  "item-mana-addled-dragon-queen": {
+    "sha256": "635FBC98BC803BEE1A713D3C15A5CE230824F7BC517FC68839AAECB78829D1F7",
+    "file": "art-overrides/ManaAddledDragonQueen.png"
+  },
+  "item-token-of-grief": {
+    "sha256": "170E8E4B29DD93A8F97D180AE66ED5CDF485D1BAB853300CAD2D1B051D904DB7",
+    "file": "art-overrides/TokenOfGrief.png"
+  },
+  "item-soul-ferry-lantern": {
+    "sha256": "9BE4565AF5F6D496DEBFEEC5EA8A661941A904C2753185BB2AF9390716F17AE1",
+    "file": "art-overrides/SoulFerryLantern.png"
+  },
+  "item-wisp-bottle": {
+    "sha256": "612434750BC803FA1B69A8A4F67A4E397FBB601D5DE60D9934C2776203FBE047",
+    "file": "art-overrides/WispBottle.png"
+  },
+  "item-wish-plaque": {
+    "sha256": "F748EE5DAD552C675002ACBED88070EFDAA9297C21175D9D840F92D580CCD032",
+    "file": "art-overrides/WishPlaque.png"
+  },
+  "item-echo-bell": {
+    "sha256": "CF88D14A69A38A9F954C78FD980C4947775E951134C71BE7F5B2D6927B698C00",
+    "file": "art-overrides/EchoBell.png"
+  },
+  "item-cracked-bell-shard": {
+    "sha256": "EC357B6FE448A76DFA1623978E5852746584B861E66CC26E2BCBE2C0CD0A1A95",
+    "file": "art-overrides/CrackedBellShard.png"
+  },
+  "item-soul-guide-lantern": {
+    "sha256": "FFBA14276288F51330F2704B7D4530F3F47611BDD6F57517B13C9157756A52A7",
+    "file": "art-overrides/SoulGuideLantern.png"
+  },
+  "item-old-wish-cord": {
+    "sha256": "3148DF3DA8B4A3F2C83C1D5211119A279BB9F988EB057B3F5F0F12C621807268",
+    "file": "art-overrides/OldWishCord.png"
+  },
+  "item-eternal-wick": {
+    "sha256": "2D118B6ACE3D8EA73951A57A22EBA5689F9735216A79F8ED8B889BC77E1B6422",
+    "file": "art-overrides/EternalWick.png"
+  },
+  "item-self": {
+    "sha256": "8CF3044F2879B994DBD460EC9149E40A0AC63A296199AF4211B60D0022CAECE9",
+    "file": "art-overrides/Self.png"
+  },
+  "item-second-self": {
+    "sha256": "6523739C10F6A4FB11FBDFF9F90B9CEDDCB9DB1821E6DE96793315BAB705E569",
+    "file": "art-overrides/SecondSelf.png"
+  },
+  "item-echo-stalactite": {
+    "sha256": "9DE13A5E342BB94F217DD583190148C35D5078186CA6C08412854FF373AADA43",
+    "file": "art-overrides/EchoStalactite.png"
+  },
+  "item-kiln-ward": {
+    "sha256": "6436F83E7D91BFE86B8DB676CFA657ED6C159570869318B546A669618BB31453",
+    "file": "art-overrides/KilnWard.png"
+  },
+  "item-molten-shell-carapace": {
+    "sha256": "D27F70D5DE11A9B2E50BB285AD5AB0D3CE895107F2B2270713751C04E7D9CBEB",
+    "file": "art-overrides/MoltenShellCarapace.png"
+  },
+  "item-banked-ember": {
+    "sha256": "4B6EADC92A8DF758510C02AC955423924097D02FF2123ADB1D271E8466AD7307",
+    "file": "art-overrides/BankedEmber.png"
+  },
+  "item-kiln-soul-draught": {
+    "sha256": "9E133985FE25D14714DCE5540EFF3B91DE1C69C90ECBA55C6A9CB07A7C164864",
+    "file": "art-overrides/KilnSoulDraught.png"
+  },
+  "item-fogscar-plate": {
+    "sha256": "415B46130C7FE129122F1E2E3C5DCC1D269BCE520B86CF9D9FD6C17FEFE0930C",
+    "file": "art-overrides/FogscarPlate.png"
+  },
+  "item-riftback-bow": {
+    "sha256": "FBF258CCBE13D45B01F3B96E5D796A31E3616FC235A2CDF95DE611F4C8F2979B",
+    "file": "art-overrides/RiftbackBow.png"
+  },
+  "item-fogshard-staff": {
+    "sha256": "510FAC876961A137D5BF33BD8C5E41E392E9304B316F0A8595FFB70EFBCF6C7D",
+    "file": "art-overrides/FogshardStaff.png"
+  },
+  "item-ember-plume": {
+    "sha256": "9BF767D992BE49ED2FE6E732A7CC1429663581BC4E8DE6019320F7D14025BB7A",
+    "file": "art-overrides/EmberPlume.png"
+  },
+  "item-molten-shell-plate": {
+    "sha256": "F2C05826EEDD1A292AECD48701A234E237FEBC4959DB9D8766F0E1A89C7FA5A7",
+    "file": "art-overrides/MoltenShellPlate.png"
+  },
+  "item-ash-gel": {
+    "sha256": "3EDE655C543DF7B244021E9249B8E8460AB37FBDBBF3750C999A062689B96C2A",
+    "file": "art-overrides/AshGel.png"
+  },
+  "item-kiln-soul-shard": {
+    "sha256": "7D4EA69E173F98B1B2D387E6501A950DD032033FE1B6DDB255C448E6DFA9EFF0",
+    "file": "art-overrides/KilnSoulShard.png"
+  },
+  "item-lab-survey-lamp": {
+    "sha256": "75BAFAD44BBCFCEEBFC825E25410C04F5FE5706429582FC5715B0ED597378B70",
+    "file": "art-overrides/LabSurveyLamp.png"
+  },
+  "item-dungeon-bone-hilt": {
+    "sha256": "9896EE93C3CFD324F15A00A1103DEB96D3F0C576B16E113A9314404CD11ABB74",
+    "file": "art-overrides/DungeonBoneHilt.png"
+  },
+  "item-unruly-cowlick": {
+    "sha256": "4F5AF2E5DBC3F99C4F47E9A0066051A5304EE0C1675788FDD3AFFDE19B2BB74E",
+    "file": "art-overrides/UnrulyCowlick.png"
+  },
+  "item-spectral-petal": {
+    "sha256": "9595EDCBBA146A30E9D3C191BC18651307F6F2C7D04876B7331A6684640950FA",
+    "file": "art-overrides/SpectralPetal.png"
+  },
+  "item-foxfire-bell": {
+    "sha256": "051FF733891608DFDAB2131EAB0276A3FC1BCA4D041C72FBE80166679490E6BF",
+    "file": "art-overrides/FoxfireBell.png"
+  },
+  "item-twin-lens-rangefinder": {
+    "sha256": "BC70C880F7B46DB6873976A8D594FEFAFBA6D41D3A8DA1775E83CC75FD5B7627",
+    "file": "art-overrides/TwinLensRangefinder.png"
+  },
+  "item-swampdile-core-sample": {
+    "sha256": "29245C4130E1EEBEC3E8CAC26F9E6CCE8615BD868856C123F5075F88B0F3F605",
+    "file": "art-overrides/SwampdileCoreSample.png"
+  },
+  "item-swampdile-sample": {
+    "sha256": "C0C4489D699D9433DF30F59B955545E79B96DB2FDF54415992BDC3BB36401E07",
+    "file": "art-overrides/SwampdileSample.png"
+  },
+  "item-remnant-gel": {
+    "sha256": "86C3B32B413F8D2006E617664554E7864478CA462070EC89F39EBD035D760F07",
+    "file": "art-overrides/RemnantGel.png"
+  },
+  "item-surge-remnant-gel": {
+    "sha256": "86C3B32B413F8D2006E617664554E7864478CA462070EC89F39EBD035D760F07",
+    "file": "art-overrides/RemnantGel.png"
+  },
+  "item-sakura-cannonball": {
+    "sha256": "B6DD5FBA1659A5B558A5CB632747FD4C45E231071B6246C224D527EE5A44569C",
+    "file": "art-overrides/SakuraCannonball.png"
+  },
+  "item-surge-sakura-cannonball": {
+    "sha256": "78C63A609D054E4E8688E0D8AB7F2331ABD8528B101E9F452CCD7A0049CE5D92",
+    "file": "art-overrides/SurgeSakuraCannonball.png"
+  },
+  "item-ashstep-seal": {
+    "sha256": "9B5DD1269373F16CE940C8E5D7CAF54B3E26DB191783FA3BE73926FB525487EC",
+    "file": "art-overrides/AshstepSeal.png"
+  }
+}

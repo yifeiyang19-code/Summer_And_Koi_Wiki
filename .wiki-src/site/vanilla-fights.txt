@@ -1,0 +1,176 @@
+# king-slime
+> 全场|Throughout the fight
+跳跃与高跳|王冠在原地压低，再整团弹起。|落点和跳跃路径有接触伤害。|它高跳时可从身下经过，水平移动时留出转身位置。|Hops and high leaps|The crown drops as the slime compresses.|Its body hurts on contact in the air and at landing.|Pass underneath high jumps and leave room to change direction.
+散出史莱姆|持续打中时，缩小的本体旁陆续出现小史莱姆。|小怪堵路。专家和大师还会出现能喷尖刺的个体。|平台下方也要清一遍，防止落地被围。|Slime reinforcements|Small slimes spill out as the boss shrinks under fire.|They block escape routes. Expert and Master can add projectile-firing Spiked Slimes.|Clear the floor as well as your platform so you have a safe landing.
+传送|离远或被地形卡住时，会缩小并消失。|它在玩家附近重新变大，贴得太近会被撞到。|消失后继续走，等它现身再回头。|Teleport|The boss shrinks out of sight if it cannot reach you.|It grows back near you and can deal contact damage.|Keep moving until you know where it reappeared.
+# eye-of-cthulhu
+> 平静形态|Calm form
+巡月凝视|它飞到场地一侧高处，眼光扫过整座要塞。|被光扫到并停留片刻就会被发现，它随即转入狂暴形态。墙、楼板和骨骸会挡住眼光。|在光扫来之前躲到实心结构后面。扫完后它会短暂四处张望，这是输出的机会。|Moon search|It rises to one side of the arena and sweeps its gaze across the fortress.|Stay in the beam for a moment and you are spotted; it turns enraged. Walls, floors and bones block the beam.|Get behind something solid before the sweep reaches you. It looks around for a moment after the sweep, which is a chance to attack.
+月泪|它在高处来回移动，向下滴落光泪。|泪滴落在地板或平台上会溅开。|躲到楼板下方，或者在泪滴之间移动。|Moon tears|It drifts back and forth overhead, shedding tears of light.|Each tear splashes where it lands on a floor or platform.|Stand under a floor, or move between the falling tears.
+三星|它放出三只小眼，飞到你周围后连成星形。|小眼之间的连线会伤人。|看清连线后从空隙离开。|Three stars|It releases three small eyes that surround you and link into a star.|The links between the eyes deal damage.|Wait for the links to show, then leave through a gap.
+子嗣|它连续放出六只小眼，每只都朝你当时所在的位置飞去。|撞到会受伤。|不停移动，别停在原地。|Brood|It sends out six small eyes, each aimed at where you were when it left.|They deal contact damage.|Keep moving instead of standing still.
+> 狂暴形态|Enraged form
+连环冲撞|它连续三次后缩蓄力，再朝你冲出。|冲撞有接触伤害。冲撞撞到柱子会把柱子撞断。|每次蓄力时看准方向侧移。|Chained charges|It pulls back three times in a row, then rushes at you each time.|The charges deal contact damage and break any pillar they hit.|Sidestep each wind-up.
+影中触手|它停在你上方，周围阴影里的墙面、楼板下方出现翻涌的影池。|影池里长出触手，摆动片刻后朝你抽出。二阶段会多出一根，并再来一轮。|离开阴影，站到月光下。触手伸进月光就会被烧掉，但站在月光下也会被它看见。|Shadow tendrils|It hangs above you while living shadow wells up on shaded walls and under floors nearby.|Tendrils grow out of the pools, sway, then lash at you. Phase two adds one more and a second wave.|Step into the moonlight. A tendril burns away when its tip reaches the light, but the light also lets the Eye see you.
+凝视光矛|它在原地瞄准你，眼光收成一束。|光束射出时伤害很高。|看到瞄准后横向离开光束所在的直线。|Gaze lance|It locks its gaze onto you.|The fired beam deals heavy damage.|Move off the line as soon as it locks on.
+神经鞭|它飞到你斜上方，背后的神经先后两次横扫。|被神经扫中会受伤。|贴近它的正下方，或者拉开距离。|Nerve lash|It moves above you and sweeps its nerves across twice.|The nerves deal damage.|Get directly underneath it or move away.
+坠月|它升到画面外，地面出现瞄准线，随后整只砸下。|落地会放出冲击，附近的柱子会被震断。|看到瞄准线后离开。落地后它会在地上停留一会，这是输出的机会。|Moonfall|It rises off-screen, a target line marks the floor, then it slams down.|The landing sends out a shockwave and breaks nearby pillars.|Leave the marked spot. It stays on the ground for a moment after landing, which is a chance to attack.
+冲撞|它从侧面对准你蓄力，冲过整个场地。|接触伤害，撞断沿途的柱子。|在它蓄力时上下换层。|Charge|It lines up from the side and charges across the arena.|It deals contact damage and breaks pillars in its path.|Change levels while it winds up.
+> 二阶段与吞月|Phase two and Moon-eating
+撕裂|生命降到 55% 时，它停下来剧烈颤抖，瞳孔撕开成嘴。|转换期间不受伤害。之后更容易发现玩家，冷静下来也更慢，并开始放出更多哨眼。|趁转换整理位置，记好附近的掩体和月灯。|Sunder|At 55% life it stops, shakes violently and its pupil tears open into a maw.|It takes no damage during the change. Afterwards it spots players faster, calms down more slowly and keeps more Watcher Spawn out.|Use the pause to reposition and note the nearest cover and lanterns.
+吞月|二阶段生命降到 22% 时，它吞下月亮，全场变暗。|月光消失，只剩它的两束探照光扫过场地。被照到一会儿后，它会朝你射出光矛。|躲开两束探照光，在光束之外输出。结束时它会力竭坠地，这时伤害更高。|Moon-eating|Below 22% life in phase two it swallows the moon and the arena goes dark.|The moonlight is gone; only its two searchlights sweep the arena. Stay in one too long and it fires a lance at you.|Keep out of both searchlights and attack from outside them. When it ends, it falls to the ground exhausted and takes more damage.
+# eater-of-worlds
+> 整条虫与分裂后的虫体|Whole worm and split worms
+钻地折返|地面可能暂时只露出几节，头部仍在地下转向。|头部与身体越出地面撞人，头部伤害最高。|离开上一趟的出土点，等头过去再打体节。|Burrow and turn|Only a few segments may be above ground while the head turns underneath.|The emerging worm hurts on contact, especially at the head.|Move away from its last exit point and hit segments after the head passes.
+多条虫夹击|中段被切断后，两端都可能变成新的虫头。|每条虫各自转向，会从不同角度撞过来。|先清离你近、长度短的独立虫体，穿透攻击注意到最后剩几条。|Split worms|Breaking a middle segment can leave a new head on either side.|Each worm turns independently and can cut you off.|Clear nearby short worms and keep track of the heads left after piercing attacks.
+恶毒唾液|专家和大师中，地表附近出没的节段可能放出飞弹。|飞弹接近时会额外造成远程压力。|边移动边用武器打散飞弹，避免一直站在地表平台上不动。|Vile Spit|In Expert and Master, surface segments can launch spit.|The projectile adds a ranged threat to the contact damage.|Keep moving and break the spit with attacks if it blocks your route.
+# brain-of-cthulhu
+> 第一阶段 · 小眼球|Phase 1 · Creepers
+小眼球冲撞|脑体周围的眼球成群聚在一起，随后成批离开。|眼球撞到玩家会造成接触伤害。脑体仍受保护。|利用穿透或范围攻击清眼球，沿侧面移动避开成群的冲线。|Creeper rush|The Creepers cluster around the Brain before streaming away.|The Creepers hurt on contact. The Brain is still protected.|Clear them with piercing or area attacks while moving off their approach.
+> 第二阶段 · 脑体可受伤|Phase 2 · Exposed Brain
+传送贴身|脑体淡出，再在附近淡入。|它随后向玩家飘来，靠得过近会吃接触伤害。|看见淡出就继续移动，朝刚显出来的真身打。|Teleport and close in|The Brain fades out and reappears nearby.|It floats toward you and hurts on contact.|Keep moving through the fade and fire at the body as it appears.
+幻影包围|专家和大师中，周围出现逐渐变实的多个幻影。|真正的脑体能撞伤玩家，低血量时更难辨认。|朝场地开阔的一侧移动，用一次试探射击确认会扣血的目标。|Illusions|Expert and Master add increasingly convincing copies.|The real Brain deals contact damage and gets harder to spot at low health.|Take the open side and use a probing shot to identify the damageable body.
+# queen-bee
+> 循环 · 俯冲、放蜂与尖刺|Cycle · Charges, bees and stingers
+平飞冲撞|蜂王飞到与你接近的高度，转头后拉直路线。|高速横穿，身体接触带来伤害。|等它排到同一高度再跳或下落。|Horizontal charge|The Queen lines up near your height and turns toward you.|She crosses the arena at speed and hurts on contact.|Change height once she has lined up.
+放蜂|蜂王悬在上方，短暂停住。|放出会追来的小蜂，拖久会堵路。|趁它悬停先清蜂，再集中打本体。|Bee release|The Queen pauses above you.|Small bees chase and can clog the arena.|Clear the bees while she hovers, then return fire at her.
+尖刺射击|蜂王滞在斜上方，用尾部对向玩家。|尖刺造成弹幕伤害，并可能中毒。|保持横向移动，往同一边绕过齐射。|Stinger fire|She holds diagonally above you and turns her abdomen toward you.|The stingers deal projectile damage and can poison.|Keep moving sideways and arc around the volley.
+# skeletron
+> 头与手都在场|Head and hands
+手掌挥击|一只手拉到侧边，接着掠过玩家的位置。|手指和手掌有接触伤害。|轮流观察两只手。想拆手时趁一次挥完再贴近。|Hand swipe|A hand pulls out to the side and sweeps in.|The hand hurts on contact.|Watch both hands and move in to hit one after its sweep.
+旋头冲撞|头盖骨开始高速旋转，随后追过来。|接触伤害高，靠得太近会被持续追到。|沿平台兜开，留一段距离等它停止旋转。|Spinning head|The skull starts spinning rapidly and chases you.|Contact deals heavy damage and the head keeps pursuing.|Circle away across platforms and wait for the spin to stop.
+> 专家及大师 · 拆手后|Expert and Master · Hands destroyed
+飞行骷髅|头部的普通悬浮阶段会吐出小骷髅。|弹体会向玩家转向。|用平台上下错开，别站着让弹头越聚越多。|Homing skulls|During its hovering cycle the head sends out small skulls.|The projectiles curve toward you.|Change levels and keep them from piling up around you.
+# deerclops
+> 全场轮换|Throughout the fight
+地面冰刺|巨鹿抬臂砸地，冰刺从近处向外推进。|刺列可连续覆盖地面。|离开脚边，跳到冰刺到不了的高度再回落。|Ground spikes|Deerclops raises an arm and slams the ground.|A trail of ice spikes advances outward.|Leave the ground until the wave has passed.
+抛冰|它改用上挑动作，冰屑从身边抛起。|冰块落到远处也会打中玩家。|看飞起的弧线，等落点确定再朝空的一侧走。|Ice toss|An upward swing throws chunks of ice into the air.|The falling ice hits farther from the boss.|Read the arc and move toward the open side.
+影手|停留过远或在背后绕太久，影手会从附近探出。|影手追着玩家出现，能破坏原本站定的输出位置。|持续横移，接近到能观察巨鹿动作的距离。|Shadow hands|Hands emerge near you when you stay far away or linger behind it.|They force you away from a stationary firing spot.|Keep moving and stay within a distance where you can read the boss.
+# wall-of-flesh
+> 开场与后半程|Opening and later pressure
+横向推进|上下两只眼和中间的嘴占住同一条线。|本体压过来会把你逼到左或右侧。血越少，推进越快。|沿预先清理的长路后退，把落脚处和射线都留出来。|Advance|The eyes and mouth share the same vertical line.|The Wall closes in faster as its life falls.|Retreat along a long, cleared route with room to dodge.
+眼睛激光|眼睛朝着玩家，随后发出直射光。|越到后面，激光越密。|边退边换高度，别顺着射线平跑。|Eye lasers|An eye faces you before firing a straight laser.|Lasers become more frequent as the fight goes on.|Change height as you retreat.
+饿鬼与水蛭|嘴边的饿鬼拉长身体靠近，嘴还可放出水蛭。|它们在墙前围人，碰撞会掉血。|先拆离你近的饿鬼，移动时给地上的水蛭留距离。|Hungries and Leeches|Hungries stretch toward you, and the mouth can release Leeches.|They crowd the space ahead of the Wall and deal contact damage.|Clear the nearest Hungry and leave room for Leeches on the ground.
+# queen-slime
+> 地面形态|Grounded form
+跳跃与下砸|皇后聚起身体跳向玩家，有时在空中稍停。|落地和身体接触会伤人。|看清落点再横移，别停在她正下方。|Hop and slam|The Queen bunches up before jumping, sometimes pausing above you.|The body and landing deal contact damage.|Move sideways out from under her.
+水晶弹与小史莱姆|她停下来撒出水晶，受击时也会掉出小史莱姆。|水晶能反弹，小怪会从多个高度袭来。|换到另一层并清掉正在追的个体。|Crystals and minions|She pauses to scatter crystals and drops slimes when hit.|Crystals bounce and minions approach from different heights.|Change levels and clear the closest minions.
+> 飞行形态|Winged form
+空中射击与下砸|长出翅膀后在玩家上方飞行，靠近时再压低身体。|水晶从上方撒下，下砸沿着正下方。|跑动时向她的侧边绕，别刚躲过水晶就折回落点。|Airborne volley and slam|With wings out, she flies above you and drops when lined up.|Crystals rain down and the slam hits directly below her.|Circle to the side instead of doubling back under her.
+# plantera
+> 花苞形态|Bulb form
+种子齐射|花苞转向玩家后连续喷种子，后段会夹带毒种子。|弹幕伤血，毒种子可能令玩家中毒。|保持绕圈，留心下一根钩子把本体拉去哪里。|Seed fire|The bulb turns and spits seeds, adding poisonous ones later.|The shots hurt and poison seeds can inflict Poisoned.|Circle while watching where its next hook pulls it.
+反弹刺球|从花苞喷出较大的刺球，碰到地面或墙会反弹。|刺球留在房间里，贴地走容易反复碰到。|到平台上换边，绕开刺球已经滚过的角落。|Bouncing thorn balls|Larger balls emerge and rebound off walls and floors.|They linger and can hit you repeatedly along the floor.|Use platforms and keep away from corners where they collect.
+> 露齿形态 · 半血后|Open maw · Below half health
+触手与孢子|花瓣掉落，触手向外铺开，孢子开始飘出。|触手和本体有接触伤害，孢子会在迟一点的位置截住走位。|扩大绕圈半径，打掉碍路的触手并给下一圈留出口。|Tentacles and spores|The petals fall off, tentacles spread, and spores drift out.|The tentacles and body hurt on contact and spores can cut off a later dodge.|Widen your loop and clear tentacles that block the next turn.
+# golem
+> 头仍连在身上|Head attached
+飞拳|拳头向外对准玩家，打出后会拉回机身。|去程和收回路径都可能擦到玩家。|离开拳线，反复打拳能从战斗里拆掉它。|Extending fists|A fist points toward you, launches and retracts.|The extension and return can both clip you.|Step off its line and break the fists to remove them from the fight.
+火球与眼束|口部朝外放火球，受损后眼部开始开火。|火球会弹跳，眼束直着穿过空间。|别靠墙等火球回弹，在射线外换高度。|Fireballs and eye beams|The mouth fires while the eyes begin shooting as it takes damage.|Fireballs rebound and eye beams travel straight.|Stay away from rebound corners and change height off the beam line.
+> 脱头形态|Detached head
+本体跳砸|头飘到空中后，身体跳得更积极。|身体砸到落点会撞伤玩家，漂在上方的头仍能射击。|看见跳起就让开落点，把火力放在能受伤的身体上。|Body slams|The body jumps more aggressively once the head floats free.|The body hurts at landing and the airborne head keeps firing.|Move out from under the jump and keep shooting the damageable body.
+# duke-fishron
+> 第一形态|First form
+连续突进|公爵转头对准你，短暂停顿。|多次高速直冲，接触伤害很重。|等它锁方向，再垂直于冲线换位。|Repeated charges|The Duke turns toward you and pauses briefly.|Several fast passes deal heavy contact damage.|Change position across the line once it commits.
+气泡与鲨鱼龙卷|暂时停止突进，可能吐泡或投下龙卷前兆。|泡泡追人并能被打破，龙卷占住地面并送出鲨鱼。|清最近的泡泡，远离龙卷即将长成的地方。|Bubbles and Sharknados|Between charges, it pauses to produce bubbles or the Sharknado setup.|Bubbles chase and can be popped. Sharknados hold an area and send out sharks.|Pop close bubbles and leave the future tornado location.
+> 第二形态 · 发光眼睛|Second form · Glowing eyes
+绕圈散泡与克苏鲁龙卷|公爵开始高速绕圈，或者放出会逼近你的龙卷前兆。|一圈泡泡会从侧面围上来，巨型龙卷封住更大区域。|跨出绕圈轨迹，把龙卷引到准备放弃的一侧再换边。|Bubble spiral and Cthulhunado|It circles rapidly or releases a moving tornado setup.|The circle fills with bubbles and a larger tornado takes up more space.|Exit the circling path and lead the tornado away from the route you want to use.
+> 专家及大师 · 终段隐身|Expert and Master · Invisible final phase
+隐身再冲|背景变暗，公爵的身形与冲线变得难读，眼睛仍可辨。|它在短促的一串冲刺间换边。|靠眼睛判断来向，按一冲、两冲、三冲的节奏留空，别每一冲都提前折返。|Invisible rushes|The arena darkens and the body is hard to see, but the eyes still give it away.|It repositions between strings of quick charges.|Read the eyes and make room for the one-, two-, then three-charge pattern.
+# empress-of-light
+> 两个阶段共用的攻势|Attacks shared across both phases
+棱彩矢|周围亮起多枚彩色箭点，短暂停留后才追来。|多方向追踪弹会夹住急转的玩家。|先带着箭往外走，再用宽弧换边。|Prismatic Bolts|Colored points hang around the Empress before chasing.|Homing bolts approach from multiple directions.|Lead them outward before taking a wide turn.
+太阳舞|女皇停在空中，光束从身边展开成辐条。|辐条旋转并加入后续批次，碰到会受伤。|先退出光束中心，再跟着两束之间的开口走。|Sun Dance|The Empress stops and rays spread out like spokes.|Rotating rays and later sets damage on contact.|Move away from the center and follow a gap between rays.
+永恒彩虹|彩色星点从一处放出并绕圈。|轨迹留下持续一段时间的危险带。|等彩环离开计划的路线，再从它的后面过去。|Everlasting Rainbow|Colored stars fan out and circle around a point.|They leave hazardous trails for a while.|Wait for the arc to clear the route before crossing behind it.
+冲刺|她先飞到侧面，对准目标高度。|直线掠过时有接触伤害。|等对准以后向上跳或往下落。|Dash|She shifts to the side and lines up with your height.|The straight pass hurts on contact.|Rise or drop once she has lined up.
+幻光长枪|空中先画出细长的彩色预警线。|长枪沿这些线飞过，第二阶段排列和间隔变化。|看到整排预警先找没有线的缝隙，过了第一排还要看新线。|Ethereal Lances|Thin colored lines appear before the spears move.|Lances follow those lines. Placement and timing change in phase two.|Find a gap in the whole row and watch for the next set.
+> 第二阶段 · 半血后|Phase 2 · Below half health
+重现与连段加速|女皇离开视线后重新出现。|招式间隔缩短，并改用新的阵列顺序。白天的命中格外致命。|按新一轮预警重新选路，别沿用她消失之前的移动节奏。|Reappearance and faster sequence|The Empress vanishes before appearing again.|Attacks come closer together in a new order. Daytime hits are especially deadly.|Read the new tells instead of keeping the old dodge rhythm.
+# moon-lord
+> 三只眼|Three eyes
+幻影死光|额眼睁开并开始聚光。|从头部扫过一束长激光。|盯住额头，准备绕过头顶跑到光束扫过的一侧。|Phantasmal Deathray|The forehead eye opens and charges.|A long beam sweeps from the head.|Watch the forehead and pass over the head toward the already swept side.
+幻影眼与幻影球|掌眼张开后，手边出现小眼或成组光球。|眼弹会追踪，光球随后向外攻击。|先拉开掌边距离，看到球开始离手再横移。|Phantasmal Eyes and Spheres|An open hand eye releases small eyes or a cluster of spheres.|The eye shots home and the spheres follow with their own attack.|Keep clear of the hand and sidestep as the spheres leave it.
+舌头与月蛭|嘴里伸出舌头贴向玩家。|月蛭效果会妨碍吸血，生成的怪物还会向嘴返回。|移动保持空间，看到返回的月蛭团可优先击破。|Tongue and Moon Leech|A tongue reaches out from the mouth.|Moon Leech interferes with life steal and clots can head back to the mouth.|Keep space to move and break clots on their way back.
+> 核心暴露|Core exposed
+真眼追击|每只部位眼被打破后会飞出一只克苏鲁真眼。|真眼仍会放出幻影攻击，包括自己的光束。|核心开放后优先打核心，沿开阔路线移动并观察多只真眼的瞄准。|True Eyes|A True Eye leaves each destroyed eye socket.|It continues to fire phantasmal attacks, including its own beam.|Attack the exposed core while reading the beams from the eyes around it.
+# lunatic-cultist
+> 平常轮换|Regular cycle
+火球、冰雾与闪电|邪教徒抬手，火、冰雾或电球从施法位置显形。|火球追人或飞向目标，冰雾会放出冰弹，电球会发射闪电。|火球绕侧，远离冰雾生成点，看见电球就留足横移空间。|Fireballs, ice mist and lightning|The cast produces flame, an ice mist or a lightning orb.|Fireballs chase or fly toward you, the mist sends out shards, and the orb produces lightning.|Arc away from fireballs, give mist room and keep moving past the orb.
+远古光芒与厄运|战斗后段可看到新的光点或黑色印形。|光芒会向外飞出，厄运会放出四向攻击。|看到印形就离开它的横竖轴，别在爆点旁停住。|Ancient Light and Ancient Doom|Later casts can produce light motes or a dark sigil.|Light motes fly outward and Doom attacks along four axes.|Move off those axes and leave the sigil room to fire.
+> 分身仪式|Clone ritual
+辨认真身|几名邪教徒围成一圈并同时静止。|打错分身或放任仪式结束会引出幻影龙或对应的后续敌人。|停一下自动乱射，看准真身再打。|Find the real Cultist|The real Cultist and copies hold a circle formation.|Hitting a copy or letting the ritual finish adds a Phantasm Dragon or its follow-up enemy.|Pause stray fire and aim carefully at the real Cultist.
+# mechdusa
+> 三台机械首领同场|Three machines at once
+双眼的火线|红眼在斜上方照准，绿眼会在接近同高处转身。|红眼激光与绿眼咒火从不同方向飞来，双眼也会冲撞。|同时给两只眼留视野，用上下换层躲过冲线。|The Twins' fire lanes|The red eye aims from above while the green eye lines up nearer your height.|Lasers, cursed fire and eye charges can overlap.|Keep both eyes in view and change levels to dodge rushes.
+毁灭者与探测器|蠕虫从地面折返，部分体节受伤后放出探测器。|虫体撞人，探测器补激光。|远离地面穿出的头，回头清掉压住路线的探测器。|Destroyer and probes|The worm turns out of the ground and damaged segments can release probes.|The body hurts on contact and probes fire lasers.|Move off the head's exit path and clear probes clogging your retreat.
+骷髅王头与机械臂|头开始打转，机械臂在不同侧举起。|头撞、手臂接触和远程火力会叠上其他两王。|围绕全组移动，别停在身体和外侧手臂之间。|Prime head and arms|The head begins spinning and the arms swing into position.|Rams, arm contact and weapon fire overlap the other bosses' attacks.|Circle the group and avoid getting wedged behind an arm.
+# dark-mage
+> 撒旦军队|Old One's Army
+召唤骷髅|魔法师停下，把手里的法杖举起来。|新的骷髅会向水晶和玩家前进。|先截住越过防线的骷髅，再回火打魔法师。|Skeletons|The mage stops and raises its staff.|Skeletons advance toward the crystal and players.|Intercept any that cross your line, then resume firing at the mage.
+暗影弹|法杖附近聚起紫暗的光。|射出的魔法弹造成远程伤害。|等发射方向显出来再换层。|Dark bolts|Dark purple light gathers by the staff.|The released bolts deal ranged damage.|Change height once you see the firing direction.
+治疗|施法时周围的进攻单位一起出现治疗效果。|存活的敌人回血，原本快清掉的一波会拖更久。|优先打施法者，别把输出分散给多只正在回血的怪。|Healing|Nearby attackers show healing during the cast.|Surviving attackers regain health.|Focus the caster instead of spreading shots around the healed wave.
+# ogre
+> 撒旦军队|Old One's Army
+挥棍与震地|食人魔举起木棍，往近处扫或朝地面砸。|棍身和震地都会伤人，贴在脚边容易连吃两招。|看到举棍先退，地面受击前离地。|Club swing and stomp|The Ogre raises its club before swiping or hammering the ground.|The club and shockwave both hurt.|Back off at the lift and jump clear of the ground.
+吐黏液|食人魔停步，朝目标吐出一团黏液。|命中会拖慢玩家，后续更难离开它的攻击范围。|离开正面飞行路线，准备下一次跳跃。|Spit|The Ogre stops to spit a glob toward you.|The glob slows you and makes the next dodge harder.|Step off the projectile path and leave room to jump.
+# betsy
+> 第三阶末波|Tier 3 final wave
+掠过冲撞|翼龙在空中折返，对准横向航线。|近距离掠过时身体有接触伤害。|提前跳离同一高度，等她通过再打。|Swooping charge|Betsy turns in the air and lines up a pass.|Her body deals contact damage on the way through.|Leave her altitude before the pass, then shoot back.
+火球扫射|她拉开后回头，朝目标一带放出火球。|火球沿她航线及瞄准方向封住多个位置。|顺势跨开飞行线，优先找火球稀的一侧。|Fireball sweep|She pulls away, turns and sends fireballs toward her target.|The volley covers spots along her flight path and aim.|Move across the path toward the thinner side of the volley.
+# flying-dutchman
+> 海盗入侵|Pirate Invasion
+舰炮|船体靠过来，四门炮向玩家开火。|炮弹从不同高度飞出，贴着船底也可能中弹。|拆掉靠近你这一侧的炮口，再处理另一侧。|Cannons|The ship closes in and its four turrets fire.|Cannonballs can approach at several heights, including near the hull.|Destroy the nearest turrets first.
+投放海盗|船在地面上空经过时，下方会出现海盗。|落下的单位会从地面追过来。|保留一层高台换位，清掉挡落脚点的海盗。|Pirate drops|Pirates appear beneath the ship as it passes over land.|They pursue from the ground.|Use a higher platform and clear pirates at your landing spot.
+# martian-saucer
+> 炮塔尚在|Turrets active
+激光齐射|飞碟移到侧上方，炮火向目标集中过来。|多发直射弹沿相近方向交叠。|切到这些直线外侧再开火。|Laser barrage|The saucer shifts diagonally above you and concentrates its guns.|Several direct shots overlap along nearby paths.|Move out of those paths before returning fire.
+追踪导弹|机身一侧发射成批导弹，导弹随后转向。|导弹追上玩家会爆炸。|绕大弧带开，再从弹群旁边换向。|Homing missiles|The saucer launches a group of missiles that turn after release.|They chase and explode on contact.|Lead them in a wide arc before changing direction.
+死亡射线|飞碟挪到头顶，向下聚光。|宽射线竖直扫过并能穿过地形。|迅速向左右移动，别依赖头顶的墙。|Deathray|The saucer moves overhead and charges downward.|A vertical beam sweeps the area and passes through terrain.|Move sideways quickly. A roof cannot stop it.
+> 只剩核心|Core exposed
+追踪扫线|炮塔被打掉后，机身追着玩家来到上方。|死亡射线变成主要威胁，频繁切过地面。|跑到射线之外，等它换向时反穿或继续跑开。|Tracking deathray|With turrets gone, the core moves above you more aggressively.|The deathray becomes the main threat.|Stay off the beam and react when the saucer turns.
+# mourning-wood
+> 南瓜月|Pumpkin Moon
+远处火钉|哀木停一下，树干张口瞄准。|燃烧弹向玩家飞来，可穿过地块。|看到它的嘴朝过来时换高度。别用墙当掩护。|Flaming projectiles|Mourning Wood stops and aims from its trunk.|Burning projectiles fly at you and can pass through tiles.|Change elevation when it aims. Walls are unreliable cover.
+地面火流|哀木从头部吐出一股火。|火落在地面后还留一会儿，踩上去会受伤。|跳到平台，等火散掉再踩回那段地。|Lingering flame|A short jet of flame comes from its head.|The flame lingers and hurts on contact.|Take a platform until the floor clears.
+# pumpking
+> 看南瓜脸换招|Moves indicated by the face
+镰刀挥扫|头部换脸，两侧刀臂拉开。|镰刀随刀臂掠过，头或刀近身都能撞伤人。|绕向两臂之间的空位，等挥过再换边。|Scythe swing|The face changes and the scythe arms spread.|The arms sweep in and deal contact damage.|Watch the gaps between the arms and cross after the swing.
+旋转刀弹|手臂朝外一摆，甩出会旋转的刀形弹。|弹体会封住原本能通过的高度。|不要沿刀弹飞行方向跑，从相邻高度绕开。|Spinning blades|The arms flick outward and throw spinning blades.|The blades block a band of space at their height.|Change levels instead of running along a blade path.
+吐火|南瓜嘴朝向脚下附近，开始吐火。|火落地后仍会留一段时间。|离开它头部正下方，回地面前看残火。|Flame spit|The mouth points down and starts spitting flame.|The flames linger on the ground.|Get out from under the head and check the floor before landing.
+# everscream
+> 霜月|Frost Moon
+松针扇弹|常绿尖叫怪停下来朝外一撒。|松针形成扇形弹幕。|贴着扇边经空隙换高度。|Pine needle spread|Everscream stops and sprays outward.|Needles fan across the area.|Move along the edge and change level through a gap.
+装饰球|向上抛出圆球，能看见抛物线。|装饰球落地后爆炸并影响周围。|不要站在落点等它爆，从另一块平台下去。|Ornaments|Round ornaments arc into the air.|They explode after coming down.|Land on a different platform from their impact point.
+# santa-tank
+> 霜月 · 地面火力|Frost Moon · Ground fire
+机枪|坦克停下，枪口朝玩家转过去。|连续弹幕沿瞄准方向飞出。|趁枪口转来之前换高度。|Machine gun|The tank stops and turns its gun toward you.|A stream of bullets follows its aim.|Change elevation before the burst starts.
+导弹与礼物|机身会发出导弹或从上方抛出礼物。|导弹追人，落下的礼物能封住脚下。|跑大弧引走导弹，同时让开礼物的落点。|Missiles and presents|Missiles launch or presents arc out above the tank.|Missiles pursue and presents threaten the ground where they land.|Lead the missiles in a wide turn and avoid the landing spots.
+# ice-queen
+> 霜月 · 空中三招|Frost Moon · Three airborne moves
+横飞冰波|冰雪女王拉到侧边，沿屏幕横向飞过。|飞行同时朝玩家打冰波。|移开当前高度，给下一轮横飞留位置。|Frost Wave pass|The Queen pulls to one side and flies across.|She aims Frost Waves at you during the pass.|Change height and leave room for the next pass.
+悬停冰雨|她移到上空，短暂悬停。|碎冰从身下成批落下。|看见悬停就横移，别钻到她身下打。|Ice rain|She hovers over you.|Frost Shards fall from underneath her.|Move sideways when she stops overhead.
+原地旋冰|她在空中停住后旋转。|冰屑向多方向甩出，再沿弧线下落。|在冰屑稀的地方观察弧线，趁她不移动时远打。|Spinning shards|She stops in the air and spins.|Shards fly in many directions and then arc downward.|Watch the sparse gaps and attack from range while she stays still.
+# solar-pillar
+> 护盾仍在|Shield active
+千足蜈蚣|它从高处游来，优先盯离地太高的玩家。|虫体会撞人，只有尾端是弱点。|压低高度避开它的追击，需要打时瞄准尾端。|Crawltipede|It approaches from above and targets players high off the ground.|The body hurts on contact and the tail is its weak point.|Stay low or aim at the tail if you need to fight it.
+近地冲锋|日耀怪靠近时在地上追或向前扑。|会堵住贴地退路，有的敌人能反射弹幕。|离开它们正面，等反弹姿势结束再射。|Ground charges|Solar enemies pursue along the floor and lunge.|They cut off ground routes and some reflect shots.|Get off their direct route and wait out the reflection pose.
+# vortex-pillar
+> 护盾仍在|Shield active
+远程集火|星旋士兵在旁边停住并对准玩家。|连射会从不同高度飞来。|把敌人引到同一侧，改变高度避开对射。|Ranged crossfire|Vortex shooters stop to aim at you.|Bursts can arrive from different elevations.|Keep the shooters on the same side and change height.
+传送门与扭曲|场内出现传送门或闪电，外星蜂群逼近。|被部分攻击命中时，上下控制会受扭曲干扰。|先绕开已出现的门和雷，中了扭曲就避开需要精确垂直走位的狭缝。|Portals and Distorted|Portals or lightning appear while the Hornets close in.|Some hits inflict Distorted and interfere with vertical movement.|Avoid active portals and keep extra room if movement becomes erratic.
+# nebula-pillar
+> 护盾仍在|Shield active
+传送与追踪弹|星云浮怪淡走再出现，其他星云怪开始放追踪弹。|来向会突然变化，定点输出容易被围。|看到浮怪消失就重新检查侧边，把追踪弹引离要走的方向。|Teleports and homing shots|Floaters vanish and return while other Nebula enemies launch seekers.|The attack direction can change suddenly.|Check the sides when a Floater vanishes and pull homing fire away from your route.
+附脸脑怪|小脑怪会绕到头部附近。|贴脸后妨碍视线并威胁血量。|先清已经贴近的脑怪，离其他敌人稍远再处理。|Brain Sucklers|Small brain creatures fly for your head.|A latch interferes with vision and threatens your life.|Clear the closest one before returning to the group.
+# stardust-pillar
+> 护盾仍在|Shield active
+星细胞裂殖|打破大星细胞后，周围冒出多个小细胞。|小细胞会追人，留得太久会长大。|趁散开的个体还小用范围攻击一起清掉。|Star Cell division|A large cell breaks into several small cells.|They pursue and can grow again if left alone.|Use area attacks to clear the small cells promptly.
+空中围攻|柱周飞行怪从空中接近，有的会向你直冲。|数只怪物容易从不同方向同时擦到玩家。|先扫近处再朝开阔侧撤，不要停在星细胞群里等。|Airborne pressure|The pillar's flying enemies approach from above and some rush in.|Multiple bodies can hit from different sides.|Clear the closest enemies, then withdraw toward open space.
+# stitched-colossus
+> 部件完好及拆解后|Intact and dismembered
+跃步与放弹|巨像的外露部件伴随开躯抬起。|完好的部件会带来扑击和弹幕。|看哪一件抬起来就移出它前方。优先拆最碍出路的部件。|Lunge and projectiles|Exposed parts rise as the Colossus opens up.|Intact parts enable lunges and projectiles.|Move off the raised part's path and disable whichever attack blocks your route.
+脱落部件追赶|部件被打掉后从本体分离。|它会自己爬来追玩家，靠得太近会被夹。|向外绕开后清理部件，再回头压巨像。|Detached parts|Destroyed parts break away from the body.|They can pursue independently and surround you.|Sidestep, clear the parts, then return to the Colossus.
+# blast-door-warden
+> 举盾、冲锋、停顿|Shield, charge and recovery
+正面举盾|正面泛出暖色光，卫兵缓慢前进。|正面射来的弹幕被挡，靠近仍有接触伤害。|绕到背面，或保持距离等盾放下。|Frontal shield|The front glows warm as the Warden advances slowly.|Frontal projectiles are blocked and body contact still hurts.|Go behind it or wait for the shield to drop.
+短程冲锋|盾放下，身体前倾。|卫兵突然加速冲过来，随后减速。|往侧面或向上让开，趁后仰减速时出手。|Short rush|The shield drops and the body leans forward.|The Warden surges ahead and then brakes.|Dodge sideways or upward and strike during recovery.
