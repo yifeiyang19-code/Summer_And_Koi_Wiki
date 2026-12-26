@@ -62,6 +62,7 @@ rsync -a --delete --exclude='.git' --exclude='.github' --exclude='.wiki-src' --e
 mkdir -p "$SITE/dist/en"
 python3 "$SITE/tools/runtime-dump/from_dump.py" "$DUMP" "$SITE"
 python3 "$SITE/tools/runtime-dump/sync_art.py" "$DUMP" "$SITE" "$WORK/modsrc"
+python3 "$CI/fill_art.py" "$SITE"
 python3 "$CI/release_info.py" "$SITE" "$MODVER" "$TMOD"
 (cd "$SITE" && rm -f dist/*.html dist/en/*.html && node build.mjs && node verify.mjs)
 
