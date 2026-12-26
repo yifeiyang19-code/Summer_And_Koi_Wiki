@@ -1768,8 +1768,8 @@
   "tags": [],
   "zh": "熔壳背甲",
   "en": "Molten Shell Carapace",
-  "ztip": "防御力 +5\n从背后受到的伤害降低15%",
-  "etip": "+5 defense\n15% less damage from hits behind you",
+  "ztip": "防御力 +8\n从背后受到的伤害降低15%",
+  "etip": "8 defense\n15% less damage from hits behind you",
   "period": 2
  },
  {
@@ -3279,8 +3279,8 @@
   ],
   "zh": "地牢破甲刃",
   "en": "Dungeon Breaker",
-  "ztip": "15 点护甲穿透\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n左手赤焰长刀，右手寒霜长剑\n按住左键连续使出四套招式\n破门：双刀犁地，上撕挑空，人随刀转成冰火轮，交叉斩落\n凿穿：后翻跃起，头朝下螺旋俯冲，钻地后上撕\n剑牢：十二连刺，每一刺落下一根铁栅，合围后齐齐贯穿\n破甲：双刀化作巨剪连剪三次，末刀剪开眼前的空间\n右键向光标斩出穿透剑气，连招中每套可追加一次，不中断挥刀\n四套剑气依次为天乱、贯军、血月、十字断\n每完成一套蓄势一层，上限三层，右键消耗全部层数强化剑气，零层也可释放\n前两击各叠一层裂甲，终结击碎两层裂甲时伤害提高 50%\n碎甲后目标受到的伤害提高 15%，持续 2.5 秒",
-  "etip": "15 armor penetration\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nWield a blazing saber in your left hand and a frost sword in your right\nHold left click to cycle through four arts\nBreach: plough the floor with both blades, rip upward, spin as a wheel of fire and ice and cross-slash\nBore: flip back, dive head first in a double helix, drill into the floor and tear out\nCell: twelve thrusts, each dropping an iron bar, then every bar runs the prisoner through\nSunder: the blades become a giant shear that bites three times and cuts the air open\nRight click to fire a piercing wave toward the cursor, also available once per combo without interrupting it\nThe four combos fire a spinning arc, a sonic slash, a blood moon and a frostfire cross\nEach finisher grants one charge, up to three. Waves consume all charges and can fire at zero\nThe first two hits each crack armor. The finisher shatters two cracks for 50% more damage\nShattered enemies take 15% more damage for 2.5 seconds",
+  "ztip": "15 点护甲穿透\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n一把黑刀，一把白剑\n按住左键连续使出五套招式\n撕甲：黑刀劈下，白剑撩起，横断一圈，双刀交叉斩\n穿甲：黑白交替连刺，越刺越快，末了双刀齐捅\n合刃：双刀合成一把巨剑，横扫两圈，再砸进地里\n断头：白剑挑起敌人，铡刀当头落下，先冰后铁\n碎甲风暴：卷起四周的碎甲，绕着敌人旋转，最后全部打进去\n右键打出一记小招，每次从五种重斩里随机出一种；连招中按下，会在这一套打完后接上\n每完成一套蓄势一层，上限三层，小招消耗全部层数提高伤害，零层也可释放\n每一击都留下裂甲，每套的最后一击将其击碎\n碎甲后目标受到的伤害提高 15%，持续 2.5 秒",
+  "etip": "15 armor penetration\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nOne black falchion, one white sword\nHold left click to run through five sets of blows\nFlay: black cuts down, white cuts up, one cut goes all the way around, then both strike at once\nPierce: black and white thrusts, faster and faster, then both blades together\nFusion: the two blades become one giant sword that sweeps around twice and crashes into the ground\nGuillotine: the white blade throws enemies up and a scaffold drops on them, first ice, then iron\nPlate Storm: torn armor circles the enemy and is driven back in all at once\nRight click for a random one of five heavy cuts. Pressed during a set, it follows as soon as the set is done\nEach finished set grants one charge, up to three. The heavy cut consumes all charges to hit harder and works at zero\nEvery blow cracks armor, and the last blow of a set shatters it\nShattered enemies take 15% more damage for 2.5 seconds",
   "period": 2
  },
  {
@@ -4091,8 +4091,8 @@
   ],
   "zh": "如月之华",
   "en": "Moon Bloom",
-  "ztip": "同时视为近战和魔法武器\n左键  六幅画轮流施展，打完一套获得对应的印记\n月华键（快捷键）  消耗三枚印记，冲向光标并发动月华，冲刺期间减伤 30%",
-  "etip": "Counts as both a melee and a magic weapon\nLeft click  Six paintings in turn; finish one to gain its imprint\nMoonlight (the hotkey)  Spend 3 imprints to dash to the cursor and invoke a landscape effect. Take 30% less damage while dashing",
+  "ztip": "同时视为近战和魔法武器\n左键  六件兵器轮流施展，各有四段，打完一套获得对应的印记\n月华键（快捷键）  消耗三枚印记，施放其中一件兵器的大招，施放期间减伤 30%",
+  "etip": "Counts as both a melee and a magic weapon\nLeft click  Six weapons in turn, four movements each; finish one to gain its imprint\nMoonlight (the hotkey)  Spend 3 imprints on the great art of one of their weapons. Take 30% less damage while it lasts",
   "period": 7
  },
  {
@@ -5710,5 +5710,18 @@
   "ztip": "按住左键喷出宽阔的苍青焰，按住右键喷出射程更远的金白焰，获得 32 点护甲穿透\n同时按住双键喷出星旋焰，耗胶速度翻倍，伤害提高 40%\n每 0.8 秒涌出一股星潮，浪峰处改为造成 2.4 倍伤害\n同时受远程和魔法伤害加成\n「龙王承了他的怒火，龙后承了他的星辉。」",
   "etip": "Hold left-click for a broad jade flame or right-click for a longer solar jet with 32 armor penetration\nHold both to unleash a vortex flame that consumes gel twice as fast and deals 40% more damage\nA crest travels down the flame every 0.8 seconds, dealing 2.4x damage at its peak instead\nBenefits from ranged and magic damage bonuses\n“The Dragon King inherited his wrath. The Dragon Queen inherited his starlight.”",
   "period": 6
+ },
+ {
+  "kind": "accessory",
+  "sec": "all",
+  "sub": "all-extra",
+  "key": "SpectralPrism",
+  "expert": false,
+  "tags": [],
+  "zh": "桃乐丝博士的咏唱扳机",
+  "en": "Dr. Dorothy's Incantation Trigger",
+  "ztip": "远程与魔法伤害各提高10.5%\n可交给工匠，为远程武器刻入魔法，或为魔法武器刻入远程",
+  "etip": "10.5% increased ranged and magic damage\nThe artisan can use this to add magic to ranged weapons or ranged to magic weapons",
+  "period": 7
  }
 ]

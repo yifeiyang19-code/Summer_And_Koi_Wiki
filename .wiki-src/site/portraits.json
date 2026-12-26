@@ -855,145 +855,8 @@
     ],
     "animation": {
       "frames": 12,
-      "ticksPerFrame": 6
-    },
-    "zh": "常态",
-    "en": "Neutral",
-    "variants": [
-      {
-        "zh": "地牢",
-        "en": "Dungeon",
-        "file": "game/item-amalgam-seed-dungeon.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "地狱",
-        "en": "Underworld",
-        "file": "game/item-amalgam-seed-hell.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "腐化之地",
-        "en": "Corruption",
-        "file": "game/item-amalgam-seed-corruption.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "猩红之地",
-        "en": "Crimson",
-        "file": "game/item-amalgam-seed-crimson.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "发光蘑菇地",
-        "en": "Glowing Mushroom biome",
-        "file": "game/item-amalgam-seed-fungus.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "太空",
-        "en": "Space",
-        "file": "game/item-amalgam-seed-sky.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      },
-      {
-        "zh": "洞穴层",
-        "en": "Caverns",
-        "file": "game/item-amalgam-seed-rock.png",
-        "size": [
-          32,
-          384
-        ],
-        "frame": [
-          0,
-          0,
-          32,
-          32
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 6
-        }
-      }
-    ]
+      "ticksPerFrame": 5
+    }
   },
   "item-amalgam-treasure-bag": {
     "file": "game/item-amalgam-treasure-bag.png",
@@ -1128,18 +991,8 @@
     "file": "game/item-array-protocol.png",
     "size": [
       32,
-      512
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 16,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-arsenal-capacitor": {
     "file": "game/item-arsenal-capacitor.png",
@@ -2523,26 +2376,16 @@
   "item-hellstone-mortar": {
     "file": "game/item-hellstone-mortar.png",
     "size": [
-      56,
-      30
+      108,
+      34
     ]
   },
   "item-heterogeneous-arsenal": {
     "file": "game/item-heterogeneous-arsenal.png",
     "size": [
       32,
-      768
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 24,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-holo-lens-shard": {
     "file": "game/item-holo-lens-shard.png",
@@ -2657,8 +2500,8 @@
   "item-iron-field-cannon": {
     "file": "game/item-iron-field-cannon.png",
     "size": [
-      58,
-      28
+      108,
+      34
     ]
   },
   "item-iron-scattershot-tip": {
@@ -2696,7 +2539,7 @@
     "file": "game/item-lab-access-key.png",
     "size": [
       26,
-      312
+      624
     ],
     "frame": [
       0,
@@ -2705,32 +2548,9 @@
       26
     ],
     "animation": {
-      "frames": 12,
+      "frames": 24,
       "ticksPerFrame": 5
-    },
-    "zh": "实验室通行钥匙",
-    "en": "Laboratory Access Key",
-    "variants": [
-      {
-        "zh": "实验体解锁钥匙",
-        "en": "Experiment Release Key",
-        "file": "game/item-lab-access-key-inside.png",
-        "size": [
-          26,
-          312
-        ],
-        "frame": [
-          0,
-          0,
-          26,
-          26
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 5
-        }
-      }
-    ]
+    }
   },
   "item-lab-drone-optical-core": {
     "file": "game/item-lab-drone-optical-core.png",
@@ -2888,8 +2708,8 @@
   "item-mana-addled-dragon-queen": {
     "file": "game/item-mana-addled-dragon-queen.png",
     "size": [
-      108,
-      56
+      58,
+      30
     ]
   },
   "item-many-lives": {
@@ -4617,14 +4437,7 @@
     "size": [
       48,
       32
-    ],
-    "surge": {
-      "motion": "Wheel",
-      "cycle": 72,
-      "remnant": false,
-      "endless": false,
-      "lightGreen": 0
-    }
+    ]
   },
   "item-surge-healing-potion": {
     "file": "game/item-surge-healing-potion.png",
@@ -5100,18 +4913,8 @@
     "file": "game/item-twin-control-terminal.png",
     "size": [
       32,
-      512
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 16,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-twin-lens-bench": {
     "file": "game/item-twin-lens-bench.png",

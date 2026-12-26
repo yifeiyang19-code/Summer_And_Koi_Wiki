@@ -3,52 +3,22 @@
     "file": "game/item-twin-control-terminal.png",
     "size": [
       32,
-      512
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 16,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-array-protocol": {
     "file": "game/item-array-protocol.png",
     "size": [
       32,
-      512
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 16,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-heterogeneous-arsenal": {
     "file": "game/item-heterogeneous-arsenal.png",
     "size": [
       32,
-      768
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 24,
-      "ticksPerFrame": 7.5
-    }
+    ]
   },
   "item-maiden-egg-cannon": {
     "file": "game/item-maiden-egg-cannon.png",
@@ -2531,7 +2501,7 @@
     "file": "game/item-lab-access-key.png",
     "size": [
       26,
-      312
+      624
     ],
     "frame": [
       0,
@@ -2540,32 +2510,9 @@
       26
     ],
     "animation": {
-      "frames": 12,
+      "frames": 24,
       "ticksPerFrame": 5
-    },
-    "zh": "实验室通行钥匙",
-    "en": "Laboratory Access Key",
-    "variants": [
-      {
-        "zh": "实验体解锁钥匙",
-        "en": "Experiment Release Key",
-        "file": "game/item-lab-access-key-inside.png",
-        "size": [
-          26,
-          312
-        ],
-        "frame": [
-          0,
-          0,
-          26,
-          26
-        ],
-        "animation": {
-          "frames": 12,
-          "ticksPerFrame": 5
-        }
-      }
-    ]
+    }
   },
   "item-swampdile-revenge": {
     "file": "game/item-swampdile-revenge.png",
@@ -4043,15 +3990,15 @@
   "item-iron-field-cannon": {
     "file": "game/item-iron-field-cannon.png",
     "size": [
-      58,
-      28
+      108,
+      34
     ]
   },
   "item-hellstone-mortar": {
     "file": "game/item-hellstone-mortar.png",
     "size": [
-      56,
-      30
+      108,
+      34
     ]
   },
   "item-zhenyue-siege-mortar": {
@@ -4357,18 +4304,8 @@
     "file": "game/item-king-slime-medal.png",
     "size": [
       32,
-      1152
-    ],
-    "frame": [
-      0,
-      0,
-      32,
-      32
-    ],
-    "animation": {
-      "frames": 36,
-      "ticksPerFrame": 5
-    }
+      38
+    ]
   },
   "item-eye-of-cthulhu-medal": {
     "file": "game/item-eye-of-cthulhu-medal.png",
@@ -5358,8 +5295,8 @@
   "item-mana-addled-dragon-queen": {
     "file": "game/item-mana-addled-dragon-queen.png",
     "size": [
-      108,
-      56
+      58,
+      30
     ]
   },
   "item-human-cannon": {
@@ -6899,18 +6836,8 @@
     "file": "game/item-vanilla-king-slime-dream-painting.png",
     "size": [
       32,
-      768
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 24,
-      "ticksPerFrame": 6
-    }
+    ]
   },
   "item-vanilla-eye-dream-painting": {
     "file": "game/item-vanilla-eye-dream-painting.png",
@@ -8740,35 +8667,15 @@
     "file": "game/item-royal-flint.png",
     "size": [
       32,
-      768
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 24,
-      "ticksPerFrame": 4
-    }
+    ]
   },
   "item-royal-treasure-bag": {
     "file": "game/item-royal-treasure-bag.png",
     "size": [
       32,
-      768
-    ],
-    "frame": [
-      0,
-      0,
-      32,
       32
-    ],
-    "animation": {
-      "frames": 24,
-      "ticksPerFrame": 5
-    }
+    ]
   },
   "item-peoples-crown-painting": {
     "file": "game/item-peoples-crown-painting.png",
@@ -8790,5 +8697,29 @@
       18,
       22
     ]
+  },
+  "item-hound-bag": {
+    "file": "game/item-hound-bag.png",
+    "size": [
+      44,
+      42
+    ]
+  },
+  "item-spectral-prism": {
+    "file": "game/item-spectral-prism.png",
+    "size": [
+      52,
+      1248
+    ],
+    "frame": [
+      0,
+      0,
+      52,
+      52
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 4
+    }
   }
 }
