@@ -60,6 +60,8 @@ for i in allit:
     if not inall(k): continue
     i['zh'],i['en']=Z['items'][k]['name'],E['items'][k]['name']; i['ztip'],i['etip']=tip(k,'zh'),tip(k,'en')
     if isacc(k): i['kind']='accessory'
+    if k in ('ColdFurnaceBell', 'HoundBag'): i['alias']=i['en']
+    if k=='ColdFurnaceBell': i['group']='召唤与探索'
 tz={i['key']:i for i in allit}
 for r in cat:
     if inall(r['key']): r.update({a:tz[r['key']][a] for a in('zh','en','ztip','etip')})
@@ -96,7 +98,7 @@ for rz,re_ in zip(Z['rec'],E['rec']):
                 e=[rz['res'],Z['names'][rz['res']],E['names'][rz['res']]]
                 if e not in data[a].setdefault('usedOther',[]): data[a]['usedOther'].append(e)
 # —— 来源、售价、互斥
-NPC={'Retinazer':'sample-18','Spazmatism':'sample-18','TheDestroyer':'guardian-91','SkeletronPrime':'arsenal-99','SummerEnvoy':'summer','SwampdileBoss':'swampdile','TiandanBoss':'heavenborn','LeviathanBoss':'leviathan','DiggerHead':'digger','RockBurrowerBoss':None,'SkyborneHuntController':None,
+NPC={'KilnThief':'kiln-thief','Retinazer':'sample-18','Spazmatism':'sample-18','TheDestroyer':'guardian-91','SkeletronPrime':'arsenal-99','SummerEnvoy':'summer','SwampdileBoss':'swampdile','TiandanBoss':'heavenborn','LeviathanBoss':'leviathan','DiggerHead':'digger','RockBurrowerBoss':None,'SkyborneHuntController':None,
  'WatcherBoss':'mysterious-watcher','DungeonDragonBoss':'dungeon-dragon','MistboundMoonLordBoss':'mistbound-moon-lord','FogMother':'fog-mother','ContainmentDirector':'containment-director','ParadeChief':'parade-chief','BlastDoorWarden':'blast-door-warden',
  'KingSlime':'king-slime','EyeofCthulhu':'eye-of-cthulhu','EaterofWorldsHead':'eater-of-worlds','EaterofWorldsBody':'eater-of-worlds','EaterofWorldsTail':'eater-of-worlds','BrainofCthulhu':'brain-of-cthulhu','QueenBee':'queen-bee','SkeletronHead':'skeletron','Deerclops':'deerclops','WallofFlesh':'wall-of-flesh','QueenSlimeBoss':'queen-slime','Plantera':'plantera','Golem':'golem','DukeFishron':'duke-fishron','HallowBoss':'empress-of-light','CultistBoss':'lunatic-cultist','MoonLordCore':'moon-lord',
  'DD2DarkMageT1':'dark-mage','DD2DarkMageT3':'dark-mage','DD2OgreT2':'ogre','DD2OgreT3':'ogre','DD2Betsy':'betsy','PirateShip':'flying-dutchman','MourningWood':'mourning-wood','Pumpking':'pumpking','Everscream':'everscream','SantaNK1':'santa-tank','IceQueen':'ice-queen','MartianSaucerCore':'martian-saucer','LunarTowerSolar':'solar-pillar','LunarTowerVortex':'vortex-pillar','LunarTowerNebula':'nebula-pillar','LunarTowerStardust':'stardust-pillar',
@@ -153,6 +155,8 @@ for k in tz:
     if k=='MultitudeTrophy': src=[['KingSlime','万民之王','King of the Multitude','大师模式解放王座厅后在返程点获得 1 座','One at the return point after liberating the throne room in Master Mode','king-slime']]
     if k=='PeoplesCrownPainting': src=[['KingSlime','万民之王','King of the Multitude','自登场起全程在场，造成伤害并无伤存活至王座厅解放','Stay from the opening, deal damage and survive without taking a hit until the throne room is liberated','king-slime']]
     if k=='RoyalHoneyDrop': src=[['QueenBee','蜂王','Queen Bee','战斗中拾取，立即回复 12 点生命，不进入背包','Restores 12 HP on pickup during combat and never enters the inventory','queen-bee']]
+    if k in ('VoiceEnvoySummon','LeviathanSignal') and not data[k]['recipes']['zh']:
+        src=[['—','暂停开放','Unavailable','首领重做期间无法制作或召唤','Crafting and summoning are disabled during the rework',None]]
     data[k]['src']=src; it=Z['items'][k]; v=it['value']//5
     p=[(u,n) for u,n in(('platinum',v//1000000),('gold',v//10000%100),('silver',v//100%100),('copper',v%100)) if n]
     st=data[k]['stats']; st['price']='sellPrice:'+','.join(f'{u}: {n}' for u,n in p); st.pop('defense',None)

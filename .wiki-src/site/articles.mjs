@@ -15,7 +15,7 @@ export const articles = [
     ],
   },
   {
-    id: 'digger', category: 'bosses', title: '07 号实验体 · 焦油挖掘者', aliases: '焦油挖掘机 Tar Digger Digger 07号诱饵',
+    id: 'digger', category: 'bosses', title: '07 号实验体 · 焦油挖掘机', aliases: '焦油挖掘者 Tar Digger Digger 07号诱饵',
     description: '使用 07号诱饵，在当地地表附近召出从地下突进的实验体。',
     facts: [['召唤物', '07号诱饵，可重复使用'], ['召唤位置', '距当地地表上下 30 格内'], ['单人生命', '普通 9,000／专家 12,000／大师 14,500']],
     sections: [

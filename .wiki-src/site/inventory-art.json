@@ -368,7 +368,7 @@
     ]
   },
   "item-amalgam-seed": {
-    "file": "game/item-amalgam-seed.png",
+    "file": "game/item-amalgam-seed-neutral.png",
     "size": [
       32,
       384
@@ -2498,10 +2498,10 @@
     }
   },
   "item-lab-access-key": {
-    "file": "game/item-lab-access-key.png",
+    "file": "game/item-lab-access-key-outside.png",
     "size": [
       26,
-      624
+      312
     ],
     "frame": [
       0,
@@ -2510,9 +2510,32 @@
       26
     ],
     "animation": {
-      "frames": 24,
+      "frames": 12,
       "ticksPerFrame": 5
-    }
+    },
+    "zh": "实验室外",
+    "en": "Outside the lab",
+    "variants": [
+      {
+        "file": "game/item-lab-access-key-inside.png",
+        "size": [
+          26,
+          312
+        ],
+        "frame": [
+          0,
+          0,
+          26,
+          26
+        ],
+        "animation": {
+          "frames": 12,
+          "ticksPerFrame": 5
+        },
+        "zh": "实验室内",
+        "en": "Inside the lab"
+      }
+    ]
   },
   "item-swampdile-revenge": {
     "file": "game/item-swampdile-revenge.png",
@@ -3991,21 +4014,21 @@
     "file": "game/item-iron-field-cannon.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-hellstone-mortar": {
     "file": "game/item-hellstone-mortar.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-zhenyue-siege-mortar": {
     "file": "game/item-zhenyue-siege-mortar.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-zhongmo-skyfall-salute": {
@@ -4301,11 +4324,21 @@
     "glow": "game/item-leviathan-medal-glow.png"
   },
   "item-king-slime-medal": {
-    "file": "game/item-king-slime-medal.png",
+    "file": "game/item-king-slime-medal-inventory.png",
     "size": [
-      32,
-      38
-    ]
+      128,
+      4608
+    ],
+    "frame": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "animation": {
+      "frames": 36,
+      "ticksPerFrame": 5
+    }
   },
   "item-eye-of-cthulhu-medal": {
     "file": "game/item-eye-of-cthulhu-medal.png",
@@ -4455,7 +4488,13 @@
     "size": [
       32,
       38
-    ]
+    ],
+    "glow": "game/item-plantera-medal-glow.png",
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 30
+    }
   },
   "item-golem-medal": {
     "file": "game/item-golem-medal.png",
@@ -6833,11 +6872,21 @@
     ]
   },
   "item-vanilla-king-slime-dream-painting": {
-    "file": "game/item-vanilla-king-slime-dream-painting.png",
+    "file": "game/item-vanilla-king-slime-dream-painting-inventory.png",
     "size": [
-      32,
-      32
-    ]
+      128,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 6
+    }
   },
   "item-vanilla-eye-dream-painting": {
     "file": "game/item-vanilla-eye-dream-painting.png",
@@ -8522,28 +8571,28 @@
     "file": "game/item-sporemine-cluster-cannon.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-supernova-star-cannon": {
     "file": "game/item-supernova-star-cannon.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-verdant-seedlobber": {
     "file": "game/item-verdant-seedlobber.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-wraithwell-cannon": {
     "file": "game/item-wraithwell-cannon.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-unhallowed-blight": {
@@ -8564,35 +8613,35 @@
     "file": "game/item-corona-mortar.png",
     "size": [
       108,
-      36
+      60
     ]
   },
   "item-dawn-chime-cannon": {
     "file": "game/item-dawn-chime-cannon.png",
     "size": [
       108,
-      36
+      60
     ]
   },
   "item-prism-frost-cannon": {
     "file": "game/item-prism-frost-cannon.png",
     "size": [
       108,
-      36
+      60
     ]
   },
   "item-triune-storm-cannon": {
     "file": "game/item-triune-storm-cannon.png",
     "size": [
       108,
-      36
+      60
     ]
   },
   "item-vortex-reflux-cannon": {
     "file": "game/item-vortex-reflux-cannon.png",
     "size": [
       108,
-      36
+      60
     ]
   },
   "item-daywing": {
@@ -8664,18 +8713,38 @@
     }
   },
   "item-royal-flint": {
-    "file": "game/item-royal-flint.png",
+    "file": "game/item-royal-flint-inventory.png",
     "size": [
-      32,
-      32
-    ]
+      128,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 4
+    }
   },
   "item-royal-treasure-bag": {
-    "file": "game/item-royal-treasure-bag.png",
+    "file": "game/item-royal-treasure-bag-inventory.png",
     "size": [
-      32,
-      32
-    ]
+      128,
+      3072
+    ],
+    "frame": [
+      0,
+      0,
+      128,
+      128
+    ],
+    "animation": {
+      "frames": 24,
+      "ticksPerFrame": 5
+    }
   },
   "item-peoples-crown-painting": {
     "file": "game/item-peoples-crown-painting.png",
@@ -8691,18 +8760,11 @@
       48
     ]
   },
-  "item-royal-honey-drop": {
-    "file": "game/item-royal-honey-drop.png",
-    "size": [
-      18,
-      22
-    ]
-  },
   "item-hound-bag": {
     "file": "game/item-hound-bag.png",
     "size": [
-      44,
-      42
+      36,
+      36
     ]
   },
   "item-spectral-prism": {
@@ -8721,5 +8783,56 @@
       "frames": 24,
       "ticksPerFrame": 4
     }
+  },
+  "item-infernal-bellows": {
+    "file": "game/item-infernal-bellows.png",
+    "size": [
+      48,
+      1920
+    ],
+    "frame": [
+      0,
+      0,
+      48,
+      60
+    ],
+    "animation": {
+      "frames": 32,
+      "ticksPerFrame": 3
+    }
+  },
+  "item-kiln-thief-medal": {
+    "file": "game/item-kiln-thief-medal.png",
+    "size": [
+      32,
+      38
+    ],
+    "glow": "game/item-kiln-thief-medal-glow.png",
+    "glowAnimation": {
+      "frames": 36,
+      "ticksPerFrame": 5,
+      "phase": 21
+    }
+  },
+  "item-kiln-thief-trophy": {
+    "file": "game/item-kiln-thief-trophy.png",
+    "size": [
+      32,
+      46
+    ]
+  },
+  "item-nightfire-prowl-music-box": {
+    "file": "game/item-nightfire-prowl-music-box.png",
+    "size": [
+      32,
+      48
+    ]
+  },
+  "item-kiln-thief-medal-hologram": {
+    "file": "game/item-kiln-thief-medal-hologram.png",
+    "size": [
+      32,
+      32
+    ]
   }
 }

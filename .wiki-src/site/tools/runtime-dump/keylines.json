@@ -1268,6 +1268,12 @@
         "ranged"
       ],
       "period": 6
+    },
+    "InfernalBellows": {
+      "sec": "all",
+      "sub": "all-stack",
+      "tags": [],
+      "period": 4
     }
   }
 }

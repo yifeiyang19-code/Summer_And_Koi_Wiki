@@ -1770,7 +1770,7 @@
   "en": "Molten Shell Carapace",
   "ztip": "防御力 +8\n从背后受到的伤害降低15%",
   "etip": "8 defense\n15% less damage from hits behind you",
-  "period": 2
+  "period": 4
  },
  {
   "kind": "accessory",
@@ -3324,8 +3324,8 @@
   ],
   "zh": "断狱巨刃",
   "en": "Sundering Greatblade",
-  "ztip": "20 点护甲穿透\n按住左键连续挥斩，刀势不断，每五斩甩出六道剑气\n第四斩抡转整圈，第五斩劈出断空剑气；每一斩前都可朝光标转向\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n左键命中积攒狂暴值，满 10 格后右键消耗全部狂暴值，打开鬼门连斩六刀\n前五斩在敌人身上留下裂痕，最后一斩将其全部引爆，并劈开地面\n所有伤害都算作真近战",
-  "etip": "20 armor penetration\nHold left click to swing without pause, releasing six waves of sword qi every five strikes\nThe fourth strike whirls all the way round and the fifth throws a sundering crescent. Turn toward the cursor before any strike\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nLeft-click hits build rage. Right click at 10 to spend it all, opening the gate of hell for six slashes\nThe first five leave wounds on enemies. The last one bursts them all and splits the ground\nAll of its damage counts as true melee",
+  "ztip": "20 点护甲穿透\n点按左键逐刀出招，按住循环施展五套连招，共 24 刀\n每套末刀蓄势 1 层，最多 3 层\n右键消耗全部蓄势，随机插入五式之一，零层也能用\n沉狱断头、反手血轮、升龙坠击、回身逆斩、锁链三连\n按住左键时在整套结束后插招，提前松开则在本刀结束后插招\n满 3 层时改为鬼门六斩，前五斩留下裂痕，终斩引爆裂痕并劈开地面\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n双手共握一把巨刃，所有伤害都算作真近战",
+  "etip": "20 armor penetration\nTap left click for one strike or hold to cycle through five combos totaling 24 strikes\nThe last strike of each combo grants 1 charge, up to 3\nRight click to spend all charges and weave in one of five random moves, even at zero charges\nHell’s Guillotine, Backhand Bloodwheel, Dragonfall, Turning Reversal or Triple Chain Slash\nHold left click to finish the combo first or release it to finish only the current strike\nAt 3 charges, unleash six Hellgate slashes instead\nThe first five leave wounds. The last bursts them all and splits the ground\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nWield a single greatblade with both hands. All damage counts as true melee",
   "period": 7
  },
  {
@@ -3897,8 +3897,8 @@
   ],
   "zh": "镇岳攻城臼炮",
   "en": "Mountain-Pinning Siege Mortar",
-  "ztip": "左键把重弹高抛到准星处，落地裂成三颗会弹跳的炮弹\n右键把大炮砸进地面，变成自动开火的炮台（同时只能有一座）\n炮台开火期间可以换别的武器",
-  "etip": "Left click lobs a heavy shell onto your cursor that bursts into three bouncing shells\nRight click slams the cannon into the ground as an auto-firing turret (one at a time)\nThe turret keeps firing while you use other weapons",
+  "ztip": "向准星处高抛重弹，爆炸时分裂成三颗弹跳炮弹",
+  "etip": "Lobs a heavy shell toward the cursor that bursts into three bouncing cannonballs",
   "period": 4
  },
  {
@@ -5647,8 +5647,8 @@
   ],
   "zh": "归航者",
   "en": "Homeward Bound",
-  "ztip": "使用炮弹\n抛出重锚，再次攻击可免费收锚，沿途拖回易被击退的小型敌人\n再次按下后锁链先绷紧，再猛力收回。也可等待自动回收",
-  "etip": "Uses cannonballs\nCast a heavy anchor, then release and attack again to recall it without spending ammo\nThe chain tightens before snapping back, dragging small enemies vulnerable to knockback\nReturns automatically if left out",
+  "ztip": "使用炮弹\n射出一枚贯穿敌人的巨锚，撞上地形时碎浪四溅\n按住攻击可连续发射",
+  "etip": "Uses cannonballs\nFires a massive anchor that pierces enemies and bursts into spray on impact with terrain\nHold attack to keep firing",
   "period": 6
  },
  {
@@ -5723,5 +5723,18 @@
   "ztip": "远程与魔法伤害各提高10.5%\n可交给工匠，为远程武器刻入魔法，或为魔法武器刻入远程",
   "etip": "10.5% increased ranged and magic damage\nThe artisan can use this to add magic to ranged weapons or ranged to magic weapons",
   "period": 7
+ },
+ {
+  "kind": "accessory",
+  "sec": "all",
+  "sub": "all-stack",
+  "key": "InfernalBellows",
+  "expert": true,
+  "tags": [],
+  "zh": "地狱风箱",
+  "en": "Infernal Bellows",
+  "ztip": "起跳或起飞时，沿水平移动方向鼓风，直上时以面朝方向为准\n风向保持至下次起飞，顺风移动时伤害提高14%，逆风时降低14%\n敌人撞向你时和敌方飞弹也受此影响",
+  "etip": "Jump or take flight to set the wind in your direction of travel, or the way you face if rising straight up\nUntil your next takeoff, moving with the wind deals 14% more damage and moving against it deals 14% less\nEnemy contact and hostile shots against you follow the same rule",
+  "period": 4
  }
 ]

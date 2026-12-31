@@ -59,7 +59,7 @@ for (const locale of ['dist', 'dist/en']) {
     }
   }
   const cannon = await readFile(`${locale}/item-screech-cannon.html`, 'utf8');
-  assert(cannon.includes('<dd>200</dd>'));
+  assert(cannon.includes('<dd>160</dd>'));
   assert(cannon.includes('class="infobox"')); assert(cannon.includes('id="recipes"'));
   const heart = await readFile(`${locale}/item-heartbreak.html`, 'utf8');
   assert(heart.includes('sprite-animated')); assert(heart.includes('--sprite-frames:48'));
@@ -68,7 +68,14 @@ for (const locale of ['dist', 'dist/en']) {
   const summer = await readFile(`${locale}/summer.html`, 'utf8');
   assert(!summer.includes('<p class="status">'));
   const watcher = await readFile(`${locale}/mysterious-watcher.html`, 'utf8');
-  assert(watcher.includes('8,333')); assert(watcher.includes('id="loot"'));
+  assert(watcher.includes('16,401') && watcher.includes('300 × 200'));
+  const kiln = await readFile(`${locale}/kiln-thief.html`, 'utf8');
+  assert(kiln.includes('item-cold-furnace-bell.html') && kiln.includes('item-hound-bag.html'));
+  assert.equal(await readFile(`${locale}/infernal-procession.html`, 'utf8'), kiln);
+  assert(index.some(row => row.id === 'kiln-thief' && row.moves.length >= 8));
+  assert(!index.some(row => row.id === 'infernal-procession'));
+  for (const id of ['shape-of-voices','leviathan']) assert((await readFile(`${locale}/${id}.html`, 'utf8')).includes('<p class="status">'));
+  assert(watcher.includes('id="loot"'));
   assert(watcher.includes('href="./item-watcher-treasure-bag.html"'));
   const camera = await readFile(`${locale}/item-watcher-beacon.html`, 'utf8');
   assert(camera.includes('--sprite-frames:12')); assert(camera.includes('id="recipes"'));

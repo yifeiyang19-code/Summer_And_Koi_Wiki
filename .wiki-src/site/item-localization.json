@@ -2418,8 +2418,8 @@
     "key": "SummerEulogySummon",
     "title": "悼亡花束",
     "english": "Eulogy Bouquet",
-    "tooltip": "召唤第 2 号使徒 · 悼念者夏",
-    "englishTooltip": "Summons Envoy #2, Summer, the Eulogizer"
+    "tooltip": "召唤第 2 号使徒 · 悼念者夏\n换形时，祭坛两侧的金阶与玫瑰窗下的高廊会交替重组\n窗亮时击碎窗心，或站上同色回廊或祭坛，可封窗30秒\n台面泛红时离开，让返照击中夏\n击碎同波双墙、破尽六镜或追击鸦群，也能使夏失衡",
+    "englishTooltip": "Summons Envoy #2, Summer, the Eulogizer\nWhen Summer changes form, the golden steps and the high gallery trade places\nAs a window lights up, break its heart or stand on the matching balcony or altar to silence it for 30 seconds\nStep away when the surface glows red to reflect the spell back at Summer\nBreak both walls in one wave, shatter all six mirrors or strike the flock to stagger her"
   },
   {
     "key": "SummerMedal",
@@ -2894,8 +2894,8 @@
     "key": "VoiceEnvoySummon",
     "title": "回声引信",
     "english": "Echo Fuse",
-    "tooltip": "摇响它，召唤第1号使徒「声之形」\n近战挥击岩台或靠近按上拆台，可震散附近一道蓄力声柱。趁蟾蜍起跳前拆台，打断这一跳。",
-    "englishTooltip": "Ring it to summon Envoy #1, the Shape of Voices\nStrike a ledge with a melee weapon or press Up nearby to break it and cancel one nearby charging column. Break the toad’s perch before takeoff to interrupt that jump."
+    "tooltip": "摇响它，召唤第1号使徒「声之形」\n近战挥击岩台或靠近按上拆台，可震散附近一道蓄力声柱。趁蟾蜍起跳前拆台，打断这一跳。\n声之形正在重做，暂时不能召唤。",
+    "englishTooltip": "Ring it to summon Envoy #1, the Shape of Voices\nStrike a ledge with a melee weapon or press Up nearby to break it and cancel one nearby charging column. Break the toad’s perch before takeoff to interrupt that jump.\nThe Shape of Voices is being reworked and cannot be summoned for now."
   },
   {
     "key": "VoiceTreasureBag",

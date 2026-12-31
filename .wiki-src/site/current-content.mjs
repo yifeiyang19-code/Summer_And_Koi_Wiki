@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs';
+const cannon = JSON.parse(readFileSync(new URL('./gear-itemdata.json', import.meta.url), 'utf8')).ScreechCannon.stats;
 const balance = JSON.parse(readFileSync(new URL('./boss-balance.json', import.meta.url), 'utf8'));
 const partNames = {
   4: 'The Firstborn',
@@ -19,10 +20,15 @@ export function currentArticle(entry, english) {
   if (entry.id === 'mist-general') {
     entry.title = entry.title.replace('#6', '#7').replace('第 6 号', '第 7 号');
   }
+  if (['item-voice-envoy-summon','item-leviathan-signal'].includes(entry.id)) {
+    entry.status = '暂停开放';
+    entry.description = english ? 'Crafting and summoning are disabled during the boss rework.' : '首领重做期间无法合成或召唤。';
+    entry.sections = entry.sections.filter(([title]) => !['游戏内提示', 'In-game tooltip'].includes(title));
+  }
   if (entry.id === 'item-screech-cannon') {
     entry.description = english ? 'A sentry weapon that deploys up to two mobile cannons.' : '可部署最多两台移动炮台的哨兵武器。';
-    entry.facts = english ? [['Type', 'Sentry weapon'], ['Base damage', '200'], ['Damage classes', 'Ranged / Summon'], ['Knockback', '7']] :
-      [['类型', '哨兵武器'], ['基础伤害', '200'], ['职业', '远程 / 召唤'], ['击退', '7']];
+    entry.facts = english ? [['Type', 'Sentry weapon'], ['Base damage', cannon.damage], ['Damage classes', 'Ranged / Summon'], ['Knockback', cannon.knockBack]] :
+      [['类型', '哨兵武器'], ['基础伤害', cannon.damage], ['职业', '远程 / 召唤'], ['击退', cannon.knockBack]];
     entry.sections = entry.sections.filter(([title]) => !['游戏内提示', 'In-game tooltip'].includes(title));
   }
   if (['item-swampdile-tear', 'item-chimeric-ascendant', 'item-the-final-chimera', 'item-surging-chimera'].includes(entry.id)) {
@@ -36,13 +42,13 @@ export function currentArticle(entry, english) {
     entry.facts = english ? [['Single-player life', 'Classic 85,000 / Expert 115,000 / Master 133,000'], ['Progression', 'After Golem, before the Celestial Pillars']] : [['单人生命', '普通 85,000／专家 115,000／大师 133,000'], ['建议进度', '石巨人后、四柱前']];
     entry.sections = english ? [
       ['Summoning', 'Craft the reusable [[item-summer-eulogy-summon]] at a Crystal Ball with 1 Jungle Rose, 10 Ectoplasm, 3 Beetle Husks and 5 Souls of Light. The encounter is currently enabled.'],
-      ['Moving between reflections', 'Pressing F (default) swaps the player with their reflection at the same horizontal position. The cooldown is 2 seconds, and the pane beneath the player must be intact. The lower hall reverses gravity. Look at the warnings on both sides before swapping: many attacks put danger on one side and a gap on the other.'],
+      ['Moving between reflections', 'Pressing X (default) swaps the player with their reflection at the same horizontal position. The cooldown is 2 seconds, and the pane beneath the player must be intact. The lower hall reverses gravity. Look at the warnings on both sides before swapping: many attacks put danger on one side and a gap on the other.'],
       ['Reading the fight', 'Major attacks alternate with shorter attacks. Below 35% life, short-attack warnings are reduced to 75% of their usual length, and some attacks double up. Cracked panes temporarily prevent swapping, so keep an intact pane within reach.'],
       ['Rewards', 'After the death sequence, eligible participants each receive one [[item-summer-treasure-bag]] in Expert or Master. It always includes [[item-heartbreak]] and [[item-token-of-grief]]. In Classic, Token of Grief drops directly.'],
       ['Entrance', 'The first completed entrance in a world takes about 71.6 seconds. Later entrances in that world take 1.5 seconds.']
     ] : [
       ['如何召唤', '在水晶球用丛林玫瑰 ×1、灵气 ×10、甲虫外壳 ×3、光明之魂 ×5，合成可重复使用的[[item-summer-eulogy-summon]]。当前镜厅遭遇已经开放。'],
-      ['镜厅换位', '默认按 F 与同一横坐标的倒影交换位置，冷却 2 秒，脚下必须是完整镜片。下层重力反转。换位前先看上下两边的预警：许多招式在一侧形成危险，在另一侧留下空隙。'],
+      ['镜厅换位', '默认按 X 与同一横坐标的倒影交换位置，冷却 2 秒，脚下必须是完整镜片。下层重力反转。换位前先看上下两边的预警：许多招式在一侧形成危险，在另一侧留下空隙。'],
       ['战斗节奏', '主招之间穿插短招。生命低于 35% 后，短招预警缩至原来的 75%，部分短招会连续放出两次。镜片开裂期间不能在该处换位，移动时要给自己留一块完整镜片。'],
       ['胜利奖励', '死亡演出结束后，专家和大师的合格参战玩家各获得一个[[item-summer-treasure-bag]]，固定含[[item-heartbreak]]与[[item-token-of-grief]]。普通模式直接掉落悲恸信物。'],
       ['登场', '每个世界首次完整入场约 71.6 秒，此后在同一世界重战使用 1.5 秒短入场。']

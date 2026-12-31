@@ -2377,7 +2377,7 @@
     "file": "game/item-hellstone-mortar.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-heterogeneous-arsenal": {
@@ -2501,7 +2501,7 @@
     "file": "game/item-iron-field-cannon.png",
     "size": [
       108,
-      34
+      60
     ]
   },
   "item-iron-scattershot-tip": {
@@ -6036,6 +6036,13 @@
     "size": [
       30,
       30
+    ]
+  },
+  "kiln-thief": {
+    "file": "game/kiln-thief.png",
+    "size": [
+      44,
+      36
     ]
   }
 }

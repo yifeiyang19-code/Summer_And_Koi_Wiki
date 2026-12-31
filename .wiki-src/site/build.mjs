@@ -1,3 +1,4 @@
+import { staticIndex } from './static-index.mjs';
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises';
 import { readFileSync } from 'node:fs';
 import { articles as coreArticles, categories } from './articles.mjs';
@@ -15,7 +16,14 @@ import { actualArt, inventoryPortrait, rarity } from './item-art.mjs';
 import { guideId, moonrise } from './moonrise.mjs';
 import { generatorId, fullEntry, generatorList, generatorPanel } from './eel-generator.mjs';
 import { catalogArticles, catalogEnglish, catalogTables, stageOf, stageNames, secOf, secNames, subOf, subOrder, itemDetailTables, generatedArticles, generatedPortraits , itemLead , cardNote } from './gear-catalog.mjs';
-const articleTables = (id, english) => { const base = baseTables(id, english); return [...base, ...(base.some(t => t.id === 'stats') ? [] : itemDetailTables(id, english, base.some(t => t.id === 'recipes'))), ...catalogTables(id, english)]; };
+const articleTables = (id, english) => {
+  const base = baseTables(id, english);
+  const live = itemDetailTables(id, english, false);
+  const recipe = live.find(t => t.id === 'item-recipes');
+  if (recipe && base.some(t => t.id === 'recipes')) recipe.id = 'recipes';
+  const custom = base.filter(t => !recipe || t.id !== 'recipes');
+  return [...custom, ...live.filter(row => !custom.some(t => t.id === row.id)), ...catalogTables(id, english)];
+};
 
 import { moonriseIds } from './gear-catalog.mjs';
 const root = new URL('./dist/', import.meta.url);
@@ -49,6 +57,8 @@ const englishGroups = {
   '装饰与音乐盒': 'Decorations and music boxes',
   '更多游戏物品': 'Other items',
 };
+groups.enemies.push('普通世界敌怪');
+englishGroups['普通世界敌怪']='World enemies';
 const englishHabitats = {
   '神社幽魂': 'Within the [[shrine]].',
   '黑雾生物': 'Before Hardmode on the surface at night or underground, after [[shape-of-voices]] or [[digger]]. Also appears during [[fog-tide]].',
@@ -59,12 +69,14 @@ const englishHabitats = {
 };
 const articles = [...watcherArticles, ...coreArticles, ...encounters, ...enemies, ...itemArticles, gearGuide,
   ...catalogArticles.map(entry => ({ ...entry, translation: catalogEnglish[entry.id] })), ...generatedArticles.filter(g => ![...watcherArticles, ...coreArticles, ...encounters, ...enemies, ...itemArticles].some(a => a.id === g.id))];
+import { applyFightGuide } from './fight-guide.mjs';
+applyFightGuide(articles, bossMoves);
 const guide = moonrise(articles, false).entries.at(-1);
-const formerIds = new Map([['shrine-return','item-shrine-gate-charm'],['cherry-spirit-knot','item-cherry-spirit-knot'],['soulflame-sachet','item-soulflame-sachet']]);
+const formerIds = new Map([['infernal-procession','kiln-thief'],['shrine-return','item-shrine-gate-charm'],['cherry-spirit-knot','item-cherry-spirit-knot'],['soulflame-sachet','item-soulflame-sachet']]);
 guide.translation = moonrise(articles, true).entries.at(-1);
 articles.push(guide);
 for (const id of Object.keys(portraits)) if (!articles.some(a => a.id === id)) delete portraits[id];
-const featured = ['item-tidemoon-core', 'item-cloudburst-mortar', 'mistbound-moon-lord'];
+const featured = ['kiln-thief', 'mysterious-watcher', 'digger'];
 const homeTopics = {
   guides: ['series-black-mist', 'series-dorothy', 'accessory-catalog', 'weapon-catalog', guideId, 'equipment-effects', 'getting-started'],
   bosses: ['mistbound-moon-lord', 'dungeon-dragon', 'mysterious-watcher', 'sample-18', 'summer'],
@@ -119,7 +131,9 @@ async function buildLocale(isEnglish) {
   const other = isEnglish ? '../' : './en/';
   const labels = isEnglish ? englishCategories : categories;
   const localized = articles.map(entry => fullEntry(currentArticle(isEnglish ? translated(entry) : entry, isEnglish), isEnglish));
+  for (const row of localized) if (row.fightGuide) row.fightGuide(row, isEnglish);
   const byId = new Map(localized.map(entry => [entry.id, entry]));
+  const manual = staticIndex(isEnglish, labels, byId, portraits);
   const wikiName = isEnglish ? 'Summer and Koi Wiki' : '桃子与锦鲤 Wiki';
   const t = (zh, en) => isEnglish ? en : zh;
   const words = {
@@ -364,7 +378,7 @@ async function buildLocale(isEnglish) {
   await mkdir(pageRoot, { recursive: true });
   const pages = new Map([['index', layout('index', '', home(), 'home', wikiName)]]);
   for (const [id, label] of Object.entries(labels)) {
-    pages.set(id, layout(id, label, category(id, label, localized.filter(entry => entry.category === id && !formerIds.has(entry.id))), id, label));
+    pages.set(id, layout(id, label, category(id, label, [...localized,...manual.entries].filter(entry => entry.category === id && !formerIds.has(entry.id))), id, label));
   }
   for (const entry of localized) pages.set(entry.id, layout(entry.id, entry.title, article(entry), entry.category, plain(entry.description)));
   for (const [old, current] of formerIds) pages.set(old, pages.get(current));
@@ -381,6 +395,7 @@ async function buildLocale(isEnglish) {
     body: plain([...entry.sections.flat(), ...(entry.facts ?? []).flat(), ...articleTables(entry.id, isEnglish).flatMap(table => [table.title, ...table.rows.flat()]), ...(entry.balance ?? []).flatMap(part => [part.label, ...part.life.map(String)]), ...(bossMoves[entry.id] ?? []).flatMap(phase =>
       phase.moves.flatMap(move => isEnglish ? move.en.slice(1) : move.zh.slice(1)))].join(' ')),
   })).filter(entry => !formerIds.has(entry.id));
+  index.push(...manual.search);
   await Promise.all([
     ...Array.from(pages, ([id, html]) => writeFile(new URL(id + '.html', pageRoot), html)),
     writeFile(new URL('search-index.js', pageRoot), 'globalThis.wikiSearchIndex = ' + JSON.stringify(index, null, 2) + ';\n'),
@@ -392,5 +407,7 @@ await Promise.all([buildLocale(false), buildLocale(true)]);
 {
   const { cp, access: exists } = await import('node:fs/promises');
   const staticRoot = new URL('static/', import.meta.url);
-  try { await exists(staticRoot); await cp(staticRoot, root, { recursive: true }); console.log('static pages copied'); } catch {}
+  await exists(staticRoot);
+  await cp(staticRoot, root, { recursive: true, filter: f => !String(f).endsWith('infernal-procession.html') });
+  console.log('static pages copied');
 }
