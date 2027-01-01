@@ -3324,8 +3324,8 @@
   ],
   "zh": "断狱巨刃",
   "en": "Sundering Greatblade",
-  "ztip": "20 点护甲穿透\n点按左键逐刀出招，按住循环施展五套连招，共 24 刀\n每套末刀蓄势 1 层，最多 3 层\n右键消耗全部蓄势，随机插入五式之一，零层也能用\n沉狱断头、反手血轮、升龙坠击、回身逆斩、锁链三连\n按住左键时在整套结束后插招，提前松开则在本刀结束后插招\n满 3 层时改为鬼门六斩，前五斩留下裂痕，终斩引爆裂痕并劈开地面\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n双手共握一把巨刃，所有伤害都算作真近战",
-  "etip": "20 armor penetration\nTap left click for one strike or hold to cycle through five combos totaling 24 strikes\nThe last strike of each combo grants 1 charge, up to 3\nRight click to spend all charges and weave in one of five random moves, even at zero charges\nHell’s Guillotine, Backhand Bloodwheel, Dragonfall, Turning Reversal or Triple Chain Slash\nHold left click to finish the combo first or release it to finish only the current strike\nAt 3 charges, unleash six Hellgate slashes instead\nThe first five leave wounds. The last bursts them all and splits the ground\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nWield a single greatblade with both hands. All damage counts as true melee",
+  "ztip": "20 点护甲穿透\n点按左键逐刀出招，按住循环施展五套刀法：崩山、满月、环斩、交月、叠浪\n每套末刀蓄势 1 层，最多 3 层\n右键随时插入一招，接在当前这一刀之后，从五式里随机出：轮回、蚀日、龙卷、盘龙、断月\n插招消耗全部蓄势，层数越多，威力越大，零层也能用\n使用时获得 20% 免伤，击中敌人后 2 秒内再获得 20% 免伤\n双手共握一把巨刃，所有伤害都算作真近战",
+  "etip": "20 armor penetration\nTap left click for one strike or hold to cycle through five combos: Mountain Breaker, Full Moon, Orbit, Crossed Moons and Stacked Waves\nThe last strike of each combo grants 1 charge, up to 3\nRight click at any time to weave in a random special move after the current strike: Endless Loop, Eclipse, Twister, Coiled Dragon or Broken Moon\nIt spends all charges for more power and works at zero charges too\n20% damage reduction while in use, plus another 20% for 2 seconds after hitting an enemy\nWield a single greatblade with both hands. All damage counts as true melee",
   "period": 7
  },
  {

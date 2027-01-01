@@ -1326,8 +1326,8 @@
     "key": "LeviathanSignal",
     "title": "利维坦指令信标",
     "english": "Leviathan Command Signal",
-    "tooltip": "召唤自律型造物：空天利维坦\n测试道具：正式召唤条件尚未确定\n空天利维坦正在重做，暂时不能召唤。",
-    "englishTooltip": "Summons Dorothy's Final Creation: The Autonomous Leviathan\nTest item: the real summon condition is not decided yet\nThe Sky Leviathan is being reworked and cannot be summoned for now."
+    "tooltip": "召唤自律型造物：空天利维坦\n舰体压下的气浪会永久摧毁召唤点左右各 150 格内的地表普通树和棕榈树\n自己种的树也会被摧毁，且不掉落任何物品\n测试道具：正式召唤条件尚未确定\n空天利维坦正在重做，暂时不能召唤。",
+    "englishTooltip": "Summons Dorothy's Final Creation: The Autonomous Leviathan\nThe downdraft permanently destroys ordinary trees and palms on the surface\nwithin 150 tiles to either side of the signal, including trees you planted\nDestroyed trees drop nothing\nTest item: the real summon condition is not decided yet\nThe Sky Leviathan is being reworked and cannot be summoned for now."
   },
   {
     "key": "LeviathanTreasureBag",
