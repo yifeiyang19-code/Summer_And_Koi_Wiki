@@ -1,4 +1,4 @@
-// The 1.5.830 workshop release. Fight descriptions and search terms share one source.
+// Fight descriptions and search terms share one source.
 const phase = (zh, en, ...moves) => ({ title: [zh, en], moves });
 const move = (zn, zt, ze, en, et, ee) => ({ zh:[zn,zt,ze], en:[en,et,ee] });
 const life = (english, a,b,c) => english
@@ -44,14 +44,21 @@ const kilnPhases = [
 ];
 
 const photoPhases = [
-  phase('巡飞与抓拍','Patrol and photography',
-    move('警戒航迹','猫飞过后会留下一道短暂的警戒轨迹','从外侧绕过。碰到轨迹会被抓拍，齐射又多一个目标','Warning trail','A short-lived trail follows the flying cat','Skirt the trail. Touching it adds another photograph to the volley'),
-    move('抓拍与齐射','抬起尾巴相机后，第 18、50、82 刻分别拍照','齐射会逐张瞄向相片。离开原位，也可以打回相片，留意猫把相片拍回来','Snapshot salvo','The tail camera fires on ticks 18, 50 and 82','The salvo targets photos in order. Move away or knock a photo back and watch for the return swat'),
-    move('三连飞弹','尾巴朝目标摆动，三枚飞弹先后射出','每次发射后变向，避开后续飞弹的提前量','Triple volley','The tail swings to aim three successive missiles','Change direction after each launch to foil the next prediction'),
-    move('五连拍','相机连续闪烁，每隔 9 刻预判一处位置','五张照片会沿着跑动方向展开。适时折返，避免沿原路跑进下一轮轰炸','Burst photography','The camera predicts a new position every nine ticks','Five photos lead the runner. Double back to avoid running into the barrage')),
-  phase('反制相机','Turning the camera against the cat',
-    move('俯冲','猫先瞄准再收身，随后沿锁定方向突进','横向闪开。俯冲碰撞伤害翻倍。把它引过待发相片可以让相片黏在身上，警觉时它会烧掉相片','Dive','The cat lines up the dive and pulls back before lunging','Sidestep the double-damage charge. Lure the cat across a waiting photo to stick it to the cat. An alert cat burns the photo'),
-    move('大定格','300 × 200 像素的相框在第 44 刻锁定，第 56 刻拍摄','带着框靠近猫，再趁它第 114 刻撕照前离开。误撕自己或被自己的火箭击中会让猫眩晕','Freeze frame','The 300 × 200 pixel frame locks on tick 44 and snaps on tick 56','Guide the frame onto the cat, then leave before the tear on tick 114. The cat can stun itself with the tear or its own rocket'))
+  phase('普通形态','Normal form',
+    move('抓拍','屏幕外缘出现相框，快门连响 3 次。猫剩 70% 生命时增至 4 次，剩 35% 时增至 5 次','每次快门记下玩家当时的位置，拍照本身没有伤害。猫随后按拍摄顺序向各处发射一枚猫爪导弹，爆炸半径 4 格。四角标记由黄变红时离开该处，不要折返','Snapshot','A frame lines the screen and the shutter fires three times, four with 70% life left and five with 35% left','Each shutter records where the player stands and deals no damage. One paw missile then flies to each spot in the same order and bursts in a 4-tile radius. Leave a spot as its corners turn from yellow to red, and do not double back'),
+    move('我不满意！','取景框跟随玩家，约 0.8 秒后锁定并拍摄，大小为 372 × 248 像素','相片先挂在原处，变暗后再过 0.8 秒被撕碎，伤害框内的玩家。把取景框引到猫身上，它会撕到自己并眩晕。眩晕期间它受到的伤害提高 40%','Not Good Enough!','A 372 × 248 pixel frame follows the player, then locks and snaps after about 0.8 seconds','The photo hangs in place, darkens, and is ripped 0.8 seconds later, hurting anyone inside. Lead the frame onto the cat and it rips itself. While stunned it takes 40% more damage'),
+    move('合照','猫扔出一台带三脚架的相机，镜头前亮起站位轮廓，相机上方有倒计时','站进轮廓，倒计时结束前不要攻击猫。成功时猫撒下回血糖果，计一层快乐。攻击了猫或不在画面内则失败，计一层愤怒，猫还会发射火箭弹。火箭弹沿直线飞行，跳起越过弹道，并离开半径 12 格的爆炸范围','Group Photo','The cat throws out a camera on a tripod. An outline lights up in front of the lens with a countdown above the camera','Stand in the outline and do not attack the cat until the countdown ends. Success drops healing candy and counts as one joy. Attacking the cat or standing outside the picture fails it. That counts as one anger and the cat fires a rocket. The rocket flies in a straight line. Jump over its path and stay out of the 12-tile blast')),
+  phase('狂欢形态 · 两层快乐','Party form · two joys',
+    move('派对不要停','天空和地面变成派对会场，玩具按音乐节拍排成队形，从屏幕外飞来','队形之间始终留有空隙，沿空隙移动。欢呼声响起后玩具更密','The Party Never Stops','The sky and the ground turn into a party, and toys fly in from off-screen in formation on the beat','Every formation leaves gaps. Move through them. The toys come closer together once the crowd cheers'),
+    move('压轴大件','每轮结尾，一件大型玩具从上方落下，落地前约 1.6 秒出现标记','离开落点，爆炸半径约 13 格','The Big One','A huge toy drops from above at the end of each round. Its mark appears about 1.6 seconds before it lands','Leave the landing spot. The blast radius is about 13 tiles'),
+    move('拍张照','猫坐到地上，弹幕全部停止，相机连拍 3 次','站进猫的镜头与它合影，会掉落回血糖果，这一张不会引来攻击。不在镜头内则记下位置，随后有玩具砸向该处','Photo Break','The cat sits on the ground, all projectiles stop and the camera snaps three times','Step into the picture with the cat for healing candy. That photo brings no attack. Outside the picture it records the position of the player, and toys are thrown there afterward')),
+  phase('暴怒形态 · 两层愤怒','Rage form · two angers',
+    move('激光眼','玩家背后约 7 格处出现标记，标记停住 0.2 秒后，双眼射出激光','看到标记后继续向前移动，不要转身','Laser Eyes','A mark appears about 7 tiles behind the player. Two beams follow 0.2 seconds after it stops','Keep moving forward. Turning back runs into the beams'),
+    move('巨剑与巨锤','猫举起玩具大小的剑或锤，随后变大','剑挥 2 次，锤砸 3 次，一次比一次大。向侧面离开落点','Sword and Mallet','The cat holds up a toy-sized sword or mallet, which then grows','The sword swings twice and the mallet lands three times, larger each time. Step aside'),
+    move('哈气嘴炮','红点先沿光柱要走的路线跑一遍','跟着红点判断方向。光柱扫过后，还有 6 道竖直光束逐个落下，每道光束在红点出现 0.6 秒后发射，横移躲开','Hiss Cannon','A red dot first runs along the path of the beam','Read the direction from the dot. After the sweep, six vertical beams follow one by one, each 0.6 seconds after its dot appears. Sidestep them'),
+    move('坦克','坦克从屏幕外驶入，猫跳进舱口','主炮连开 9 炮，间隔越来越短。之后坦克跳出画面，砸向玩家，落点在 1.2 秒前锁定','Tank','A tank drives in from off-screen and the cat jumps into the hatch','Nine shells follow at shrinking intervals. The tank then leaps off-screen and comes down on the player. The landing spot locks 1.2 seconds ahead'),
+    move('核弹','坦克上的尾巴相机锁定玩家，猫连按红色按钮','三枚核弹先后落在锁定时的位置，爆炸半径约 5、11、25 格。在坦克 24 格内被锁定时，核弹会炸毁坦克，猫随之眩晕','Nuke','The tail camera on the tank locks onto the player while the cat mashes a red button','Three bombs fall on the locked position, with blast radii of about 5, 11 and 25 tiles. If the lock happens within 24 tiles of the tank, the bombs destroy it and the cat is stunned'),
+    move('火箭筒','炮管停住不动，随后发射','弹道是一条接近水平的直线，跳起越过。弹体停在玩家身后，约 0.6 秒后爆炸，半径 12 格','Bazooka','The launcher stops moving, then fires','The shell flies in a nearly level straight line. Jump over it. It stops behind the player and explodes about 0.6 seconds later in a 12-tile radius'))
 ];
 const digPhases = [
   phase('回旋与钻地','Circling and burrowing',
@@ -104,11 +111,7 @@ export function applyFightGuide(articles, moves) {
     ? ['After the mechanical bosses','Bring [[item-cold-furnace-bell]] to the Underworld to challenge [[kiln-thief]].']
     : ['机械三王后','在地狱使用[[item-cold-furnace-bell]]，进入妖楼挑战[[kiln-thief]]。']));
   adapt('mysterious-watcher',(row,en)=>{
-    row.facts=[life(en,'5,419','7,225','16,401'),[en?'Defense':'防御','2']];
-    row.description=en?'Turn the flying cat’s photographs against it to interrupt its attacks.':'把相片打回去，诱使飞猫被自己的火箭炸晕。';
-    row.sections[1]=en
-      ? ['Counterplay','The Watcher changes patterns at 60% and 30% life. Keep track of up to six photos at once. The first self-hit takes about 2.2% of its maximum life. Stunned targets take 40% more damage. Keep attacking during this opening.']
-      : ['反制时机','生命降到 60% 和 30% 时换招。场上最多保留六张相片。首次误伤会扣去约 2.2% 的最大生命，眩晕期间承伤提高 40%，趁机追击。'];
+    row.facts=[life(en,'6,792','9,176','13,366'),[en?'Defense':'防御','2']];
   });
   adapt('digger',(row,en)=>{ row.facts=[life(en,'36,125','48,408','58,523'),[en?'Summon':'召唤物','[[item-digger-summon]]']];
     row.sections.push(en ? ['Armor break','The head and body share life. Breaking a vent silences it for the fight. Watch for the armor to break at 50% in Classic, 60% in Expert or 70% in Master.'] : ['爆甲','钻头与各段共用生命。击破喷口可让该段停喷。普通、专家、大师难度分别在生命降到 50%、60%、70% 时进入黑雾形态。']);
@@ -116,11 +119,16 @@ export function applyFightGuide(articles, moves) {
   adapt('swampdile',(row,en)=>{row.sections.push(en
     ? ['Reading the body','Watch the jaws, shoulders and tail for warnings. A raised shoulder and turning wrist signal a slam. Jump the ground wave. When the jaws shut and the tail coils, get above the charge. Rising bubbles and loose stones mark attacks from below. Move away from a darkening shadow before the landing.']
     : ['看懂起势','观察颚、肩和尾巴。前爪提肩翻腕后会重拍，起跳越过地面震波。闭颚压身、尾巴卷紧时，从冲撞路线上方越过。水面冒泡、碎石跳动时尽快离开，看到脚下阴影加深就横移躲落砸。']);});
-  for (const id of ['shape-of-voices','leviathan']) adapt(id,(row,en)=>{
+  const closed = {
+    'shape-of-voices': ['目前不能召唤。[[item-roarer]]、[[item-ominous-crown]]、[[item-wailer]]和[[item-echo-stalactite]]改为在铁砧或铅砧合成。',
+      'It cannot be summoned for now. The [[item-roarer]], [[item-ominous-crown]], [[item-wailer]] and [[item-echo-stalactite]] are crafted at an Iron or Lead Anvil instead.'],
+    leviathan: ['战斗正在重做，目前不能召唤。', 'The fight is being reworked and cannot be summoned for now.'],
+  };
+  for (const id of Object.keys(closed)) adapt(id,(row,en)=>{
     row.status=true;
     row.group='暂停开放';
-    row.description=en?'Summoning is disabled in the 1.5.830 Steam release while this fight is being reworked.':'战斗正在重做，Steam 版 1.5.830 暂停召唤。';
-    row.sections=[[en?'Availability':'开放状态',row.description+(en?' The attack list below describes the former fight.':' 下方招式仅供查阅旧版战斗。')]];
+    row.description=en?'Cannot be summoned for now.':'目前不能召唤。';
+    row.sections=[[en?'Availability':'开放状态',closed[id][en?1:0]+(en?' The attack list below describes the former fight.':'下方招式仅供查阅旧版战斗。')]];
     row.facts=[];
   });
   adapt('eye-of-cthulhu',(row,en)=>{

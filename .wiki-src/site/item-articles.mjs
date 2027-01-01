@@ -16,7 +16,7 @@ function addGuides(group, guides) {
 
 addGuides('召唤与探索', [
   ['DiggerSummon', '在铁砧或铅砧使用铁锭或铅锭 ×6、石块 ×20、链条 ×3 合成。', '在距地表上下 30 格的范围内使用，挑战[[digger]]。'],
-  ['VoiceEnvoySummon', '当前版本没有可用配方。', '[[shape-of-voices]]重做期间，已有的引信也无法召唤首领。'],
+  ['VoiceEnvoySummon', '当前版本没有可用配方。', '[[shape-of-voices]]暂停开放，已有的引信也无法召唤首领。'],
   ['AmalgamSeed', '在秘银砧或山铜砧使用凝胶 ×25、狱石锭 ×2、暗影之魂 ×3、铁锭或铅锭 ×3、发光蘑菇 ×10、飞翔之魂 ×3、骨头 ×10 合成。', '只能在困难模式使用。召唤[[amalgamation]]，地点影响首个形态。'],
   ['LeviathanSignal', '当前版本没有可用配方。', '[[leviathan]]重做期间暂时无法使用信标召唤。'],
   ['LabAccessKey', '可在融合实验室准备间的宝箱内找到。', '在实验室外开启入口传送门。进入实验室后，道具切换为挑战形态，使用并确认即可挑战[[swampdile]]。'],
@@ -117,7 +117,7 @@ const fourPillarCraft = (precursor, fragment) => 'After defeating all four Celes
 const englishRecipes = {
   AmalgamSeed: 'At a Mythril or Orichalcum Anvil: 25 Gel, 2 Hellstone Bars, 3 Souls of Night, 3 Iron or Lead Bars, 10 Glowing Mushrooms, 3 Souls of Flight, and 10 Bones. Reusable in Hardmode.',
   DiggerSummon: 'At an Iron or Lead Anvil: 6 Iron or Lead Bars, 20 Stone Blocks, 3 Chains. Use within 30 tiles vertically of the local surface.',
-  VoiceEnvoySummon: 'Crafting is disabled. Existing fuses cannot summon [[shape-of-voices]] during the rework.',
+  VoiceEnvoySummon: 'Crafting is disabled. Existing fuses cannot summon [[shape-of-voices]] for now.',
   LeviathanSignal: 'No active recipe. The beacon is disabled while the Sky Leviathan is being reworked.',
   LabAccessKey: 'Found in a chest in the Fusion Laboratory preparation room. Use it inside the lab to request the fight.',
   FogSignal: 'At a Work Bench: 3 Torches and 1 Fallen Star.',

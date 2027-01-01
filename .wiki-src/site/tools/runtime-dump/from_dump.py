@@ -10,7 +10,8 @@ allit=rd('gear-allitems.json'); data=rd('gear-itemdata.json'); cat=rd('gear-cata
 Z,E=L['zh'],L['en']
 isacc=lambda k:k in Z['items'] and Z['items'][k]['accessory'] and not k.endswith('MusicBox') and not k.startswith('QuestFishFilter')
 fish=lambda k:'QuestFishFilter' if k.startswith('QuestFishFilter') else k
-inall=lambda k:k in Z['items'] and not k.startswith('QuestFishFilter')
+HIDDEN={'CapsizedBottle'}   # 还没做完、玩家拿不到的首领召唤物
+inall=lambda k:k in Z['items'] and not k.startswith('QuestFishFilter') and k not in HIDDEN
 itemid=lambda k:'item-'+re.sub(r'([a-z\d])([A-Z])',r'\1-\2',re.sub(r'([A-Z]+)([A-Z][a-z])',r'\1-\2',k)).replace('_','-').lower()
 # 新物品：类别与分组
 have={i['key'] for i in allit}
@@ -37,6 +38,7 @@ for k in Z['items']:
         cat.append(dict(kind=kind,sec=new['sec'],sub=new['sub'],key=k,expert=t['expert'],tags=new['tags'],zh='',en='',ztip='',etip='',period=new['period']))
         if 'moonriseRank' in new: cat[-1]['moonriseRank']=new['moonriseRank']
 # —— 提示
+SHUT={'VoiceTreasureBag':'shape-of-voices','LeviathanTreasureBag':'leviathan'}   # ReworkGate.cs 里关着的首领
 SKIP={'ItemName','EquipmentSeries','ManyLivesStatus','Stored','StoredKills','BlackMistCurseCount','DialNow','LureTarget','LureUnlock','AmalgamStirs','Momentum','GuardCharge','LoadedAmmo'}
 MANUAL={ # 需要快捷键的说明行：无界面服务器没有按键绑定，这里写成通用说法
  'OminousCrown':(None,None),'Roarer':(None,None)}
@@ -157,6 +159,10 @@ for k in tz:
     if k=='RoyalHoneyDrop': src=[['QueenBee','蜂王','Queen Bee','战斗中拾取，立即回复 12 点生命，不进入背包','Restores 12 HP on pickup during combat and never enters the inventory','queen-bee']]
     if k in ('VoiceEnvoySummon','LeviathanSignal') and not data[k]['recipes']['zh']:
         src=[['—','暂停开放','Unavailable','首领重做期间无法制作或召唤','Crafting and summoning are disabled during the rework',None]]
+    # 暂停开放的首领掉不出东西：有别的来源或配方就只写那些
+    open_=[s for s in src if s[0] not in SHUT and s[5] not in SHUT.values()]
+    if len(open_)<len(src):
+        src=open_ or ([] if data[k]['recipes']['zh'] else [['—','暂停开放','Unavailable','掉落它的首领目前不能召唤','Its boss cannot be summoned for now',None]])
     data[k]['src']=src; it=Z['items'][k]; v=it['value']//5
     p=[(u,n) for u,n in(('platinum',v//1000000),('gold',v//10000%100),('silver',v//100%100),('copper',v%100)) if n]
     st=data[k]['stats']; st['price']='sellPrice:'+','.join(f'{u}: {n}' for u,n in p); st.pop('defense',None)

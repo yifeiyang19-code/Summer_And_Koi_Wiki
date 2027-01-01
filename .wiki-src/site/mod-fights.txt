@@ -1,11 +1,3 @@
-# mysterious-watcher
-> 巡飞与齐射|Patrol and volley
-禁区！|飞行路径上留下短暂警戒。|踏入警戒会立刻被抓拍一次，落点加入下一轮齐射。|从旧航迹外侧绕开。|Restricted Zone!|Brief warning zones remain in the flight path.|Entering a zone adds an immediate photo to the next volley.|Move around the old flight path.
-抓拍！|观察者举起相机，快门闪光时留下定位框。|常规连拍三次，记住当时的目标位置供后续齐射。|每次闪光后离开标框，不要往旧框内折返。|Snapshot!|The Watcher raises its camera. Each flash leaves a target frame.|Three regular photos record positions for later volleys.|Move away after each flash and avoid doubling back into older frames.
-发射！|金框标记本轮，紫框标记旧落点。|背包向新旧记录各发射一枚猫爪火箭。|看清四角标框，沿尚未标记的空隙移动。|Fire!|Gold frames mark new targets; purple frames mark earlier ones.|The backpack launches a paw rocket at each recorded position.|Watch the corner brackets and move through clear space.
-三连飞弹！|尾巴逐颗拨出飞弹，收拢的四角框标记落点。|三枚飞弹先后冲向玩家位置，命中时爆开。|等每枚落点出现后横移，给之后两枚留走位空间。|Triple Missile!|The tail bats out each missile and closing brackets mark its target.|Three missiles target the player’s positions in sequence and burst on impact.|Move sideways as each target appears and leave room for the next shot.
-嘀嘀！|背包发出向外扩张的雷达圈。|同一道波触及玩家后只抓拍一次，落点加入下一轮齐射。|看到雷达起波时拉开距离，或在被抓拍后走出落点。|Beep Beep!|An expanding radar ring emits from the backpack.|The ring photographs each player it touches once and adds that position to the next volley.|Pull away as the ring starts, or leave the mark after being photographed.
-
 # digger
 > 第一阶段 · 钢甲未脱|Phase 1 · Armored
 疾冲|头部掉转，画出本趟轨道和方向。|连续冲撞三趟，每趟沿轨道扫过，钻头的伤害最高。|每次等新轨道锁好再横移。|Rushing passes|The head turns and draws the next track.|Three passes follow, with the head the most dangerous part.|Wait for each new track to lock before moving across it.

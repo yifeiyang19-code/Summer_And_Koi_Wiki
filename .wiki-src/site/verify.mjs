@@ -68,7 +68,7 @@ for (const locale of ['dist', 'dist/en']) {
   const summer = await readFile(`${locale}/summer.html`, 'utf8');
   assert(!summer.includes('<p class="status">'));
   const watcher = await readFile(`${locale}/mysterious-watcher.html`, 'utf8');
-  assert(watcher.includes('16,401') && watcher.includes('300 × 200'));
+  assert(watcher.includes('13,366') && watcher.includes('372 × 248'));
   const kiln = await readFile(`${locale}/kiln-thief.html`, 'utf8');
   assert(kiln.includes('item-cold-furnace-bell.html') && kiln.includes('item-hound-bag.html'));
   assert.equal(await readFile(`${locale}/infernal-procession.html`, 'utf8'), kiln);
