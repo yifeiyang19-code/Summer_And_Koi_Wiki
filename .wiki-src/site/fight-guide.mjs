@@ -120,8 +120,8 @@ export function applyFightGuide(articles, moves) {
     ? ['Reading the body','Watch the jaws, shoulders and tail for warnings. A raised shoulder and turning wrist signal a slam. Jump the ground wave. When the jaws shut and the tail coils, get above the charge. Rising bubbles and loose stones mark attacks from below. Move away from a darkening shadow before the landing.']
     : ['看懂起势','观察颚、肩和尾巴。前爪提肩翻腕后会重拍，起跳越过地面震波。闭颚压身、尾巴卷紧时，从冲撞路线上方越过。水面冒泡、碎石跳动时尽快离开，看到脚下阴影加深就横移躲落砸。']);});
   const closed = {
-    'shape-of-voices': ['目前不能召唤。[[item-roarer]]、[[item-ominous-crown]]、[[item-wailer]]和[[item-echo-stalactite]]改为在铁砧或铅砧合成。',
-      'It cannot be summoned for now. The [[item-roarer]], [[item-ominous-crown]], [[item-wailer]] and [[item-echo-stalactite]] are crafted at an Iron or Lead Anvil instead.'],
+    'shape-of-voices': ['目前不能召唤。[[item-roarer]]、[[item-ominous-crown]]、[[item-wailer]]、[[item-cracked-echo-lens]]和[[item-echo-stalactite]]改为在铁砧或铅砧合成。',
+      'It cannot be summoned for now. The [[item-roarer]], [[item-ominous-crown]], [[item-wailer]], [[item-cracked-echo-lens]] and [[item-echo-stalactite]] are crafted at an Iron or Lead Anvil instead.'],
     leviathan: ['战斗正在重做，目前不能召唤。', 'The fight is being reworked and cannot be summoned for now.'],
   };
   for (const id of Object.keys(closed)) adapt(id,(row,en)=>{
